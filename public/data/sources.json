@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:49:16.799Z",
+ "generatedAt": "2026-12-17T14:56:26.516Z",
  "sources": [
   {
    "id": "raqt",
@@ -118,6 +118,23 @@
     "113 European events listed, 112 kept"
    ],
    "durationMs": 14253
+  },
+  {
+   "id": "pickleballtournaments",
+   "name": "PickleballTournaments.com",
+   "homepage": "https://pickleballtournaments.com/search?location_type=region&place_keyword=Europe&place_id=ChIJhdqtz4aI7UYRefD8s-aZ73I",
+   "method": "Collected with permission from PickleballTournaments.com (go-ahead given to EuroPickle's owner, Dec 2026). Uses the site's own Europe region search (the getTournaments action behind /search) plus the public tournament pages for upcoming events.",
+   "checkedAt": "2026-12-17T14:56:07.228Z",
+   "status": "ok",
+   "count": 23,
+   "limitation": null,
+   "lastSuccessAt": "2026-12-17T14:56:07.228Z",
+   "log": [
+    "cached action id not usable (no cached action id); looking it up again",
+    "found getTournaments action in 1763-bf6fdc6ccfec13ab.js",
+    "Europe search: 1 upcoming, 23 including this season's past events"
+   ],
+   "durationMs": 19251
   },
   {
    "id": "pickleball-england",
@@ -272,21 +289,6 @@
     "page 1: 0 events (total 0)"
    ],
    "durationMs": 1017
-  },
-  {
-   "id": "pickleballtournaments",
-   "name": "PickleballTournaments.com",
-   "homepage": "https://pickleballtournaments.com/",
-   "method": "None — no public API; search results load via private Next.js server actions and detail pages return 403 to automated clients.",
-   "checkedAt": "2026-12-17T14:15:54.519Z",
-   "status": "blocked",
-   "count": 0,
-   "limitation": "US-centric platform (≈800 active tournaments worldwide). Search results are fetched via private Next.js server actions (no public API or feed; /api/feed is a blog RSS), tournament pages are protected by CloudFront bot blocking (probe: reachable), and the Europe region search (/search?location_type=region&place_keyword=Europe…, tried 17 Dec 2026) returns only the page frame, with no tournaments in the HTML: results load afterwards from a private call. We do not bypass bot protection.",
-   "lastSuccessAt": "2026-12-17T14:15:54.519Z",
-   "log": [
-    "detail-page probe: reachable"
-   ],
-   "durationMs": 1082
   },
   {
    "id": "pickleball-austria",

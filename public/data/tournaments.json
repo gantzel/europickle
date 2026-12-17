@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T14:49:16.798Z",
- "count": 267,
+ "generatedAt": "2026-12-17T14:56:26.514Z",
+ "count": 289,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -36,6 +36,286 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballtournaments:ae8a2d63-ae57-4561-91ac-2d84db041258",
+   "name": "The Dink Minor League Pickleball ITALY@ PICKLEXPERIENCE - Roma Regional (MiLP)",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/ae8a2d63-ae57-4561-91ac-2d84db041258_1743035542_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2025-05-03",
+   "endDate": "2025-05-03",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Rome",
+   "country": "IT",
+   "lat": 41.892166,
+   "lng": 12.5707,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/the-dink-minor-league-pickleball-italyat-picklexperience-roma-regional-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballtournaments:42a2606d-afee-4132-b56f-24f4de65c834",
+   "name": "The Dink Minor League Pickleball ITALY @ PICKLEXPERIENCE - Regional Milano",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/42a2606d-afee-4132-b56f-24f4de65c834_1744917808_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2025-06-07",
+   "endDate": "2025-06-07",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Basiglio",
+   "country": "IT",
+   "lat": 45.357845,
+   "lng": 9.157233,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/the-dink-minor-league-pickleball-italy-at-picklexperience-regional-milano",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballtournaments:c073ae7a-cb9a-40a9-9a16-482e04192260",
+   "name": "SPAIN The Dink Minor League Pickleball @ Madrid 1, hosted by Wild Pickleball Agency (MiLP)",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/c073ae7a-cb9a-40a9-9a16-482e04192260_1747644184_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2025-06-21",
+   "endDate": "2025-06-21",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Madrid",
+   "country": "ES",
+   "lat": 40.463223,
+   "lng": -3.6370595,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-madrid-1-hosted-by-wild-pickleball-agency-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
+   "id": "pickleballtournaments:de169309-e54c-452e-ba1e-80057da69cdc",
+   "name": "SPAIN The Dink Minor League Pickleball @ Madrid 2, hosted by Wild Pickleball Agency (MiLP)",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/de169309-e54c-452e-ba1e-80057da69cdc_1747643561_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2025-06-28",
+   "endDate": "2025-06-28",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Madrid",
+   "country": "ES",
+   "lat": 40.488956,
+   "lng": -3.7556329,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-madrid-2-hosted-by-wild-pickleball-agency-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
+   "id": "pickleballtournaments:c6dc9b83-4785-4b6a-a25e-9b450ad14f6d",
+   "name": "SPAIN The Dink Minor League Pickleball @ SEVILLA (MiLP)",
+   "image": "https://images.pickleball.com/placeholder/pickleball.png",
+   "imageIsLogo": true,
+   "startDate": "2025-06-28",
+   "endDate": "2025-06-28",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Casco Antiguo",
+   "country": "ES",
+   "lat": 37.389927,
+   "lng": -6.004815,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-sevilla-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
+   "id": "pickleballtournaments:156d919b-f7ff-4f0c-bf60-4ca940f41b63",
+   "name": "The Dink Minor League Pickleball ITALY@ PICKLEXPERIENCE - Regional Courmayeur (MiLP)",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/156d919b-f7ff-4f0c-bf60-4ca940f41b63_1744918131_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2025-08-02",
+   "endDate": "2025-08-02",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Courmayeur",
+   "country": "IT",
+   "lat": 45.793655,
+   "lng": 6.964404,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/the-dink-minor-league-pickleball-italyat-picklexperience-regional-courmayeur-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballtournaments:b2ef84ab-7bdc-4ab8-9375-45b4b053724f",
+   "name": "The Dink Minor League Pickleball ITALY @ PICKLEXPERIENCE - Regional Forte Dei Marmi (MiLP)",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/b2ef84ab-7bdc-4ab8-9375-45b4b053724f_1744918735_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2025-09-06",
+   "endDate": "2025-09-06",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Forte dei Marmi",
+   "country": "IT",
+   "lat": 43.97011,
+   "lng": 10.17471,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/the-dink-minor-league-pickleball-italy-at-picklexperience-regional-forte-dei-marmi-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballtournaments:887648e7-38bc-493d-96b2-925db1162bcc",
+   "name": "SPAIN The Dink Minor League Pickleball @ Cuarte (MiLP)",
+   "image": "https://images.pickleball.com/placeholder/pickleball.png",
+   "imageIsLogo": true,
+   "startDate": "2025-09-26",
+   "endDate": "2025-09-28",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Cuarte de Huerva",
+   "country": "ES",
+   "lat": 41.596214,
+   "lng": -0.9331147,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-cuarte-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2243",
@@ -1366,6 +1646,41 @@
    },
    "alsoListedOn": [],
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleballtournaments:4f7f18be-d9d9-4df9-8762-3aa4e753b26e",
+   "name": "SPAIN The Dink Minor League Pickleball @ Vila Pickleball ~ Barcelona (MiLP)",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/4f7f18be-d9d9-4df9-8762-3aa4e753b26e_1772692032_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-04-11",
+   "endDate": "2026-04-11",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Barcelona",
+   "country": "ES",
+   "lat": 41.534843,
+   "lng": 2.099641,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-vila-pickleball-barcelona-milp",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2316",
@@ -2768,6 +3083,41 @@
    "countryName": "Italy"
   },
   {
+   "id": "pickleballtournaments:9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8",
+   "name": "PPA Italy P125 Portoroz",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/2ff88a9d-000d-4ecf-a87c-01b4100c0210/9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8_1773893079_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-07-22",
+   "endDate": "2026-07-26",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Portorož, PI",
+   "country": "SI",
+   "lat": 45.508114,
+   "lng": 13.59671,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/ppa-italy-p125-portoroz",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Slovenia"
+  },
+  {
    "id": "pickleball-global:2438",
    "name": "Dink&Dine Haarlem",
    "image": "https://pickleball.global/media/social_game_photos/17791773951000129535.jpg",
@@ -3083,6 +3433,41 @@
    "countryName": "Italy"
   },
   {
+   "id": "pickleballtournaments:0ca7aee1-de6b-4095-bb1b-74324e56babf",
+   "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/0ca7aee1-de6b-4095-bb1b-74324e56babf_1786974260_Logo.jpg",
+   "imageIsLogo": true,
+   "startDate": "2026-09-05",
+   "endDate": "2026-09-05",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Manlleu",
+   "country": "ES",
+   "lat": 41.995583,
+   "lng": 2.2965944,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-manlleu-barcelona",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/elpc-2nd-open-gender-doubles-tournament/",
    "name": "ELPC 2nd Open Gender Doubles Tournament",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/06/September-Comp-Square.jpg",
@@ -3328,6 +3713,41 @@
    "countryName": "Germany"
   },
   {
+   "id": "pickleballtournaments:d136124d-3c33-4c64-8508-7f222023c45b",
+   "name": "SPAIN The Dink Minor League Pickleball @ Zaragoza",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/d51da825-fc80-4b3a-8d9e-8771ae9b1775/d136124d-3c33-4c64-8508-7f222023c45b_1788778421_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-09-19",
+   "endDate": "2026-09-19",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Zaragoza",
+   "country": "ES",
+   "lat": 41.666927,
+   "lng": -0.8724291,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-zaragoza",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "tournated:11217",
    "name": "Pikl.lt komandinė rudens lyga",
    "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/b2ff0b35-200c-41d3-a5a1-c6e9cac98d51-ChatGPT_Image_Jul_21__2026__12_32_38_PM_Ttgytf2Wh.png",
@@ -3361,6 +3781,41 @@
    },
    "alsoListedOn": [],
    "countryName": "Lithuania"
+  },
+  {
+   "id": "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
+   "name": "PPA TOUR EUROPE - P250 BARCELONA",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/6205756f-d121-4af5-85fe-bea1e6a6ce24/1655a7c9-904a-44c9-aa29-b279fca900e8_1786534225_Logo.jpeg",
+   "imageIsLogo": true,
+   "startDate": "2026-09-23",
+   "endDate": "2026-09-27",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Sant Joan Despí",
+   "country": "ES",
+   "lat": 41.37112,
+   "lng": 2.0670836,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/ppa-tour-europe-p250-barcelona",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2173",
@@ -3538,16 +3993,51 @@
    "countryName": "Italy"
   },
   {
+   "id": "pickleballtournaments:85719f34-7001-49a0-a826-34630aed3e71",
+   "name": "SPAIN The Dink Minor League Pickleball @ Tot Padel Castellgali",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/0e15a366-6b3f-40d3-877b-0e0fee920286/85719f34-7001-49a0-a826-34630aed3e71_1790654351_Logo.jpeg",
+   "imageIsLogo": true,
+   "startDate": "2026-10-03",
+   "endDate": "2026-10-10",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Castellgalí",
+   "country": "ES",
+   "lat": 41.678143,
+   "lng": 1.8512638,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-tot-padel-castellgali",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "pickleball-global:2468",
    "name": "RICCIONE ITALY RIVIERA OPEN 2026",
    "image": "https://pickleball.global/media/social_game_photos/1785675561torneo_di_Riccione.jpeg",
-   "imageIsLogo": false,
+   "imageIsLogo": true,
    "startDate": "2026-10-09",
    "endDate": "2026-10-11",
    "datePrecision": "day",
    "venue": "Riccione playhall",
    "address": "Riccione playhall, Viale Carpi, 24, Riccione, RN, Italia",
-   "city": null,
+   "city": "Riccione",
    "country": "IT",
    "lat": 44.0040054,
    "lng": 12.6424431,
@@ -3569,7 +4059,13 @@
     "id": "pickleball-global",
     "name": "Pickleball Global"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballtournaments",
+     "name": "PickleballTournaments.com",
+     "url": "https://pickleballtournaments.com/tournaments/riccione-italy-riviera-open-2026"
+    }
+   ],
    "countryName": "Italy"
   },
   {
@@ -3676,6 +4172,41 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballtournaments:d4ab233b-5505-43b2-bd4b-6fac2ecddf73",
+   "name": "ITALY The Dink Minor League Pickleball @ Bologna",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/a30d098c-3ef7-4f41-bc56-5fc11856d8e0/d4ab233b-5505-43b2-bd4b-6fac2ecddf73_1786094911_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-10-17",
+   "endDate": "2026-10-17",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Bologna",
+   "country": "IT",
+   "lat": 44.517796,
+   "lng": 11.409348,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/italy-the-dink-minor-league-pickleball-at-bologna",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
   },
   {
    "id": "pickleball-global:2526",
@@ -3888,6 +4419,41 @@
    "countryName": "Romania"
   },
   {
+   "id": "pickleballtournaments:039a81bf-a0b5-4ab2-8f4c-2504ac655609",
+   "name": "SPAIN The Dink Minor League Pickleball @ Bon pastor",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/3099ed54-0eb5-488a-85af-f78ca919ad18/039a81bf-a0b5-4ab2-8f4c-2504ac655609_1791951717_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-10-31",
+   "endDate": "2026-10-31",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Bon Pastor",
+   "country": "ES",
+   "lat": 41.43684,
+   "lng": 2.2084641,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-bon-pastor-1",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "pickleball-global:2496",
    "name": "ITALIAN PICKLEBALL TOUR - LA FINALISSIMA",
    "image": "https://pickleball.global/media/social_game_photos/1784113195White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_64_.png",
@@ -3956,6 +4522,76 @@
    },
    "alsoListedOn": [],
    "countryName": "Türkiye"
+  },
+  {
+   "id": "pickleballtournaments:04a30133-11cc-4280-97f7-3027404c05b3",
+   "name": "PPA TOUR EUROPE - P125 LILLE",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/457a867e-8efd-4f69-ac81-39b67472343b/04a30133-11cc-4280-97f7-3027404c05b3_1791444158_Logo.jpeg",
+   "imageIsLogo": true,
+   "startDate": "2026-11-13",
+   "endDate": "2026-11-15",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Villeneuve D'Ascq",
+   "country": "FR",
+   "lat": 50.653942,
+   "lng": 3.128634,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/ppa-tour-europe-p125-lille",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballtournaments:dc218643-0f9a-4470-aad9-6a7a5d88a009",
+   "name": "SPAIN The Dink Minor League Pickleball @ Zaragoza",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/d51da825-fc80-4b3a-8d9e-8771ae9b1775/dc218643-0f9a-4470-aad9-6a7a5d88a009_1792125032_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-11-14",
+   "endDate": "2026-11-14",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Zaragoza",
+   "country": "ES",
+   "lat": 41.666927,
+   "lng": -0.8724291,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-zaragoza-1",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2546",
@@ -4063,6 +4699,41 @@
    "countryName": "Italy"
   },
   {
+   "id": "pickleballtournaments:35114577-ff29-4fb7-afd2-9aeb7d0c063e",
+   "name": "SPAIN The Dink Minor League @TOTPADEL",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/0e15a366-6b3f-40d3-877b-0e0fee920286/35114577-ff29-4fb7-afd2-9aeb7d0c063e_1792931370_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-11-28",
+   "endDate": "2026-11-28",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Castellgalí",
+   "country": "ES",
+   "lat": 41.678764,
+   "lng": 1.8470643,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-attotpadel",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
    "name": "PickleB 2026 Series: Event Nine",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
@@ -4166,6 +4837,76 @@
    },
    "alsoListedOn": [],
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleballtournaments:bb546437-e1a4-46a3-afec-acef68448a0a",
+   "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/c38c43bd-42c5-49cb-ae81-b1e36a38b390/bb546437-e1a4-46a3-afec-acef68448a0a_1791953005_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-05",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Calonge",
+   "country": "ES",
+   "lat": 41.85864,
+   "lng": 3.0814097,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-calonge-1",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
+   "id": "pickleballtournaments:b9a8e212-769e-471e-baf1-ee6c53b075e9",
+   "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/c38c43bd-42c5-49cb-ae81-b1e36a38b390/b9a8e212-769e-471e-baf1-ee6c53b075e9_1791952953_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-12-08",
+   "endDate": "2026-12-08",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Calonge",
+   "country": "ES",
+   "lat": 41.85864,
+   "lng": 3.0814097,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-calonge",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2551",
@@ -4756,6 +5497,41 @@
    },
    "alsoListedOn": [],
    "countryName": "France"
+  },
+  {
+   "id": "pickleballtournaments:396fc0a2-5f93-41bc-93f2-91594c5fb2a4",
+   "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/396fc0a2-5f93-41bc-93f2-91594c5fb2a4_1792988714_Logo.jpg",
+   "imageIsLogo": true,
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-19",
+   "datePrecision": "day",
+   "venue": "Pickleball Center Manlleu",
+   "address": "Carrer del Pirineu 8, Manlleu, 08510",
+   "city": "Manlleu",
+   "country": "ES",
+   "lat": 41.995583,
+   "lng": 2.2965944,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Center Manlleu",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": "2026-10-24",
+    "closes": "2026-12-17"
+   },
+   "note": null,
+   "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-manlleu-barcelona-1",
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "raqt:916",

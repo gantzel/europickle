@@ -38,6 +38,7 @@ Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them 
 | **PickleballFans** pickleballfans.eu | Public list page: the event JSON it embeds (`#pbfv2-events-data`) with venue coordinates, organiser and status. Clinics, camps and trips are skipped, and non-European city or address text is dropped. `/wp-json/` is robots-disallowed and not used. Main source for France's K25/K100 circuit. | ✅ 90 (62 unique) |
 | **The APP** theapp.global | Public tour schedule (Webflow cards). European events are picked by the card's own `Europe/*` time zone; cards without a time zone are skipped, not guessed. This is the organisation behind pickleball.global. | ✅ 1 (European Open) |
 | **Pickleball Global** pickleball.global | **Collected with permission** granted to the EuroPickle owner (Dec 2026). robots.txt only admits Googlebot, so the robots check is skipped for this source only. Data comes from the JSON list endpoint behind the public /tournaments page (region Europe, this year and next). Events over 60 days long (ladders) are skipped. | ✅ 112 (mostly 2026 events already played) |
+| **PickleballTournaments.com** | **Collected with permission** (go-ahead given to the EuroPickle owner, Dec 2026; their Terms otherwise forbid automated extraction). Uses the site's own Europe region search (the `getTournaments` server action behind /search; the action id is re-discovered when the site redeploys) plus the public tournament pages for upcoming events. US-centric: about 1 upcoming and 23 in total across Europe. | ✅ 23 |
 | **Pickleball England** | Three TablePress HTML tables. | ✅ 15 |
 | **Pickleball Scotland** | The Yoast sitemap of event posts, then each post page's Start/Finish/Venue fields. `/wp-json/` is robots-disallowed and not used. | ✅ 14 |
 | **Deutscher Pickleball Verband** | Events Calendar REST API. | ✅ 1 |
@@ -48,7 +49,6 @@ Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them 
 | **Dansk Tennis Forbund** | List on a WordPress page. The linked tournamentsoftware pages are cookie-walled and not scraped. | ✅ 6 (past season) |
 | **Nordic Pickleball League** | Static HTML timeline. | ✅ 6 |
 | **European Pickleball Federation** | Events Calendar REST API. | ⚪ not updated since 2024 |
-| PickleballTournaments.com | Private server actions and a CloudFront bot block. The Europe region search (tried 17 Dec 2026) returns only the page frame, with no tournaments in the HTML. | ⛔ |
 | Pickleball Austria | Events Calendar, but the REST API is disabled, the iCal feed is empty and the list renders client-side. | ⛔ needs a browser adapter |
 | Pickleball France | JavaScript single-page app: every URL returns an empty shell, and the data comes from the builder's undocumented internal API. French tournaments are covered by PickleballFans. | ⛔ (covered) |
 | Svenska Pickleballförbundet | Wix, rendered client-side. The Swedish tour is covered by RAQT. | ⛔ (covered) |

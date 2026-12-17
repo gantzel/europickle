@@ -24,10 +24,11 @@ import { epf, ireland, malta, switzerland, serbia, germany } from './tribe-event
 import pickleballfans from './pickleballfans.mjs';
 import theApp from './the-app.mjs';
 import pickleballGlobal from './pickleball-global.mjs';
+import pickleballTournaments from './pickleballtournaments.mjs';
 import nordic from './nordic-pb-league.mjs';
 import tennisDk from './tennis-dk.mjs';
 import {
-  pickleballTournaments, austria, france, sweden, slovakia, georgia,
+  austria, france, sweden, slovakia, georgia,
   netherlands, belgium, norway, finland, portugal, italy, croatia, hungary, czechia, wales, turkiye, danskePickleballers,
 } from './restricted.mjs';
 
@@ -40,6 +41,7 @@ export default [
   pickleballfans,
   theApp,
   pickleballGlobal,
+  pickleballTournaments,
   // national federations
   pickleballEngland,
   scotland,
@@ -52,7 +54,6 @@ export default [
   nordic,
   epf,
   // investigated, not collectable
-  pickleballTournaments,
   austria,
   france,
   sweden,
