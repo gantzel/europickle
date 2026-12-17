@@ -33,8 +33,9 @@ export const france = documented({
   id: 'pickleball-france',
   name: 'Pickleball France',
   homepage: 'https://www.pickleballfrance.org/page/2656197-les-tournois',
-  method: 'None yet — investigated 17 Dec 2026.',
-  limitation: 'Single-page JavaScript app ("What The Web" platform); the HTML contains no tournament data and no public API was found.',
+  method: 'None. Investigated twice on 17 Dec 2026.',
+  limitation:
+    'Single-page JavaScript app on the "What The Web" builder: every URL, even sitemap.xml, returns the same empty 6 KB shell, and the tournaments are fetched in the browser from the builder\'s undocumented internal API (api.whattheweb.org), which we do not reverse-engineer. Re-checked 17 Dec 2026. French tournaments (FFT K25/K100/K250 circuit) are covered through PickleballFans.',
 });
 
 export const sweden = documented({

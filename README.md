@@ -49,7 +49,7 @@ Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them 
 | PickleballTournaments.com | Private server actions and a CloudFront bot block. The Europe region search (tried 17 Dec 2026) returns only the page frame, with no tournaments in the HTML. | ⛔ |
 | Pickleball Global | robots.txt `Disallow: /` (Googlebot only). | ⛔ |
 | Pickleball Austria | Events Calendar, but the REST API is disabled, the iCal feed is empty and the list renders client-side. | ⛔ needs a browser adapter |
-| Pickleball France | JavaScript single-page app, no public API found. | ⛔ |
+| Pickleball France | JavaScript single-page app: every URL returns an empty shell, and the data comes from the builder's undocumented internal API. French tournaments are covered by PickleballFans. | ⛔ (covered) |
 | Svenska Pickleballförbundet | Wix, rendered client-side. The Swedish tour is covered by RAQT. | ⛔ (covered) |
 | Slovak Pickleball | Wix, rendered client-side. | ⛔ |
 | Georgian Pickleball Federation | Static page with no upcoming events. | ⛔ |
