@@ -27,7 +27,7 @@ const STR = {
   en: {
     pageTitle: 'EuroPickle — every pickleball tournament in Europe',
     skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.',
-    statLeagues: 'upcoming leagues', statClinics: 'upcoming clinics', title2: 'One calendar.',
+    statLeagues: 'upcoming leagues', season: 'Season', startsIn: 'Starts in {x}', endsIn: 'Ends in {x}', endsToday: 'Ends today', seasonOver: 'Season finished', inDays: (n) => `${n} day${n === 1 ? '' : 's'}`, inWeeks: (n) => `${n} weeks`, inMonths: (n) => `${n} month${n === 1 ? '' : 's'}`, statClinics: 'upcoming clinics', title2: 'One calendar.',
     search: 'Search tournaments, cities, tours, organisers…', searchAria: 'Search',
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
     anyFormat: 'Any format', grpFormat: 'Format', optSingles: 'Singles', optDoubles: 'Doubles', optMixed: 'Mixed doubles', optSenior: 'Senior (50+)', optJunior: 'Junior',
@@ -54,7 +54,7 @@ const STR = {
   da: {
     pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
     skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.',
-    statLeagues: 'kommende ligaer', statClinics: 'kommende clinics', title2: 'Én kalender.',
+    statLeagues: 'kommende ligaer', season: 'Sæson', startsIn: 'Starter om {x}', endsIn: 'Slutter om {x}', endsToday: 'Slutter i dag', seasonOver: 'Sæsonen er slut', inDays: (n) => `${n} ${n === 1 ? 'dag' : 'dage'}`, inWeeks: (n) => `${n} uger`, inMonths: (n) => `${n} ${n === 1 ? 'måned' : 'måneder'}`, statClinics: 'kommende clinics', title2: 'Én kalender.',
     search: 'Søg i turneringer, byer, tours, arrangører…', searchAria: 'Søg',
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
     anyFormat: 'Alle formater', grpFormat: 'Format', optSingles: 'Single', optDoubles: 'Double', optMixed: 'Mixed double', optSenior: 'Senior (50+)', optJunior: 'Junior',
@@ -264,6 +264,50 @@ function filtered({ ignoreMonth = false } = {}) {
   });
 }
 
+// ---------- league card ----------
+
+function humanSpan(days) {
+  const L = STR[LANG];
+  if (days < 14) return L.inDays(days);
+  if (days < 63) return L.inWeeks(Math.round(days / 7));
+  return L.inMonths(Math.round(days / 30.4));
+}
+
+/** Leagues run for a season: a wide card with a season progress bar instead of a date badge. */
+function leagueCard(t) {
+  const start = parseDay(t.startDate).getTime();
+  const stop = parseDay(end(t)).getTime();
+  const now = parseDay(TODAY).getTime();
+  const pct = Math.max(0, Math.min(100, ((now - start) / Math.max(DAY, stop - start)) * 100));
+  const status =
+    now < start ? tr('startsIn', { x: humanSpan(Math.round((start - now) / DAY)) })
+    : now > stop ? tr('seasonOver')
+    : stop === now ? tr('endsToday')
+    : tr('endsIn', { x: humanSpan(Math.round((stop - now) / DAY)) });
+  const loc = [place(t), cname(t)].filter(Boolean).join(' · ');
+  const who = t.organizer || (t.tour !== t.organizer ? t.tour : null);
+  const fmts = [...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean);
+  return `
+  <button class="lcard ${timing(t) === 'past' ? 'is-past' : ''}" data-id="${esc(t.id)}" type="button">
+    <div class="lcard__media ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
+    <div class="lcard__body">
+      <div class="lcard__top">${timingPill(t)}${regPill(t)}</div>
+      <h3 class="lcard__title">${esc(t.name)}</h3>
+      ${who ? `<p class="lcard__who">${esc(who)}</p>` : ''}
+      ${loc ? `<p class="lcard__loc">${flag(t.country) || '📍'} ${esc(loc)}</p>` : ''}
+      <div class="season" aria-label="${esc(tr('season'))}: ${esc(dateRange(t))}">
+        <div class="season__row"><span>${esc(tr('season'))}</span><b>${esc(status)}</b></div>
+        <div class="season__bar"><i style="width:${pct.toFixed(1)}%"></i></div>
+        <div class="season__row season__dates"><span>${esc(fmt(t.startDate, { day: 'numeric', month: 'short', year: 'numeric' }))}</span><span>${esc(fmt(end(t), { day: 'numeric', month: 'short', year: 'numeric' }))}</span></div>
+      </div>
+      <div class="lcard__foot">
+        ${fmts.map((l) => `<span class="chip chip--fmt">${esc(l)}</span>`).join('')}
+        <span class="card__src">via ${esc(t.source.name)}${t.alsoListedOn.length ? ` +${t.alsoListedOn.length}` : ''}</span>
+      </div>
+    </div>
+  </button>`;
+}
+
 // ---------- list view ----------
 
 function card(t) {
@@ -309,7 +353,7 @@ function renderList(items) {
   const el = $('#view-list');
   if (!items.length) return (el.innerHTML = emptyState());
   // Leagues run for months: one flat grid, no month headings.
-  if (state.kind === 'league') return (el.innerHTML = `<div class="grid grid--4">${items.map(card).join('')}</div>`);
+  if (state.kind === 'league') return (el.innerHTML = `<div class="lgrid">${items.map(leagueCard).join('')}</div>`);
   const groups = new Map();
   for (const t of items) {
     const k = monthKey(t.startDate);
