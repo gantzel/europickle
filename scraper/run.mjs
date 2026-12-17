@@ -31,10 +31,15 @@ const readJson = async (p, fallback) => {
 
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || '');
 
+const MAX_EVENT_DAYS = 60;
+const tooLong = (t) => !!t.endDate && (Date.parse(t.endDate) - Date.parse(t.startDate)) / 86_400_000 + 1 > MAX_EVENT_DAYS;
+
 function normalise(draft, adapter) {
   const name = clean(draft.name);
   if (!name || !isDate(draft.startDate) || !draft.url) return null;
   const endDate = isDate(draft.endDate) && draft.endDate >= draft.startDate ? draft.endDate : draft.datePrecision === 'month' ? null : draft.startDate;
+  // Season-long leagues (months of weekly matches) are not tournaments: skip anything over 60 days, for every source.
+  if (tooLong({ startDate: draft.startDate, endDate })) return null;
   return {
     id: `${adapter.id}:${draft.sourceId ?? name}`,
     name,
@@ -135,9 +140,9 @@ const SNAP_DIR = join(ROOT, 'scraper', 'cache', 'sources');
 await mkdir(SNAP_DIR, { recursive: true });
 async function lastGood(id) {
   const snap = await readJson(join(SNAP_DIR, `${id}.json`), null);
-  if (snap) return snap;
+  if (snap) return snap.filter((t) => !tooLong(t));
   // first run after upgrading: fall back to the published file (this source's own records only)
-  return prevT.tournaments.filter((t) => t.source.id === id).map((t) => ({ ...t, alsoListedOn: [], stale: undefined }));
+  return prevT.tournaments.filter((t) => t.source.id === id && !tooLong(t)).map((t) => ({ ...t, alsoListedOn: [], stale: undefined }));
 }
 
 for (const adapter of adapters) {

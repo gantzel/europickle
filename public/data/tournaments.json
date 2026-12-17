@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T15:19:15.031Z",
- "count": 289,
+ "generatedAt": "2026-12-17T15:39:12.601Z",
+ "count": 286,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -4044,43 +4044,6 @@
    "countryName": "Spain"
   },
   {
-   "id": "tournated:11217",
-   "name": "Pikl.lt komandinė rudens lyga",
-   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/b2ff0b35-200c-41d3-a5a1-c6e9cac98d51-ChatGPT_Image_Jul_21__2026__12_32_38_PM_Ttgytf2Wh.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-20",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "PlayDate Social Club",
-   "address": null,
-   "city": "Vilnius",
-   "country": "LT",
-   "lat": 54.6870458,
-   "lng": 25.2829111,
-   "geoPrecision": "city",
-   "mapUrl": null,
-   "organizer": "Pickleball Lithuania",
-   "tour": "Pickleball Lithuania",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2026-07-21T08:29:00.000Z",
-    "closes": "2026-08-20T16:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/11217",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
-   "countryName": "Lithuania"
-  },
-  {
    "id": "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
    "name": "PPA TOUR EUROPE - P250 BARCELONA",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/6205756f-d121-4af5-85fe-bea1e6a6ce24/1655a7c9-904a-44c9-aa29-b279fca900e8_1786534225_Logo.jpeg",
@@ -4644,47 +4607,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Italy"
-  },
-  {
-   "id": "raqt:832",
-   "name": "II Liga de invierno Club Raxó (26/27)",
-   "image": "https://cdn.raqt.com/tournament/CARTELES%20TORNEOS.w800.webp",
-   "imageIsLogo": false,
-   "startDate": "2026-10-28",
-   "endDate": "2027-04-01",
-   "datePrecision": "day",
-   "venue": null,
-   "address": null,
-   "city": null,
-   "country": "ES",
-   "lat": null,
-   "lng": null,
-   "geoPrecision": null,
-   "mapUrl": null,
-   "organizer": "Club Raxó Tenis & Pickleball",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "doubles",
-    "mixed"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-09-10T04:16:00.000Z",
-    "closes": "2026-09-10T09:16:00.000Z"
-   },
-   "note": null,
-   "url": "https://raqt.com/en/tournament/832",
-   "source": {
-    "id": "raqt",
-    "name": "RAQT"
-   },
-   "alsoListedOn": [],
-   "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2527",
@@ -7234,7 +7156,7 @@
   {
    "id": "tournated:12230",
    "name": "Uudenvuoden picklenelurit - Eura Sportcenter",
-   "image": null,
+   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ca4cb8ba-ba21-48f9-9ecc-9b0172d3adad.png",
    "imageIsLogo": false,
    "startDate": "2027-01-09",
    "endDate": "2027-01-09",
@@ -11014,43 +10936,6 @@
    },
    "note": null,
    "url": "https://tournated.com/tournament/11723",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
-   "countryName": "Switzerland"
-  },
-  {
-   "id": "tournated:11756",
-   "name": "The League 2027",
-   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/c219835b-fc4d-467c-9086-98efc40badd2.webp",
-   "imageIsLogo": false,
-   "startDate": "2027-08-01",
-   "endDate": "2027-11-30",
-   "datePrecision": "day",
-   "venue": "Swiss Pickleball Association",
-   "address": "Zürich",
-   "city": "Zürich",
-   "country": "CH",
-   "lat": 47.3744489,
-   "lng": 8.5410422,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "Swiss Pickleball Association",
-   "tour": "Swiss Pickleball Association",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2027-01-01T08:00:00.000Z",
-    "closes": "2027-07-25T23:59:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/11756",
    "source": {
     "id": "tournated",
     "name": "Tournated"

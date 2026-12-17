@@ -418,7 +418,7 @@ function renderMap(items) {
     map = L.map('map', { scrollWheelZoom: true, zoomControl: true, zoomSnap: 0.25, zoomDelta: 0.5 }).setView([50.5, 10], 4);
     L.tileLayer(TILE_URL, { maxZoom: 16, attribution: TILE_ATTR }).addTo(map);
     layer = L.layerGroup().addTo(map);
-    const legend = L.control({ position: 'bottomleft' });
+    const legend = L.control({ position: 'topright' });
     legend.onAdd = () => {
       legendEl = L.DomUtil.create('div', 'legend');
       L.DomEvent.disableClickPropagation(legendEl);

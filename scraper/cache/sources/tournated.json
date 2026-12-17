@@ -296,43 +296,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "tournated:11756",
-  "name": "The League 2027",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/c219835b-fc4d-467c-9086-98efc40badd2.webp",
-  "imageIsLogo": false,
-  "startDate": "2027-08-01",
-  "endDate": "2027-11-30",
-  "datePrecision": "day",
-  "venue": "Swiss Pickleball Association",
-  "address": "Zürich",
-  "city": "Zürich",
-  "country": "CH",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Swiss Pickleball Association",
-  "tour": "Swiss Pickleball Association",
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2027-01-01T08:00:00.000Z",
-   "closes": "2027-07-25T23:59:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/11756",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "tournated:12321",
   "name": "Winter Camp Tournament",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/252527ad-a639-4ac1-a4c7-020b4c53f8a9.png",
@@ -520,7 +483,7 @@
  {
   "id": "tournated:12230",
   "name": "Uudenvuoden picklenelurit - Eura Sportcenter",
-  "image": null,
+  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ca4cb8ba-ba21-48f9-9ecc-9b0172d3adad.png",
   "imageIsLogo": false,
   "startDate": "2027-01-09",
   "endDate": "2027-01-09",
@@ -548,43 +511,6 @@
   },
   "note": null,
   "url": "https://tournated.com/tournament/12230",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "tournated:11217",
-  "name": "Pikl.lt komandinė rudens lyga",
-  "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/b2ff0b35-200c-41d3-a5a1-c6e9cac98d51-ChatGPT_Image_Jul_21__2026__12_32_38_PM_Ttgytf2Wh.png",
-  "imageIsLogo": false,
-  "startDate": "2026-09-20",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "PlayDate Social Club",
-  "address": null,
-  "city": "Vilnius",
-  "country": "LT",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Pickleball Lithuania",
-  "tour": "Pickleball Lithuania",
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-07-21T08:29:00.000Z",
-   "closes": "2026-08-20T16:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/11217",
   "source": {
    "id": "tournated",
    "name": "Tournated"

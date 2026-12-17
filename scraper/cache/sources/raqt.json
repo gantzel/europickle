@@ -1,46 +1,5 @@
 [
  {
-  "id": "raqt:832",
-  "name": "II Liga de invierno Club Raxó (26/27)",
-  "image": "https://cdn.raqt.com/tournament/CARTELES%20TORNEOS.w800.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-10-28",
-  "endDate": "2027-04-01",
-  "datePrecision": "day",
-  "venue": null,
-  "address": null,
-  "city": null,
-  "country": "ES",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Club Raxó Tenis & Pickleball",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "singles",
-   "doubles",
-   "mixed"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": "2026-09-10T04:16:00.000Z",
-   "closes": "2026-09-10T09:16:00.000Z"
-  },
-  "note": null,
-  "url": "https://raqt.com/en/tournament/832",
-  "source": {
-   "id": "raqt",
-   "name": "RAQT"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "raqt:770",
   "name": "Lafuente Open",
   "image": "https://cdn.raqt.com/tournament/41dff9da-44fa-4787-98b4-bcfebf9f974e-5fe1f61f9bee.w800.webp",

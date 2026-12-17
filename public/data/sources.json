@@ -1,22 +1,23 @@
 {
- "generatedAt": "2026-12-17T15:19:15.034Z",
+ "generatedAt": "2026-12-17T15:39:12.604Z",
  "sources": [
   {
    "id": "raqt",
    "name": "RAQT",
    "homepage": "https://raqt.com/en",
    "method": "Server-rendered listing + detail pages (embedded JSON). /bff/ API is robots-disallowed, so not used.",
-   "checkedAt": "2026-12-17T15:15:33.418Z",
+   "checkedAt": "2026-12-17T15:36:52.256Z",
    "status": "ok",
-   "count": 29,
+   "count": 28,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:15:33.418Z",
+   "lastSuccessAt": "2026-12-17T15:36:52.256Z",
    "log": [
     "page 1: 12 tournaments",
     "page 2: 12 tournaments",
-    "page 3: 6 tournaments"
+    "page 3: 6 tournaments",
+    "1 draft(s) dropped for missing name/date/url"
    ],
-   "durationMs": 47200
+   "durationMs": 46993
   },
   {
    "id": "rta",
@@ -38,11 +39,11 @@
    "name": "Tournated",
    "homepage": "https://tournated.com/tournaments?sport=6",
    "method": "Server-rendered listing per European country (sport=6, pickleball): JSON from the Next.js flight payload. No private API used.",
-   "checkedAt": "2026-12-17T15:16:33.909Z",
+   "checkedAt": "2026-12-17T15:37:39.250Z",
    "status": "ok",
-   "count": 19,
+   "count": 17,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:16:33.909Z",
+   "lastSuccessAt": "2026-12-17T15:37:39.250Z",
    "log": [
     "AT: 3 of 3",
     "CH: 6 of 6",
@@ -51,9 +52,10 @@
     "FI: 2 of 2",
     "LT: 2 of 2",
     "PL: 1 of 1",
-    "UA: 1 of 1"
+    "UA: 1 of 1",
+    "2 draft(s) dropped for missing name/date/url"
    ],
-   "durationMs": 99146
+   "durationMs": 93315
   },
   {
    "id": "picklebook",
