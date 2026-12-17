@@ -196,10 +196,7 @@
    "mixed",
    "dupr"
   ],
-  "dupr": {
-   "min": 0,
-   "max": 3.49
-  },
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-11-14T16:13:00.000Z",
@@ -368,10 +365,7 @@
    "mixed",
    "dupr"
   ],
-  "dupr": {
-   "min": 3,
-   "max": 4.499
-  },
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-11-02T17:00:00.000Z",
@@ -501,7 +495,7 @@
    "dupr"
   ],
   "dupr": {
-   "min": 3,
+   "min": null,
    "max": 3.999
   },
   "registration": {
@@ -564,6 +558,53 @@
   "alsoListedOn": []
  },
  {
+  "id": "raqt:939",
+  "kind": "tournament",
+  "name": "Santarém PPT 4th STAGE 26/27",
+  "image": "https://cdn.raqt.com/tournament/Santar-m-square-174f71b799e3.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-01-16",
+  "endDate": "2027-01-17",
+  "datePrecision": "day",
+  "venue": "Clube de Ténis de Santarém",
+  "address": null,
+  "city": "Santarém",
+  "country": "PT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "PTPICKLE - Portugal",
+  "tour": "Portugal Pickleball Tour (PPT) 26/27 Season",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "upcoming",
+   "opens": "2026-12-28T00:00:00.000Z",
+   "closes": "2027-01-10T23:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/939",
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "raqt:884",
   "kind": "tournament",
   "name": "Harelbeke Pickleball Rats Tournooi",
@@ -592,7 +633,7 @@
    "dupr"
   ],
   "dupr": {
-   "min": 3,
+   "min": null,
    "max": 3.999
   },
   "registration": {

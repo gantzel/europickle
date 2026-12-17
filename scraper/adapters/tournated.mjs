@@ -9,6 +9,11 @@
 // we don't touch, so we query one European country at a time — each country
 // has far fewer than 10 upcoming events. Detail pages also carry schema.org
 // SportsEvent JSON-LD. robots.txt allows everything.
+//
+// Formats & DUPR: for upcoming tournaments we read the public detail page, whose
+// flight payload carries the tournament's own settings (isDuprRatingEnabled,
+// isDuprRequired) and each category (type single/doubles, gender, age limits,
+// min/max DUPR). Only those fields are used.
 
 import { get } from '../lib/http.mjs';
 import { EUROPE, clean, isEuropean, isoToLocalDate } from '../lib/util.mjs';
@@ -29,12 +34,8 @@ function flight(html) {
   return s;
 }
 
-/** Pull every complete JSON object whose __typename is PublicTournament. */
-export function parseTournaments(html) {
-  const s = flight(html);
-  const found = new Map();
-  for (const m of s.matchAll(/\{"id":(\d+),"title":"/g)) {
-    const k = m.index;
+/** The complete JSON object starting at s[k] ('{'), or null. */
+function objectAt(s, k) {
     let depth = 0, inStr = false, esc = false, e = k;
     for (; e < s.length && e < k + 200_000; e++) {
       const c = s[e];
@@ -49,14 +50,48 @@ export function parseTournaments(html) {
       else if (c === '}' && --depth === 0) break;
     }
     try {
-      const o = JSON.parse(s.slice(k, e + 1));
-      if (o.__typename === 'PublicTournament') found.set(o.id, o);
+      return JSON.parse(s.slice(k, e + 1));
     } catch {
-      /* not a standalone object */
+      return null; // not a standalone object
     }
+}
+
+/** Pull every complete JSON object whose __typename is PublicTournament. */
+export function parseTournaments(html) {
+  const s = flight(html);
+  const found = new Map();
+  for (const m of s.matchAll(/\{"id":(\d+),"title":"/g)) {
+    const o = objectAt(s, m.index);
+    if (o?.__typename === 'PublicTournament') found.set(o.id, o);
   }
   const meta = s.match(/"total":(\d+),"hasMore":(true|false),"__typename":"PublicTournamentListResult"/);
   return { tournaments: [...found.values()], total: meta ? Number(meta[1]) : null, hasMore: meta?.[2] === 'true' };
+}
+
+/** DUPR setting + categories from a tournament's public detail page. */
+export function parseDetail(html) {
+  const s = flight(html);
+  const flag = (k) => {
+    const m = s.match(new RegExp(`"${k}":(true|false)`));
+    return m ? m[1] === 'true' : null;
+  };
+  const cats = new Map();
+  for (const m of s.matchAll(/"category":\{/g)) {
+    const o = objectAt(s, m.index + '"category":'.length);
+    if (o?.__typename === 'TournamentCategory' && o.name) cats.set(o.id ?? o.name, o);
+  }
+  const num = (v) => (v == null || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
+  const classes = [...cats.values()].map((o) => ({
+    name: clean(o.name),
+    type: /^single/i.test(o.type) ? 'singles' : /^double/i.test(o.type) ? 'doubles' : null,
+    mixed: /mixed/i.test(o.gender || ''),
+    minAge: num(o.ageFrom),
+    maxAge: num(o.ageTo),
+    isDupr: false,
+    minDupr: num(o.minDUPRSkillLevel),
+    maxDupr: num(o.maxDUPRSkillLevel),
+  }));
+  return { duprRated: flag('isDuprRatingEnabled') || flag('isDuprRequired') || null, classes };
 }
 
 export default {
@@ -77,6 +112,8 @@ export default {
     if (truncated) log(`⚠ ${truncated} country listing(s) had more than one page — only the first 10 were read`);
 
     const out = [];
+    const today = new Date().toISOString().slice(0, 10);
+    let detailed = 0;
     for (const t of seen.values()) {
       const venue = t.venues?.[0] || {};
       const country = (venue.country || t.country || '').toUpperCase();
@@ -100,7 +137,19 @@ export default {
         registrationCloses: t.entryDeadline || null,
         registrationStatus: t.closeRegistration ? 'closed' : null,
       });
+      const draft = out[out.length - 1];
+      if ((draft.endDate || draft.startDate || '') >= today) {
+        try {
+          const { duprRated, classes } = parseDetail(await get(draft.url));
+          if (duprRated) draft.duprRated = true;
+          if (classes.length) draft.classes = classes;
+          detailed++;
+        } catch (err) {
+          log(`detail ${t.id} failed: ${err.message}`);
+        }
+      }
     }
+    log(`${detailed} detail pages read for formats & DUPR`);
     return { tournaments: out };
   },
 };

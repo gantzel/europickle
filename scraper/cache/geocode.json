@@ -482,5 +482,12 @@
   "city": "Manavgat",
   "country": "TR",
   "type": "tourism"
+ },
+ "clube de ténis de santarém, santarém, portugal|pt": {
+  "lat": 39.4018315,
+  "lng": -8.4899633,
+  "city": "Golegã",
+  "country": "PT",
+  "type": "building"
  }
 }

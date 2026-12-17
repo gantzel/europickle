@@ -87,7 +87,7 @@ All 12 EPF member federations from the original candidate list were investigated
 
 ## Format & level tags
 
-Each tournament can carry `formats` (singles, doubles, mixed, senior, junior, dupr) and a `dupr` {min,max} range, computed in `scraper/lib/formats.mjs` for every source. Tags come only from what a source states: structured category data (RAQT classes: type, gender, age and DUPR limits; Pickleball England's DUPR field) or explicit words in the name, tour or category names (multilingual). Nothing is guessed; tournaments without such signals get no tags.
+Each tournament can carry `formats` (singles, doubles, mixed, senior, junior, dupr) and a `dupr` {min,max} range, computed in `scraper/lib/formats.mjs` for every source. Tags come only from what a source states: structured category data (RAQT classes: type, gender, age and DUPR limits; Tournated categories plus its per-tournament "DUPR rating enabled/required" setting; Pickleball Global divisions plus the organiser's "DUPR tournament?" field, whose division ratings count as a DUPR range only when that field is Yes; Pickleball England's DUPR field) or explicit words in the name, tour or category names (multilingual). A division with only a lower limit ("5.0+") makes the range open-ended. Nothing is guessed; tournaments without such signals get no tags. PickleballTournaments.com shows events and DUPR settings only through calls outside the agreed listing/detail pages, so it is not read for this.
 
 ## Tournaments, leagues and clinics
 

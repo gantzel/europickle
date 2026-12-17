@@ -1,43 +1,5 @@
 [
  {
-  "id": "tournated:9599",
-  "kind": "clinic",
-  "name": "RTA Pickleball Clinics - Arlberg Pickleball Championship 2026",
-  "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/9957fc68-0cc5-4338-bbd1-bd7003722733-beitragsbild_loOTlit7e.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-13",
-  "endDate": "2026-12-17",
-  "datePrecision": "day",
-  "venue": "Arlberg WellCom",
-  "address": "Hannes-Schneider-Weg 11, 6580 St. Anton am Arlberg, Österreich",
-  "city": "St. Anton am Arlberg",
-  "country": "AT",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "RTA Pickleball Tour",
-  "tour": "RTA Pickleball Tour",
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-07-01T07:00:00.000Z",
-   "closes": "2026-12-09T17:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/9599",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "tournated:8525",
   "kind": "tournament",
   "name": "RTA European Finals - Arlberg Pickleball Championship 2026",
@@ -59,8 +21,13 @@
   "tour": "RTA Pickleball Tour",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": "closed",
@@ -97,9 +64,14 @@
   "tour": "RTA Pickleball Tour",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 5.199
+  },
   "registration": {
    "status": null,
    "opens": "2026-07-01T07:00:00.000Z",
@@ -135,8 +107,14 @@
   "tour": "Swiss Pickleball Association",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "junior",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -173,8 +151,14 @@
   "tour": "Swiss Pickleball Association",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -211,8 +195,14 @@
   "tour": "Swiss Pickleball Association",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -249,8 +239,14 @@
   "tour": "Swiss Pickleball Association",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -287,8 +283,14 @@
   "tour": "Swiss Pickleball Association",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": "closed",
@@ -325,9 +327,15 @@
   "tour": "Swiss Pickleball Association",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.5
+  },
   "registration": {
    "status": null,
    "opens": "2027-01-01T08:00:00.000Z",
@@ -363,8 +371,12 @@
   "tour": "Tournated",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -401,9 +413,17 @@
   "tour": "Tournated",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.79
+  },
   "registration": {
    "status": null,
    "opens": "2026-12-01T23:00:00.000Z",
@@ -439,8 +459,14 @@
   "tour": "Tournated",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -478,7 +504,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
-  "formats": [],
+  "formats": [
+   "singles",
+   "doubles"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -515,9 +544,15 @@
   "tour": "Tournated",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 4
+  },
   "registration": {
    "status": null,
    "opens": "2026-12-03T22:00:00.000Z",
@@ -553,9 +588,15 @@
   "tour": "Tournated",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 2,
+   "max": 3.5
+  },
   "registration": {
    "status": null,
    "opens": "2026-12-08T22:00:00.000Z",
@@ -591,8 +632,12 @@
   "tour": "Pickleball Lithuania",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -629,9 +674,19 @@
   "tour": "Pickleball Lithuania",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "junior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 4
+  },
   "registration": {
    "status": null,
    "opens": "2026-11-27T06:00:00.000Z",
@@ -667,8 +722,13 @@
   "tour": "Polski Pickleball",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,
@@ -705,8 +765,12 @@
   "tour": "Tournated",
   "level": null,
   "courts": null,
-  "duprRated": null,
-  "formats": [],
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
   "dupr": null,
   "registration": {
    "status": null,

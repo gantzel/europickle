@@ -12,6 +12,12 @@
 // follow the pages (48 per page). Each event has title, dates, registration window,
 // address, coordinates, image, tier and organiser. The record's `country` field is
 // unreliable (often "US"), so the country comes from its flag (`ccode`, e.g. "IT.png").
+//
+// Formats & DUPR: for upcoming events with a public page we also read (a) the
+// division list the page itself loads (task=tour.allDivisionlist: type such as
+// "Mixed doubles", age "50+", rating "3.0" or "5.0+") and (b) the page's own
+// "DUPR tournament? Yes/No" field. Division ratings count as a DUPR range only
+// when the organiser has marked the tournament as a DUPR tournament.
 
 import { get } from '../lib/http.mjs';
 import { clean, decodeEntities, isEuropean, todayISO } from '../lib/util.mjs';
@@ -40,6 +46,48 @@ async function fetchPage(year, page) {
   const start = raw.indexOf('{"data"');
   if (start < 0) throw new Error('unexpected response from the list endpoint (no JSON)');
   return JSON.parse(raw.slice(start));
+}
+
+const DIVS = `${BASE}/index.php?option=com_socialnet&task=tour.allDivisionlist`;
+
+async function divisions(eventId) {
+  const raw = await get(DIVS, {
+    ignoreRobots: true, // permission granted, see header
+    method: 'POST',
+    body: `EventId=${encodeURIComponent(eventId)}`,
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest' },
+  });
+  const d = JSON.parse(raw.slice(raw.indexOf('{')));
+  return Object.values(d.list || {}).flat().filter((x) => x && x.title && x.type);
+}
+
+/** The organiser's own "DUPR tournament?" field on the event page: true, false or null if absent. */
+async function isDuprTournament(pageUrl) {
+  const html = await get(pageUrl, { ignoreRobots: true });
+  const m = html.match(/name\s*=\s*"tournament_isDupr"[^>]*>([\s\S]*?)<\/select>/i);
+  if (!m) return null;
+  const sel = m[1].match(/<option[^>]*selected[^>]*value\s*=\s*"(\d)"/i) || m[1].match(/<option[^>]*value\s*=\s*"(\d)"[^>]*selected/i);
+  return sel ? sel[1] === '1' : null;
+}
+
+/** One division → the shared class shape used by lib/formats.mjs. */
+function toClass(x, dupr) {
+  const type = /single/i.test(x.match_type || x.type) ? 'singles' : /double/i.test(x.match_type || x.type) ? 'doubles' : null;
+  const age = String(x.age || '').match(/(\d+)\s*\+/);
+  const under = String(x.age || '').match(/\b(?:u|under)\s*(\d+)|^\s*(\d+)\s*-\s*(\d+)/i);
+  const r = String(x.title).match(/RATING\s*(\d(?:\.\d+)?)\s*(\+)?/i);
+  const rating = r ? Number(r[1]) : Number.isFinite(Number(x.rating)) ? Number(x.rating) : null;
+  const plus = r ? !!r[2] : false;
+  return {
+    name: x.title,
+    type,
+    mixed: /mixed/i.test(x.type),
+    minAge: age ? Number(age[1]) : null,
+    maxAge: under ? Number(under[1] || under[3]) : null,
+    isDupr: !!dupr,
+    minDupr: dupr && rating != null ? rating : null,
+    maxDupr: dupr && rating != null && !plus ? rating : null,
+  };
 }
 
 const validDate = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(d || '') && !d.startsWith('0000') ? d : null);
@@ -74,6 +122,7 @@ export default {
     }
 
     const out = [];
+    let detailed = 0;
     for (const e of byId.values()) {
       const start = validDate(e.intro_date);
       if (!start) continue;
@@ -105,8 +154,20 @@ export default {
         registrationCloses: closes,
         registrationStatus: regStatus(opens, closes, today),
       });
+      const draft = out[out.length - 1];
+      if (hasPage && (draft.endDate || start) >= today) {
+        try {
+          const dupr = await isDuprTournament(draft.url);
+          const divs = await divisions(e.id);
+          if (dupr) draft.duprRated = true;
+          if (divs.length) draft.classes = divs.map((x) => toClass(x, dupr));
+          detailed++;
+        } catch (err) {
+          log(`divisions for ${e.id} failed: ${err.message}`);
+        }
+      }
     }
-    log(`${byId.size} European events listed, ${out.length} kept`);
+    log(`${byId.size} European events listed, ${out.length} kept, ${detailed} with divisions read`);
     return { tournaments: out };
   },
 };

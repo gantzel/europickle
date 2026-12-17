@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-17T18:30:01.069Z",
+ "generatedAt": "2026-12-17T18:54:49.615Z",
  "sources": [
   {
    "id": "raqt",
    "name": "RAQT",
    "homepage": "https://raqt.com/en",
    "method": "Server-rendered listing + detail pages (embedded JSON). /bff/ API is robots-disallowed, so not used.",
-   "checkedAt": "2026-12-17T15:42:12.517Z",
+   "checkedAt": "2026-12-17T18:50:15.475Z",
    "status": "ok",
-   "count": 29,
+   "count": 30,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:42:12.517Z",
+   "lastSuccessAt": "2026-12-17T18:50:15.475Z",
    "log": [
     "page 1: 12 tournaments",
     "page 2: 12 tournaments",
-    "page 3: 6 tournaments"
+    "page 3: 7 tournaments"
    ],
-   "durationMs": 46932
+   "durationMs": 48866
   },
   {
    "id": "rta",
@@ -38,22 +38,23 @@
    "name": "Tournated",
    "homepage": "https://tournated.com/tournaments?sport=6",
    "method": "Server-rendered listing per European country (sport=6, pickleball): JSON from the Next.js flight payload. No private API used.",
-   "checkedAt": "2026-12-17T18:28:40.029Z",
+   "checkedAt": "2026-12-17T18:52:58.494Z",
    "status": "ok",
-   "count": 19,
+   "count": 18,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T18:28:40.029Z",
+   "lastSuccessAt": "2026-12-17T18:52:58.494Z",
    "log": [
-    "AT: 3 of 3",
+    "AT: 2 of 2",
     "CH: 6 of 6",
     "CZ: 3 of 3",
     "EE: 1 of 1",
     "FI: 2 of 2",
     "LT: 2 of 2",
     "PL: 1 of 1",
-    "UA: 1 of 1"
+    "UA: 1 of 1",
+    "18 detail pages read for formats & DUPR"
    ],
-   "durationMs": 81011
+   "durationMs": 111080
   },
   {
    "id": "picklebook",
@@ -105,19 +106,19 @@
    "name": "Pickleball Global",
    "homepage": "https://pickleball.global/tournaments",
    "method": "Collected with permission from Pickleball Global (granted to EuroPickle's owner, Dec 2026). Its robots.txt only admits Googlebot, so the robots check is skipped for this source only. Data: the JSON list endpoint behind the public /tournaments page, region Europe, this year and next.",
-   "checkedAt": "2026-12-17T15:44:37.234Z",
+   "checkedAt": "2026-12-17T18:51:04.345Z",
    "status": "ok",
    "count": 113,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:44:37.234Z",
+   "lastSuccessAt": "2026-12-17T18:51:04.345Z",
    "log": [
     "2026 page 1: 48 (total 113)",
     "2026 page 2: 48 (total 113)",
     "2026 page 3: 17 (total 113)",
     "2027 page 1: 11 (total 11)",
-    "113 European events listed, 113 kept"
+    "113 European events listed, 113 kept, 11 with divisions read"
    ],
-   "durationMs": 13774
+   "durationMs": 47075
   },
   {
    "id": "pickleballtournaments",

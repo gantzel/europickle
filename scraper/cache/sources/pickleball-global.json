@@ -21,9 +21,18 @@
   "tour": null,
   "level": "Tier 1",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 3,
+   "max": null
+  },
   "registration": {
    "status": "open",
    "opens": "2026-12-17",
@@ -97,9 +106,16 @@
   "tour": null,
   "level": "Tier 1",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 2.5,
+   "max": 4.5
+  },
   "registration": {
    "status": "upcoming",
    "opens": "2027-02-27",
@@ -135,9 +151,19 @@
   "tour": null,
   "level": "Tier 1",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "junior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 3.5,
+   "max": 4.5
+  },
   "registration": {
    "status": "open",
    "opens": "2026-12-12",
@@ -173,9 +199,19 @@
   "tour": null,
   "level": "Tier 1",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "junior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 3.5,
+   "max": 4.5
+  },
   "registration": {
    "status": "open",
    "opens": "2026-12-12",
@@ -211,9 +247,18 @@
   "tour": null,
   "level": "Tier 1",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 3,
+   "max": null
+  },
   "registration": {
    "status": "open",
    "opens": "2026-12-17",
@@ -249,9 +294,15 @@
   "tour": null,
   "level": "Tier 1",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 3,
+   "max": 4.5
+  },
   "registration": {
    "status": "upcoming",
    "opens": "2027-01-01",
@@ -287,9 +338,18 @@
   "tour": null,
   "level": "Tier 1",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 2.5,
+   "max": null
+  },
   "registration": {
    "status": "open",
    "opens": "2026-12-04",
@@ -327,7 +387,9 @@
   "courts": null,
   "duprRated": null,
   "formats": [
-   "doubles"
+   "doubles",
+   "mixed",
+   "senior"
   ],
   "dupr": null,
   "registration": {
@@ -365,9 +427,16 @@
   "tour": null,
   "level": "Tier 3",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 3.5,
+   "max": null
+  },
   "registration": {
    "status": "open",
    "opens": "2026-12-14",
@@ -403,9 +472,16 @@
   "tour": null,
   "level": "Tier 2",
   "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 4,
+   "max": 4
+  },
   "registration": {
    "status": "open",
    "opens": "2026-11-30",
@@ -1631,7 +1707,7 @@
   "tour": null,
   "level": null,
   "courts": null,
-  "duprRated": null,
+  "duprRated": true,
   "formats": [
    "dupr"
   ],

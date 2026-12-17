@@ -9,9 +9,9 @@ export const FORMAT_TAGS = ['singles', 'doubles', 'mixed', 'senior', 'junior', '
 
 // Multilingual keywords (EN, ES, IT, FR, DE, NL, Nordic, PT, CZ/SK, LT).
 const RX = {
-  singles: /\b(singles?|singolar[ei]|individual(es)?|simples?|einzel|enkel(spel)?|singel|dvouhra|dvojhra|vienet\w*)\b|\bIND\s+(MASC|FEM)/i,
-  doubles: /\b(doubles?|dobles|doppi[oa]?|doppel|dubbel(spel)?|double|duplas?|čtyřhra|štvorhra|dvejet\w*)\b/i,
-  mixed: /\b(mixed|mixto|misto|mixte|mix|mixt|gemischt|blandet|mixad)\b/i,
+  singles: /\b(singles?|singolar[ei]|individual(es)?|simples?|einzel|enkel(spel)?|singel|singiel|dvouhra|dvojhra|vienet\w*)\b|\bIND\s+(MASC|FEM)/i,
+  doubles: /\b(doubles?|dobles|doppi[oa]?|doppel|dubbel(spel)?|double|duplas?|debel\w*|čtyřhra|štvorhra|dvejet\w*)\b/i,
+  mixed: /\b(mixed|mixto|misto|mixte|mix|mixt|gemischt|blandet|mixad|mikst\w*|mišr\w*)\b/i,
   senior: /(\b|\+)(50|55|60|65|70)\s?\+|\+\s?(50|55|60|65|70)\b|\b(seniors?|senior[ei]s?|veterans?|vétérans?|over\s?(50|55|60|65))\b/i,
   junior: /\b(juniors?|junior[ei]s?|youth|jeugd|juvenil|giovanil[ei]|jugend|kids|u ?(1[0-9]|21))\b/i,
   dupr: /\bDUPR\b/i,
@@ -26,6 +26,8 @@ export function deriveFormats({ name, tour, level, classes, duprRated, texts = [
 
   let duprMin = null;
   let duprMax = null;
+  let openTop = false;
+  let openBottom = false;
   for (const c of classes || []) {
     if (c.type === 'singles') tags.add('singles');
     if (c.type === 'doubles') tags.add(c.mixed ? 'mixed' : 'doubles');
@@ -34,7 +36,12 @@ export function deriveFormats({ name, tour, level, classes, duprRated, texts = [
     if (c.isDupr || c.minDupr != null || c.maxDupr != null) tags.add('dupr');
     if (c.minDupr != null) duprMin = duprMin == null ? c.minDupr : Math.min(duprMin, c.minDupr);
     if (c.maxDupr != null) duprMax = duprMax == null ? c.maxDupr : Math.max(duprMax, c.maxDupr);
+    // A class with only a lower limit ("5.0+") has no ceiling, and one with only an upper limit no floor.
+    if (c.minDupr != null && c.maxDupr == null) openTop = true;
+    if (c.maxDupr != null && c.minDupr == null) openBottom = true;
   }
+  if (openTop) duprMax = null;
+  if (openBottom) duprMin = null;
   return { formats: FORMAT_TAGS.filter((t) => tags.has(t)), dupr: duprMin != null || duprMax != null ? { min: duprMin, max: duprMax } : null };
 }
 
@@ -44,9 +51,8 @@ export function mergeFormats(a, b) {
   a.formats = FORMAT_TAGS.filter((t) => tags.has(t));
   if (b.dupr) {
     a.dupr = a.dupr
-      ? { min: minN(a.dupr.min, b.dupr.min), max: maxN(a.dupr.max, b.dupr.max) }
+      ? { min: a.dupr.min == null || b.dupr.min == null ? null : Math.min(a.dupr.min, b.dupr.min),
+          max: a.dupr.max == null || b.dupr.max == null ? null : Math.max(a.dupr.max, b.dupr.max) }
       : { ...b.dupr };
   }
 }
-const minN = (x, y) => (x == null ? y : y == null ? x : Math.min(x, y));
-const maxN = (x, y) => (x == null ? y : y == null ? x : Math.max(x, y));
