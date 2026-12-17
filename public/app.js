@@ -470,8 +470,7 @@ function render() {
   const upcoming = state.all.filter((t) => timing(t) !== 'past');
   const open = upcoming.filter((t) => regState(t) === 'open').length;
   const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
-  const live = state.sources ? state.sources.sources.filter((s) => s.status === 'ok').length : 0;
-  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>upcoming tournaments</span><span><b>${countries}</b>countries</span><span><b>${open}</b>open for registration</span><span><b>${live}</b>live sources</span>`;
+  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>upcoming tournaments</span><span><b>${countries}</b>countries</span><span><b>${open}</b>open for registration</span>`;
 
   for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-source', 'source']]) $(id).classList.toggle('is-set', !!state[key]);
   $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.source || state.past);

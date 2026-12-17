@@ -296,6 +296,8 @@ a { color: inherit; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-top: 20px; padding-bottom: 32px; }
 .footer p { margin: 0; }
+.footer__link { color: inherit; font-size: inherit; text-decoration: underline; text-underline-offset: 2px; opacity: 0.85; }
+.footer__link:hover { opacity: 1; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
