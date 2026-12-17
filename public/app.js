@@ -380,7 +380,6 @@ function openDetail(id) {
       ${t.lat != null ? '<div class="d__map" id="d-map"></div>' : ''}
       <div class="d__actions">
         <a class="btn ${regState(t) === 'open' ? 'btn--ball' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener">${cta}${isRaqtLink ? ' on RAQT' : ''} ↗</a>
-        ${t.lat != null ? `<a class="btn btn--ghost" href="${esc(t.mapUrl || `https://www.openstreetmap.org/?mlat=${t.lat}&mlon=${t.lng}#map=14/${t.lat}/${t.lng}`)}" target="_blank" rel="noopener">Directions ↗</a>` : t.mapUrl ? `<a class="btn btn--ghost" href="${esc(t.mapUrl)}" target="_blank" rel="noopener">Map ↗</a>` : ''}
       </div>
       ${t.note ? `<p class="d__note">ℹ︎ ${esc(t.note)}</p>` : ''}
       ${t.geoPrecision === 'city' ? '<p class="d__note">Map pin shows the city — the venue has not been published or could not be located.</p>' : ''}
