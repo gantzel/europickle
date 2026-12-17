@@ -1,0 +1,243 @@
+{
+ "arlberg wellcom, st. anton am arlberg, austria|at": {
+  "lat": 47.1301212,
+  "lng": 10.2651606,
+  "city": "Sankt Jakob am Arlberg",
+  "country": "AT",
+  "type": "amenity"
+ },
+ "nec, birmingham, united kingdom|gb": {
+  "lat": 52.4538432,
+  "lng": -1.7175497,
+  "city": "Birmingham",
+  "country": "GB",
+  "type": "amenity"
+ },
+ "hampshire court hotel, basingstoke, rg24 8fy, united kingdom|gb": {
+  "lat": 51.2836879,
+  "lng": -1.0563884,
+  "city": "Basingstoke",
+  "country": "GB",
+  "type": "tourism"
+ },
+ "bodmin tennis centre, lostwithiel road, bodmin, cornwall, pl31 1de, united kingdom|gb": null,
+ "pl31 1de, united kingdom|gb": {
+  "lat": 50.4565518,
+  "lng": -4.7099194,
+  "city": "Bodmin",
+  "country": "GB",
+  "type": "postcode"
+ },
+ "john charles centre for sport, middleton grove, leeds, west yorkshire ls11 5dj, united kingdom|gb": {
+  "lat": 53.764693,
+  "lng": -1.5422539,
+  "city": "Leeds",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "wrexham tennis and padel centre, plas coch road, wrexham, ll112bw, united kingdom|gb": null,
+ "ll11 2bw, united kingdom|gb": {
+  "lat": 53.0559656,
+  "lng": -3.0051153,
+  "city": "Wrexham",
+  "country": "GB",
+  "type": "postcode"
+ },
+ "delta tennis centre, welton rd, westlea, swindon sn5 7xf, united kingdom|gb": null,
+ "sn5 7xf, united kingdom|gb": {
+  "lat": 51.5582936,
+  "lng": -1.8178849,
+  "city": null,
+  "country": "GB",
+  "type": "postcode"
+ },
+ "hertfordshire sports village, mosquito way, hatfield, hertfordshire al10 9eu, united kingdom|gb": {
+  "lat": 51.7606117,
+  "lng": -0.2502566,
+  "city": "Hatfield",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "millfields school tennis centre, butleigh road, street, somerset, ba16 0yd, united kingdom|gb": null,
+ "ba16 0yd, united kingdom|gb": {
+  "lat": 51.1204699,
+  "lng": -2.7269704,
+  "city": "Street",
+  "country": "GB",
+  "type": "postcode"
+ },
+ "lafuente pickleball hub, madrid, spain|es": null,
+ "madrid, spain|es": {
+  "lat": 40.416782,
+  "lng": -3.703507,
+  "city": "Madrid",
+  "country": "ES",
+  "type": "city"
+ },
+ "silkworth sports complex, silksworth lane, sunderland, sr3 1el, united kingdom|gb": null,
+ "sr3 1el, united kingdom|gb": {
+  "lat": 54.8725517,
+  "lng": -1.4029206,
+  "city": "Sunderland",
+  "country": "GB",
+  "type": "postcode"
+ },
+ "tunnel arena, denmark|dk": null,
+ "herning, denmark|dk": {
+  "lat": 56.1379757,
+  "lng": 8.9746623,
+  "city": "Herning",
+  "country": "DK",
+  "type": "town"
+ },
+ "nyköping|se,no,dk,fi,is": {
+  "lat": 58.7545409,
+  "lng": 17.0120656,
+  "city": "Nyköping",
+  "country": "SE",
+  "type": "city"
+ },
+ "trondheim|se,no,dk,fi,is": {
+  "lat": 63.4304475,
+  "lng": 10.3952118,
+  "city": "Trondheim",
+  "country": "NO",
+  "type": "municipality"
+ },
+ "hillerød|se,no,dk,fi,is": {
+  "lat": 55.9285735,
+  "lng": 12.3063909,
+  "city": "Hillerød",
+  "country": "DK",
+  "type": "town"
+ },
+ "kalmar|se,no,dk,fi,is": {
+  "lat": 56.6628826,
+  "lng": 16.3662382,
+  "city": "Kalmar",
+  "country": "SE",
+  "type": "city"
+ },
+ "aarhus|se,no,dk,fi,is": {
+  "lat": 56.1496278,
+  "lng": 10.2134046,
+  "city": "Aarhus",
+  "country": "DK",
+  "type": "city"
+ },
+ "pabellón polideportivo rubén ruzafa, torre de benagalbón - rincón de la victoria, spain|es": null,
+ "torre de benagalbón - rincón de la victoria, spain|es": {
+  "lat": 36.7175157,
+  "lng": -4.2480397,
+  "city": "Rincón de la Victoria",
+  "country": "ES",
+  "type": "suburb"
+ },
+ "via liguria, 1 colle val d'elsa (siena), italy|it": {
+  "lat": 43.422298,
+  "lng": 11.1386972,
+  "city": "Colle di Val d'Elsa",
+  "country": "IT",
+  "type": "residential"
+ },
+ "santiago de compostela, spain|es": {
+  "lat": 42.9064576,
+  "lng": -8.5192983,
+  "city": "Santiago de Compostela",
+  "country": "ES",
+  "type": "municipality"
+ },
+ "elfsborgs racketcenter, sweden|se": {
+  "lat": 57.7352487,
+  "lng": 12.932224,
+  "city": "Borås",
+  "country": "SE",
+  "type": "amenity"
+ },
+ "advantage padel - mudeford, mudeford, united kingdom|gb": null,
+ "mudeford, united kingdom|gb": {
+  "lat": 50.7303721,
+  "lng": -1.7430808,
+  "city": "Christchurch",
+  "country": "GB",
+  "type": "suburb"
+ },
+ "getfit - via pinerolo 76 - milano, milano, italy|it": {
+  "lat": 45.4827467,
+  "lng": 9.1148921,
+  "city": "Milan",
+  "country": "IT",
+  "type": "leisure"
+ },
+ "antwerp pickleball open, antwerp (merksem), belgium|be": null,
+ "antwerp (merksem), belgium|be": null,
+ "sportland , colle val d'elsa, siena, italy|it": null,
+ "siena, italy|it": {
+  "lat": 43.1672059,
+  "lng": 11.467561,
+  "city": null,
+  "country": "IT",
+  "type": "county"
+ },
+ "sportaculair wielsbeke, wielsbeke, belgium|be": {
+  "lat": 50.9053404,
+  "lng": 3.3715593,
+  "city": "Wielsbeke",
+  "country": "BE",
+  "type": "club"
+ },
+ "vila pickleball, sabadell, spain|es": null,
+ "sabadell, spain|es": {
+  "lat": 41.5460801,
+  "lng": 2.1083214,
+  "city": "Sabadell",
+  "country": "ES",
+  "type": "city"
+ },
+ "sporthal dageraad, harelbeke, belgium|be": {
+  "lat": 50.8466617,
+  "lng": 3.311541,
+  "city": "Harelbeke",
+  "country": "BE",
+  "type": "leisure"
+ },
+ "arena roma pickleballl, roma, italy|it": null,
+ "roma, italy|it": {
+  "lat": 41.8933203,
+  "lng": 12.4829321,
+  "city": "Rome",
+  "country": "IT",
+  "type": "city"
+ },
+ "nyköpings tennisklubb, nyköping, sweden|se": null,
+ "nyköping, sweden|se": {
+  "lat": 58.7545409,
+  "lng": 17.0120656,
+  "city": "Nyköping",
+  "country": "SE",
+  "type": "city"
+ },
+ "sportland , via liguria,1 colle val d'elsa (siena), italy|it": null,
+ "maaswijkweg 50, 3207 jl spijkenisse, spijkenisse, netherlands|nl": {
+  "lat": 51.8378864,
+  "lng": 4.3739744,
+  "city": "Spijkenisse",
+  "country": "NL",
+  "type": "place"
+ },
+ "sportland via liguria,1 colle val d'elsa (siena), italy|it": null,
+ "1 colle val d'elsa (siena), italy|it": {
+  "lat": 43.4277969,
+  "lng": 11.1324326,
+  "city": "Colle di Val d'Elsa",
+  "country": "IT",
+  "type": "place"
+ },
+ "rota, cádiz (spain)|es": {
+  "lat": 36.6228636,
+  "lng": -6.3599595,
+  "city": "Rota",
+  "country": "ES",
+  "type": "town"
+ }
+}

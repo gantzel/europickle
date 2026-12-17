@@ -1,0 +1,208 @@
+#!/usr/bin/env node
+// Runs every source adapter, normalises + de-duplicates the results, geocodes
+// stated locations, and writes public/data/{tournaments,sources}.json.
+//
+//   node scraper/run.mjs              # all sources
+//   node scraper/run.mjs raqt rta     # only these (others keep their last data)
+
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+import adapters, { CANDIDATE_SOURCES } from './adapters/index.mjs';
+import { createGeocoder } from './lib/geocode.mjs';
+import { EUROPE, clean } from './lib/util.mjs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const OUT_DIR = join(ROOT, 'public', 'data');
+const T_PATH = join(OUT_DIR, 'tournaments.json');
+const S_PATH = join(OUT_DIR, 'sources.json');
+
+const only = process.argv.slice(2);
+const readJson = async (p, fallback) => {
+  try {
+    return JSON.parse(await readFile(p, 'utf8'));
+  } catch {
+    return fallback;
+  }
+};
+
+// ---- normalise -------------------------------------------------------------
+
+const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || '');
+
+function normalise(draft, adapter) {
+  const name = clean(draft.name);
+  if (!name || !isDate(draft.startDate) || !draft.url) return null;
+  const endDate = isDate(draft.endDate) && draft.endDate >= draft.startDate ? draft.endDate : draft.datePrecision === 'month' ? null : draft.startDate;
+  return {
+    id: `${adapter.id}:${draft.sourceId ?? name}`,
+    name,
+    image: draft.image || null,
+    imageIsLogo: !!draft.imageIsLogo,
+    startDate: draft.startDate,
+    endDate,
+    datePrecision: draft.datePrecision || 'day',
+    venue: clean(draft.venue),
+    address: clean(draft.address),
+    city: clean(draft.city),
+    country: draft.country || null,
+    countryHint: draft.countryHint || null,
+    lat: Number.isFinite(draft.lat) ? draft.lat : null,
+    lng: Number.isFinite(draft.lng) ? draft.lng : null,
+    geoPrecision: Number.isFinite(draft.lat) ? 'source' : null,
+    mapUrl: draft.mapUrl || null,
+    organizer: clean(draft.organizer),
+    tour: clean(draft.tour),
+    level: clean(draft.level),
+    courts: draft.courts ?? null,
+    duprRated: draft.duprRated ?? null,
+    registration: {
+      status: draft.registrationStatus || null,
+      opens: draft.registrationOpens || null,
+      closes: draft.registrationCloses || null,
+    },
+    note: draft.note || null,
+    url: draft.url,
+    source: { id: adapter.id, name: adapter.name },
+    alsoListedOn: [],
+  };
+}
+
+// ---- de-duplicate ----------------------------------------------------------
+
+const STOP = new Set('the a of and de del la le el di in i pickleball tournament tournoi torneo turnering open cup series event tour npl dtf rta 2025 2026 2027 2028'.split(' '));
+const tokens = (s) =>
+  new Set(
+    (s || '')
+      .toLowerCase()
+      .normalize('NFKD')
+      .replace(/[̀-ͯ]/g, '')
+      .split(/[^a-z0-9+]+/)
+      .filter((w) => w.length > 2 && !STOP.has(w))
+  );
+const overlap = (a, b) => [...a].filter((x) => b.has(x)).length;
+
+function sameEvent(a, b) {
+  if (a.url === b.url) return true;
+  if (a.startDate !== b.startDate) return false;
+  const ta = tokens(a.name), tb = tokens(b.name);
+  const cityA = (a.city || '').toLowerCase(), cityB = (b.city || '').toLowerCase();
+  if (cityA && cityA === cityB && overlap(ta, tb) >= 1) return true;
+  return overlap(ta, tb) >= Math.max(2, Math.min(ta.size, tb.size));
+}
+
+function merge(primary, other) {
+  for (const [k, v] of Object.entries(other)) {
+    if (['id', 'source', 'alsoListedOn', 'registration'].includes(k)) continue;
+    if ((primary[k] == null || primary[k] === false) && v != null) primary[k] = v;
+  }
+  for (const k of ['status', 'opens', 'closes']) primary.registration[k] ??= other.registration[k];
+  if (primary.imageIsLogo && other.image && !other.imageIsLogo) {
+    primary.image = other.image;
+    primary.imageIsLogo = false;
+  }
+  primary.alsoListedOn.push({ ...other.source, url: other.url });
+}
+
+// ---- main --------------------------------------------------------------------
+
+const prevT = await readJson(T_PATH, { tournaments: [] });
+const prevS = await readJson(S_PATH, { sources: [] });
+const geocoder = await createGeocoder(join(ROOT, 'scraper', 'cache', 'geocode.json'), (m) => console.log('  [geo]', m));
+
+const sourceReports = [];
+const perSource = new Map();
+
+for (const adapter of adapters) {
+  const prevReport = prevS.sources.find((s) => s.id === adapter.id);
+  if (only.length && !only.includes(adapter.id)) {
+    if (prevReport) sourceReports.push(prevReport);
+    perSource.set(adapter.id, prevT.tournaments.filter((t) => t.source.id === adapter.id || t.alsoListedOn.some((x) => x.id === adapter.id)));
+    continue;
+  }
+  const logLines = [];
+  const log = (m) => {
+    logLines.push(m);
+    console.log(`  [${adapter.id}] ${m}`);
+  };
+  console.log(`\n▶ ${adapter.name}`);
+  const started = Date.now();
+  const report = { id: adapter.id, name: adapter.name, homepage: adapter.homepage, method: adapter.method, checkedAt: new Date().toISOString() };
+  try {
+    const res = await adapter.fetch({ log });
+    const items = (res.tournaments || []).map((d) => normalise(d, adapter)).filter(Boolean);
+    const dropped = (res.tournaments || []).length - items.length;
+    if (dropped) log(`${dropped} draft(s) dropped for missing name/date/url`);
+    perSource.set(adapter.id, items);
+    Object.assign(report, {
+      status: res.status || (items.length ? 'ok' : 'empty'),
+      count: items.length,
+      limitation: res.limitation || null,
+      lastSuccessAt: report.checkedAt,
+    });
+  } catch (err) {
+    log(`FAILED: ${err.message}`);
+    // keep the last good data for this source, flagged as stale
+    const stale = prevT.tournaments.filter((t) => t.source.id === adapter.id).map((t) => ({ ...t, stale: true }));
+    perSource.set(adapter.id, stale);
+    Object.assign(report, {
+      status: err.status === 403 || err.name === 'RobotsDisallowedError' ? 'blocked' : 'error',
+      count: stale.length,
+      error: err.message,
+      limitation:
+        err.name === 'RobotsDisallowedError'
+          ? 'robots.txt disallows the pages needed.'
+          : err.status === 403
+            ? "The site's firewall refuses our self-identifying crawler (HTTP 403). We don't disguise the scraper as a browser — this source needs the owner's permission or API access."
+            : null,
+      lastSuccessAt: prevReport?.lastSuccessAt ?? null,
+    });
+  }
+  report.log = logLines.slice(-12);
+  report.durationMs = Date.now() - started;
+  sourceReports.push(report);
+}
+
+// Merge in registry order (priority), de-duplicating across sources.
+const merged = [];
+for (const adapter of adapters) {
+  for (const t of perSource.get(adapter.id) || []) {
+    if (t.source.id !== adapter.id) {
+      // carried over from a previous run (partial run) — re-insert as-is
+      if (!merged.some((m) => m.id === t.id)) merged.push(t);
+      continue;
+    }
+    const dupe = merged.find((m) => m.source.id !== t.source.id && sameEvent(m, t));
+    if (dupe) {
+      merge(dupe, t);
+      console.log(`  ↳ merged "${t.name}" (${t.source.id}) into "${dupe.name}" (${dupe.source.id})`);
+    } else merged.push(t);
+  }
+}
+
+// Geocode anything without coordinates.
+console.log('\n▶ Geocoding');
+for (const t of merged) {
+  if (t.lat != null || (!t.address && !t.city && !t.venue)) continue;
+  const hit = await geocoder.geocode(t);
+  if (!hit) continue;
+  t.lat = hit.lat;
+  t.lng = hit.lng;
+  t.geoPrecision = hit.precision;
+  if (!t.city && hit.city) t.city = hit.city;
+  if (!t.country && hit.country) t.country = hit.country;
+}
+await geocoder.save();
+
+for (const t of merged) {
+  delete t.countryHint;
+  t.countryName = t.country ? EUROPE[t.country] ?? t.country : null;
+}
+merged.sort((a, b) => a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));
+
+await mkdir(OUT_DIR, { recursive: true });
+await writeFile(T_PATH, JSON.stringify({ generatedAt: new Date().toISOString(), count: merged.length, tournaments: merged }, null, 1));
+await writeFile(S_PATH, JSON.stringify({ generatedAt: new Date().toISOString(), sources: sourceReports, candidates: CANDIDATE_SOURCES }, null, 1));
+
+console.log(`\n✔ ${merged.length} tournaments written to public/data/tournaments.json`);
+for (const s of sourceReports) console.log(`  ${s.status.padEnd(8)} ${String(s.count ?? 0).padStart(3)}  ${s.name}`);

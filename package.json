@@ -1,0 +1,12 @@
+{
+  "name": "european-pickleball-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Aggregated calendar of European pickleball tournaments.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "scrape": "node scraper/run.mjs",
+    "serve": "python3 -m http.server 5185 --directory public"
+  }
+}
