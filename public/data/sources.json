@@ -1,125 +1,126 @@
 {
- "generatedAt": "2026-12-17T12:37:12.992Z",
+ "generatedAt": "2026-12-17T12:51:58.769Z",
  "sources": [
   {
    "id": "raqt",
    "name": "RAQT",
    "homepage": "https://raqt.com/en",
    "method": "Server-rendered listing + detail pages (embedded JSON). /bff/ API is robots-disallowed, so not used.",
-   "checkedAt": "2026-12-17T12:35:58.612Z",
+   "checkedAt": "2026-12-17T12:50:44.469Z",
    "status": "ok",
    "count": 29,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T12:35:58.612Z",
+   "lastSuccessAt": "2026-12-17T12:50:44.469Z",
    "log": [
     "page 1: 12 tournaments",
     "page 2: 12 tournaments",
     "page 3: 6 tournaments"
    ],
-   "durationMs": 47279
+   "durationMs": 47706
   },
   {
    "id": "rta",
    "name": "RTA Pickleball Tour",
    "homepage": "https://rtapickleballtour.com/",
    "method": "WordPress REST API (post list + images) + rendered event cards for dates/venue. Crawl-delay 10s honoured.",
-   "checkedAt": "2026-12-17T12:29:14.161Z",
+   "checkedAt": "2026-12-17T12:51:32.175Z",
    "status": "ok",
    "count": 3,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T12:29:14.161Z",
+   "lastSuccessAt": "2026-12-17T12:51:32.175Z",
    "log": [
     "44 tournament posts, 3 not marked past"
    ],
-   "durationMs": 10379
+   "durationMs": 13938
   },
   {
    "id": "epf",
    "name": "European Pickleball Federation",
    "homepage": "https://europeanpickleballfederation.org/tournaments/",
    "method": "Official REST API (The Events Calendar: /wp-json/tribe/events/v1/events).",
-   "checkedAt": "2026-12-17T12:29:24.540Z",
-   "status": "empty",
+   "checkedAt": "2026-12-17T12:51:46.113Z",
+   "status": "error",
    "count": 0,
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
    "limitation": null,
    "lastSuccessAt": "2026-12-17T12:29:24.540Z",
    "log": [
-    "page 1: 0 events (total 0)"
+    "FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
    ],
-   "durationMs": 3605
+   "durationMs": 9902
   },
   {
    "id": "pickleball-england",
    "name": "Pickleball England",
    "homepage": "https://www.pickleballengland.org/tournaments/",
    "method": "HTML table parsing (TablePress) of the Tournament & Event Calendar page.",
-   "checkedAt": "2026-12-17T12:29:28.145Z",
-   "status": "ok",
-   "count": 15,
+   "checkedAt": "2026-12-17T12:51:56.015Z",
+   "status": "empty",
+   "count": 0,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T12:29:28.145Z",
+   "lastSuccessAt": "2026-12-17T12:51:56.015Z",
    "log": [
-    "3 tables"
+    "0 tables"
    ],
-   "durationMs": 1141
+   "durationMs": 824
   },
   {
    "id": "tennis-dk",
    "name": "Dansk Tennis Forbund – Pickleball Tour",
    "homepage": "https://tennis.dk/pickleball-tour/",
    "method": "HTML parsing of the tour list (WordPress page). Linked tournamentsoftware pages are behind a cookie wall and not scraped.",
-   "checkedAt": "2026-12-17T12:29:29.287Z",
+   "checkedAt": "2026-12-17T12:51:56.839Z",
    "status": "ok",
    "count": 6,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T12:29:29.287Z",
+   "lastSuccessAt": "2026-12-17T12:51:56.839Z",
    "log": [
     "6 events across 1 season list(s)"
    ],
-   "durationMs": 106
+   "durationMs": 986
   },
   {
    "id": "nordic-pb-league",
    "name": "Nordic Pickleball League",
    "homepage": "https://www.nordicpbleague.com/#tour",
    "method": "Static HTML parsing of the tour timeline section.",
-   "checkedAt": "2026-12-17T12:29:29.393Z",
+   "checkedAt": "2026-12-17T12:51:57.825Z",
    "status": "ok",
    "count": 6,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T12:29:29.393Z",
+   "lastSuccessAt": "2026-12-17T12:51:57.825Z",
    "log": [
     "7 tour cards"
    ],
-   "durationMs": 104
+   "durationMs": 604
   },
   {
    "id": "pickleballtournaments",
    "name": "PickleballTournaments.com",
    "homepage": "https://pickleballtournaments.com/",
    "method": "None — no public API; search results load via private Next.js server actions and detail pages return 403 to automated clients.",
-   "checkedAt": "2026-12-17T12:28:42.409Z",
+   "checkedAt": "2026-12-17T12:51:58.429Z",
    "status": "blocked",
    "count": 0,
-   "limitation": "US-centric platform (≈800 active tournaments worldwide). Search results are fetched via private Next.js server actions (no public API or feed; /api/feed is a blog RSS), tournament pages are protected by CloudFront bot blocking (probe: HTTP 403), and a Europe-wide map search returned 0 tournaments when checked manually. We do not bypass bot protection.",
-   "lastSuccessAt": "2026-12-17T12:28:42.409Z",
+   "limitation": "US-centric platform (≈800 active tournaments worldwide). Search results are fetched via private Next.js server actions (no public API or feed; /api/feed is a blog RSS), tournament pages are protected by CloudFront bot blocking (probe: reachable), and a Europe-wide map search returned 0 tournaments when checked manually. We do not bypass bot protection.",
+   "lastSuccessAt": "2026-12-17T12:51:58.429Z",
    "log": [
-    "detail-page probe: HTTP 403"
+    "detail-page probe: reachable"
    ],
-   "durationMs": 298
+   "durationMs": 245
   },
   {
    "id": "pickleball-global",
    "name": "Pickleball Global",
    "homepage": "https://www.pickleball.global/",
    "method": "None — robots.txt disallows all crawlers except Googlebot.",
-   "checkedAt": "2026-12-17T12:26:12.508Z",
+   "checkedAt": "2026-12-17T12:51:58.674Z",
    "status": "blocked",
    "count": 0,
    "limitation": "robots.txt disallows all user agents except Googlebot (`Disallow: /`). We respect this and do not collect data from the site.",
-   "lastSuccessAt": "2026-12-17T12:26:12.508Z",
+   "lastSuccessAt": "2026-12-17T12:51:58.674Z",
    "log": [],
-   "durationMs": 501
+   "durationMs": 43
   }
  ],
  "candidates": [

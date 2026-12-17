@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T12:37:12.989Z",
- "count": 57,
+ "generatedAt": "2026-12-17T12:51:58.768Z",
+ "count": 43,
  "tournaments": [
   {
    "id": "tennis-dk:2026:Randers Open",
@@ -211,41 +211,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
-   "name": "PickleB 2026 Series: Event Nine",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
-   "imageIsLogo": true,
-   "startDate": "2026-12-04",
-   "endDate": "2026-12-06",
-   "datePrecision": "day",
-   "venue": "Hampshire Court Hotel",
-   "address": "Hampshire Court Hotel, Basingstoke, RG24 8FY",
-   "city": "Basingstoke",
-   "country": "GB",
-   "lat": 51.2836879,
-   "lng": -1.0563884,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": "PickleB",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleb.co.uk/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
   },
   {
    "id": "tennis-dk:2026:DTF Pickleball Master",
@@ -633,41 +598,6 @@
    "countryName": "Italy"
   },
   {
-   "id": "pickleball-england:2027-01-08:PickleB 2027 Series: Event 1",
-   "name": "PickleB 2027 Series: Event 1",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
-   "imageIsLogo": true,
-   "startDate": "2027-01-08",
-   "endDate": "2027-01-10",
-   "datePrecision": "day",
-   "venue": "Hampshire Court Hotel",
-   "address": "Hampshire Court Hotel, Basingstoke, RG24 8FY",
-   "city": "Basingstoke",
-   "country": "GB",
-   "lat": 51.2836879,
-   "lng": -1.0563884,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": "PickleB",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.pickleballengland.org/tournaments/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
    "id": "raqt:885",
    "name": "Antwerp Pickleball Open",
    "image": "https://cdn.raqt.com/tournament/Antwerp-Pickleball-Open-2027-3-7ab4606c3441.w800.webp",
@@ -808,111 +738,6 @@
    "countryName": "Spain"
   },
   {
-   "id": "pickleball-england:2027-01-16:Cornwall and West Country Pickleball UK Winter Tournament",
-   "name": "Cornwall and West Country Pickleball UK Winter Tournament",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
-   "imageIsLogo": true,
-   "startDate": "2027-01-16",
-   "endDate": "2027-01-17",
-   "datePrecision": "day",
-   "venue": "Bodmin Tennis Centre",
-   "address": "Bodmin Tennis Centre, Lostwithiel Road, Bodmin, Cornwall, PL31 1DE",
-   "city": "Bodmin",
-   "country": "GB",
-   "lat": 50.4565518,
-   "lng": -4.7099194,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballuktour.co.uk/event/cornwall-and-west-country-pickleball-uk-winter-tour-2/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-england:2027-01-16:Game Set Match Doubles Weekend 2027",
-   "name": "Game Set Match Doubles Weekend 2027",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/GSM-Logo-Black-02.png",
-   "imageIsLogo": true,
-   "startDate": "2027-01-16",
-   "endDate": "2027-01-17",
-   "datePrecision": "day",
-   "venue": "John Charles Centre for Sport",
-   "address": "John Charles Centre for Sport, Middleton Grove, Leeds, West Yorkshire LS11 5DJ",
-   "city": "Leeds",
-   "country": "GB",
-   "lat": 53.764693,
-   "lng": -1.5422539,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-england:2027-01-16:The Wrexham Challenge Cup",
-   "name": "The Wrexham Challenge Cup",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/WTC-Logo-scaled-1-300x200.jpg",
-   "imageIsLogo": true,
-   "startDate": "2027-01-16",
-   "endDate": "2027-01-17",
-   "datePrecision": "day",
-   "venue": "Wrexham Tennis and Padel Centre",
-   "address": "Wrexham Tennis and Padel Centre, Plas Coch Road, Wrexham, LL112BW",
-   "city": "Wrexham",
-   "country": "GB",
-   "lat": 53.0559656,
-   "lng": -3.0051153,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": "open",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.picklebook.org/c/cijevc1270/advevents/1XreqxPsd13sa50D/page/home",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
    "id": "raqt:909",
    "name": "Tornooi Pickleball Tour",
    "image": "https://cdn.raqt.com/tournament/20270116-Pickleball-tornooi-RAQT-16445e4336e9.w800.webp",
@@ -946,41 +771,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Belgium"
-  },
-  {
-   "id": "pickleball-england:2027-01-17:Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
-   "name": "Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/11/PickleDhamakaLogo-300x300.png",
-   "imageIsLogo": true,
-   "startDate": "2027-01-17",
-   "endDate": "2027-01-17",
-   "datePrecision": "day",
-   "venue": "Delta Tennis Centre",
-   "address": "Delta Tennis Centre, Welton Rd, Westlea, Swindon SN5 7XF",
-   "city": null,
-   "country": "GB",
-   "lat": 51.5582936,
-   "lng": -1.8178849,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": "open",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://spond.com/invite/GILFT",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
   },
   {
    "id": "raqt:898",
@@ -1051,76 +841,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Belgium"
-  },
-  {
-   "id": "pickleball-england:2027-01-23:Tournival",
-   "name": "Tournival",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
-   "imageIsLogo": true,
-   "startDate": "2027-01-23",
-   "endDate": "2027-01-23",
-   "datePrecision": "day",
-   "venue": "Hertfordshire Sports Village",
-   "address": "Hertfordshire Sports Village, Mosquito Way, Hatfield, Hertfordshire AL10 9EU",
-   "city": "Hatfield",
-   "country": "GB",
-   "lat": 51.7606117,
-   "lng": -0.2502566,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "registration": {
-    "status": "open",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.pickleballengland.org/wp-content/uploads/2026/10/Herts-Tournival-20272.pdf",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-england:2027-01-29:PickleB 2027 Series: Event 2",
-   "name": "PickleB 2027 Series: Event 2",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
-   "imageIsLogo": true,
-   "startDate": "2027-01-29",
-   "endDate": "2027-01-31",
-   "datePrecision": "day",
-   "venue": "Hampshire Court Hotel",
-   "address": "Hampshire Court Hotel, Basingstoke, RG24 8FY",
-   "city": "Basingstoke",
-   "country": "GB",
-   "lat": 51.2836879,
-   "lng": -1.0563884,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": "PickleB",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.pickleballengland.org/tournaments/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
   },
   {
    "id": "raqt:930",
@@ -1226,41 +946,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-england:2027-02-13:Somerset Pickleball UK Winter Tournament",
-   "name": "Somerset Pickleball UK Winter Tournament",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
-   "imageIsLogo": true,
-   "startDate": "2027-02-13",
-   "endDate": "2027-02-14",
-   "datePrecision": "day",
-   "venue": "Millfields School Tennis Centre",
-   "address": "Millfields School Tennis Centre, Butleigh Road, Street, Somerset, BA16 0YD",
-   "city": "Street",
-   "country": "GB",
-   "lat": 51.1204699,
-   "lng": -2.7269704,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballuktour.co.uk/event/cornwall-and-west-country-pickleball-uk-winter-tour-2/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
   },
   {
    "id": "raqt:913",
@@ -1374,41 +1059,6 @@
    "countryName": "Sweden"
   },
   {
-   "id": "pickleball-england:2027-02-26:PickleB 2027 Series: Event 3",
-   "name": "PickleB 2027 Series: Event 3",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
-   "imageIsLogo": true,
-   "startDate": "2027-02-26",
-   "endDate": "2027-02-28",
-   "datePrecision": "day",
-   "venue": "Hampshire Court Hotel",
-   "address": "Hampshire Court Hotel, Basingstoke, RG24 8FY",
-   "city": "Basingstoke",
-   "country": "GB",
-   "lat": 51.2836879,
-   "lng": -1.0563884,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": "PickleB",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.pickleballengland.org/tournaments/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
    "id": "raqt:899",
    "name": "GRAND SLAM SINGLES 500 - ROMA",
    "image": "https://cdn.raqt.com/tournament/copertina-raqt-tappa5-roma-500-041b681a8ee8.w800.webp",
@@ -1482,12 +1132,12 @@
    "id": "raqt:917",
    "name": "Pickleball World Challenge CUP 60+",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-16-at-12.17.18-cb8dd86f2df3.w800.webp",
-   "imageIsLogo": true,
+   "imageIsLogo": false,
    "startDate": "2027-03-05",
    "endDate": "2027-03-06",
    "datePrecision": "day",
    "venue": "Lafuente Pickleball HUB",
-   "address": "Lafuente Pickleball HUB, Madrid, Spain",
+   "address": null,
    "city": "Madrid",
    "country": "ES",
    "lat": 40.416782,
@@ -1498,7 +1148,7 @@
    "tour": null,
    "level": null,
    "courts": null,
-   "duprRated": true,
+   "duprRated": null,
    "registration": {
     "status": "open",
     "opens": "2026-11-18T11:00:00.000Z",
@@ -1510,13 +1160,7 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleball-england",
-     "name": "Pickleball England",
-     "url": "https://raqt.com/en/tournament/917"
-    }
-   ],
+   "alsoListedOn": [],
    "countryName": "Spain"
   },
   {
@@ -1588,111 +1232,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Norway"
-  },
-  {
-   "id": "pickleball-england:2027-05-08:The Wrexham Challenge Cup Heat Two",
-   "name": "The Wrexham Challenge Cup Heat Two",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/WTC-Logo-scaled-1-300x200.jpg",
-   "imageIsLogo": true,
-   "startDate": "2027-05-08",
-   "endDate": "2027-05-09",
-   "datePrecision": "day",
-   "venue": "Wrexham Tennis and Padel Centre",
-   "address": "Wrexham Tennis and Padel Centre, Plas Coch Road, Wrexham, LL112BW",
-   "city": "Wrexham",
-   "country": "GB",
-   "lat": 53.0559656,
-   "lng": -3.0051153,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": "open",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.picklebook.org/c/cijevc1270/advevents/858aVPsrhU3aQB0m/page/home",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-england:2027-05-22:North East Pickleball UK Spring Tournament",
-   "name": "North East Pickleball UK Spring Tournament",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
-   "imageIsLogo": true,
-   "startDate": "2027-05-22",
-   "endDate": "2027-05-23",
-   "datePrecision": "day",
-   "venue": "Silkworth Sports Complex",
-   "address": "Silkworth Sports Complex, Silksworth Lane, Sunderland, SR3 1EL",
-   "city": "Sunderland",
-   "country": "GB",
-   "lat": 54.8725517,
-   "lng": -1.4029206,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballuktour.co.uk/event/sunderland-and-north-east-pickleball-uk-autumn-tournament/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-england:2027-05-23:3rd Seniors Tournament",
-   "name": "3rd Seniors Tournament",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
-   "imageIsLogo": true,
-   "startDate": "2027-05-23",
-   "endDate": "2027-05-23",
-   "datePrecision": "day",
-   "venue": "Hertfordshire Sports Village",
-   "address": "Hertfordshire Sports Village, Mosquito Way, Hatfield, Hertfordshire AL10 9EU",
-   "city": "Hatfield",
-   "country": "GB",
-   "lat": 51.7606117,
-   "lng": -0.2502566,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "registration": {
-    "status": "upcoming",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.pickleballengland.org/tournaments/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
   },
   {
    "id": "raqt:871",
@@ -1903,41 +1442,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Sweden"
-  },
-  {
-   "id": "pickleball-england:2027-08-11:2027 English OPEN",
-   "name": "2027 English OPEN",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2023/04/Pickleball-logo-189x300.jpg",
-   "imageIsLogo": true,
-   "startDate": "2027-08-11",
-   "endDate": "2027-08-16",
-   "datePrecision": "day",
-   "venue": "NEC",
-   "address": "NEC, Birmingham",
-   "city": "Birmingham",
-   "country": "GB",
-   "lat": 52.4538432,
-   "lng": -1.7175497,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "Pickleball England",
-   "tour": "Pickleball England",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "registration": {
-    "status": "upcoming",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.pickleballengland.org/tournaments/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
   },
   {
    "id": "nordic-pb-league:NPL 2027 – Aarhus Open",
