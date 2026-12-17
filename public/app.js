@@ -21,16 +21,125 @@ const state = {
   calMonth: null, // 'YYYY-MM'
 };
 
+// ---------- language ----------
+
+const STR = {
+  en: {
+    pageTitle: 'EuroPickle — every pickleball tournament in Europe',
+    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title2: 'One calendar.',
+    search: 'Search tournaments, cities, tours, organisers…', searchAria: 'Search',
+    allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
+    anyFormat: 'Any format', grpFormat: 'Format', optSingles: 'Singles', optDoubles: 'Doubles', optMixed: 'Mixed doubles', optSenior: 'Senior (50+)', optJunior: 'Junior',
+    grpDupr: 'DUPR level', optDupr: 'DUPR-rated', optDuprLo: 'DUPR up to 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
+    allSources: 'All sources', showPast: 'Show past', reset: 'Reset', list: 'List', calendar: 'Calendar', map: 'Map',
+    aCountry: 'Country', aMonth: 'Month', aReg: 'Registration', aFmt: 'Format and level', aSource: 'Source', aView: 'View', aMap: 'Map of tournaments', close: 'Close',
+    footer: "Aggregated from public listings. Always confirm dates and entry details on the organiser's page before you travel.", dataSources: 'Data sources', lastUpdated: 'Last updated {d}',
+    statUpcoming: 'upcoming tournaments', statCountries: 'countries', statOpen: 'open for registration',
+    closesToday: 'closes today', daysLeft: '{n} days left', opensOn: 'Opens {d}',
+    live: 'Happening now', finished: 'Finished', datesTbc: 'Dates TBC', datesTbcShort: 'dates TBC',
+    fSingles: 'Singles', fDoubles: 'Doubles', fMixed: 'Mixed', fSenior: '50+', fJunior: 'Junior', duprUpTo: 'DUPR up to {x}',
+    noMatch: 'No tournaments match', tryOther: 'Try another country or month, or include past events.', clear: 'Clear filters',
+    nTournaments: (n) => `${n} tournament${n > 1 ? 's' : ''}`, more: '+{n} more', prevMonth: 'Previous month with tournaments', nextMonth: 'Next month with tournaments',
+    noDated: 'No tournaments with confirmed dates this month.', tbcMonth: 'This month, dates to be confirmed', locTbc: 'Location TBC',
+    mapFail: 'The map library could not load (offline?).', onMap: '{n} on the map', noLoc: '{n} without a published location', dashed: 'Dashed pins are city-level.', details: 'Details',
+    dCountry: 'Country', dLocation: 'Location', dTour: 'Tour', dOrganizer: 'Organizer', dOpens: 'Registration opens', dDeadline: 'Registration deadline', dSource: 'Source',
+    register: 'Register', viewT: 'View tournament', onRaqt: ' on RAQT', alsoListed: 'Also listed on', stale: 'This source could not be refreshed on the last update; details may be out of date.',
+    sLead: 'Each source has its own adapter. We prefer official APIs, respect robots.txt and rate limits, and never invent missing details — empty fields are simply hidden. Updated {d}.',
+    checked: 'Checked {d}', stOk: 'Live', stEmpty: 'No upcoming events', stBlocked: 'Not collectable', stUnsupported: 'Not collectable yet', stError: 'Error', stNeeds: 'Needs adapter',
+    notInvestigated: 'Not investigated yet', candidatesLead: "Member federations of the European Pickleball Federation whose sites haven't been checked for a calendar yet:",
+    loadFail: "Couldn't load tournaments",
+  },
+  da: {
+    pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
+    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title2: 'Én kalender.',
+    search: 'Søg i turneringer, byer, tours, arrangører…', searchAria: 'Søg',
+    allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
+    anyFormat: 'Alle formater', grpFormat: 'Format', optSingles: 'Single', optDoubles: 'Double', optMixed: 'Mixed double', optSenior: 'Senior (50+)', optJunior: 'Junior',
+    grpDupr: 'DUPR-niveau', optDupr: 'DUPR-ratet', optDuprLo: 'DUPR op til 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
+    allSources: 'Alle kilder', showPast: 'Vis afsluttede', reset: 'Nulstil', list: 'Liste', calendar: 'Kalender', map: 'Kort',
+    aCountry: 'Land', aMonth: 'Måned', aReg: 'Tilmelding', aFmt: 'Format og niveau', aSource: 'Kilde', aView: 'Visning', aMap: 'Kort over turneringer', close: 'Luk',
+    footer: 'Samlet fra offentlige opslag. Tjek altid datoer og tilmelding på arrangørens side, før du rejser.', dataSources: 'Datakilder', lastUpdated: 'Sidst opdateret {d}',
+    statUpcoming: 'kommende turneringer', statCountries: 'lande', statOpen: 'åbne for tilmelding',
+    closesToday: 'lukker i dag', daysLeft: '{n} dage tilbage', opensOn: 'Åbner {d}',
+    live: 'I gang nu', finished: 'Afsluttet', datesTbc: 'Datoer følger', datesTbcShort: 'datoer følger',
+    fSingles: 'Single', fDoubles: 'Double', fMixed: 'Mixed', fSenior: '50+', fJunior: 'Junior', duprUpTo: 'DUPR op til {x}',
+    noMatch: 'Ingen turneringer passer', tryOther: 'Prøv et andet land eller en anden måned, eller vis afsluttede turneringer.', clear: 'Ryd filtre',
+    nTournaments: (n) => `${n} ${n > 1 ? 'turneringer' : 'turnering'}`, more: '+{n} flere', prevMonth: 'Forrige måned med turneringer', nextMonth: 'Næste måned med turneringer',
+    noDated: 'Ingen turneringer med bekræftede datoer denne måned.', tbcMonth: 'Denne måned, datoer følger', locTbc: 'Sted følger',
+    mapFail: 'Kortet kunne ikke indlæses (offline?).', onMap: '{n} på kortet', noLoc: '{n} uden offentliggjort sted', dashed: 'Stiplede nåle viser kun byen.', details: 'Detaljer',
+    dCountry: 'Land', dLocation: 'Sted', dTour: 'Tour', dOrganizer: 'Arrangør', dOpens: 'Tilmelding åbner', dDeadline: 'Tilmeldingsfrist', dSource: 'Kilde',
+    register: 'Tilmeld dig', viewT: 'Se turneringen', onRaqt: ' på RAQT', alsoListed: 'Også opslået på', stale: 'Kilden kunne ikke opdateres ved sidste opdatering, så oplysningerne kan være forældede.',
+    sLead: 'Hver kilde har sin egen adapter. Vi foretrækker officielle API’er, respekterer robots.txt og rate limits og opfinder aldrig manglende oplysninger — tomme felter skjules. Opdateret {d}.',
+    checked: 'Tjekket {d}', stOk: 'Live', stEmpty: 'Ingen kommende turneringer', stBlocked: 'Kan ikke indsamles', stUnsupported: 'Kan ikke indsamles endnu', stError: 'Fejl', stNeeds: 'Mangler adapter',
+    notInvestigated: 'Ikke undersøgt endnu', candidatesLead: 'Medlemsforbund i European Pickleball Federation, hvis sider endnu ikke er tjekket for en kalender:',
+    loadFail: 'Turneringerne kunne ikke indlæses',
+  },
+};
+const LANGS = ['en', 'da'];
+let LANG = (() => {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (LANGS.includes(q)) return q;
+  try {
+    const saved = localStorage.getItem('lang');
+    if (LANGS.includes(saved)) return saved;
+  } catch {}
+  return /^(da|nb|nn|no)\b/i.test(navigator.language || '') ? 'da' : 'en';
+})();
+let LOCALE = LANG === 'da' ? 'da-DK' : 'en-GB';
+function tr(key, vars = {}) {
+  const v = STR[LANG][key] ?? STR.en[key] ?? key;
+  return String(v).replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
+}
+let regionNames = null;
+/** Country name in the current language (falls back to the data's English name). */
+function cname(t) {
+  if (!t.country) return t.countryName || '';
+  try {
+    regionNames ??= new Intl.DisplayNames([LOCALE], { type: 'region' });
+    return regionNames.of(t.country) || t.countryName || '';
+  } catch {
+    return t.countryName || '';
+  }
+}
+/** Text that lives in index.html: data-i18n (text), -ph (placeholder), -aria (aria-label), -label (optgroup label). */
+function applyStatic() {
+  document.documentElement.lang = LANG;
+  document.title = tr('pageTitle');
+  $$('[data-i18n]').forEach((el) => (el.textContent = tr(el.dataset.i18n)));
+  $$('[data-i18n-ph]').forEach((el) => (el.placeholder = tr(el.dataset.i18nPh)));
+  $$('[data-i18n-aria]').forEach((el) => el.setAttribute('aria-label', tr(el.dataset.i18nAria)));
+  $$('[data-i18n-label]').forEach((el) => (el.label = tr(el.dataset.i18nLabel)));
+  $$('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === LANG)));
+}
+function setLang(l) {
+  if (!LANGS.includes(l) || l === LANG) return;
+  LANG = l;
+  LOCALE = l === 'da' ? 'da-DK' : 'en-GB';
+  regionNames = null;
+  try {
+    localStorage.setItem('lang', l);
+  } catch {}
+  applyStatic();
+  if (!state.all.length) return;
+  $('#updated').textContent = tr('lastUpdated', { d: fmtDateTime(state.generatedAt) });
+  buildFilters();
+  render();
+  const m = location.hash.match(/^#t=(.+)$/);
+  if (m && !$('#detail').hidden) openDetail(decodeURIComponent(m[1]));
+  if (!$('#sources').hidden) renderSources();
+}
+
 // ---------- formatting ----------
 
 const parseDay = (s) => new Date(s + 'T12:00:00');
-const fmt = (s, o) => parseDay(s).toLocaleDateString('en-GB', o);
+const fmt = (s, o) => parseDay(s).toLocaleDateString(LOCALE, o);
 const flag = (cc) => (cc && /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0))) : '');
 const monthKey = (s) => s.slice(0, 7);
-const monthLabel = (key) => parseDay(key + '-01').toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+const cap = (x) => x.charAt(0).toLocaleUpperCase(LOCALE) + x.slice(1);
+const monthLabel = (key) => cap(parseDay(key + '-01').toLocaleDateString(LOCALE, { month: 'long', year: 'numeric' }));
 
 function dateRange(t) {
-  if (t.datePrecision === 'month') return `${fmt(t.startDate, { month: 'long', year: 'numeric' })} · dates TBC`;
+  if (t.datePrecision === 'month') return `${fmt(t.startDate, { month: 'long', year: 'numeric' })} · ${tr('datesTbcShort')}`;
   const s = parseDay(t.startDate), e = parseDay(t.endDate || t.startDate);
   const sameDay = t.startDate === (t.endDate || t.startDate);
   if (sameDay) return fmt(t.startDate, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
@@ -43,7 +152,7 @@ function fmtDateTime(iso) {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;
   const hasTime = /T\d{2}:\d{2}/.test(iso);
-  return d.toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', ...(hasTime ? { hour: '2-digit', minute: '2-digit' } : {}) });
+  return d.toLocaleString(LOCALE, { day: 'numeric', month: 'short', year: 'numeric', ...(hasTime ? { hour: '2-digit', minute: '2-digit' } : {}) });
 }
 
 const place = (t) => [t.venue, t.city].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ');
@@ -72,19 +181,19 @@ function regPill(t) {
   const r = t.registration || {};
   if (s === 'open') {
     const days = r.closes ? Math.ceil((new Date(r.closes) - Date.now()) / DAY) : null;
-    const extra = days != null && days <= 14 ? ` · ${days <= 1 ? 'closes today' : `${days} days left`}` : '';
-    return `<span class="pill pill--open">Registration open${extra}</span>`;
+    const extra = days != null && days <= 14 ? ` · ${days <= 1 ? tr('closesToday') : tr('daysLeft', { n: days })}` : '';
+    return `<span class="pill pill--open">${tr('regOpen')}${extra}</span>`;
   }
-  if (s === 'upcoming') return `<span class="pill pill--upcoming">${r.opens ? `Opens ${fmt(r.opens.slice(0, 10), { day: 'numeric', month: 'short' })}` : 'Opens soon'}</span>`;
-  if (s === 'closed') return `<span class="pill pill--closed">Registration closed</span>`;
+  if (s === 'upcoming') return `<span class="pill pill--upcoming">${r.opens ? tr('opensOn', { d: fmt(r.opens.slice(0, 10), { day: 'numeric', month: 'short' }) }) : tr('opensSoon')}</span>`;
+  if (s === 'closed') return `<span class="pill pill--closed">${tr('regClosed')}</span>`;
   return '';
 }
 
 const timingPill = (t) => {
   const s = timing(t);
-  if (s === 'live') return '<span class="pill pill--live">Happening now</span>';
-  if (s === 'past') return '<span class="pill pill--closed">Finished</span>';
-  if (t.datePrecision === 'month') return '<span class="pill pill--tbc">Dates TBC</span>';
+  if (s === 'live') return `<span class="pill pill--live">${tr('live')}</span>`;
+  if (s === 'past') return `<span class="pill pill--closed">${tr('finished')}</span>`;
+  if (t.datePrecision === 'month') return `<span class="pill pill--tbc">${tr('datesTbc')}</span>`;
   return '';
 };
 
@@ -106,14 +215,14 @@ const media = (t, cls = '') =>
 
 // ---------- format & level ----------
 
-const FORMAT_LABEL = { singles: 'Singles', doubles: 'Doubles', mixed: 'Mixed', senior: '50+', junior: 'Junior', dupr: 'DUPR' };
-const formatLabels = (t) => (t.formats || []).map((f) => FORMAT_LABEL[f]).filter(Boolean);
+const FORMAT_KEY = { singles: 'fSingles', doubles: 'fDoubles', mixed: 'fMixed', senior: 'fSenior', junior: 'fJunior' };
+const formatLabels = (t) => (t.formats || []).map((f) => (f === 'dupr' ? 'DUPR' : FORMAT_KEY[f] ? tr(FORMAT_KEY[f]) : null)).filter(Boolean);
 const r1 = (x) => (Math.round(x * 10) / 10).toFixed(1);
 function duprRange(t) {
   const lo = t.dupr?.min || null;
   const hi = t.dupr?.max ?? null;
   if (lo && hi) return `DUPR ${r1(lo)}–${r1(hi)}`;
-  if (hi) return `DUPR up to ${r1(hi)}`;
+  if (hi) return tr('duprUpTo', { x: r1(hi) });
   if (lo) return `DUPR ${r1(lo)}+`;
   return '';
 }
@@ -143,7 +252,7 @@ function filtered({ ignoreMonth = false } = {}) {
     if (state.fmt && !matchesFormat(t, state.fmt)) return false;
     if (state.source && t.source.id !== state.source && !t.alsoListedOn.some((a) => a.id === state.source)) return false;
     if (q) {
-      const hay = [t.name, t.city, t.venue, t.address, t.countryName, t.tour, t.organizer, t.level, formatLabels(t).join(' '), t.source.name].join(' ').toLowerCase();
+      const hay = [t.name, t.city, t.venue, t.address, t.countryName, cname(t), t.tour, t.organizer, t.level, formatLabels(t).join(' '), t.source.name].join(' ').toLowerCase();
       if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -156,8 +265,8 @@ function card(t) {
   const d = parseDay(t.startDate);
   const dateBadge =
     t.datePrecision === 'month'
-      ? `<b>${d.toLocaleDateString('en-GB', { month: 'short' })}</b><small>${d.getFullYear()}</small>`
-      : `<b>${d.getDate()}</b><small>${d.toLocaleDateString('en-GB', { month: 'short' })}</small>`;
+      ? `<b>${d.toLocaleDateString(LOCALE, { month: 'short' })}</b><small>${d.getFullYear()}</small>`
+      : `<b>${d.getDate()}</b><small>${d.toLocaleDateString(LOCALE, { month: 'short' })}</small>`;
   const loc = place(t);
   return `
   <button class="card ${timing(t) === 'past' ? 'is-past' : ''}" data-id="${esc(t.id)}" type="button">
@@ -170,7 +279,7 @@ function card(t) {
       <h3 class="card__title">${esc(t.name)}</h3>
       <div class="card__meta">
         <span>📅 <em>${esc(dateRange(t))}</em></span>
-        ${loc || t.countryName ? `<span>${flag(t.country) || '📍'} <em>${esc([loc, t.countryName].filter(Boolean).join(' · '))}</em></span>` : ''}
+        ${loc || t.countryName ? `<span>${flag(t.country) || '📍'} <em>${esc([loc, cname(t)].filter(Boolean).join(' · '))}</em></span>` : ''}
       </div>
       <div class="card__foot">
         ${regPill(t)}
@@ -185,9 +294,9 @@ function card(t) {
 
 function emptyState() {
   return `<div class="empty">
-    <h2>No tournaments match</h2>
-    <p>Try another country or month, or include past events.</p>
-    <button class="btn btn--ghost" type="button" data-action="reset">Clear filters</button>
+    <h2>${tr('noMatch')}</h2>
+    <p>${tr('tryOther')}</p>
+    <button class="btn btn--ghost" type="button" data-action="reset">${tr('clear')}</button>
   </div>`;
 }
 
@@ -202,7 +311,7 @@ function renderList(items) {
   el.innerHTML = [...groups]
     .map(
       ([k, ts]) => `<section class="month">
-        <header class="month__head"><h2>${monthLabel(k)}</h2><span>${ts.length} tournament${ts.length > 1 ? 's' : ''}</span></header>
+        <header class="month__head"><h2>${monthLabel(k)}</h2><span>${STR[LANG].nTournaments(ts.length)}</span></header>
         <div class="grid">${ts.map(card).join('')}</div>
       </section>`
     )
@@ -248,7 +357,7 @@ function renderCalendar(items) {
             return `<button class="cal__ev ${cont ? 'is-cont' : ''} ${regState(t) === 'open' ? 'is-open' : ''}" data-id="${esc(t.id)}" title="${esc(t.name)}">${cont ? '↳ ' : ''}${esc(t.name)}</button>`;
           })
           .join('')}
-        ${evs.length > 3 ? `<span class="cal__more">+${evs.length - 3} more</span>` : ''}
+        ${evs.length > 3 ? `<span class="cal__more">${tr('more', { n: evs.length - 3 })}</span>` : ''}
       </div>`;
     })
     .join('');
@@ -265,7 +374,7 @@ function renderCalendar(items) {
       ([day, ts]) => `<div class="agenda__day">
         <div class="agenda__date"><b>${parseDay(day).getDate()}</b><small>${fmt(day, { weekday: 'short' })}</small></div>
         <div class="agenda__list">${ts
-          .map((t) => `<button class="agenda__item" data-id="${esc(t.id)}"><strong>${esc(t.name)}</strong><span>${flag(t.country)} ${esc([t.city, t.countryName].filter(Boolean).join(', '))} · ${esc(dateRange(t))}</span></button>`)
+          .map((t) => `<button class="agenda__item" data-id="${esc(t.id)}"><strong>${esc(t.name)}</strong><span>${flag(t.country)} ${esc([t.city, cname(t)].filter(Boolean).join(', '))} · ${esc(dateRange(t))}</span></button>`)
           .join('')}</div>
       </div>`
     )
@@ -276,16 +385,16 @@ function renderCalendar(items) {
     <div class="cal__head">
       <h2>${monthLabel(key)}</h2>
       <div class="cal__nav">
-        <button class="iconbtn" data-cal="${prev || ''}" ${prev ? '' : 'disabled'} aria-label="Previous month with tournaments">‹</button>
-        <button class="iconbtn" data-cal="${next || ''}" ${next ? '' : 'disabled'} aria-label="Next month with tournaments">›</button>
+        <button class="iconbtn" data-cal="${prev || ''}" ${prev ? '' : 'disabled'} aria-label="${tr('prevMonth')}">‹</button>
+        <button class="iconbtn" data-cal="${next || ''}" ${next ? '' : 'disabled'} aria-label="${tr('nextMonth')}">›</button>
       </div>
     </div>
     <div class="cal__grid">
-      ${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d) => `<div class="cal__dow">${d}</div>`).join('')}
+      ${[1, 2, 3, 4, 5, 6, 7].map((d) => `<div class="cal__dow">${esc(fmt(`2024-01-0${d}`, { weekday: 'short' }))}</div>`).join('')}
       ${grid}
     </div>
-    <div class="cal__agenda">${agenda || '<p class="empty">No tournaments with confirmed dates this month.</p>'}</div>
-    ${tbc.length ? `<div class="cal__undated"><h3>This month, dates to be confirmed</h3><div class="agenda__list">${tbc.map((t) => `<button class="agenda__item" data-id="${esc(t.id)}"><strong>${esc(t.name)}</strong><span>${flag(t.country)} ${esc(t.city || 'Location TBC')}</span></button>`).join('')}</div></div>` : ''}
+    <div class="cal__agenda">${agenda || `<p class="empty">${tr('noDated')}</p>`}</div>
+    ${tbc.length ? `<div class="cal__undated"><h3>${tr('tbcMonth')}</h3><div class="agenda__list">${tbc.map((t) => `<button class="agenda__item" data-id="${esc(t.id)}"><strong>${esc(t.name)}</strong><span>${flag(t.country)} ${esc(t.city || tr('locTbc'))}</span></button>`).join('')}</div></div>` : ''}
   `;
 }
 
@@ -303,7 +412,7 @@ function pinIcon(t) {
 function renderMap(items) {
   const side = $('#map-side');
   if (!window.L) {
-    $('#map').innerHTML = '<div class="empty"><p>The map library could not load (offline?).</p></div>';
+    $('#map').innerHTML = `<div class="empty"><p>${tr('mapFail')}</p></div>`;
     return;
   }
   if (!map) {
@@ -324,7 +433,7 @@ function renderMap(items) {
   for (const ts of byPos.values()) {
     const t = ts[0];
     const html = ts
-      .map((x) => `<div style="margin-bottom:8px"><strong>${esc(x.name)}</strong>${esc(dateRange(x))}<br>${esc([x.venue, x.city].filter(Boolean).join(', '))}<br><button data-id="${esc(x.id)}">Details</button></div>`)
+      .map((x) => `<div style="margin-bottom:8px"><strong>${esc(x.name)}</strong>${esc(dateRange(x))}<br>${esc([x.venue, x.city].filter(Boolean).join(', '))}<br><button data-id="${esc(x.id)}">${tr('details')}</button></div>`)
       .join('');
     const mk = L.marker([t.lat, t.lng], { icon: pinIcon(t), title: ts.map((x) => x.name).join(' · ') }).bindPopup(html, { maxWidth: 260 });
     mk.addTo(layer);
@@ -334,12 +443,12 @@ function renderMap(items) {
   if (located.length) map.fitBounds(L.latLngBounds(located.map((t) => [t.lat, t.lng])).pad(0.08), { maxZoom: 8 });
 
   side.innerHTML = `
-    <p class="mapview__note">${located.length} on the map${unlocated.length ? ` · ${unlocated.length} without a published location` : ''}. Dashed pins are city-level.</p>
+    <p class="mapview__note">${tr('onMap', { n: located.length })}${unlocated.length ? ` · ${tr('noLoc', { n: unlocated.length })}` : ''}. ${tr('dashed')}</p>
     ${items
       .map(
         (t) => `<button class="mini" data-focus="${esc(t.id)}">
           <div class="mini__img">${media(t)}</div>
-          <div><strong>${esc(t.name)}</strong><small>${esc(dateRange(t))}<br>${flag(t.country)} ${esc([t.city, t.countryName].filter(Boolean).join(', ') || 'Location TBC')}</small></div>
+          <div><strong>${esc(t.name)}</strong><small>${esc(dateRange(t))}<br>${flag(t.country)} ${esc([t.city, cname(t)].filter(Boolean).join(', ') || tr('locTbc'))}</small></div>
         </button>`
       )
       .join('')}`;
@@ -391,7 +500,7 @@ function openDetail(id) {
     .filter(Boolean)
     .join(', ');
   const isRaqtLink = /raqt\.com/.test(t.url);
-  const cta = regState(t) === 'open' ? 'Register' : 'View tournament';
+  const cta = regState(t) === 'open' ? tr('register') : tr('viewT');
   $('#detail-body').innerHTML = `
     <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
     <div class="d__body">
@@ -399,20 +508,20 @@ function openDetail(id) {
       <h2 class="d__title" id="d-title">${esc(t.name)}</h2>
       <p class="d__when">${esc(dateRange(t))}</p>
       <dl class="d__facts">
-        ${fact('Country', t.countryName ? `${flag(t.country)} ${esc(t.countryName)}` : '')}
-        ${fact('Location', esc(loc))}
-        ${fact('Tour', esc(t.tour))}
-        ${fact('Organizer', esc(t.organizer))}
-        ${fact('Registration opens', r.opens ? esc(fmtDateTime(r.opens)) : '')}
-        ${fact('Registration deadline', r.closes ? esc(fmtDateTime(r.closes)) : '')}
-        ${fact('Source', `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source.name)}</a>`)}
+        ${fact(tr('dCountry'), t.countryName ? `${flag(t.country)} ${esc(cname(t))}` : '')}
+        ${fact(tr('dLocation'), esc(loc))}
+        ${fact(tr('dTour'), esc(t.tour))}
+        ${fact(tr('dOrganizer'), esc(t.organizer))}
+        ${fact(tr('dOpens'), r.opens ? esc(fmtDateTime(r.opens)) : '')}
+        ${fact(tr('dDeadline'), r.closes ? esc(fmtDateTime(r.closes)) : '')}
+        ${fact(tr('dSource'), `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source.name)}</a>`)}
       </dl>
       <div class="d__actions">
-        <a class="btn ${regState(t) === 'open' ? 'btn--ball' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener">${cta}${isRaqtLink ? ' on RAQT' : ''} ↗</a>
+        <a class="btn ${regState(t) === 'open' ? 'btn--ball' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener">${cta}${isRaqtLink ? tr('onRaqt') : ''} ↗</a>
       </div>
       ${t.note ? `<p class="d__note">ℹ︎ ${esc(t.note)}</p>` : ''}
-      ${t.alsoListedOn.length ? `<p class="d__also">Also listed on ${t.alsoListedOn.map((a) => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>`).join(', ')}.</p>` : ''}
-      ${t.stale ? '<p class="d__note">⚠︎ This source could not be refreshed on the last update; details may be out of date.</p>' : ''}
+      ${t.alsoListedOn.length ? `<p class="d__also">${tr('alsoListed')} ${t.alsoListedOn.map((a) => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>`).join(', ')}.</p>` : ''}
+      ${t.stale ? `<p class="d__note">⚠︎ ${tr('stale')}</p>` : ''}
     </div>`;
   openSheet('detail');
   history.replaceState(null, '', '#t=' + encodeURIComponent(t.id));
@@ -420,30 +529,31 @@ function openDetail(id) {
 
 // ---------- sources sheet ----------
 
-const STATUS_LABEL = { ok: ['open', 'Live'], empty: ['tbc', 'No upcoming events'], blocked: ['closed', 'Not collectable'], unsupported: ['closed', 'Not collectable yet'], error: ['live', 'Error'], 'needs-adapter': ['upcoming', 'Needs adapter'] };
+const STATUS_LABEL = { ok: ['open', 'stOk'], empty: ['tbc', 'stEmpty'], blocked: ['closed', 'stBlocked'], unsupported: ['closed', 'stUnsupported'], error: ['live', 'stError'], 'needs-adapter': ['upcoming', 'stNeeds'] };
 
 function renderSources() {
   const s = state.sources;
   if (!s) return;
   $('#sources-body').innerHTML = `
     <div class="s__body">
-      <h2 id="s-title">Data sources</h2>
-      <p class="s__lead">Each source has its own adapter. We prefer official APIs, respect robots.txt and rate limits, and never invent missing details — empty fields are simply hidden. Updated ${esc(fmtDateTime(s.generatedAt))}.</p>
+      <h2 id="s-title">${tr('dataSources')}</h2>
+      <p class="s__lead">${esc(tr('sLead', { d: fmtDateTime(s.generatedAt) }))}</p>
       ${s.sources
         .map((x) => {
-          const [cls, label] = STATUS_LABEL[x.status] || ['tbc', x.status];
+          const [cls, key] = STATUS_LABEL[x.status] || ['tbc', x.status];
+          const label = esc(tr(key));
           return `<div class="src">
             <div class="src__head"><a href="${esc(x.homepage)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a><span class="pill pill--${cls}">${label}${x.count ? ` · ${x.count}` : ''}</span></div>
             <p>${esc(x.method)}</p>
             ${x.limitation ? `<p class="lim">${esc(x.limitation)}</p>` : ''}
             ${x.error && !x.limitation ? `<p class="lim">${esc(x.error)}</p>` : ''}
-            <small>Checked ${esc(fmtDateTime(x.checkedAt))}</small>
+            <small>${esc(tr('checked', { d: fmtDateTime(x.checkedAt) }))}</small>
           </div>`;
         })
         .join('')}
       ${s.candidates?.length ? `<div class="src">
-        <div class="src__head"><strong>Not investigated yet</strong></div>
-        <p>Member federations of the European Pickleball Federation whose sites haven't been checked for a calendar yet:</p>
+        <div class="src__head"><strong>${tr('notInvestigated')}</strong></div>
+        <p>${tr('candidatesLead')}</p>
         <ul class="cands">${s.candidates.map((c) => `<li>${flag(c.country)} <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a></li>`).join('')}</ul>
       </div>` : ''}
     </div>`;
@@ -458,7 +568,7 @@ function fillSelect(sel, options) {
 
 function buildFilters() {
   const visible = state.all.filter((t) => state.past || timing(t) !== 'past');
-  const countries = [...new Map(visible.filter((t) => t.country).map((t) => [t.country, t.countryName])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
+  const countries = [...new Map(visible.filter((t) => t.country).map((t) => [t.country, cname(t)])).entries()].sort((a, b) => a[1].localeCompare(b[1], LOCALE));
   fillSelect($('#f-country'), countries.map(([c, n]) => [c, `${flag(c)} ${n} (${visible.filter((t) => t.country === c).length})`]));
   const months = [...new Set(visible.map((t) => monthKey(t.startDate)))].sort();
   fillSelect($('#f-month'), months.map((m) => [m, monthLabel(m)]));
@@ -476,6 +586,7 @@ function syncUrl() {
   for (const k of ['q', 'country', 'month', 'reg', 'fmt', 'source']) if (state[k]) p.set(k, state[k]);
   if (state.past) p.set('past', '1');
   if (state.view !== 'list') p.set('view', state.view);
+  if (new URLSearchParams(location.search).has('lang')) p.set('lang', LANG);
   const qs = p.toString();
   history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
 }
@@ -492,7 +603,7 @@ function render() {
   const upcoming = state.all.filter((t) => timing(t) !== 'past');
   const open = upcoming.filter((t) => regState(t) === 'open').length;
   const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
-  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>upcoming tournaments</span><span><b>${countries}</b>countries</span><span><b>${open}</b>open for registration</span>`;
+  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr('statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
 
   for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt'], ['#f-source', 'source']]) $(id).classList.toggle('is-set', !!state[key]);
   $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.fmt || state.source || state.past);
@@ -540,6 +651,7 @@ function bind() {
     render();
   });
   $('#f-reset').addEventListener('click', reset);
+  $$('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
   $$('.seg button').forEach((b) =>
     b.addEventListener('click', () => {
       state.view = b.dataset.view;
@@ -570,6 +682,7 @@ function bind() {
 }
 
 async function init() {
+  applyStatic();
   readUrl();
   $('#q').value = state.q;
   $('#f-reg').value = state.reg;
@@ -580,9 +693,10 @@ async function init() {
     const [t, s] = await Promise.all([fetch('data/tournaments.json').then((r) => r.json()), fetch('data/sources.json').then((r) => r.json()).catch(() => null)]);
     state.all = t.tournaments;
     state.sources = s;
-    $('#updated').textContent = `Last updated ${fmtDateTime(t.generatedAt)}`;
+    state.generatedAt = t.generatedAt;
+    $('#updated').textContent = tr('lastUpdated', { d: fmtDateTime(t.generatedAt) });
   } catch (err) {
-    $('#view-list').innerHTML = `<div class="empty"><h2>Couldn't load tournaments</h2><p>Run <code>npm run scrape</code> to generate data/tournaments.json.</p></div>`;
+    $('#view-list').innerHTML = `<div class="empty"><h2>${tr('loadFail')}</h2><p>Run <code>npm run scrape</code> to generate data/tournaments.json.</p></div>`;
     return;
   }
   buildFilters();

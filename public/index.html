@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip" href="#results">Skip to tournaments</a>
+  <a class="skip" href="#results" data-i18n="skip">Skip to tournaments</a>
 
   <header class="topbar">
     <div class="wrap topbar__inner">
@@ -22,17 +22,21 @@
         <span class="brand__ball" aria-hidden="true"></span>
         <span class="brand__name">Euro<b>Pickle</b></span>
       </a>
+      <div class="lang" role="group" aria-label="Language / Sprog">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button>
+        <button type="button" data-lang="da" aria-pressed="false" lang="da" title="Dansk">DA</button>
+      </div>
     </div>
   </header>
 
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">The European tournament calendar</p>
-      <h1 class="hero__title">Every pickleball tournament in Europe.<br /><span>One calendar.</span></h1>
+      <p class="eyebrow" data-i18n="eyebrow">The European tournament calendar</p>
+      <h1 class="hero__title"><span data-i18n="title1" class="hero__l1">Every pickleball tournament in Europe.</span><br /><span data-i18n="title2">One calendar.</span></h1>
       <div class="hero__stats" id="stats" aria-live="polite"></div>
       <label class="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-        <input id="q" type="search" placeholder="Search tournaments, cities, tours, organisers…" autocomplete="off" />
+        <input id="q" type="search" placeholder="Search tournaments, cities, tours, organisers…" data-i18n-ph="search" data-i18n-aria="searchAria" aria-label="Search" autocomplete="off" />
       </label>
     </div>
   </section>
@@ -40,38 +44,38 @@
   <div class="filters" id="filters">
     <div class="wrap filters__inner">
       <div class="filters__row">
-        <select id="f-country" aria-label="Country"><option value="">All countries</option></select>
-        <select id="f-month" aria-label="Month"><option value="">Any month</option></select>
-        <select id="f-reg" aria-label="Registration">
-          <option value="">Any registration</option>
-          <option value="open">Registration open</option>
-          <option value="upcoming">Opens soon</option>
-          <option value="closed">Registration closed</option>
+        <select id="f-country" aria-label="Country" data-i18n-aria="aCountry"><option value="" data-i18n="allCountries">All countries</option></select>
+        <select id="f-month" aria-label="Month" data-i18n-aria="aMonth"><option value="" data-i18n="anyMonth">Any month</option></select>
+        <select id="f-reg" aria-label="Registration" data-i18n-aria="aReg">
+          <option value="" data-i18n="anyReg">Any registration</option>
+          <option value="open" data-i18n="regOpen">Registration open</option>
+          <option value="upcoming" data-i18n="opensSoon">Opens soon</option>
+          <option value="closed" data-i18n="regClosed">Registration closed</option>
         </select>
-        <select id="f-fmt" aria-label="Format and level">
-          <option value="">Any format</option>
-          <optgroup label="Format">
-            <option value="singles">Singles</option>
-            <option value="doubles">Doubles</option>
-            <option value="mixed">Mixed doubles</option>
-            <option value="senior">Senior (50+)</option>
-            <option value="junior">Junior</option>
+        <select id="f-fmt" aria-label="Format and level" data-i18n-aria="aFmt">
+          <option value="" data-i18n="anyFormat">Any format</option>
+          <optgroup label="Format" data-i18n-label="grpFormat">
+            <option value="singles" data-i18n="optSingles">Singles</option>
+            <option value="doubles" data-i18n="optDoubles">Doubles</option>
+            <option value="mixed" data-i18n="optMixed">Mixed doubles</option>
+            <option value="senior" data-i18n="optSenior">Senior (50+)</option>
+            <option value="junior" data-i18n="optJunior">Junior</option>
           </optgroup>
-          <optgroup label="DUPR level">
-            <option value="dupr">DUPR-rated</option>
-            <option value="dupr-lo">DUPR up to 3.5</option>
-            <option value="dupr-mid">DUPR 3.5–4.5</option>
-            <option value="dupr-hi">DUPR 4.5+</option>
+          <optgroup label="DUPR level" data-i18n-label="grpDupr">
+            <option value="dupr" data-i18n="optDupr">DUPR-rated</option>
+            <option value="dupr-lo" data-i18n="optDuprLo">DUPR up to 3.5</option>
+            <option value="dupr-mid" data-i18n="optDuprMid">DUPR 3.5–4.5</option>
+            <option value="dupr-hi" data-i18n="optDuprHi">DUPR 4.5+</option>
           </optgroup>
         </select>
-        <select id="f-source" aria-label="Source"><option value="">All sources</option></select>
-        <label class="toggle"><input id="f-past" type="checkbox" /> <span>Show past</span></label>
-        <button id="f-reset" class="linkbtn" type="button" hidden>Reset</button>
+        <select id="f-source" aria-label="Source" data-i18n-aria="aSource"><option value="" data-i18n="allSources">All sources</option></select>
+        <label class="toggle"><input id="f-past" type="checkbox" /> <span data-i18n="showPast">Show past</span></label>
+        <button id="f-reset" class="linkbtn" type="button" hidden data-i18n="reset">Reset</button>
       </div>
-      <div class="seg" role="tablist" aria-label="View">
-        <button role="tab" data-view="list" aria-selected="true">List</button>
-        <button role="tab" data-view="calendar" aria-selected="false">Calendar</button>
-        <button role="tab" data-view="map" aria-selected="false">Map</button>
+      <div class="seg" role="tablist" aria-label="View" data-i18n-aria="aView">
+        <button role="tab" data-view="list" aria-selected="true" data-i18n="list">List</button>
+        <button role="tab" data-view="calendar" aria-selected="false" data-i18n="calendar">Calendar</button>
+        <button role="tab" data-view="map" aria-selected="false" data-i18n="map">Map</button>
       </div>
     </div>
   </div>
@@ -81,7 +85,7 @@
     <div id="view-calendar" class="view" hidden></div>
     <div id="view-map" class="view" hidden>
       <div class="mapview">
-        <div id="map" class="mapview__map" role="region" aria-label="Map of tournaments"></div>
+        <div id="map" class="mapview__map" role="region" aria-label="Map of tournaments" data-i18n-aria="aMap"></div>
         <aside class="mapview__side" id="map-side"></aside>
       </div>
     </div>
@@ -89,8 +93,8 @@
 
   <footer class="footer">
     <div class="wrap footer__inner">
-      <p>Aggregated from public listings. Always confirm dates and entry details on the organiser's page before you travel.</p>
-      <p><span id="updated"></span> · <button class="linkbtn footer__link" data-open="sources" type="button">Data sources</button></p>
+      <p data-i18n="footer">Aggregated from public listings. Always confirm dates and entry details on the organiser's page before you travel.</p>
+      <p><span id="updated"></span> · <button class="linkbtn footer__link" data-open="sources" type="button" data-i18n="dataSources">Data sources</button></p>
     </div>
   </footer>
 
@@ -98,7 +102,7 @@
   <div class="sheet" id="detail" hidden>
     <div class="sheet__backdrop" data-close></div>
     <article class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="d-title" tabindex="-1">
-      <button class="sheet__close" data-close aria-label="Close">×</button>
+      <button class="sheet__close" data-close aria-label="Close" data-i18n-aria="close">×</button>
       <div id="detail-body"></div>
     </article>
   </div>
@@ -106,7 +110,7 @@
   <div class="sheet" id="sources" hidden>
     <div class="sheet__backdrop" data-close></div>
     <article class="sheet__panel sheet__panel--wide" role="dialog" aria-modal="true" aria-labelledby="s-title" tabindex="-1">
-      <button class="sheet__close" data-close aria-label="Close">×</button>
+      <button class="sheet__close" data-close aria-label="Close" data-i18n-aria="close">×</button>
       <div id="sources-body"></div>
     </article>
   </div>
