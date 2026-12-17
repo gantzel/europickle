@@ -310,3 +310,9 @@ a { color: inherit; }
 .lang button:hover { color: #fff; }
 .lang button[aria-pressed='true'] { background: var(--ball); color: var(--ball-ink); }
 .lang button:focus-visible { outline: 2px solid var(--ball); outline-offset: 2px; }
+
+/* ---------- map legend ---------- */
+.legend { display: flex; flex-direction: column; gap: 6px; padding: 8px 10px; border-radius: 10px; background: rgb(255 255 255 / 92%); box-shadow: 0 2px 8px rgb(0 0 0 / 15%); font: 500 12px/1.2 Inter, system-ui, sans-serif; color: var(--ink-2); }
+.legend span { display: flex; align-items: center; gap: 8px; }
+.legend__pin { display: inline-block; width: 12px; height: 12px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--ink); border: 2px solid var(--ball); }
+.legend__pin.is-open { background: var(--open); }
