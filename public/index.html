@@ -22,6 +22,11 @@
         <span class="brand__ball" aria-hidden="true"></span>
         <span class="brand__name">Euro<b>Pickle</b></span>
       </a>
+      <nav class="kinds" role="tablist" aria-label="Event type" data-i18n-aria="aKind">
+        <button role="tab" type="button" data-kind="tournament" aria-selected="true"><span data-i18n="tabTournaments">Tournaments</span><small data-count="tournament"></small></button>
+        <button role="tab" type="button" data-kind="league" aria-selected="false"><span data-i18n="tabLeagues">Leagues</span><small data-count="league"></small></button>
+        <button role="tab" type="button" data-kind="clinic" aria-selected="false"><span data-i18n="tabClinics">Clinics</span><small data-count="clinic"></small></button>
+      </nav>
       <div class="lang" role="group" aria-label="Language / Sprog">
         <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button>
         <button type="button" data-lang="da" aria-pressed="false" lang="da" title="Dansk">DA</button>
@@ -42,13 +47,6 @@
   </section>
 
   <div class="filters" id="filters">
-    <div class="wrap">
-      <nav class="kinds" role="tablist" aria-label="Event type" data-i18n-aria="aKind">
-        <button role="tab" type="button" data-kind="tournament" aria-selected="true"><span data-i18n="tabTournaments">Tournaments</span><small data-count="tournament"></small></button>
-        <button role="tab" type="button" data-kind="league" aria-selected="false"><span data-i18n="tabLeagues">Leagues</span><small data-count="league"></small></button>
-        <button role="tab" type="button" data-kind="clinic" aria-selected="false"><span data-i18n="tabClinics">Clinics</span><small data-count="clinic"></small></button>
-      </nav>
-    </div>
     <div class="wrap filters__inner">
       <div class="filters__row">
         <select id="f-country" aria-label="Country" data-i18n-aria="aCountry"><option value="" data-i18n="allCountries">All countries</option></select>
