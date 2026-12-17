@@ -129,7 +129,7 @@ a { color: inherit; }
 
 .grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
 @media (min-width: 600px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 18px; } }
-@media (min-width: 1000px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1000px) { .grid { grid-template-columns: repeat(3, 1fr); } .grid--4 { grid-template-columns: repeat(4, 1fr); } }
 
 .card {
   position: relative; display: flex; flex-direction: column; overflow: hidden; text-align: left; width: 100%;

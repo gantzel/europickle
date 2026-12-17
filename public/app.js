@@ -306,6 +306,8 @@ function emptyState() {
 function renderList(items) {
   const el = $('#view-list');
   if (!items.length) return (el.innerHTML = emptyState());
+  // Leagues run for months: one flat grid, no month headings.
+  if (state.kind === 'league') return (el.innerHTML = `<div class="grid grid--4">${items.map(card).join('')}</div>`);
   const groups = new Map();
   for (const t of items) {
     const k = monthKey(t.startDate);
