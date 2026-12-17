@@ -36,7 +36,8 @@ const MAX_EVENT_DAYS = 60;
 // leagues and ladders); clinics = the source says so, or the name says clinic/camp/workshop.
 const CLINIC_RX = /\b(clinics?|camps?|bootcamp|workshop|stage de)\b/i;
 const COMPETITION_RX = /\b(tournaments?|torneo|tournoi|turnier|turnering|toernooi|open|cup|championships?|campeonato)\b/i;
-const clinicName = (n) => CLINIC_RX.test(n) && !COMPETITION_RX.test(n);
+// "Clinic" in the name always means a clinic; camp/workshop only when no competition word is present.
+const clinicName = (n) => /\bclinics?\b/i.test(n) || (CLINIC_RX.test(n) && !COMPETITION_RX.test(n));
 const tooLong = (t) => !!t.endDate && (Date.parse(t.endDate) - Date.parse(t.startDate)) / 86_400_000 + 1 > MAX_EVENT_DAYS;
 
 function normalise(draft, adapter) {

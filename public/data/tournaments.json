@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T15:46:22.167Z",
- "count": 292,
+ "generatedAt": "2026-12-17T18:30:01.067Z",
+ "count": 291,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -5514,12 +5514,12 @@
    "endDate": "2026-12-17",
    "datePrecision": "day",
    "venue": "Arlberg WellCom",
-   "address": null,
+   "address": "Hannes-Schneider-Weg 11, 6580 St. Anton am Arlberg, Österreich",
    "city": "St. Anton am Arlberg",
    "country": "AT",
-   "lat": 47.1301212,
-   "lng": 10.2651606,
-   "geoPrecision": "venue",
+   "lat": 48.2817813,
+   "lng": 15.7632457,
+   "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "RTA Pickleball Tour",
    "tour": "RTA Academy",
@@ -5530,8 +5530,8 @@
    "dupr": null,
    "registration": {
     "status": null,
-    "opens": null,
-    "closes": null
+    "opens": "2026-07-01T07:00:00.000Z",
+    "closes": "2026-12-09T17:00:00.000Z"
    },
    "note": null,
    "url": "https://rtapickleballtour.com/tournaments/pickle-ski-2026/",
@@ -5539,45 +5539,13 @@
     "id": "rta",
     "name": "RTA Pickleball Tour"
    },
-   "alsoListedOn": [],
-   "countryName": "Austria"
-  },
-  {
-   "id": "tournated:9599",
-   "kind": "tournament",
-   "name": "RTA Pickleball Clinics - Arlberg Pickleball Championship 2026",
-   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/9957fc68-0cc5-4338-bbd1-bd7003722733-beitragsbild_loOTlit7e.webp",
-   "imageIsLogo": false,
-   "startDate": "2026-12-13",
-   "endDate": "2026-12-17",
-   "datePrecision": "day",
-   "venue": "Arlberg WellCom",
-   "address": "Hannes-Schneider-Weg 11, 6580 St. Anton am Arlberg, Österreich",
-   "city": "St. Anton am Arlberg",
-   "country": "AT",
-   "lat": 48.2817813,
-   "lng": 15.7632457,
-   "geoPrecision": "city",
-   "mapUrl": null,
-   "organizer": "RTA Pickleball Tour",
-   "tour": "RTA Pickleball Tour",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2026-07-01T07:00:00.000Z",
-    "closes": "2026-12-09T17:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/9599",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "tournated",
+     "name": "Tournated",
+     "url": "https://tournated.com/tournament/9599"
+    }
+   ],
    "countryName": "Austria"
   },
   {

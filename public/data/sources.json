@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:46:22.170Z",
+ "generatedAt": "2026-12-17T18:30:01.069Z",
  "sources": [
   {
    "id": "raqt",
@@ -38,11 +38,11 @@
    "name": "Tournated",
    "homepage": "https://tournated.com/tournaments?sport=6",
    "method": "Server-rendered listing per European country (sport=6, pickleball): JSON from the Next.js flight payload. No private API used.",
-   "checkedAt": "2026-12-17T15:45:02.968Z",
+   "checkedAt": "2026-12-17T18:28:40.029Z",
    "status": "ok",
    "count": 19,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:45:02.968Z",
+   "lastSuccessAt": "2026-12-17T18:28:40.029Z",
    "log": [
     "AT: 3 of 3",
     "CH: 6 of 6",
@@ -53,7 +53,7 @@
     "PL: 1 of 1",
     "UA: 1 of 1"
    ],
-   "durationMs": 79174
+   "durationMs": 81011
   },
   {
    "id": "picklebook",
