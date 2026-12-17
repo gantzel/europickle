@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T12:51:58.768Z",
- "count": 43,
+ "generatedAt": "2026-12-17T12:52:46.979Z",
+ "count": 57,
  "tournaments": [
   {
    "id": "tennis-dk:2026:Randers Open",
@@ -1160,7 +1160,18 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-england",
+     "name": "Pickleball England",
+     "url": "https://raqt.com/en/tournament/917"
+    },
+    {
+     "id": "pickleball-england",
+     "name": "Pickleball England",
+     "url": "https://raqt.com/en/tournament/917"
+    }
+   ],
    "countryName": "Spain"
   },
   {

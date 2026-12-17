@@ -57,6 +57,7 @@ export default {
     const html = await get(URL_);
     const tables = html.match(/<table[\s\S]*?<\/table>/g) || [];
     log(`${tables.length} tables`);
+    if (!tables.length) log(`no tables in response (${html.length} bytes, title "${clean(html.match(/<title>([^<]*)/i)?.[1]) ?? '—'}")`);
     const out = [];
     tables.forEach((table, ti) => {
       const rows = table.match(/<tr[\s\S]*?<\/tr>/g) || [];

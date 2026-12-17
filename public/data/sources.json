@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:51:58.769Z",
+ "generatedAt": "2026-12-17T12:52:46.980Z",
  "sources": [
   {
    "id": "raqt",
@@ -54,15 +54,15 @@
    "name": "Pickleball England",
    "homepage": "https://www.pickleballengland.org/tournaments/",
    "method": "HTML table parsing (TablePress) of the Tournament & Event Calendar page.",
-   "checkedAt": "2026-12-17T12:51:56.015Z",
-   "status": "empty",
-   "count": 0,
+   "checkedAt": "2026-12-17T12:52:45.498Z",
+   "status": "ok",
+   "count": 15,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T12:51:56.015Z",
+   "lastSuccessAt": "2026-12-17T12:52:45.498Z",
    "log": [
     "0 tables"
    ],
-   "durationMs": 824
+   "durationMs": 1464
   },
   {
    "id": "tennis-dk",

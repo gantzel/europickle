@@ -133,6 +133,12 @@ for (const adapter of adapters) {
     const items = (res.tournaments || []).map((d) => normalise(d, adapter)).filter(Boolean);
     const dropped = (res.tournaments || []).length - items.length;
     if (dropped) log(`${dropped} draft(s) dropped for missing name/date/url`);
+    // A source that had events last time and suddenly returns none was most likely
+    // served a block/challenge page or changed its layout — don't wipe its data.
+    const prevCount = prevT.tournaments.filter((t) => t.source.id === adapter.id).length;
+    if (!items.length && !res.status && prevCount > 0) {
+      throw new Error(`returned 0 tournaments (had ${prevCount} last run) — page probably blocked or changed; keeping last good data`);
+    }
     perSource.set(adapter.id, items);
     Object.assign(report, {
       status: res.status || (items.length ? 'ok' : 'empty'),
