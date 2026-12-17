@@ -367,14 +367,12 @@ function openDetail(id) {
       <h2 class="d__title" id="d-title">${esc(t.name)}</h2>
       <p class="d__when">${esc(dateRange(t))}</p>
       <dl class="d__facts">
-        ${fact('Location', esc(loc))}
         ${fact('Country', t.countryName ? `${flag(t.country)} ${esc(t.countryName)}` : '')}
+        ${fact('Location', esc(loc))}
         ${fact('Tour', esc(t.tour))}
-        ${fact('Organiser', esc(t.organizer))}
-        ${fact('Courts', t.courts ? esc(t.courts) : '')}
+        ${fact('Organizer', esc(t.organizer))}
         ${fact('Registration opens', r.opens ? esc(fmtDateTime(r.opens)) : '')}
         ${fact('Registration deadline', r.closes ? esc(fmtDateTime(r.closes)) : '')}
-        ${fact('DUPR', t.duprRated ? 'Results sent to DUPR' : '')}
         ${fact('Source', `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source.name)}</a>`)}
       </dl>
       ${t.lat != null ? '<div class="d__map" id="d-map"></div>' : ''}
