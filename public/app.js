@@ -375,24 +375,15 @@ function openDetail(id) {
         ${fact('Registration deadline', r.closes ? esc(fmtDateTime(r.closes)) : '')}
         ${fact('Source', `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source.name)}</a>`)}
       </dl>
-      ${t.lat != null ? '<div class="d__map" id="d-map"></div>' : ''}
       <div class="d__actions">
         <a class="btn ${regState(t) === 'open' ? 'btn--ball' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener">${cta}${isRaqtLink ? ' on RAQT' : ''} ↗</a>
       </div>
       ${t.note ? `<p class="d__note">ℹ︎ ${esc(t.note)}</p>` : ''}
-      ${t.geoPrecision === 'city' ? '<p class="d__note">Map pin shows the city — the venue has not been published or could not be located.</p>' : ''}
       ${t.alsoListedOn.length ? `<p class="d__also">Also listed on ${t.alsoListedOn.map((a) => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>`).join(', ')}.</p>` : ''}
       ${t.stale ? '<p class="d__note">⚠︎ This source could not be refreshed on the last update; details may be out of date.</p>' : ''}
     </div>`;
   openSheet('detail');
   history.replaceState(null, '', '#t=' + encodeURIComponent(t.id));
-  if (t.lat != null && window.L) {
-    requestAnimationFrame(() => {
-      detailMap = L.map('d-map', { zoomControl: false, attributionControl: false, dragging: !L.Browser.mobile, scrollWheelZoom: false }).setView([t.lat, t.lng], t.geoPrecision === 'city' ? 10 : 13);
-      L.tileLayer(TILE_URL, { maxZoom: 16 }).addTo(detailMap);
-      L.marker([t.lat, t.lng], { icon: pinIcon(t) }).addTo(detailMap);
-    });
-  }
 }
 
 // ---------- sources sheet ----------
