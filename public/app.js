@@ -613,8 +613,6 @@ function render() {
   const upcoming = upcomingAll.filter((t) => kindOf(t) === 'tournament');
   $$('.kinds button').forEach((b) => {
     b.setAttribute('aria-selected', String(b.dataset.kind === state.kind));
-    const n = upcomingAll.filter((t) => kindOf(t) === b.dataset.kind).length;
-    $('small', b).textContent = n ? String(n) : '';
   });
   const open = upcoming.filter((t) => regState(t) === 'open').length;
   const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
