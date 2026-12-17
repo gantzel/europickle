@@ -442,7 +442,9 @@ function buildFilters() {
   fillSelect($('#f-country'), countries.map(([c, n]) => [c, `${flag(c)} ${n} (${visible.filter((t) => t.country === c).length})`]));
   const months = [...new Set(visible.map((t) => monthKey(t.startDate)))].sort();
   fillSelect($('#f-month'), months.map((m) => [m, monthLabel(m)]));
-  const srcs = [...new Map(state.all.flatMap((t) => [[t.source.id, t.source.name], ...t.alsoListedOn.map((a) => [a.id, a.name])])).entries()];
+  const srcs = [...new Map(state.all.flatMap((t) => [[t.source.id, t.source.name], ...t.alsoListedOn.map((a) => [a.id, a.name])])).entries()].sort((a, b) =>
+    a[1].localeCompare(b[1], 'en', { sensitivity: 'base' })
+  );
   fillSelect($('#f-source'), srcs.map(([id, n]) => [id, n]));
   $('#f-country').value = state.country;
   $('#f-month').value = state.month;
