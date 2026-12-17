@@ -22,6 +22,7 @@ import pickleballEngland from './pickleball-england.mjs';
 import scotland from './pickleball-scotland.mjs';
 import { epf, ireland, malta, switzerland, serbia, germany } from './tribe-events.mjs';
 import pickleballfans from './pickleballfans.mjs';
+import theApp from './the-app.mjs';
 import nordic from './nordic-pb-league.mjs';
 import tennisDk from './tennis-dk.mjs';
 import {
@@ -36,6 +37,7 @@ export default [
   tournated,
   picklebook,
   pickleballfans,
+  theApp,
   // national federations
   pickleballEngland,
   scotland,

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T14:18:36.841Z",
- "count": 161,
+ "generatedAt": "2026-12-17T14:43:28.744Z",
+ "count": 162,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -561,6 +561,41 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
+  },
+  {
+   "id": "the-app:/tour-schedule/2026-european-open",
+   "name": "2026 European Pickleball Open Powered by The APP",
+   "image": "https://cdn.prod.website-files.com/68e800e3aa220f4a03b512ad/6a7b476f9b7837bf4d000fdb_EPO2026_Logo_Vector_APP.avif",
+   "imageIsLogo": true,
+   "startDate": "2026-11-03",
+   "endDate": "2026-11-08",
+   "datePrecision": "day",
+   "venue": "Ali Bey Club Manavgat",
+   "address": null,
+   "city": "Manavgat",
+   "country": "TR",
+   "lat": 36.7211439,
+   "lng": 31.5407704,
+   "geoPrecision": "venue",
+   "mapUrl": null,
+   "organizer": "The APP",
+   "tour": "APP Tour",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.theapp.global/tour-schedule/2026-european-open",
+   "source": {
+    "id": "the-app",
+    "name": "The APP (Pickleball Global)"
+   },
+   "alsoListedOn": [],
+   "countryName": "Türkiye"
   },
   {
    "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",

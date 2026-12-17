@@ -1,0 +1,39 @@
+[
+ {
+  "id": "the-app:/tour-schedule/2026-european-open",
+  "name": "2026 European Pickleball Open Powered by The APP",
+  "image": "https://cdn.prod.website-files.com/68e800e3aa220f4a03b512ad/6a7b476f9b7837bf4d000fdb_EPO2026_Logo_Vector_APP.avif",
+  "imageIsLogo": true,
+  "startDate": "2026-11-03",
+  "endDate": "2026-11-08",
+  "datePrecision": "day",
+  "venue": "Ali Bey Club Manavgat",
+  "address": null,
+  "city": null,
+  "country": "TR",
+  "countryHint": [
+   "TR"
+  ],
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "The APP",
+  "tour": "APP Tour",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.theapp.global/tour-schedule/2026-european-open",
+  "source": {
+   "id": "the-app",
+   "name": "The APP (Pickleball Global)"
+  },
+  "alsoListedOn": []
+ }
+]

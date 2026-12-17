@@ -176,7 +176,8 @@ export const pickleballGlobal = {
     return {
       tournaments: [],
       status: 'blocked',
-      limitation: 'robots.txt disallows all user agents except Googlebot (`Disallow: /`). We respect this and do not collect data from the site.',
+      limitation:
+        'robots.txt disallows all user agents except Googlebot (`Disallow: /`), so we do not collect from the site. Partly covered elsewhere: The APP\'s own European events come from theapp.global, and PickleballFans lists many tournaments whose registration is on pickleball.global, linking to them. Full coverage needs permission from The APP.',
     };
   },
 };

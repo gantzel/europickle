@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:18:36.845Z",
+ "generatedAt": "2026-12-17T14:43:28.746Z",
  "sources": [
   {
    "id": "raqt",
@@ -84,6 +84,21 @@
     "96 events listed, 90 competitions, 6 clinics/camps/trips/long-running skipped, 75 posters"
    ],
    "durationMs": 343
+  },
+  {
+   "id": "the-app",
+   "name": "The APP (Pickleball Global)",
+   "homepage": "https://www.theapp.global/tour",
+   "method": "The APP's public tour schedule on theapp.global (Webflow cards). European events are picked by the card's own Europe/* time zone. pickleball.global itself is robots-disallowed and not used.",
+   "checkedAt": "2026-12-17T14:43:18.326Z",
+   "status": "ok",
+   "count": 1,
+   "limitation": null,
+   "lastSuccessAt": "2026-12-17T14:43:18.326Z",
+   "log": [
+    "123 events on the schedule, 1 in Europe"
+   ],
+   "durationMs": 215
   },
   {
    "id": "pickleball-england",
@@ -259,13 +274,13 @@
    "name": "Pickleball Global",
    "homepage": "https://www.pickleball.global/",
    "method": "None — robots.txt disallows all crawlers except Googlebot.",
-   "checkedAt": "2026-12-17T13:20:12.121Z",
+   "checkedAt": "2026-12-17T14:43:28.185Z",
    "status": "blocked",
    "count": 0,
-   "limitation": "robots.txt disallows all user agents except Googlebot (`Disallow: /`). We respect this and do not collect data from the site.",
-   "lastSuccessAt": "2026-12-17T13:20:12.121Z",
+   "limitation": "robots.txt disallows all user agents except Googlebot (`Disallow: /`), so we do not collect from the site. Partly covered elsewhere: The APP's own European events come from theapp.global, and PickleballFans lists many tournaments whose registration is on pickleball.global, linking to them. Full coverage needs permission from The APP.",
+   "lastSuccessAt": "2026-12-17T14:43:28.185Z",
    "log": [],
-   "durationMs": 506
+   "durationMs": 530
   },
   {
    "id": "pickleball-austria",

@@ -475,5 +475,12 @@
   "country": "FR",
   "type": "city"
  },
- "pickleball time, france|fr": null
+ "pickleball time, france|fr": null,
+ "ali bey club manavgat, türkiye|tr": {
+  "lat": 36.7211439,
+  "lng": 31.5407704,
+  "city": "Manavgat",
+  "country": "TR",
+  "type": "tourism"
+ }
 }
