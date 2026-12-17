@@ -41,7 +41,7 @@ const STR = {
     noMatch: 'No tournaments match', tryOther: 'Try another country or month, or include past events.', clear: 'Clear filters',
     nTournaments: (n) => `${n} tournament${n > 1 ? 's' : ''}`, more: '+{n} more', prevMonth: 'Previous month with tournaments', nextMonth: 'Next month with tournaments',
     noDated: 'No tournaments with confirmed dates this month.', tbcMonth: 'This month, dates to be confirmed', locTbc: 'Location TBC',
-    mapFail: 'The map library could not load (offline?).', onMap: '{n} on the map', noLoc: '{n} without a published location', dashed: 'Dashed pins are city-level.', details: 'Details',
+    mapFail: 'The map library could not load (offline?).', onMap: '{n} on the map', noLoc: '{n} without a published location', details: 'Details',
     dCountry: 'Country', dLocation: 'Location', dTour: 'Tour', dOrganizer: 'Organizer', dOpens: 'Registration opens', dDeadline: 'Registration deadline', dSource: 'Source',
     register: 'Register', viewT: 'View tournament', onRaqt: ' on RAQT', alsoListed: 'Also listed on', stale: 'This source could not be refreshed on the last update; details may be out of date.',
     sLead: 'Each source has its own adapter. We prefer official APIs, respect robots.txt and rate limits, and never invent missing details — empty fields are simply hidden. Updated {d}.',
@@ -66,7 +66,7 @@ const STR = {
     noMatch: 'Ingen turneringer passer', tryOther: 'Prøv et andet land eller en anden måned, eller vis afsluttede turneringer.', clear: 'Ryd filtre',
     nTournaments: (n) => `${n} ${n > 1 ? 'turneringer' : 'turnering'}`, more: '+{n} flere', prevMonth: 'Forrige måned med turneringer', nextMonth: 'Næste måned med turneringer',
     noDated: 'Ingen turneringer med bekræftede datoer denne måned.', tbcMonth: 'Denne måned, datoer følger', locTbc: 'Sted følger',
-    mapFail: 'Kortet kunne ikke indlæses (offline?).', onMap: '{n} på kortet', noLoc: '{n} uden offentliggjort sted', dashed: 'Stiplede nåle viser kun byen.', details: 'Detaljer',
+    mapFail: 'Kortet kunne ikke indlæses (offline?).', onMap: '{n} på kortet', noLoc: '{n} uden offentliggjort sted', details: 'Detaljer',
     dCountry: 'Land', dLocation: 'Sted', dTour: 'Tour', dOrganizer: 'Arrangør', dOpens: 'Tilmelding åbner', dDeadline: 'Tilmeldingsfrist', dSource: 'Kilde',
     register: 'Tilmeld dig', viewT: 'Se turneringen', onRaqt: ' på RAQT', alsoListed: 'Også opslået på', stale: 'Kilden kunne ikke opdateres ved sidste opdatering, så oplysningerne kan være forældede.',
     sLead: 'Hver kilde har sin egen adapter. Vi foretrækker officielle API’er, respekterer robots.txt og rate limits og opfinder aldrig manglende oplysninger — tomme felter skjules. Opdateret {d}.',
@@ -405,8 +405,7 @@ const TILE_ATTR = 'Tiles &copy; Esri — Esri, HERE, Garmin, &copy; <a href="htt
 
 let map, layer;
 function pinIcon(t) {
-  const approx = t.geoPrecision === 'city';
-  return L.divIcon({ className: '', html: `<div class="pin ${regState(t) === 'open' ? 'is-open' : ''} ${approx ? 'is-approx' : ''}"></div>`, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
+  return L.divIcon({ className: '', html: `<div class="pin ${regState(t) === 'open' ? 'is-open' : ''}"></div>`, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
 }
 
 function renderMap(items) {
@@ -443,7 +442,7 @@ function renderMap(items) {
   if (located.length) map.fitBounds(L.latLngBounds(located.map((t) => [t.lat, t.lng])).pad(0.08), { maxZoom: 8 });
 
   side.innerHTML = `
-    <p class="mapview__note">${tr('onMap', { n: located.length })}${unlocated.length ? ` · ${tr('noLoc', { n: unlocated.length })}` : ''}. ${tr('dashed')}</p>
+    <p class="mapview__note">${tr('onMap', { n: located.length })}${unlocated.length ? ` · ${tr('noLoc', { n: unlocated.length })}` : ''}.</p>
     ${items
       .map(
         (t) => `<button class="mini" data-focus="${esc(t.id)}">

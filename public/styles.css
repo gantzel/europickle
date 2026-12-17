@@ -240,7 +240,6 @@ a { color: inherit; }
 .mini small { color: var(--muted); font-size: 13px; }
 .pin { width: 30px; height: 30px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--ink); border: 3px solid var(--ball); box-shadow: 0 4px 10px rgb(0 0 0 / 30%); }
 .pin.is-open { background: var(--open); }
-.pin.is-approx { opacity: 0.75; border-style: dashed; }
 .leaflet-popup-content { font: 13px/1.4 var(--body); margin: 12px 14px; }
 .leaflet-popup-content strong { display: block; font: 600 15px/1.25 var(--display); margin-bottom: 2px; }
 .leaflet-popup-content button { margin-top: 8px; border: 0; background: var(--ink); color: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 600; cursor: pointer; }
