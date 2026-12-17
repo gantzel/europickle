@@ -1,49 +1,48 @@
 {
- "generatedAt": "2026-12-17T15:39:12.604Z",
+ "generatedAt": "2026-12-17T15:46:22.170Z",
  "sources": [
   {
    "id": "raqt",
    "name": "RAQT",
    "homepage": "https://raqt.com/en",
    "method": "Server-rendered listing + detail pages (embedded JSON). /bff/ API is robots-disallowed, so not used.",
-   "checkedAt": "2026-12-17T15:36:52.256Z",
+   "checkedAt": "2026-12-17T15:42:12.517Z",
    "status": "ok",
-   "count": 28,
+   "count": 29,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:36:52.256Z",
+   "lastSuccessAt": "2026-12-17T15:42:12.517Z",
    "log": [
     "page 1: 12 tournaments",
     "page 2: 12 tournaments",
-    "page 3: 6 tournaments",
-    "1 draft(s) dropped for missing name/date/url"
+    "page 3: 6 tournaments"
    ],
-   "durationMs": 46993
+   "durationMs": 46932
   },
   {
    "id": "rta",
    "name": "RTA Pickleball Tour",
    "homepage": "https://rtapickleballtour.com/",
    "method": "WordPress REST API (post list + images) + rendered event cards for dates/venue. Crawl-delay 10s honoured.",
-   "checkedAt": "2026-12-17T15:16:20.618Z",
+   "checkedAt": "2026-12-17T15:42:59.449Z",
    "status": "ok",
    "count": 3,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:16:20.618Z",
+   "lastSuccessAt": "2026-12-17T15:42:59.449Z",
    "log": [
     "44 tournament posts, 3 not marked past"
    ],
-   "durationMs": 13291
+   "durationMs": 13173
   },
   {
    "id": "tournated",
    "name": "Tournated",
    "homepage": "https://tournated.com/tournaments?sport=6",
    "method": "Server-rendered listing per European country (sport=6, pickleball): JSON from the Next.js flight payload. No private API used.",
-   "checkedAt": "2026-12-17T15:37:39.250Z",
+   "checkedAt": "2026-12-17T15:45:02.968Z",
    "status": "ok",
-   "count": 17,
+   "count": 19,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:37:39.250Z",
+   "lastSuccessAt": "2026-12-17T15:45:02.968Z",
    "log": [
     "AT: 3 of 3",
     "CH: 6 of 6",
@@ -52,10 +51,9 @@
     "FI: 2 of 2",
     "LT: 2 of 2",
     "PL: 1 of 1",
-    "UA: 1 of 1",
-    "2 draft(s) dropped for missing name/date/url"
+    "UA: 1 of 1"
    ],
-   "durationMs": 93315
+   "durationMs": 79174
   },
   {
    "id": "picklebook",
@@ -77,15 +75,15 @@
    "name": "PickleballFans",
    "homepage": "https://pickleballfans.eu/nl/tournaments/",
    "method": "Public list page: the event JSON it embeds (#pbfv2-events-data), plus poster images from the cards. The /wp-json/ API is robots-disallowed and not used.",
-   "checkedAt": "2026-12-17T15:18:14.794Z",
+   "checkedAt": "2026-12-17T15:44:36.924Z",
    "status": "ok",
-   "count": 90,
+   "count": 93,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:18:14.794Z",
+   "lastSuccessAt": "2026-12-17T15:44:36.924Z",
    "log": [
-    "96 events listed, 90 competitions, 6 clinics/camps/trips/long-running skipped, 75 posters"
+    "96 events listed, 93 competitions, 3 trips/social play skipped, 75 posters"
    ],
-   "durationMs": 302
+   "durationMs": 309
   },
   {
    "id": "the-app",
@@ -107,19 +105,19 @@
    "name": "Pickleball Global",
    "homepage": "https://pickleball.global/tournaments",
    "method": "Collected with permission from Pickleball Global (granted to EuroPickle's owner, Dec 2026). Its robots.txt only admits Googlebot, so the robots check is skipped for this source only. Data: the JSON list endpoint behind the public /tournaments page, region Europe, this year and next.",
-   "checkedAt": "2026-12-17T15:18:15.220Z",
+   "checkedAt": "2026-12-17T15:44:37.234Z",
    "status": "ok",
-   "count": 112,
+   "count": 113,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T15:18:15.220Z",
+   "lastSuccessAt": "2026-12-17T15:44:37.234Z",
    "log": [
     "2026 page 1: 48 (total 113)",
     "2026 page 2: 48 (total 113)",
     "2026 page 3: 17 (total 113)",
     "2027 page 1: 11 (total 11)",
-    "113 European events listed, 112 kept"
+    "113 European events listed, 113 kept"
    ],
-   "durationMs": 13598
+   "durationMs": 13774
   },
   {
    "id": "pickleballtournaments",

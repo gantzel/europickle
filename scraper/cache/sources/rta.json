@@ -1,6 +1,7 @@
 [
  {
   "id": "rta:4185",
+  "kind": "tournament",
   "name": "Amateur Team Event – Arlberg Pickleball Championship 2026",
   "image": "https://rtapickleballtour.com/wp-content/uploads/2024/12/Logo-APC-Team-Event-500px.webp",
   "imageIsLogo": false,
@@ -38,6 +39,7 @@
  },
  {
   "id": "rta:4183",
+  "kind": "clinic",
   "name": "Pickleball Clinics Pickle & Ski 2026",
   "image": "https://rtapickleballtour.com/wp-content/uploads/2024/12/Logo-PickleSki-500px.webp",
   "imageIsLogo": false,
@@ -75,6 +77,7 @@
  },
  {
   "id": "rta:2798",
+  "kind": "tournament",
   "name": "Arlberg Pickleball Championship 2026",
   "image": null,
   "imageIsLogo": false,

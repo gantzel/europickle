@@ -1,6 +1,47 @@
 [
  {
+  "id": "pickleballfans:32848",
+  "kind": "league",
+  "name": "MATCH ON THE DUPR IN REAL TIME",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/17846009012026_2027-768x1152.jpg",
+  "imageIsLogo": false,
+  "startDate": "2026-07-22",
+  "endDate": "2027-07-22",
+  "datePrecision": "day",
+  "venue": "Italian Pickleball Academy",
+  "address": null,
+  "city": "Cornaredo",
+  "country": "IT",
+  "countryHint": null,
+  "lat": 45.501685,
+  "lng": 9.025746,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Nicola Bellezza",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/match-on-the-dupr-in-real-time/",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballfans:34917",
+  "kind": "tournament",
   "name": "K100 de Noël – Dink’it",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/byu9grp0gigkcnheomsr.png",
   "imageIsLogo": false,
@@ -38,6 +79,7 @@
  },
  {
   "id": "pickleballfans:34878",
+  "kind": "tournament",
   "name": "K25 Caussade",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/kjdu3c0tybabbgasbw9t.jpg",
   "imageIsLogo": false,
@@ -75,6 +117,7 @@
  },
  {
   "id": "pickleballfans:34811",
+  "kind": "tournament",
   "name": "II Open de Pickleball Nadal 2026",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/Cartel-Torneo-de-navidad-Pickleball-2026-ce237d19e655-768x768.jpg",
   "imageIsLogo": false,
@@ -112,6 +155,7 @@
  },
  {
   "id": "pickleballfans:34880",
+  "kind": "tournament",
   "name": "Sainte luce tennis",
   "image": null,
   "imageIsLogo": false,
@@ -149,6 +193,7 @@
  },
  {
   "id": "pickleballfans:35367",
+  "kind": "tournament",
   "name": "Americano Noël — ALC Pickleball",
   "image": null,
   "imageIsLogo": false,
@@ -186,6 +231,7 @@
  },
  {
   "id": "pickleballfans:34630",
+  "kind": "tournament",
   "name": "K25 Tregunc Pickleball",
   "image": null,
   "imageIsLogo": false,
@@ -223,6 +269,7 @@
  },
  {
   "id": "pickleballfans:34628",
+  "kind": "tournament",
   "name": "NEXT GEN PICKLEBALL TOUR",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/0d285d2e-d685-4f47-b503-5da719a5911d-e4edac08e94a-768x960.jpg",
   "imageIsLogo": false,
@@ -260,6 +307,7 @@
  },
  {
   "id": "pickleballfans:34832",
+  "kind": "tournament",
   "name": "V TORNEO NAVIDAD",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-17-at-22.00.52-865e49d676ff-768x768.jpg",
   "imageIsLogo": false,
@@ -297,6 +345,7 @@
  },
  {
   "id": "pickleballfans:34486",
+  "kind": "tournament",
   "name": "PICKLEBELLS 2026",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/picklebells-2026-768x1019.jpg",
   "imageIsLogo": false,
@@ -334,6 +383,7 @@
  },
  {
   "id": "pickleballfans:34936",
+  "kind": "tournament",
   "name": "CD 68 K25 1ère Edition",
   "image": null,
   "imageIsLogo": false,
@@ -371,6 +421,7 @@
  },
  {
   "id": "pickleballfans:35016",
+  "kind": "tournament",
   "name": "DINK & MERRY CHRISTMAS",
   "image": null,
   "imageIsLogo": false,
@@ -408,6 +459,7 @@
  },
  {
   "id": "pickleballfans:34942",
+  "kind": "tournament",
   "name": "K25 DOUBLE MIXTE – TC AURAY",
   "image": null,
   "imageIsLogo": false,
@@ -448,6 +500,7 @@
  },
  {
   "id": "pickleballfans:34588",
+  "kind": "tournament",
   "name": "Tournoi en simple DUPR",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/nlighkor4g5ypjfelo1f.jpg",
   "imageIsLogo": false,
@@ -488,6 +541,7 @@
  },
  {
   "id": "pickleballfans:35053",
+  "kind": "tournament",
   "name": "K25 Neufchâtel en Bray",
   "image": null,
   "imageIsLogo": false,
@@ -525,6 +579,7 @@
  },
  {
   "id": "pickleballfans:34376",
+  "kind": "tournament",
   "name": "TC NEVERS K100",
   "image": null,
   "imageIsLogo": false,
@@ -562,6 +617,7 @@
  },
  {
   "id": "pickleballfans:35054",
+  "kind": "tournament",
   "name": "K25 de Noël",
   "image": null,
   "imageIsLogo": false,
@@ -599,6 +655,7 @@
  },
  {
   "id": "pickleballfans:35477",
+  "kind": "tournament",
   "name": "Tournoi amical Simple Hommes – Lundi 21 décembre – 19h à 21h",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-3.png",
   "imageIsLogo": false,
@@ -638,6 +695,7 @@
  },
  {
   "id": "pickleballfans:35071",
+  "kind": "tournament",
   "name": "Americano tous niveaux 22 Décembre (19h-21h)",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-1.png",
   "imageIsLogo": false,
@@ -675,6 +733,7 @@
  },
  {
   "id": "pickleballfans:34188",
+  "kind": "tournament",
   "name": "JINGLE BALLS",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/5011-2-768x768.jpg",
   "imageIsLogo": false,
@@ -712,6 +771,7 @@
  },
  {
   "id": "pickleballfans:34592",
+  "kind": "tournament",
   "name": "BOX 60 December",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/Box-60-Dec-eddf9d2a0cdd-768x768.png",
   "imageIsLogo": false,
@@ -749,6 +809,7 @@
  },
  {
   "id": "pickleballfans:34782",
+  "kind": "tournament",
   "name": "Open K100 de Noël",
   "image": null,
   "imageIsLogo": false,
@@ -786,6 +847,7 @@
  },
  {
   "id": "pickleballfans:35037",
+  "kind": "tournament",
   "name": "K25 Mirecourt",
   "image": null,
   "imageIsLogo": false,
@@ -823,6 +885,7 @@
  },
  {
   "id": "pickleballfans:34943",
+  "kind": "tournament",
   "name": "Tournoi Nouvel An 2027",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/jxqosxsr8tlvsgth0dti.jpg",
   "imageIsLogo": false,
@@ -860,6 +923,7 @@
  },
  {
   "id": "pickleballfans:34079",
+  "kind": "tournament",
   "name": "The TL Pickleball 50+ Open",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/image0-5b5fb2ff3235-768x768.jpg",
   "imageIsLogo": false,
@@ -899,6 +963,7 @@
  },
  {
   "id": "pickleballfans:34631",
+  "kind": "tournament",
   "name": "Tournoi de la Bonne année 1ère édition",
   "image": null,
   "imageIsLogo": false,
@@ -936,6 +1001,7 @@
  },
  {
   "id": "pickleballfans:35479",
+  "kind": "tournament",
   "name": "TMC K25 Pickleball",
   "image": null,
   "imageIsLogo": false,
@@ -973,6 +1039,7 @@
  },
  {
   "id": "pickleballfans:34873",
+  "kind": "tournament",
   "name": "PICKLEBALL DEVENTER NEW YEARS OPEN 2027",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1000043048-768x1114.jpg",
   "imageIsLogo": false,
@@ -1010,6 +1077,7 @@
  },
  {
   "id": "pickleballfans:34950",
+  "kind": "tournament",
   "name": "NVZ Tour 2027 1ª Tappa Milano",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-24-at-16.29.47-861bfce9b4cf-768x960.jpg",
   "imageIsLogo": false,
@@ -1047,6 +1115,7 @@
  },
  {
   "id": "pickleballfans:35441",
+  "kind": "tournament",
   "name": "Torneo della Befana",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/17972170028d866e75_5f9c_49b0_aabd_040eb061da4f-768x735.jpg",
   "imageIsLogo": false,
@@ -1084,6 +1153,7 @@
  },
  {
   "id": "pickleballfans:34594",
+  "kind": "tournament",
   "name": "K250 TC RIEZ OCÉAN",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/duq5hnipujwycweekokm.jpg",
   "imageIsLogo": false,
@@ -1121,6 +1191,7 @@
  },
  {
   "id": "pickleballfans:34834",
+  "kind": "tournament",
   "name": "K100 PICKLEBALL TIME 8 / 9 / 10 JANVIER",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-8.png",
   "imageIsLogo": false,
@@ -1158,6 +1229,7 @@
  },
  {
   "id": "pickleballfans:34632",
+  "kind": "tournament",
   "name": "GRAND SLAM SINGLES 500 – SIENA",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-06-at-20.53.46-36467d8720e7-768x768.jpg",
   "imageIsLogo": false,
@@ -1197,6 +1269,7 @@
  },
  {
   "id": "pickleballfans:34525",
+  "kind": "tournament",
   "name": "Antwerp Pickleball Open",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/Antwerp-Pickleball-Open-2027-3-7ab4606c3441-768x768.png",
   "imageIsLogo": false,
@@ -1234,6 +1307,7 @@
  },
  {
   "id": "pickleballfans:32505",
+  "kind": "tournament",
   "name": "Pickleball Borås SvPF Elit",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/BORAC38CC28AS-OPEN402x-768x768.png",
   "imageIsLogo": false,
@@ -1271,6 +1345,7 @@
  },
  {
   "id": "pickleballfans:34993",
+  "kind": "tournament",
   "name": "K 100 ECAC Chaumont",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/0ae227ab-2ba4-41ec-aa13-872b3b9e9426.png",
   "imageIsLogo": false,
@@ -1308,6 +1383,7 @@
  },
  {
   "id": "pickleballfans:35017",
+  "kind": "tournament",
   "name": "4 Seasons Winter",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/Cartel-invernal-del-circuito-4Seasons-fd72685fab16-768x768.png",
   "imageIsLogo": false,
@@ -1345,6 +1421,7 @@
  },
  {
   "id": "pickleballfans:35058",
+  "kind": "tournament",
   "name": "K25 de Janvier – Dink’it Pickleball",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr.png",
   "imageIsLogo": false,
@@ -1382,6 +1459,7 @@
  },
  {
   "id": "pickleballfans:32509",
+  "kind": "tournament",
   "name": "Game Set Match Doubles Weekend 2027",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/17877252711000060767-768x576.jpg",
   "imageIsLogo": false,
@@ -1421,6 +1499,7 @@
  },
  {
   "id": "pickleballfans:34825",
+  "kind": "tournament",
   "name": "Tornooi Pickleball Tour",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/20270116-Pickleball-tornooi-RAQT-16445e4336e9-768x768.png",
   "imageIsLogo": false,
@@ -1458,6 +1537,7 @@
  },
  {
   "id": "pickleballfans:34952",
+  "kind": "tournament",
   "name": "K 100 ETANG SUR ARROUX",
   "image": null,
   "imageIsLogo": false,
@@ -1495,6 +1575,7 @@
  },
  {
   "id": "pickleballfans:34575",
+  "kind": "tournament",
   "name": "GRAN SLAM SINGLES 1000 – ROMA",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/annuncio-tappa3-roma-1000-e2ee8fd8a0a3-768x960.png",
   "imageIsLogo": false,
@@ -1534,6 +1615,7 @@
  },
  {
   "id": "pickleballfans:35031",
+  "kind": "tournament",
   "name": "Prague Pickleball Open III. 2027",
   "image": null,
   "imageIsLogo": false,
@@ -1571,6 +1653,7 @@
  },
  {
   "id": "pickleballfans:34723",
+  "kind": "tournament",
   "name": "Harelbeke Pickleball Rats Tournooi",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/Capture-366dd2487969-768x867.jpg",
   "imageIsLogo": false,
@@ -1608,6 +1691,7 @@
  },
  {
   "id": "pickleballfans:35409",
+  "kind": "tournament",
   "name": "Taradeau Pickleball Téléthon",
   "image": null,
   "imageIsLogo": false,
@@ -1645,6 +1729,7 @@
  },
  {
   "id": "pickleballfans:34850",
+  "kind": "tournament",
   "name": "K100 PICKLEBALL TIME 29/30/31 JANVIER",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-12.png",
   "imageIsLogo": false,
@@ -1682,6 +1767,7 @@
  },
  {
   "id": "pickleballfans:35060",
+  "kind": "tournament",
   "name": "K100 de Janvier – Dink’it Pickleball",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-1.png",
   "imageIsLogo": false,
@@ -1719,6 +1805,7 @@
  },
  {
   "id": "pickleballfans:35484",
+  "kind": "tournament",
   "name": "PinK Boxx",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.16.29-721bc8927f0b-768x768.jpg",
   "imageIsLogo": false,
@@ -1756,6 +1843,7 @@
  },
  {
   "id": "pickleballfans:35019",
+  "kind": "tournament",
   "name": "Pickleball Box League",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/Logo-box-7e1d022c25f7-768x768.png",
   "imageIsLogo": false,
@@ -1793,6 +1881,7 @@
  },
  {
   "id": "pickleballfans:35073",
+  "kind": "tournament",
   "name": "Open d’Angouleme K100 DUPR 2/3",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/luaczbscgw2pcvyd6le2.png",
   "imageIsLogo": false,
@@ -1832,6 +1921,7 @@
  },
  {
   "id": "pickleballfans:34836",
+  "kind": "tournament",
   "name": "K100 PICKLEBALL TIME 5 /6 /7 Février",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-9.png",
   "imageIsLogo": false,
@@ -1869,6 +1959,7 @@
  },
  {
   "id": "pickleballfans:35443",
+  "kind": "tournament",
   "name": "Tournoi de Pickleball K100 CTC",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1e844b4c-7be6-4564-b4df-6f1c620c11da.jpg",
   "imageIsLogo": false,
@@ -1906,6 +1997,7 @@
  },
  {
   "id": "pickleballfans:34852",
+  "kind": "tournament",
   "name": "K100 d’hiver de Valencin",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/fixeqxn1qd7ayw9fipgr.png",
   "imageIsLogo": false,
@@ -1943,6 +2035,7 @@
  },
  {
   "id": "pickleballfans:35445",
+  "kind": "tournament",
   "name": "K100 + 50 ans février – Dink’it Picklkeball",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-2.png",
   "imageIsLogo": false,
@@ -1982,6 +2075,7 @@
  },
  {
   "id": "pickleballfans:35390",
+  "kind": "tournament",
   "name": "Circuit K25 Route d’Argent",
   "image": null,
   "imageIsLogo": false,
@@ -2019,6 +2113,7 @@
  },
  {
   "id": "pickleballfans:35004",
+  "kind": "tournament",
   "name": "Love at First Dink Valentine’s Pickleball Tournament",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/valentijntoernooi-768x841.jpg",
   "imageIsLogo": false,
@@ -2056,6 +2151,7 @@
  },
  {
   "id": "pickleballfans:34660",
+  "kind": "tournament",
   "name": "GRAND SLAM SINGLES 250 – SIENA",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-06-at-20.53.46-1-b3d5665731aa-768x768.jpg",
   "imageIsLogo": false,
@@ -2095,6 +2191,7 @@
  },
  {
   "id": "pickleballfans:35486",
+  "kind": "tournament",
   "name": "Tournoi K100 Mixte de la Saint Valentin",
   "image": null,
   "imageIsLogo": false,
@@ -2134,6 +2231,7 @@
  },
  {
   "id": "pickleballfans:34882",
+  "kind": "tournament",
   "name": "Valentijn Tornooi",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1000043187-768x1077.jpg",
   "imageIsLogo": false,
@@ -2171,6 +2269,7 @@
  },
  {
   "id": "pickleballfans:35435",
+  "kind": "tournament",
   "name": "Nyköping Open",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/AB06F6E9-2E68-4555-8706-5CA54B0A5AD2-c7e43165b327-768x768.png",
   "imageIsLogo": false,
@@ -2208,6 +2307,7 @@
  },
  {
   "id": "pickleballfans:35480",
+  "kind": "tournament",
   "name": "K500 OPEN SKINUP",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/vthtgcnuxvgrd17qynpe.png",
   "imageIsLogo": false,
@@ -2245,6 +2345,7 @@
  },
  {
   "id": "pickleballfans:35410",
+  "kind": "tournament",
   "name": "K25 Tregunc Pickleball Février",
   "image": null,
   "imageIsLogo": false,
@@ -2282,6 +2383,7 @@
  },
  {
   "id": "pickleballfans:34975",
+  "kind": "tournament",
   "name": "JOY PICKLEBALL WEEKEND",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/21273-b2618c099ee5-768x768.jpg",
   "imageIsLogo": false,
@@ -2319,6 +2421,7 @@
  },
  {
   "id": "pickleballfans:34838",
+  "kind": "tournament",
   "name": "K25 PICKLEBALL TIME 20/21 FEVRIER",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-10.png",
   "imageIsLogo": false,
@@ -2355,7 +2458,84 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleballfans:35487",
+  "kind": "clinic",
+  "name": "NPL Clinics – Pickleball Paule",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-09.16.30-422652b8f93d-768x840.jpg",
+  "imageIsLogo": false,
+  "startDate": "2027-02-21",
+  "endDate": "2027-02-22",
+  "datePrecision": "day",
+  "venue": "NPL Clinics – Pickleball Paule",
+  "address": "Nyköping",
+  "city": "Nyköping",
+  "country": "SE",
+  "countryHint": null,
+  "lat": 58.754541,
+  "lng": 17.012066,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "upcoming",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleballfans:32510",
+  "kind": "clinic",
+  "name": "Pickleball Camp",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/AA876A00-FF8B-4B03-988C-051163595E4F-768x768.png",
+  "imageIsLogo": false,
+  "startDate": "2027-02-24",
+  "endDate": "2027-03-01",
+  "datePrecision": "day",
+  "venue": "Darryl Collins",
+  "address": "Mijas",
+  "city": "Mijas",
+  "country": "ES",
+  "countryHint": null,
+  "lat": 36.555754,
+  "lng": -4.695043,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/pickleball-camp/",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballfans:34954",
+  "kind": "tournament",
   "name": "Dutch Open",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/6239-768x956.png",
   "imageIsLogo": false,
@@ -2393,6 +2573,7 @@
  },
  {
   "id": "pickleballfans:35447",
+  "kind": "tournament",
   "name": "K100 de février – Dink’it Pickleball",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-3.png",
   "imageIsLogo": false,
@@ -2430,6 +2611,7 @@
  },
  {
   "id": "pickleballfans:34577",
+  "kind": "tournament",
   "name": "GRAN SLAM SINGLES 500 – ROMA",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/annuncio-tappa5-roma-500-e94668288105-768x961.png",
   "imageIsLogo": false,
@@ -2469,6 +2651,7 @@
  },
  {
   "id": "pickleballfans:32512",
+  "kind": "tournament",
   "name": "Pickla Stockholm Open SvPF NIVÅ",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/36170097-62ce-418a-ac54-597250759efc-768x768.jpg",
   "imageIsLogo": false,
@@ -2506,6 +2689,7 @@
  },
  {
   "id": "pickleballfans:34854",
+  "kind": "tournament",
   "name": "Pickleball World Challenge CUP 60+",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-16-at-12.17.18-cb8dd86f2df3-768x768.jpg",
   "imageIsLogo": false,
@@ -2545,6 +2729,7 @@
  },
  {
   "id": "pickleballfans:35022",
+  "kind": "tournament",
   "name": "K100 Laneuveville-devant-Nancy",
   "image": null,
   "imageIsLogo": false,
@@ -2582,6 +2767,7 @@
  },
  {
   "id": "pickleballfans:34840",
+  "kind": "tournament",
   "name": "K100 PICKLEBALL TIME 5/6/7 MARS",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-11.png",
   "imageIsLogo": false,
@@ -2619,6 +2805,7 @@
  },
  {
   "id": "pickleballfans:35489",
+  "kind": "tournament",
   "name": "NVZ Tour 2027 – Stage 2 – Winterthur, Switzerland",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-1.jpg",
   "imageIsLogo": false,
@@ -2656,6 +2843,7 @@
  },
  {
   "id": "pickleballfans:35482",
+  "kind": "tournament",
   "name": "Open K100 de Printemps AULNAY",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wgtedub158rkphtwjmpe.jpg",
   "imageIsLogo": false,
@@ -2693,6 +2881,7 @@
  },
  {
   "id": "pickleballfans:35041",
+  "kind": "tournament",
   "name": "Tournoi interne (St Eloy, Montaigut, Neuf Eglise et St Gervais)",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/ghlmotg2lprb8uhabzn9.png",
   "imageIsLogo": false,
@@ -2730,6 +2919,7 @@
  },
  {
   "id": "pickleballfans:34564",
+  "kind": "tournament",
   "name": "Burgholzhausen International Open 2027 – Frankfurt",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1793773939TVB_logo_rund-768x792.jpg",
   "imageIsLogo": false,
@@ -2767,6 +2957,7 @@
  },
  {
   "id": "pickleballfans:35491",
+  "kind": "tournament",
   "name": "NVZ Tour 2027 – Stage 3 – Martina Franca",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-2.jpg",
   "imageIsLogo": false,
@@ -2804,6 +2995,7 @@
  },
  {
   "id": "pickleballfans:34662",
+  "kind": "tournament",
   "name": "TPT 2^ STAGE – SIENA",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/Untitled-Design-3-ddddc3937e48-768x960.png",
   "imageIsLogo": false,
@@ -2841,6 +3033,7 @@
  },
  {
   "id": "pickleballfans:32513",
+  "kind": "tournament",
   "name": "3rd Düsseldorf Open",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/1779271783WhatsApp_Image_2026_05_20_at_12.09.03-768x768.jpg",
   "imageIsLogo": false,
@@ -2878,6 +3071,7 @@
  },
  {
   "id": "pickleballfans:34725",
+  "kind": "tournament",
   "name": "K100 de printemps de Foulain",
   "image": null,
   "imageIsLogo": false,
@@ -2915,6 +3109,7 @@
  },
  {
   "id": "pickleballfans:35045",
+  "kind": "tournament",
   "name": "1er tournoi de pickleball de l’ESP Mouscron",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1000043789-768x1004.jpg",
   "imageIsLogo": false,
@@ -2952,6 +3147,7 @@
  },
  {
   "id": "pickleballfans:35493",
+  "kind": "tournament",
   "name": "NVZ Tour 2027 – Stage 4 – Casalborsetti",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-3.jpg",
   "imageIsLogo": false,
@@ -2989,6 +3185,7 @@
  },
  {
   "id": "pickleballfans:35411",
+  "kind": "tournament",
   "name": "Roma Milano Open Tour 1° Round",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042883Roma_1T-768x543.png",
   "imageIsLogo": false,
@@ -3026,6 +3223,7 @@
  },
  {
   "id": "pickleballfans:33371",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/att.ifbGC7HDnv5O7l2aOSLNsjBLjBbHCUub3bt8pjPrOkU-768x768.jpg",
   "imageIsLogo": false,
@@ -3063,6 +3261,7 @@
  },
  {
   "id": "pickleballfans:34856",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (SENIORS)",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87-768x768.jpg",
   "imageIsLogo": false,
@@ -3102,6 +3301,7 @@
  },
  {
   "id": "pickleballfans:34858",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (AMATEUR)",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/f677c326-4a27-4b6e-b03e-d6b024a34d15-e9aab83b00e1-768x768.jpg",
   "imageIsLogo": false,
@@ -3139,6 +3339,7 @@
  },
  {
   "id": "pickleballfans:34860",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (PRO: 16+, 40+)",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/ae3cb7d1-a470-4fd8-8a98-0ecb592fc7e4-f500691d2430-768x768.jpg",
   "imageIsLogo": false,
@@ -3176,6 +3377,7 @@
  },
  {
   "id": "pickleballfans:35413",
+  "kind": "tournament",
   "name": "Roma Milano Open Tour 2° Round",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042950Milano_2T-768x543.png",
   "imageIsLogo": false,
@@ -3213,6 +3415,7 @@
  },
  {
   "id": "pickleballfans:34862",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (JUNIORS)",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/4da72f33-4ef1-4528-8c33-c600dca6ca38-377e885e11a0-768x768.jpg",
   "imageIsLogo": false,
@@ -3252,6 +3455,7 @@
  },
  {
   "id": "pickleballfans:35055",
+  "kind": "tournament",
   "name": "The Hague Open 2027",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament.jpg",
   "imageIsLogo": false,
@@ -3289,6 +3493,7 @@
  },
  {
   "id": "pickleballfans:35495",
+  "kind": "tournament",
   "name": "NVZ Tour 2027 – Grand Finals – Trieste",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-4.jpg",
   "imageIsLogo": false,
@@ -3326,6 +3531,7 @@
  },
  {
   "id": "pickleballfans:34216",
+  "kind": "tournament",
   "name": "NRW-Landesmeisterschaften 2027",
   "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/1792029839Logo_Landesmeisterschaften_2027-768x768.jpg",
   "imageIsLogo": false,

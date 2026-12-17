@@ -1,6 +1,49 @@
 [
  {
+  "id": "raqt:832",
+  "kind": "league",
+  "name": "II Liga de invierno Club Raxó (26/27)",
+  "image": "https://cdn.raqt.com/tournament/CARTELES%20TORNEOS.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2026-10-28",
+  "endDate": "2027-04-01",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Club Raxó Tenis & Pickleball",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": "closed",
+   "opens": "2026-09-10T04:16:00.000Z",
+   "closes": "2026-09-10T09:16:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/832",
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "raqt:770",
+  "kind": "tournament",
   "name": "Lafuente Open",
   "image": "https://cdn.raqt.com/tournament/41dff9da-44fa-4787-98b4-bcfebf9f974e-5fe1f61f9bee.w800.webp",
   "imageIsLogo": false,
@@ -43,6 +86,7 @@
  },
  {
   "id": "raqt:916",
+  "kind": "tournament",
   "name": "V TORNEO NAVIDAD",
   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-17-at-22.00.52-865e49d676ff.w800.webp",
   "imageIsLogo": false,
@@ -87,6 +131,7 @@
  },
  {
   "id": "raqt:904",
+  "kind": "tournament",
   "name": "NEXT GEN PICKLEBALL TOUR",
   "image": "https://cdn.raqt.com/tournament/0d285d2e-d685-4f47-b503-5da719a5911d-e4edac08e94a.w800.webp",
   "imageIsLogo": false,
@@ -124,6 +169,7 @@
  },
  {
   "id": "raqt:911",
+  "kind": "tournament",
   "name": "II Open de Pickleball Nadal 2026",
   "image": "https://cdn.raqt.com/tournament/logo-2631dabbd26d.w800.webp",
   "imageIsLogo": false,
@@ -169,6 +215,7 @@
  },
  {
   "id": "raqt:901",
+  "kind": "tournament",
   "name": "BOX 60 December",
   "image": "https://cdn.raqt.com/tournament/Box-60-Dec-eddf9d2a0cdd.w800.webp",
   "imageIsLogo": false,
@@ -206,6 +253,7 @@
  },
  {
   "id": "raqt:858",
+  "kind": "tournament",
   "name": "The TL Pickleball 50+ Open",
   "image": "https://cdn.raqt.com/tournament/image0-5b5fb2ff3235.w800.webp",
   "imageIsLogo": false,
@@ -247,6 +295,7 @@
  },
  {
   "id": "raqt:927",
+  "kind": "tournament",
   "name": "NVZ Tour 2027 1ª Tappa Milano",
   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-24-at-16.29.47-861bfce9b4cf.w800.webp",
   "imageIsLogo": false,
@@ -293,6 +342,7 @@
  },
  {
   "id": "raqt:885",
+  "kind": "tournament",
   "name": "Antwerp Pickleball Open",
   "image": "https://cdn.raqt.com/tournament/Antwerp-Pickleball-Open-2027-3-7ab4606c3441.w800.webp",
   "imageIsLogo": false,
@@ -337,6 +387,7 @@
  },
  {
   "id": "raqt:903",
+  "kind": "tournament",
   "name": "GRAND SLAM SINGLES 500 - SIENA",
   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-06-at-20.53.46-36467d8720e7.w800.webp",
   "imageIsLogo": false,
@@ -380,6 +431,7 @@
  },
  {
   "id": "raqt:749",
+  "kind": "tournament",
   "name": "Pickleball Borås SvPF Elit",
   "image": "https://cdn.raqt.com/tournament/BORA%C3%8C%C2%8AS-OPEN%402x.w800.webp",
   "imageIsLogo": false,
@@ -422,6 +474,7 @@
  },
  {
   "id": "raqt:909",
+  "kind": "tournament",
   "name": "Tornooi Pickleball Tour",
   "image": "https://cdn.raqt.com/tournament/20270116-Pickleball-tornooi-RAQT-16445e4336e9.w800.webp",
   "imageIsLogo": false,
@@ -466,6 +519,7 @@
  },
  {
   "id": "raqt:929",
+  "kind": "tournament",
   "name": "4 Seasons Winter",
   "image": "https://cdn.raqt.com/tournament/Cartel-invernal-del-circuito-4Seasons-fd72685fab16.w800.webp",
   "imageIsLogo": false,
@@ -511,6 +565,7 @@
  },
  {
   "id": "raqt:884",
+  "kind": "tournament",
   "name": "Harelbeke Pickleball Rats Tournooi",
   "image": "https://cdn.raqt.com/tournament/Capture-366dd2487969.w800.webp",
   "imageIsLogo": false,
@@ -555,6 +610,7 @@
  },
  {
   "id": "raqt:898",
+  "kind": "tournament",
   "name": "GRAND SLAM SINGLES 1000 - ROMA",
   "image": "https://cdn.raqt.com/tournament/copertina-raqt-tappa3-roma-1000-a370755b9aaa.w800.webp",
   "imageIsLogo": false,
@@ -599,6 +655,7 @@
  },
  {
   "id": "raqt:930",
+  "kind": "tournament",
   "name": "Pickleball Box League",
   "image": "https://cdn.raqt.com/tournament/Logo-box-7e1d022c25f7.w800.webp",
   "imageIsLogo": false,
@@ -636,6 +693,7 @@
  },
  {
   "id": "raqt:938",
+  "kind": "tournament",
   "name": "Pink Boxx",
   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-12-15-at-15.16.29-721bc8927f0b.w800.webp",
   "imageIsLogo": false,
@@ -675,6 +733,7 @@
  },
  {
   "id": "raqt:905",
+  "kind": "tournament",
   "name": "GRAND SLAM SINGLES 250 - SIENA",
   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-06-at-20.53.46-1-b3d5665731aa.w800.webp",
   "imageIsLogo": false,
@@ -719,6 +778,7 @@
  },
  {
   "id": "raqt:913",
+  "kind": "tournament",
   "name": "Nyköping Open",
   "image": "https://cdn.raqt.com/tournament/AB06F6E9-2E68-4555-8706-5CA54B0A5AD2-c7e43165b327.w800.webp",
   "imageIsLogo": false,
@@ -764,6 +824,7 @@
  },
  {
   "id": "raqt:788",
+  "kind": "tournament",
   "name": "JOY PICKLEBALL WEEKEND",
   "image": "https://cdn.raqt.com/tournament/21273-b2618c099ee5.w800.webp",
   "imageIsLogo": false,
@@ -808,6 +869,7 @@
  },
  {
   "id": "raqt:936",
+  "kind": "clinic",
   "name": "NPL Clinics - Pickleball Paule",
   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-12-15-at-09.16.30-422652b8f93d.w800.webp",
   "imageIsLogo": false,
@@ -845,6 +907,7 @@
  },
  {
   "id": "raqt:899",
+  "kind": "tournament",
   "name": "GRAND SLAM SINGLES 500 - ROMA",
   "image": "https://cdn.raqt.com/tournament/copertina-raqt-tappa5-roma-500-041b681a8ee8.w800.webp",
   "imageIsLogo": false,
@@ -889,6 +952,7 @@
  },
  {
   "id": "raqt:730",
+  "kind": "tournament",
   "name": "Pickla Stockholm Open SvPF NIVÅ",
   "image": "https://cdn.raqt.com/tournament/36170097-62ce-418a-ac54-597250759efc.w800.webp",
   "imageIsLogo": false,
@@ -930,6 +994,7 @@
  },
  {
   "id": "raqt:917",
+  "kind": "tournament",
   "name": "Pickleball World Challenge CUP 60+",
   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-16-at-12.17.18-cb8dd86f2df3.w800.webp",
   "imageIsLogo": false,
@@ -975,6 +1040,7 @@
  },
  {
   "id": "raqt:906",
+  "kind": "tournament",
   "name": "TPT 2^ STAGE - SIENA",
   "image": "https://cdn.raqt.com/tournament/Untitled-Design-3-ddddc3937e48.w800.webp",
   "imageIsLogo": false,
@@ -1022,6 +1088,7 @@
  },
  {
   "id": "raqt:871",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (SENIORS)",
   "image": "https://cdn.raqt.com/tournament/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87.w800.webp",
   "imageIsLogo": false,
@@ -1068,6 +1135,7 @@
  },
  {
   "id": "raqt:872",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (AMATEUR)",
   "image": "https://cdn.raqt.com/tournament/f677c326-4a27-4b6e-b03e-d6b024a34d15-e9aab83b00e1.w800.webp",
   "imageIsLogo": false,
@@ -1114,6 +1182,7 @@
  },
  {
   "id": "raqt:873",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (PRO: 16+, 40+)",
   "image": "https://cdn.raqt.com/tournament/ae3cb7d1-a470-4fd8-8a98-0ecb592fc7e4-f500691d2430.w800.webp",
   "imageIsLogo": false,
@@ -1159,6 +1228,7 @@
  },
  {
   "id": "raqt:870",
+  "kind": "tournament",
   "name": "REBALLUTION CUP 2027 (JUNIORS)",
   "image": "https://cdn.raqt.com/tournament/4da72f33-4ef1-4528-8c33-c600dca6ca38-377e885e11a0.w800.webp",
   "imageIsLogo": false,

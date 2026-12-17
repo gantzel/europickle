@@ -32,6 +32,11 @@ const readJson = async (p, fallback) => {
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || '');
 
 const MAX_EVENT_DAYS = 60;
+// kind: 'tournament' | 'league' | 'clinic'. Leagues = anything running over 60 days (season-long
+// leagues and ladders); clinics = the source says so, or the name says clinic/camp/workshop.
+const CLINIC_RX = /\b(clinics?|camps?|bootcamp|workshop|stage de)\b/i;
+const COMPETITION_RX = /\b(tournaments?|torneo|tournoi|turnier|turnering|toernooi|open|cup|championships?|campeonato)\b/i;
+const clinicName = (n) => CLINIC_RX.test(n) && !COMPETITION_RX.test(n);
 const tooLong = (t) => !!t.endDate && (Date.parse(t.endDate) - Date.parse(t.startDate)) / 86_400_000 + 1 > MAX_EVENT_DAYS;
 
 function normalise(draft, adapter) {
@@ -39,9 +44,9 @@ function normalise(draft, adapter) {
   if (!name || !isDate(draft.startDate) || !draft.url) return null;
   const endDate = isDate(draft.endDate) && draft.endDate >= draft.startDate ? draft.endDate : draft.datePrecision === 'month' ? null : draft.startDate;
   // Season-long leagues (months of weekly matches) are not tournaments: skip anything over 60 days, for every source.
-  if (tooLong({ startDate: draft.startDate, endDate })) return null;
   return {
     id: `${adapter.id}:${draft.sourceId ?? name}`,
+    kind: draft.kind || (tooLong({ startDate: draft.startDate, endDate }) ? 'league' : clinicName(name) ? 'clinic' : 'tournament'),
     name,
     image: draft.image || null,
     imageIsLogo: !!draft.imageIsLogo,
@@ -96,6 +101,7 @@ const jaccard = (a, b) => {
 
 /** 0 = different events; higher = more confident they are the same event. */
 function matchScore(a, b) {
+  if (a.kind !== b.kind) return 0; // never merge a clinic or league into a tournament
   if (a.url === b.url) return 10;
   if (a.startDate !== b.startDate) return 0;
   const ta = tokens(a.name), tb = tokens(b.name);
@@ -138,11 +144,12 @@ const perSource = new Map();
 // so a skipped or failing source can be carried over and re-merged cleanly.
 const SNAP_DIR = join(ROOT, 'scraper', 'cache', 'sources');
 await mkdir(SNAP_DIR, { recursive: true });
+const withKind = (t) => (t.kind ? t : { ...t, kind: tooLong(t) ? 'league' : clinicName(t.name) ? 'clinic' : 'tournament' });
 async function lastGood(id) {
   const snap = await readJson(join(SNAP_DIR, `${id}.json`), null);
-  if (snap) return snap.filter((t) => !tooLong(t));
+  if (snap) return snap.map(withKind);
   // first run after upgrading: fall back to the published file (this source's own records only)
-  return prevT.tournaments.filter((t) => t.source.id === id && !tooLong(t)).map((t) => ({ ...t, alsoListedOn: [], stale: undefined }));
+  return prevT.tournaments.filter((t) => t.source.id === id).map((t) => withKind({ ...t, alsoListedOn: [], stale: undefined }));
 }
 
 for (const adapter of adapters) {

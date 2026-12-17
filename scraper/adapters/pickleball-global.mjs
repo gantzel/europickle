@@ -19,7 +19,6 @@ import { clean, decodeEntities, isEuropean, todayISO } from '../lib/util.mjs';
 const BASE = 'https://pickleball.global';
 const LIST = `${BASE}/index.php?option=com_socialnet&task=socialgames.fetch_list`;
 const PER_PAGE = 48;
-const MAX_DAYS = 60; // longer entries are year-round ladders or leagues, not tournaments
 
 function filters(year, page) {
   return new URLSearchParams({
@@ -79,7 +78,6 @@ export default {
       const start = validDate(e.intro_date);
       if (!start) continue;
       const end = validDate(e.enddate);
-      if (end && (Date.parse(end) - Date.parse(start)) / 86_400_000 > MAX_DAYS) continue;
       const country = (e.ccode || '').replace(/\.png$/i, '').toUpperCase() || null;
       if (country && !isEuropean(country)) continue;
       const opens = validDate(e.reg_intro_date);

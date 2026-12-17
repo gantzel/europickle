@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T15:39:12.601Z",
- "count": 286,
+ "generatedAt": "2026-12-17T15:46:22.167Z",
+ "count": 292,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -37,6 +37,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -74,6 +75,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Italy"
   },
   {
@@ -111,6 +113,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Italy"
   },
   {
@@ -148,6 +151,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -185,6 +189,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -222,6 +227,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -259,6 +265,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Italy"
   },
   {
@@ -296,6 +303,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Italy"
   },
   {
@@ -333,10 +341,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2243",
+   "kind": "tournament",
    "name": "Epiphany Italy open",
    "image": "https://pickleball.global/media/social_game_photos/1765419929Epiphany_Open_4_.jpg",
    "imageIsLogo": false,
@@ -374,6 +384,7 @@
   },
   {
    "id": "pickleball-global:2281",
+   "kind": "tournament",
    "name": "Torneo della Befana",
    "image": "https://pickleball.global/media/social_game_photos/1766659371F6022BE8_741F_4CB2_8C84_6368D7EDCBA3.jpeg",
    "imageIsLogo": false,
@@ -411,6 +422,7 @@
   },
   {
    "id": "pickleball-global:2289",
+   "kind": "tournament",
    "name": "ROYAL RUMBLE XXIX",
    "image": "https://pickleball.global/media/social_game_photos/1767580840ChatGPT_Image_5_gen_2026_15_20_17DD.png",
    "imageIsLogo": false,
@@ -448,6 +460,7 @@
   },
   {
    "id": "pickleball-global:2232",
+   "kind": "tournament",
    "name": "2. Berliner Neujahrsturnier ( FULL )",
    "image": "https://pickleball.global/media/social_game_photos/1762937850Designer.png",
    "imageIsLogo": false,
@@ -485,6 +498,7 @@
   },
   {
    "id": "pickleball-global:2245",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #1 ROUND - ROME",
    "image": "https://pickleball.global/media/social_game_photos/1768551309Grand_slam_pickelball_4_3_.jpg",
    "imageIsLogo": false,
@@ -524,6 +538,7 @@
   },
   {
    "id": "pickleball-global:2253",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #2 ROUND - ALBA",
    "image": "https://pickleball.global/media/social_game_photos/1768551325Grand_slam_pickelball_4_3_.jpg",
    "imageIsLogo": false,
@@ -563,6 +578,7 @@
   },
   {
    "id": "pickleball-global:2161",
+   "kind": "tournament",
    "name": "WPC Series - Prague Czech Open",
    "image": "https://pickleball.global/media/social_game_photos/1761111448Unknown_1.jpeg",
    "imageIsLogo": false,
@@ -600,6 +616,7 @@
   },
   {
    "id": "pickleball-global:2304",
+   "kind": "tournament",
    "name": "DUPR NEXT RUMBLE VI",
    "image": "https://pickleball.global/media/social_game_photos/1768816055179481.jpg",
    "imageIsLogo": false,
@@ -639,6 +656,7 @@
   },
   {
    "id": "pickleball-global:2291",
+   "kind": "tournament",
    "name": "Pickleball Bologna Dink Series DUPR",
    "image": "https://pickleball.global/media/social_game_photos/1767874257746D1338_AFE5_4220_9DA1_182ED061B4FD.png",
    "imageIsLogo": false,
@@ -678,6 +696,7 @@
   },
   {
    "id": "pickleball-global:2311",
+   "kind": "tournament",
    "name": "DUPR ROYAL RUMBLE XXX",
    "image": "https://pickleball.global/media/social_game_photos/1769305426ChatGPT_Image_25_gen_2026_14_41SSS_12.png",
    "imageIsLogo": false,
@@ -717,6 +736,7 @@
   },
   {
    "id": "pickleball-global:2284",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR -DUPR TOURNAMENT FIRST EVENT BERGAMO",
    "image": "https://pickleball.global/media/social_game_photos/1783155280White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_57_.png",
    "imageIsLogo": false,
@@ -756,6 +776,7 @@
   },
   {
    "id": "pickleball-global:2283",
+   "kind": "tournament",
    "name": "BRESCIA LEONESSA D'ITALIA CHAMPIONSHIPS - 5th edition",
    "image": "https://pickleball.global/media/social_game_photos/1770022989soldout.jpeg",
    "imageIsLogo": false,
@@ -793,6 +814,7 @@
   },
   {
    "id": "pickleball-global:2313",
+   "kind": "tournament",
    "name": "DUPR TORNEO DI SAN VALENTINO",
    "image": "https://pickleball.global/media/social_game_photos/1769852097187605.jpg",
    "imageIsLogo": false,
@@ -832,6 +854,7 @@
   },
   {
    "id": "pickleball-global:2298",
+   "kind": "tournament",
    "name": "Portugal Pickleball Algarve Challenge",
    "image": "https://pickleball.global/media/social_game_photos/1768567314Algarve_challenge_copy.png",
    "imageIsLogo": false,
@@ -869,6 +892,7 @@
   },
   {
    "id": "pickleball-global:2244",
+   "kind": "tournament",
    "name": "VENICE OPEN",
    "image": "https://pickleball.global/media/social_game_photos/176613321314_15_February_2026_Venice_Italy_DUPR_TIER_3.jpg",
    "imageIsLogo": false,
@@ -906,6 +930,7 @@
   },
   {
    "id": "pickleball-global:2229",
+   "kind": "tournament",
    "name": "Pickleball Buer Open",
    "image": "https://pickleball.global/media/social_game_photos/1762650780Pickleball_Buer_Cup.png",
    "imageIsLogo": false,
@@ -943,6 +968,7 @@
   },
   {
    "id": "pickleball-global:2329",
+   "kind": "tournament",
    "name": "DUPR NEXT RUMBLE VII",
    "image": "https://pickleball.global/media/social_game_photos/1770946145NEXT_RUMBLE_1_2_.jpg",
    "imageIsLogo": false,
@@ -982,6 +1008,7 @@
   },
   {
    "id": "pickleball-global:2331",
+   "kind": "tournament",
    "name": "PCL EUROPE - MALAGA",
    "image": "https://pickleball.global/media/social_game_photos/1771059542Screenshot_2026_02_14_at_4.58.39_PM.png",
    "imageIsLogo": false,
@@ -1019,6 +1046,7 @@
   },
   {
    "id": "pickleball-global:2219",
+   "kind": "tournament",
    "name": "WPC SERIES - European Pickleball Open",
    "image": "https://pickleball.global/media/social_game_photos/1762061175WPC_SERIES_LOGO.png",
    "imageIsLogo": false,
@@ -1089,10 +1117,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2348",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #3 ROUND - ROME",
    "image": "https://pickleball.global/media/social_game_photos/1772340743Grand_slam_pickelball_4_3_.jpg",
    "imageIsLogo": false,
@@ -1132,6 +1162,7 @@
   },
   {
    "id": "pickleball-global:2345",
+   "kind": "tournament",
    "name": "DUPR MIX & QUEENS - Torneo Misto",
    "image": "https://pickleball.global/media/social_game_photos/1771928479203136.png",
    "imageIsLogo": false,
@@ -1172,6 +1203,7 @@
   },
   {
    "id": "pickleball-global:2314",
+   "kind": "tournament",
    "name": "10 year pickleball anniversary",
    "image": "https://pickleball.global/media/social_game_photos/1770025655Jubileum_toernooi_8_maart_met_logo.jpg",
    "imageIsLogo": false,
@@ -1209,6 +1241,7 @@
   },
   {
    "id": "pickleball-global:2166",
+   "kind": "tournament",
    "name": "Burgholzhausen International Open 2026 - Frankfurt",
    "image": "https://pickleball.global/media/social_game_photos/1757298828TV_Burgholzhausen_Pickleball_PBG.jpg",
    "imageIsLogo": false,
@@ -1246,6 +1279,7 @@
   },
   {
    "id": "pickleball-global:2209",
+   "kind": "tournament",
    "name": "DUPR ROME OPEN CHAMPIONSHIP 6TH ED.",
    "image": "https://pickleball.global/media/social_game_photos/17631177095320_Tavola_disegno_1.jpg",
    "imageIsLogo": false,
@@ -1285,6 +1319,7 @@
   },
   {
    "id": "pickleball-global:2310",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT MADRID",
    "image": "https://pickleball.global/media/social_game_photos/1770544775HEADER_MADRID_PRIZE_MONEY.png",
    "imageIsLogo": false,
@@ -1324,6 +1359,7 @@
   },
   {
    "id": "pickleball-global:2360",
+   "kind": "tournament",
    "name": "PICKLELOVETOUR - EQUIPOS INSCRITOS PARA LA ETAPA DE MADRID",
    "image": "https://pickleball.global/media/social_game_photos/1773226096coupon_per_mi_open_4_.png",
    "imageIsLogo": false,
@@ -1394,10 +1430,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2368",
+   "kind": "tournament",
    "name": "DUPR NEXT RUMBLE VIII",
    "image": "https://pickleball.global/media/social_game_photos/1773828665218547.jpg",
    "imageIsLogo": false,
@@ -1437,6 +1475,7 @@
   },
   {
    "id": "pickleball-global:2385",
+   "kind": "tournament",
    "name": "LEGA ITALIANA PICKLEBALL DUPR - FINALI LAZIO",
    "image": "https://pickleball.global/media/social_game_photos/1774411639A_New_Design_95_.jpg",
    "imageIsLogo": false,
@@ -1509,10 +1548,12 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
    "id": "pickleball-global:2301",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR - DUPR TOURNAMENT THIRD EVENT - BRESCIA",
    "image": "https://pickleball.global/media/social_game_photos/1772960891WhatsApp_Image_2026_03_08_at_18.09.42.jpeg",
    "imageIsLogo": false,
@@ -1585,10 +1626,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2357",
+   "kind": "tournament",
    "name": "WPC Series SWEDEN OPEN 2026",
    "image": "https://pickleball.global/media/social_game_photos/1773564303Sweden_Open_1_.png",
    "imageIsLogo": false,
@@ -1626,6 +1669,7 @@
   },
   {
    "id": "pickleball-global:2386",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR - DUPR TEAM TOURNAMENT - BOLOGNA",
    "image": "https://pickleball.global/media/social_game_photos/17753660641000107158.jpg",
    "imageIsLogo": false,
@@ -1665,6 +1709,7 @@
   },
   {
    "id": "pickleball-global:2367",
+   "kind": "tournament",
    "name": "Pickleball Bologna per ANT",
    "image": "https://pickleball.global/media/social_game_photos/177365367147EDA3F4_42DD_4157_AF9A_E89F7E6972C2.png",
    "imageIsLogo": false,
@@ -1702,6 +1747,7 @@
   },
   {
    "id": "pickleball-global:2312",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT LYON",
    "image": "https://pickleball.global/media/social_game_photos/1770544333HEADER_LYON_PRIZE_MONEY.png",
    "imageIsLogo": false,
@@ -1741,6 +1787,7 @@
   },
   {
    "id": "pickleball-global:2366",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR - ÉQUIPES INSCRITES À L'ÉTAPE DE LYON 11 AVRIL 26",
    "image": "https://pickleball.global/media/social_game_photos/1773491932coupon_per_mi_open_8_.png",
    "imageIsLogo": false,
@@ -1811,10 +1858,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2316",
+   "kind": "tournament",
    "name": "Berlin Open",
    "image": "https://pickleball.global/media/social_game_photos/1770037172Bildschirmfoto_2026_02_02_um_13.58.15.png",
    "imageIsLogo": false,
@@ -1852,6 +1901,7 @@
   },
   {
    "id": "pickleball-global:2318",
+   "kind": "tournament",
    "name": "4. Wild Horse Pickleball Open Dülmen 2026 (4. Münsterland Open)",
    "image": "https://pickleball.global/media/social_game_photos/1770103980Pickleball_Horse_500mmx500mm.jpg",
    "imageIsLogo": false,
@@ -1889,6 +1939,7 @@
   },
   {
    "id": "pickleball-global:2290",
+   "kind": "tournament",
    "name": "WPC HUNGARY - Pannon Cup",
    "image": "https://pickleball.global/media/social_game_photos/1767781748608922900_1234932412063899_7487241723945919220_n.jpg",
    "imageIsLogo": false,
@@ -1926,6 +1977,7 @@
   },
   {
    "id": "pickleball-global:2323",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR -DUPR TEAM TOURNAMENT - MALAGA",
    "image": "https://pickleball.global/media/social_game_photos/1770543578coupon_per_mi_open_1_.png",
    "imageIsLogo": false,
@@ -1965,6 +2017,7 @@
   },
   {
    "id": "pickleball-global:2362",
+   "kind": "tournament",
    "name": "PICKLELOVETOUR - EQUIPOS INSCRITOS PARA MÁLAGA",
    "image": "https://pickleball.global/media/social_game_photos/1773223634coupon_per_mi_open_3_.png",
    "imageIsLogo": false,
@@ -2002,6 +2055,7 @@
   },
   {
    "id": "pickleball-global:2330",
+   "kind": "tournament",
    "name": "LANGHE SPRING DOUBLES OPEN",
    "image": "https://pickleball.global/media/social_game_photos/1772516630PHOTO_2026_02_20_16_53_51.jpg",
    "imageIsLogo": false,
@@ -2074,10 +2128,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2337",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #8 ROUND - ALBA",
    "image": "https://pickleball.global/media/social_game_photos/1772513094PHOTO_2026_03_03_17_35_31.jpg",
    "imageIsLogo": false,
@@ -2117,6 +2173,7 @@
   },
   {
    "id": "pickleball-global:2240",
+   "kind": "tournament",
    "name": "WPC SERIES - ITALY 2026",
    "image": "https://pickleball.global/media/social_game_photos/1768818206A_New_Design_8_5_.jpg",
    "imageIsLogo": false,
@@ -2154,6 +2211,7 @@
   },
   {
    "id": "pickleball-global:2338",
+   "kind": "tournament",
    "name": "Open Noord-Hollandse Kampioenschappen Pickleball",
    "image": "https://pickleball.global/media/social_game_photos/1772421636logo.png",
    "imageIsLogo": false,
@@ -2191,6 +2249,7 @@
   },
   {
    "id": "pickleball-global:2390",
+   "kind": "tournament",
    "name": "OVER 50-60-70 TOURNAMENT- DUPR",
    "image": "https://pickleball.global/media/social_game_photos/1774768227tornei_pergola_3_.png",
    "imageIsLogo": false,
@@ -2231,6 +2290,7 @@
   },
   {
    "id": "pickleball-global:2275",
+   "kind": "tournament",
    "name": "Game Set Match Spring Pickleball Tournament",
    "image": "https://pickleball.global/media/social_game_photos/17670035881000042335.jpg",
    "imageIsLogo": false,
@@ -2268,6 +2328,7 @@
   },
   {
    "id": "pickleball-global:2407",
+   "kind": "tournament",
    "name": "Transylvania CUP",
    "image": "https://pickleball.global/media/social_game_photos/1776744857Green_and_Yellow_Cartoon_Pickleball_Tournament_Instagram_Post_1_.png",
    "imageIsLogo": false,
@@ -2305,6 +2366,7 @@
   },
   {
    "id": "pickleball-global:2423",
+   "kind": "tournament",
    "name": "TORNEO OVER 50 60 DUPR TOURNAMENT",
    "image": "https://pickleball.global/media/social_game_photos/1778481284tornei_pergola_5_.png",
    "imageIsLogo": false,
@@ -2345,6 +2407,7 @@
   },
   {
    "id": "pickleball-global:2280",
+   "kind": "tournament",
    "name": "Skechers Pickleball Paris Open 2026",
    "image": "https://pickleball.global/media/social_game_photos/1766659804Design_sans_titre_1_.jpg",
    "imageIsLogo": false,
@@ -2382,6 +2445,7 @@
   },
   {
    "id": "pickleball-global:2370",
+   "kind": "tournament",
    "name": "DUPR - CASAVIOLA OPEN",
    "image": "https://pickleball.global/media/social_game_photos/1773983298219997.jpg",
    "imageIsLogo": false,
@@ -2421,6 +2485,7 @@
   },
   {
    "id": "pickleball-global:2333",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT - ALBA",
    "image": "https://pickleball.global/media/social_game_photos/1771144886HEADER_ALBA.png",
    "imageIsLogo": false,
@@ -2460,6 +2525,7 @@
   },
   {
    "id": "pickleball-global:2437",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #9 ROUND - ALBA",
    "image": "https://pickleball.global/media/social_game_photos/1779350286PHOTO_2026_05_14_09_08_28.jpg",
    "imageIsLogo": false,
@@ -2532,6 +2598,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -2569,10 +2636,12 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
    "id": "pickleball-global:2401",
+   "kind": "tournament",
    "name": "CESENATICO - Sport in Tour ACLI - TORNEO NAZIONALE INDIVIDUALE (Doppio + DX) (DUPR) in riva al mare",
    "image": "https://pickleball.global/media/social_game_photos/1776235036WhatsApp_Image_2026_04_15_at_13.41.30.jpeg",
    "imageIsLogo": false,
@@ -2613,6 +2682,7 @@
   },
   {
    "id": "pickleball-global:2402",
+   "kind": "tournament",
    "name": "CESENATICO - Sport in Tour ACLI - TORNEO NAZIONALE A SQUADRE (DUPR) in riva al mare",
    "image": "https://pickleball.global/media/social_game_photos/1776396164WhatsApp_Image_2026_04_15_at_13.41.30.jpeg",
    "imageIsLogo": false,
@@ -2652,6 +2722,7 @@
   },
   {
    "id": "pickleball-global:2436",
+   "kind": "tournament",
    "name": "CESENATICO - Sport in Tour ACLI - TORNEO NAZIONALE A SQUADRE (DUPR) in riva al mare",
    "image": "https://pickleball.global/media/social_game_photos/thumbs/333_249_teamleague.jpg",
    "imageIsLogo": false,
@@ -2691,6 +2762,7 @@
   },
   {
    "id": "pickleball-global:2427",
+   "kind": "tournament",
    "name": "Vietnam Pickleball Open II. - Summer Edition",
    "image": "https://pickleball.global/media/social_game_photos/1778492879Pink_Green_Vintage_Aesthetic_Pickleball_Instagram_Post.jpg",
    "imageIsLogo": false,
@@ -2728,6 +2800,7 @@
   },
   {
    "id": "pickleball-global:2303",
+   "kind": "tournament",
    "name": "The Hague Open 2026",
    "image": "https://pickleball.global/media/social_game_photos/1776415231Pickleball_Den_Haag_Open_2026_Toernooi.jpeg",
    "imageIsLogo": false,
@@ -2765,6 +2838,7 @@
   },
   {
    "id": "pickleball-global:2356",
+   "kind": "tournament",
    "name": "Rome Open 6th edition - Due Ponti Sporting Club powered by Joola",
    "image": "https://pickleball.global/media/social_game_photos/1773194046Senza_titolo_2026_03_11T144833.515.png",
    "imageIsLogo": false,
@@ -2802,6 +2876,7 @@
   },
   {
    "id": "pickleball-global:2381",
+   "kind": "tournament",
    "name": "4. Gifhorn Pickleball Open",
    "image": "https://pickleball.global/media/social_game_photos/17740938414PBGFO.png",
    "imageIsLogo": false,
@@ -2839,6 +2914,7 @@
   },
   {
    "id": "pickleball-global:2322",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT -HEIDELBERG",
    "image": "https://pickleball.global/media/social_game_photos/1779951548HEADER_HEIDELBERG.png",
    "imageIsLogo": false,
@@ -2878,6 +2954,7 @@
   },
   {
    "id": "pickleball-global:2416",
+   "kind": "tournament",
    "name": "ZURICH Open, Switzerland",
    "image": "https://pickleball.global/media/social_game_photos/177970625020260530_Zurich_Open_pickleball_VITIS.jpg",
    "imageIsLogo": false,
@@ -2915,6 +2992,7 @@
   },
   {
    "id": "pickleball-global:2465",
+   "kind": "tournament",
    "name": "ITAÑOL CUP",
    "image": "https://pickleball.global/media/social_game_photos/thumbs/333_249_tournament.jpg",
    "imageIsLogo": false,
@@ -2952,6 +3030,7 @@
   },
   {
    "id": "pickleball-global:2481",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #6 ROUND - ROME",
    "image": "https://pickleball.global/media/social_game_photos/1782305241Grand_slam_pickelball_4_3_BIS_.jpg",
    "imageIsLogo": false,
@@ -2991,6 +3070,7 @@
   },
   {
    "id": "pickleball-global:2446",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #11 ROUND - ROME",
    "image": "https://pickleball.global/media/social_game_photos/1779601660Grand_slam_pickelball_4_3_.jpg",
    "imageIsLogo": false,
@@ -3063,10 +3143,12 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
    "id": "pickleball-global:2272",
+   "kind": "tournament",
    "name": "NRW-Landesmeisterschaften 2026",
    "image": "https://pickleball.global/media/social_game_photos/1765621133Pickleball_Posts.jpg",
    "imageIsLogo": false,
@@ -3104,6 +3186,7 @@
   },
   {
    "id": "pickleball-global:2332",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT -PADOVA",
    "image": "https://pickleball.global/media/social_game_photos/1771144660HEADER_PADOVA.png",
    "imageIsLogo": false,
@@ -3143,6 +3226,7 @@
   },
   {
    "id": "pickleball-global:2466",
+   "kind": "tournament",
    "name": "PCL EUROPE - ALBA",
    "image": "https://pickleball.global/media/social_game_photos/1781512262PCL_EUROPE_LOGO.jpeg",
    "imageIsLogo": false,
@@ -3180,6 +3264,7 @@
   },
   {
    "id": "pickleball-global:2409",
+   "kind": "tournament",
    "name": "WPC SERIES - ITALIAN OPEN",
    "image": "https://pickleball.global/media/social_game_photos/1776862032WPC_SERIES_LOGO.png",
    "imageIsLogo": false,
@@ -3217,6 +3302,7 @@
   },
   {
    "id": "pickleball-global:2410",
+   "kind": "tournament",
    "name": "WPC SERIES - ITALIAN OPEN (60+ AGE)",
    "image": "https://pickleball.global/media/social_game_photos/1777202038WPC_SERIES_LOGO.png",
    "imageIsLogo": false,
@@ -3256,6 +3342,7 @@
   },
   {
    "id": "pickleball-global:2320",
+   "kind": "tournament",
    "name": "WPC SERIES - PICKLEBALL POLISH CUP 2026",
    "image": "https://pickleball.global/media/social_game_photos/1779174524ppc_wpc_2026.jpg",
    "imageIsLogo": false,
@@ -3293,6 +3380,7 @@
   },
   {
    "id": "pickleball-global:2493",
+   "kind": "tournament",
    "name": "DUPR CHALLENGE",
    "image": "https://pickleball.global/media/social_game_photos/1783910072DUPR_DAY_8_.png",
    "imageIsLogo": false,
@@ -3331,6 +3419,52 @@
    "countryName": "Italy"
   },
   {
+   "id": "pickleballfans:32848",
+   "kind": "league",
+   "name": "MATCH ON THE DUPR IN REAL TIME",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/17846009012026_2027-768x1152.jpg",
+   "imageIsLogo": false,
+   "startDate": "2026-07-22",
+   "endDate": "2027-07-22",
+   "datePrecision": "day",
+   "venue": "Italian Pickleball Academy",
+   "address": "Centro Sportivo Comunale \"S.Pertini\", Via dello Sport, Cornaredo, MI, Italia",
+   "city": "Cornaredo",
+   "country": "IT",
+   "lat": 45.501685,
+   "lng": 9.025746,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Nicola Bellezza",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": "2026-07-21",
+    "closes": "2027-07-21"
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/match-on-the-dupr-in-real-time/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleball-global",
+     "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/match-on-the-dupr-in-real-time-2505/about"
+    }
+   ],
+   "countryName": "Italy"
+  },
+  {
    "id": "pickleballtournaments:9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8",
    "name": "PPA Italy P125 Portoroz",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/2ff88a9d-000d-4ecf-a87c-01b4100c0210/9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8_1773893079_Logo.png",
@@ -3365,10 +3499,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Slovenia"
   },
   {
    "id": "pickleball-global:2438",
+   "kind": "tournament",
    "name": "Dink&Dine Haarlem",
    "image": "https://pickleball.global/media/social_game_photos/17791773951000129535.jpg",
    "imageIsLogo": false,
@@ -3406,6 +3542,7 @@
   },
   {
    "id": "pickleball-global:2459",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES #12 ROUND - ALBA",
    "image": "https://pickleball.global/media/social_game_photos/1780903575g.png",
    "imageIsLogo": false,
@@ -3445,6 +3582,7 @@
   },
   {
    "id": "pickleball-global:2308",
+   "kind": "tournament",
    "name": "WPC Belgium - Belgian Pickleball Open 2026",
    "image": "https://pickleball.global/media/social_game_photos/1769155613flyer_bo_5.png",
    "imageIsLogo": false,
@@ -3515,10 +3653,12 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
    "id": "pickleball-global:2297",
+   "kind": "tournament",
    "name": "JOOLA Hungarian Open 2026",
    "image": "https://pickleball.global/media/social_game_photos/1768301828hungarian_open_2026_piros.png",
    "imageIsLogo": false,
@@ -3556,6 +3696,7 @@
   },
   {
    "id": "pickleball-global:2500",
+   "kind": "tournament",
    "name": "ARGENTARIO LUXURY PICKLEBALL",
    "image": "https://pickleball.global/media/social_game_photos/1784603420Locandina_pick_global_.png",
    "imageIsLogo": false,
@@ -3593,6 +3734,7 @@
   },
   {
    "id": "pickleball-global:2490",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR - TWELFTH EVENT - PISTOIA",
    "image": "https://pickleball.global/media/social_game_photos/1783156791White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_60_.png",
    "imageIsLogo": false,
@@ -3630,6 +3772,7 @@
   },
   {
    "id": "pickleball-global:2469",
+   "kind": "tournament",
    "name": "Romanian Open II",
    "image": "https://pickleball.global/media/social_game_photos/1781500456romanian_630_x_315_px_4_.png",
    "imageIsLogo": false,
@@ -3667,6 +3810,7 @@
   },
   {
    "id": "pickleball-global:2494",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR - SPECIAL EDITION - LANGHE WINE CUP",
    "image": "https://pickleball.global/media/social_game_photos/1783910691White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_63_.png",
    "imageIsLogo": false,
@@ -3737,6 +3881,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -3776,10 +3921,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2513",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES - MASTER FINAL 5K 2026",
    "image": "https://pickleball.global/media/social_game_photos/1785403073Grand_slam_pickelball_5_15_.jpg",
    "imageIsLogo": false,
@@ -3819,6 +3966,7 @@
   },
   {
    "id": "pickleball-global:2497",
+   "kind": "tournament",
    "name": "2. Hamburger International Pickleball DUPR Open",
    "image": "https://pickleball.global/media/social_game_photos/1784196294WhatsApp_Image_2026_07_16_at_11.56.59.jpeg",
    "imageIsLogo": false,
@@ -3858,6 +4006,7 @@
   },
   {
    "id": "pickleball-global:2287",
+   "kind": "tournament",
    "name": "3. NRW-Open 2026",
    "image": "https://pickleball.global/media/social_game_photos/1767260884Pickleball_Posts.jpg",
    "imageIsLogo": false,
@@ -3895,6 +4044,7 @@
   },
   {
    "id": "pickleball-global:2418",
+   "kind": "tournament",
    "name": "FOR OVER ONLY- DUPR TOURNAMENT",
    "image": "https://pickleball.global/media/social_game_photos/1778062020tornei_pergola_4_.png",
    "imageIsLogo": false,
@@ -3934,6 +4084,7 @@
   },
   {
    "id": "pickleball-global:2279",
+   "kind": "tournament",
    "name": "Leeds Open 2026",
    "image": "https://pickleball.global/media/social_game_photos/17665384671000041788.jpg",
    "imageIsLogo": false,
@@ -3971,6 +4122,7 @@
   },
   {
    "id": "pickleball-global:2328",
+   "kind": "tournament",
    "name": "RHOEN OPEN 2026 -REBOUND ACE-",
    "image": "https://pickleball.global/media/social_game_photos/1782021688Unbenannt_14._Juni_2026_um_12.15.56_1.png",
    "imageIsLogo": false,
@@ -4041,7 +4193,46 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
+  },
+  {
+   "id": "tournated:11217",
+   "kind": "league",
+   "name": "Pikl.lt komandinė rudens lyga",
+   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/b2ff0b35-200c-41d3-a5a1-c6e9cac98d51-ChatGPT_Image_Jul_21__2026__12_32_38_PM_Ttgytf2Wh.png",
+   "imageIsLogo": false,
+   "startDate": "2026-09-20",
+   "endDate": "2026-12-20",
+   "datePrecision": "day",
+   "venue": "PlayDate Social Club",
+   "address": null,
+   "city": "Vilnius",
+   "country": "LT",
+   "lat": 54.6870458,
+   "lng": 25.2829111,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Pickleball Lithuania",
+   "tour": "Pickleball Lithuania",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": "2026-07-21T08:29:00.000Z",
+    "closes": "2026-08-20T16:00:00.000Z"
+   },
+   "note": null,
+   "url": "https://tournated.com/tournament/11217",
+   "source": {
+    "id": "tournated",
+    "name": "Tournated"
+   },
+   "alsoListedOn": [],
+   "countryName": "Lithuania"
   },
   {
    "id": "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
@@ -4078,10 +4269,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2173",
+   "kind": "tournament",
    "name": "Limburg Open 2026 (7th edition)",
    "image": "https://pickleball.global/media/social_game_photos/1781660253Limburg_Open_2026_youth_en_singles.png",
    "imageIsLogo": false,
@@ -4119,6 +4312,7 @@
   },
   {
    "id": "pickleball-global:2181",
+   "kind": "tournament",
    "name": "2. Mittelhessen International Open Solms",
    "image": "https://pickleball.global/media/social_game_photos/17586160202025_4_.png",
    "imageIsLogo": false,
@@ -4156,6 +4350,7 @@
   },
   {
    "id": "pickleball-global:2515",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR",
    "image": "https://pickleball.global/media/social_game_photos/1787807859White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_68_.png",
    "imageIsLogo": false,
@@ -4226,10 +4421,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2355",
+   "kind": "tournament",
    "name": "Pickleball Bologna OPEN 2026",
    "image": "https://pickleball.global/media/social_game_photos/17731108833b9799f4_952a_449f_bf43_8e424ef6860d.jpeg",
    "imageIsLogo": false,
@@ -4300,10 +4497,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2468",
+   "kind": "tournament",
    "name": "RICCIONE ITALY RIVIERA OPEN 2026",
    "image": "https://pickleball.global/media/social_game_photos/1785675561torneo_di_Riccione.jpeg",
    "imageIsLogo": true,
@@ -4380,10 +4579,12 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
    "id": "pickleball-global:2534",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR - DUPR TEAM TOURNAMENT SIXTEENTH EVENT - PARMA",
    "image": "https://pickleball.global/media/social_game_photos/1790151502SEDICESIMA_TAPPA_COLORNO.png",
    "imageIsLogo": false,
@@ -4456,6 +4657,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -4493,10 +4695,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Italy"
   },
   {
    "id": "pickleball-global:2526",
+   "kind": "tournament",
    "name": "BRESCIA 3th SHOT!",
    "image": "https://pickleball.global/media/social_game_photos/1791875596sold_out.jpeg",
    "imageIsLogo": false,
@@ -4534,6 +4738,7 @@
   },
   {
    "id": "pickleball-global:2544",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR SPECIAL EDITION GET FIT CUP",
    "image": "https://pickleball.global/media/social_game_photos/1792309978White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_59_.png",
    "imageIsLogo": false,
@@ -4571,6 +4776,7 @@
   },
   {
    "id": "pickleball-global:2495",
+   "kind": "tournament",
    "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT - STOURBRIDGE",
    "image": "https://pickleball.global/media/social_game_photos/1784010912WhatsApp_Image_2026_07_07_at_17.59.56.jpeg",
    "imageIsLogo": false,
@@ -4609,7 +4815,50 @@
    "countryName": "Italy"
   },
   {
+   "id": "raqt:832",
+   "kind": "league",
+   "name": "II Liga de invierno Club Raxó (26/27)",
+   "image": "https://cdn.raqt.com/tournament/CARTELES%20TORNEOS.w800.webp",
+   "imageIsLogo": false,
+   "startDate": "2026-10-28",
+   "endDate": "2027-04-01",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "ES",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Club Raxó Tenis & Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "closed",
+    "opens": "2026-09-10T04:16:00.000Z",
+    "closes": "2026-09-10T09:16:00.000Z"
+   },
+   "note": null,
+   "url": "https://raqt.com/en/tournament/832",
+   "source": {
+    "id": "raqt",
+    "name": "RAQT"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "pickleball-global:2527",
+   "kind": "tournament",
    "name": "3. Gifhorner Pickleball Indoor Open",
    "image": "https://pickleball.global/media/social_game_photos/17887742882026_Indoor_Tournament_3_1_w_530_315.jpg",
    "imageIsLogo": false,
@@ -4647,6 +4896,7 @@
   },
   {
    "id": "pickleball-global:2541",
+   "kind": "tournament",
    "name": "Bucharest Open",
    "image": "https://pickleball.global/media/social_game_photos/1792136553BUCHAREST.jpeg",
    "imageIsLogo": false,
@@ -4717,10 +4967,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2496",
+   "kind": "tournament",
    "name": "ITALIAN PICKLEBALL TOUR - LA FINALISSIMA",
    "image": "https://pickleball.global/media/social_game_photos/1784113195White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_64_.png",
    "imageIsLogo": false,
@@ -4791,6 +5043,7 @@
     "name": "The APP (Pickleball Global)"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Türkiye"
   },
   {
@@ -4828,6 +5081,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "France"
   },
   {
@@ -4865,10 +5119,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2546",
+   "kind": "tournament",
    "name": "Pickleball BolognaTorneo Autun",
    "image": "https://pickleball.global/media/social_game_photos/1793174619WhatsApp_Image_2026_10_28_at_09.13.02.jpeg",
    "imageIsLogo": false,
@@ -4906,6 +5162,7 @@
   },
   {
    "id": "pickleball-global:2528",
+   "kind": "tournament",
    "name": "WPC GERMANY - HANNOVER OPEN",
    "image": "https://pickleball.global/media/social_game_photos/1788745231WPC_SERIES_GREEN.png",
    "imageIsLogo": false,
@@ -4943,6 +5200,7 @@
   },
   {
    "id": "pickleball-global:2327",
+   "kind": "tournament",
    "name": "WPC SERIES - MILANO OPEN",
    "image": "https://pickleball.global/media/social_game_photos/1777964080WhatsApp_Image_2026_05_05_at_08.50.19.jpeg",
    "imageIsLogo": false,
@@ -5013,6 +5271,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -5052,6 +5311,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -5089,10 +5349,12 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
    "id": "pickleball-global:2552",
+   "kind": "tournament",
    "name": "Smash & Espresso",
    "image": "https://pickleball.global/media/social_game_photos/undefined",
    "imageIsLogo": false,
@@ -5163,6 +5425,7 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -5200,10 +5463,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-global:2551",
+   "kind": "tournament",
    "name": "Leonessa - Astes Pickleball Tournament",
    "image": "https://pickleball.global/media/social_game_photos/1794914064aspes1.png",
    "imageIsLogo": false,
@@ -5241,8 +5506,47 @@
   },
   {
    "id": "rta:4183",
+   "kind": "clinic",
    "name": "Pickleball Clinics Pickle & Ski 2026",
    "image": "https://rtapickleballtour.com/wp-content/uploads/2024/12/Logo-PickleSki-500px.webp",
+   "imageIsLogo": false,
+   "startDate": "2026-12-13",
+   "endDate": "2026-12-17",
+   "datePrecision": "day",
+   "venue": "Arlberg WellCom",
+   "address": null,
+   "city": "St. Anton am Arlberg",
+   "country": "AT",
+   "lat": 47.1301212,
+   "lng": 10.2651606,
+   "geoPrecision": "venue",
+   "mapUrl": null,
+   "organizer": "RTA Pickleball Tour",
+   "tour": "RTA Academy",
+   "level": null,
+   "courts": 6,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://rtapickleballtour.com/tournaments/pickle-ski-2026/",
+   "source": {
+    "id": "rta",
+    "name": "RTA Pickleball Tour"
+   },
+   "alsoListedOn": [],
+   "countryName": "Austria"
+  },
+  {
+   "id": "tournated:9599",
+   "kind": "tournament",
+   "name": "RTA Pickleball Clinics - Arlberg Pickleball Championship 2026",
+   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/9957fc68-0cc5-4338-bbd1-bd7003722733-beitragsbild_loOTlit7e.webp",
    "imageIsLogo": false,
    "startDate": "2026-12-13",
    "endDate": "2026-12-17",
@@ -5256,9 +5560,9 @@
    "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "RTA Pickleball Tour",
-   "tour": "RTA Academy",
+   "tour": "RTA Pickleball Tour",
    "level": null,
-   "courts": 6,
+   "courts": null,
    "duprRated": null,
    "formats": [],
    "dupr": null,
@@ -5268,22 +5572,17 @@
     "closes": "2026-12-09T17:00:00.000Z"
    },
    "note": null,
-   "url": "https://rtapickleballtour.com/tournaments/pickle-ski-2026/",
+   "url": "https://tournated.com/tournament/9599",
    "source": {
-    "id": "rta",
-    "name": "RTA Pickleball Tour"
+    "id": "tournated",
+    "name": "Tournated"
    },
-   "alsoListedOn": [
-    {
-     "id": "tournated",
-     "name": "Tournated",
-     "url": "https://tournated.com/tournament/9599"
-    }
-   ],
+   "alsoListedOn": [],
    "countryName": "Austria"
   },
   {
    "id": "rta:4185",
+   "kind": "tournament",
    "name": "Amateur Team Event – Arlberg Pickleball Championship 2026",
    "image": "https://rtapickleballtour.com/wp-content/uploads/2024/12/Logo-APC-Team-Event-500px.webp",
    "imageIsLogo": false,
@@ -5327,6 +5626,7 @@
   },
   {
    "id": "rta:2798",
+   "kind": "tournament",
    "name": "Arlberg Pickleball Championship 2026",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ab5b9411-5b12-404e-a75a-3172e5e289ff.png",
    "imageIsLogo": false,
@@ -5370,6 +5670,7 @@
   },
   {
    "id": "tournated:12126",
+   "kind": "tournament",
    "name": "Estonian Winter Cup 2026",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/7e18d84d-d7cc-4b17-ba3d-ceefd94bb282.jpg",
    "imageIsLogo": false,
@@ -5407,6 +5708,7 @@
   },
   {
    "id": "pickleballfans:34917",
+   "kind": "tournament",
    "name": "K100 de Noël – Dink’it",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/byu9grp0gigkcnheomsr.png",
    "imageIsLogo": false,
@@ -5444,6 +5746,7 @@
   },
   {
    "id": "raqt:770",
+   "kind": "tournament",
    "name": "Lafuente Open",
    "image": "https://cdn.raqt.com/tournament/41dff9da-44fa-4787-98b4-bcfebf9f974e-5fe1f61f9bee.w800.webp",
    "imageIsLogo": false,
@@ -5486,6 +5789,7 @@
   },
   {
    "id": "pickleballfans:35367",
+   "kind": "tournament",
    "name": "Americano Noël — ALC Pickleball",
    "image": null,
    "imageIsLogo": false,
@@ -5558,10 +5862,12 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "raqt:911",
+   "kind": "tournament",
    "name": "II Open de Pickleball Nadal 2026",
    "image": "https://cdn.raqt.com/tournament/logo-2631dabbd26d.w800.webp",
    "imageIsLogo": false,
@@ -5613,6 +5919,7 @@
   },
   {
    "id": "pickleballfans:34878",
+   "kind": "tournament",
    "name": "K25 Caussade",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/kjdu3c0tybabbgasbw9t.jpg",
    "imageIsLogo": false,
@@ -5650,6 +5957,7 @@
   },
   {
    "id": "pickleballfans:34630",
+   "kind": "tournament",
    "name": "K25 Tregunc Pickleball",
    "image": null,
    "imageIsLogo": false,
@@ -5687,6 +5995,7 @@
   },
   {
    "id": "raqt:904",
+   "kind": "tournament",
    "name": "NEXT GEN PICKLEBALL TOUR",
    "image": "https://cdn.raqt.com/tournament/0d285d2e-d685-4f47-b503-5da719a5911d-e4edac08e94a.w800.webp",
    "imageIsLogo": false,
@@ -5730,6 +6039,7 @@
   },
   {
    "id": "pickleballfans:34486",
+   "kind": "tournament",
    "name": "PICKLEBELLS 2026",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/picklebells-2026-768x1019.jpg",
    "imageIsLogo": false,
@@ -5767,6 +6077,7 @@
   },
   {
    "id": "tournated:12029",
+   "kind": "tournament",
    "name": "Rzeszów Open PPT 50",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/2f749c1c-2693-4b32-a59b-67666ddd3c1d.jpeg",
    "imageIsLogo": false,
@@ -5804,6 +6115,7 @@
   },
   {
    "id": "pickleballfans:34880",
+   "kind": "tournament",
    "name": "Sainte luce tennis",
    "image": null,
    "imageIsLogo": false,
@@ -5874,10 +6186,12 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "raqt:916",
+   "kind": "tournament",
    "name": "V TORNEO NAVIDAD",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-17-at-22.00.52-865e49d676ff.w800.webp",
    "imageIsLogo": false,
@@ -5928,6 +6242,7 @@
   },
   {
    "id": "tournated:12195",
+   "kind": "tournament",
    "name": "РІЗДВЯНИЙ КУБОК з ПІКЛБОЛУ, 2026",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/a5a0691f-34a0-40d5-83d9-c33c20757d3f.jpg",
    "imageIsLogo": false,
@@ -5965,6 +6280,7 @@
   },
   {
    "id": "pickleballfans:34936",
+   "kind": "tournament",
    "name": "CD 68 K25 1ère Edition",
    "image": null,
    "imageIsLogo": false,
@@ -6002,6 +6318,7 @@
   },
   {
    "id": "pickleballfans:35016",
+   "kind": "tournament",
    "name": "DINK & MERRY CHRISTMAS",
    "image": null,
    "imageIsLogo": false,
@@ -6039,6 +6356,7 @@
   },
   {
    "id": "pickleballfans:35054",
+   "kind": "tournament",
    "name": "K25 de Noël",
    "image": null,
    "imageIsLogo": false,
@@ -6076,6 +6394,7 @@
   },
   {
    "id": "pickleballfans:34942",
+   "kind": "tournament",
    "name": "K25 DOUBLE MIXTE – TC AURAY",
    "image": null,
    "imageIsLogo": false,
@@ -6116,6 +6435,7 @@
   },
   {
    "id": "pickleballfans:35053",
+   "kind": "tournament",
    "name": "K25 Neufchâtel en Bray",
    "image": null,
    "imageIsLogo": false,
@@ -6188,10 +6508,12 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:34376",
+   "kind": "tournament",
    "name": "TC NEVERS K100",
    "image": null,
    "imageIsLogo": false,
@@ -6229,6 +6551,7 @@
   },
   {
    "id": "pickleballfans:34588",
+   "kind": "tournament",
    "name": "Tournoi en simple DUPR",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/nlighkor4g5ypjfelo1f.jpg",
    "imageIsLogo": false,
@@ -6269,6 +6592,7 @@
   },
   {
    "id": "pickleball-global:2554",
+   "kind": "tournament",
    "name": "DINK & MERRY CHRISTMAS",
    "image": "https://pickleball.global/media/social_game_photos/17967193851000477756.jpg",
    "imageIsLogo": false,
@@ -6306,6 +6630,7 @@
   },
   {
    "id": "pickleballfans:35477",
+   "kind": "tournament",
    "name": "Tournoi amical Simple Hommes – Lundi 21 décembre – 19h à 21h",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-3.png",
    "imageIsLogo": false,
@@ -6345,6 +6670,7 @@
   },
   {
    "id": "pickleballfans:35071",
+   "kind": "tournament",
    "name": "Americano tous niveaux 22 Décembre (19h-21h)",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-1.png",
    "imageIsLogo": false,
@@ -6382,6 +6708,7 @@
   },
   {
    "id": "pickleballfans:34188",
+   "kind": "tournament",
    "name": "JINGLE BALLS",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/5011-2-768x768.jpg",
    "imageIsLogo": false,
@@ -6419,6 +6746,7 @@
   },
   {
    "id": "raqt:901",
+   "kind": "tournament",
    "name": "BOX 60 December",
    "image": "https://cdn.raqt.com/tournament/Box-60-Dec-eddf9d2a0cdd.w800.webp",
    "imageIsLogo": false,
@@ -6462,6 +6790,7 @@
   },
   {
    "id": "tournated:12134",
+   "kind": "tournament",
    "name": "Grenchen XMAS Fun Tournament",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/7c1576e0-f45e-4cca-ad0a-f6b01ebc9568.webp",
    "imageIsLogo": false,
@@ -6499,6 +6828,7 @@
   },
   {
    "id": "pickleballfans:34782",
+   "kind": "tournament",
    "name": "Open K100 de Noël",
    "image": null,
    "imageIsLogo": false,
@@ -6536,6 +6866,7 @@
   },
   {
    "id": "tournated:12123",
+   "kind": "tournament",
    "name": "Tampereen välipäivien pickleturnaus 27.12.2026",
    "image": null,
    "imageIsLogo": false,
@@ -6573,6 +6904,7 @@
   },
   {
    "id": "pickleballfans:35037",
+   "kind": "tournament",
    "name": "K25 Mirecourt",
    "image": null,
    "imageIsLogo": false,
@@ -6610,6 +6942,7 @@
   },
   {
    "id": "pickleballfans:34943",
+   "kind": "tournament",
    "name": "Tournoi Nouvel An 2027",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/jxqosxsr8tlvsgth0dti.jpg",
    "imageIsLogo": false,
@@ -6647,6 +6980,7 @@
   },
   {
    "id": "tournated:12321",
+   "kind": "tournament",
    "name": "Winter Camp Tournament",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/252527ad-a639-4ac1-a4c7-020b4c53f8a9.png",
    "imageIsLogo": false,
@@ -6684,6 +7018,7 @@
   },
   {
    "id": "raqt:858",
+   "kind": "tournament",
    "name": "The TL Pickleball 50+ Open",
    "image": "https://cdn.raqt.com/tournament/image0-5b5fb2ff3235.w800.webp",
    "imageIsLogo": false,
@@ -6731,6 +7066,7 @@
   },
   {
    "id": "pickleballfans:35479",
+   "kind": "tournament",
    "name": "TMC K25 Pickleball",
    "image": null,
    "imageIsLogo": false,
@@ -6768,6 +7104,7 @@
   },
   {
    "id": "pickleballfans:34631",
+   "kind": "tournament",
    "name": "Tournoi de la Bonne année 1ère édition",
    "image": null,
    "imageIsLogo": false,
@@ -6805,6 +7142,7 @@
   },
   {
    "id": "pickleballfans:34873",
+   "kind": "tournament",
    "name": "PICKLEBALL DEVENTER NEW YEARS OPEN 2027",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1000043048-768x1114.jpg",
    "imageIsLogo": false,
@@ -6842,6 +7180,7 @@
   },
   {
    "id": "raqt:927",
+   "kind": "tournament",
    "name": "NVZ Tour 2027 1ª Tappa Milano",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-24-at-16.29.47-861bfce9b4cf.w800.webp",
    "imageIsLogo": false,
@@ -6894,6 +7233,7 @@
   },
   {
    "id": "pickleballfans:35441",
+   "kind": "tournament",
    "name": "Torneo della Befana",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/17972170028d866e75_5f9c_49b0_aabd_040eb061da4f-768x735.jpg",
    "imageIsLogo": false,
@@ -6937,6 +7277,7 @@
   },
   {
    "id": "pickleballfans:34834",
+   "kind": "tournament",
    "name": "K100 PICKLEBALL TIME 8 / 9 / 10 JANVIER",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-8.png",
    "imageIsLogo": false,
@@ -6974,6 +7315,7 @@
   },
   {
    "id": "pickleballfans:34594",
+   "kind": "tournament",
    "name": "K250 TC RIEZ OCÉAN",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/duq5hnipujwycweekokm.jpg",
    "imageIsLogo": false,
@@ -7052,10 +7394,12 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "raqt:885",
+   "kind": "tournament",
    "name": "Antwerp Pickleball Open",
    "image": "https://cdn.raqt.com/tournament/Antwerp-Pickleball-Open-2027-3-7ab4606c3441.w800.webp",
    "imageIsLogo": false,
@@ -7106,6 +7450,7 @@
   },
   {
    "id": "raqt:903",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES 500 - SIENA",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-06-at-20.53.46-36467d8720e7.w800.webp",
    "imageIsLogo": false,
@@ -7155,6 +7500,7 @@
   },
   {
    "id": "tournated:12230",
+   "kind": "tournament",
    "name": "Uudenvuoden picklenelurit - Eura Sportcenter",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ca4cb8ba-ba21-48f9-9ecc-9b0172d3adad.png",
    "imageIsLogo": false,
@@ -7192,6 +7538,7 @@
   },
   {
    "id": "tournated:12109",
+   "kind": "tournament",
    "name": "Vítkov Cup",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/345d06ba-9bab-4644-ba50-8ea2bbe46a26.jpg",
    "imageIsLogo": false,
@@ -7229,6 +7576,7 @@
   },
   {
    "id": "raqt:749",
+   "kind": "tournament",
    "name": "Pickleball Borås SvPF Elit",
    "image": "https://cdn.raqt.com/tournament/BORA%C3%8C%C2%8AS-OPEN%402x.w800.webp",
    "imageIsLogo": false,
@@ -7277,6 +7625,7 @@
   },
   {
    "id": "raqt:929",
+   "kind": "tournament",
    "name": "4 Seasons Winter",
    "image": "https://cdn.raqt.com/tournament/Cartel-invernal-del-circuito-4Seasons-fd72685fab16.w800.webp",
    "imageIsLogo": false,
@@ -7363,10 +7712,12 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:32509",
+   "kind": "tournament",
    "name": "Game Set Match Doubles Weekend 2027",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/17877252711000060767-768x576.jpg",
    "imageIsLogo": true,
@@ -7418,6 +7769,7 @@
   },
   {
    "id": "pickleballfans:34993",
+   "kind": "tournament",
    "name": "K 100 ECAC Chaumont",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/0ae227ab-2ba4-41ec-aa13-872b3b9e9426.png",
    "imageIsLogo": false,
@@ -7455,6 +7807,7 @@
   },
   {
    "id": "pickleballfans:35058",
+   "kind": "tournament",
    "name": "K25 de Janvier – Dink’it Pickleball",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr.png",
    "imageIsLogo": false,
@@ -7527,10 +7880,12 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "raqt:909",
+   "kind": "tournament",
    "name": "Tornooi Pickleball Tour",
    "image": "https://cdn.raqt.com/tournament/20270116-Pickleball-tornooi-RAQT-16445e4336e9.w800.webp",
    "imageIsLogo": false,
@@ -7581,6 +7936,7 @@
   },
   {
    "id": "pickleballfans:34952",
+   "kind": "tournament",
    "name": "K 100 ETANG SUR ARROUX",
    "image": null,
    "imageIsLogo": false,
@@ -7655,10 +8011,12 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "raqt:898",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES 1000 - ROMA",
    "image": "https://cdn.raqt.com/tournament/copertina-raqt-tappa3-roma-1000-a370755b9aaa.w800.webp",
    "imageIsLogo": false,
@@ -7709,6 +8067,7 @@
   },
   {
    "id": "raqt:884",
+   "kind": "tournament",
    "name": "Harelbeke Pickleball Rats Tournooi",
    "image": "https://cdn.raqt.com/tournament/Capture-366dd2487969.w800.webp",
    "imageIsLogo": false,
@@ -7759,6 +8118,7 @@
   },
   {
    "id": "tournated:12330",
+   "kind": "tournament",
    "name": "Prague Pickleball Open III. 2027",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/bd033dab-829c-44cd-a58b-32e2647cf130.jpeg",
    "imageIsLogo": false,
@@ -7840,10 +8200,12 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:35409",
+   "kind": "tournament",
    "name": "Taradeau Pickleball Téléthon",
    "image": null,
    "imageIsLogo": false,
@@ -7881,6 +8243,7 @@
   },
   {
    "id": "pickleballfans:35060",
+   "kind": "tournament",
    "name": "K100 de Janvier – Dink’it Pickleball",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-1.png",
    "imageIsLogo": false,
@@ -7918,6 +8281,7 @@
   },
   {
    "id": "pickleballfans:34850",
+   "kind": "tournament",
    "name": "K100 PICKLEBALL TIME 29/30/31 JANVIER",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-12.png",
    "imageIsLogo": false,
@@ -7996,10 +8360,12 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "raqt:930",
+   "kind": "tournament",
    "name": "Pickleball Box League",
    "image": "https://cdn.raqt.com/tournament/Logo-box-7e1d022c25f7.w800.webp",
    "imageIsLogo": false,
@@ -8043,6 +8409,7 @@
   },
   {
    "id": "raqt:938",
+   "kind": "tournament",
    "name": "Pink Boxx",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-12-15-at-15.16.29-721bc8927f0b.w800.webp",
    "imageIsLogo": false,
@@ -8088,6 +8455,7 @@
   },
   {
    "id": "pickleballfans:34836",
+   "kind": "tournament",
    "name": "K100 PICKLEBALL TIME 5 /6 /7 Février",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-9.png",
    "imageIsLogo": false,
@@ -8125,6 +8493,7 @@
   },
   {
    "id": "pickleballfans:35073",
+   "kind": "tournament",
    "name": "Open d’Angouleme K100 DUPR 2/3",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/luaczbscgw2pcvyd6le2.png",
    "imageIsLogo": false,
@@ -8164,6 +8533,7 @@
   },
   {
    "id": "pickleballfans:34852",
+   "kind": "tournament",
    "name": "K100 d’hiver de Valencin",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/fixeqxn1qd7ayw9fipgr.png",
    "imageIsLogo": false,
@@ -8234,10 +8604,12 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:35443",
+   "kind": "tournament",
    "name": "Tournoi de Pickleball K100 CTC",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1e844b4c-7be6-4564-b4df-6f1c620c11da.jpg",
    "imageIsLogo": false,
@@ -8275,6 +8647,7 @@
   },
   {
    "id": "pickleballfans:35445",
+   "kind": "tournament",
    "name": "K100 + 50 ans février – Dink’it Picklkeball",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-2.png",
    "imageIsLogo": false,
@@ -8314,6 +8687,7 @@
   },
   {
    "id": "pickleballfans:35390",
+   "kind": "tournament",
    "name": "Circuit K25 Route d’Argent",
    "image": null,
    "imageIsLogo": false,
@@ -8384,10 +8758,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "raqt:905",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES 250 - SIENA",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-06-at-20.53.46-1-b3d5665731aa.w800.webp",
    "imageIsLogo": false,
@@ -8438,6 +8814,7 @@
   },
   {
    "id": "pickleballfans:35004",
+   "kind": "tournament",
    "name": "Love at First Dink Valentine’s Pickleball Tournament",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/valentijntoernooi-768x841.jpg",
    "imageIsLogo": false,
@@ -8514,6 +8891,7 @@
      "url": "https://www.picklebook.org/a/pbi/events/ULzjHbbLw6KbJvcS/book"
     }
    ],
+   "kind": "tournament",
    "countryName": "Ireland"
   },
   {
@@ -8553,6 +8931,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -8592,10 +8971,12 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:35486",
+   "kind": "tournament",
    "name": "Tournoi K100 Mixte de la Saint Valentin",
    "image": null,
    "imageIsLogo": false,
@@ -8635,6 +9016,7 @@
   },
   {
    "id": "pickleballfans:34882",
+   "kind": "tournament",
    "name": "Valentijn Tornooi",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1000043187-768x1077.jpg",
    "imageIsLogo": false,
@@ -8672,6 +9054,7 @@
   },
   {
    "id": "pickleballfans:35480",
+   "kind": "tournament",
    "name": "K500 OPEN SKINUP",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/vthtgcnuxvgrd17qynpe.png",
    "imageIsLogo": false,
@@ -8709,6 +9092,7 @@
   },
   {
    "id": "raqt:913",
+   "kind": "tournament",
    "name": "Nyköping Open",
    "image": "https://cdn.raqt.com/tournament/AB06F6E9-2E68-4555-8706-5CA54B0A5AD2-c7e43165b327.w800.webp",
    "imageIsLogo": false,
@@ -8798,10 +9182,12 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "raqt:788",
+   "kind": "tournament",
    "name": "JOY PICKLEBALL WEEKEND",
    "image": "https://cdn.raqt.com/tournament/21273-b2618c099ee5.w800.webp",
    "imageIsLogo": false,
@@ -8852,6 +9238,7 @@
   },
   {
    "id": "pickleballfans:34838",
+   "kind": "tournament",
    "name": "K25 PICKLEBALL TIME 20/21 FEVRIER",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-10.png",
    "imageIsLogo": false,
@@ -8889,6 +9276,7 @@
   },
   {
    "id": "pickleballfans:35410",
+   "kind": "tournament",
    "name": "K25 Tregunc Pickleball Février",
    "image": null,
    "imageIsLogo": false,
@@ -8926,6 +9314,7 @@
   },
   {
    "id": "tournated:11698",
+   "kind": "tournament",
    "name": "SPT 2027 - 1st Stage - Vitis Schlieren, Zürich",
    "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
    "imageIsLogo": false,
@@ -8963,19 +9352,20 @@
   },
   {
    "id": "raqt:936",
+   "kind": "clinic",
    "name": "NPL Clinics - Pickleball Paule",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-12-15-at-09.16.30-422652b8f93d.w800.webp",
    "imageIsLogo": false,
    "startDate": "2027-02-21",
    "endDate": "2027-02-21",
    "datePrecision": "day",
-   "venue": null,
-   "address": null,
+   "venue": "NPL Clinics – Pickleball Paule",
+   "address": "Nyköping",
    "city": "Nyköping",
    "country": "SE",
-   "lat": 58.7545409,
-   "lng": 17.0120656,
-   "geoPrecision": "city",
+   "lat": 58.754541,
+   "lng": 17.012066,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Nordic Pickleball League",
    "tour": null,
@@ -8995,8 +9385,52 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
+    }
+   ],
    "countryName": "Sweden"
+  },
+  {
+   "id": "pickleballfans:32510",
+   "kind": "clinic",
+   "name": "Pickleball Camp",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/AA876A00-FF8B-4B03-988C-051163595E4F-768x768.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-24",
+   "endDate": "2027-03-01",
+   "datePrecision": "day",
+   "venue": "Darryl Collins",
+   "address": "Mijas",
+   "city": "Mijas",
+   "country": "ES",
+   "lat": 36.555754,
+   "lng": -4.695043,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/pickleball-camp/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "picklebook:tCodnjMl7ce3dimF",
@@ -9039,10 +9473,12 @@
      "url": "https://pickleballfans.eu/nl/tournaments/dutch-open/"
     }
    ],
+   "kind": "tournament",
    "countryName": "Netherlands"
   },
   {
    "id": "pickleballfans:35447",
+   "kind": "tournament",
    "name": "K100 de février – Dink’it Pickleball",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-3.png",
    "imageIsLogo": false,
@@ -9121,6 +9557,7 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -9160,10 +9597,12 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": null
   },
   {
    "id": "raqt:899",
+   "kind": "tournament",
    "name": "GRAND SLAM SINGLES 500 - ROMA",
    "image": "https://cdn.raqt.com/tournament/copertina-raqt-tappa5-roma-500-041b681a8ee8.w800.webp",
    "imageIsLogo": false,
@@ -9214,6 +9653,7 @@
   },
   {
    "id": "pickleballfans:35022",
+   "kind": "tournament",
    "name": "K100 Laneuveville-devant-Nancy",
    "image": null,
    "imageIsLogo": false,
@@ -9251,6 +9691,7 @@
   },
   {
    "id": "pickleballfans:34840",
+   "kind": "tournament",
    "name": "K100 PICKLEBALL TIME 5/6/7 MARS",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-11.png",
    "imageIsLogo": false,
@@ -9288,6 +9729,7 @@
   },
   {
    "id": "pickleballfans:35489",
+   "kind": "tournament",
    "name": "NVZ Tour 2027 – Stage 2 – Winterthur, Switzerland",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-1.jpg",
    "imageIsLogo": false,
@@ -9325,6 +9767,7 @@
   },
   {
    "id": "raqt:730",
+   "kind": "tournament",
    "name": "Pickla Stockholm Open SvPF NIVÅ",
    "image": "https://cdn.raqt.com/tournament/36170097-62ce-418a-ac54-597250759efc.w800.webp",
    "imageIsLogo": false,
@@ -9372,6 +9815,7 @@
   },
   {
    "id": "raqt:917",
+   "kind": "tournament",
    "name": "Pickleball World Challenge CUP 60+",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-16-at-12.17.18-cb8dd86f2df3.w800.webp",
    "imageIsLogo": true,
@@ -9428,6 +9872,7 @@
   },
   {
    "id": "tournated:12030",
+   "kind": "tournament",
    "name": "ICM Group Lithuanian Pickleball Open 2027 powered by JOOLA",
    "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/c7a63c2a-e481-458d-8f3e-86ad5a95977a.webp",
    "imageIsLogo": false,
@@ -9465,6 +9910,7 @@
   },
   {
    "id": "pickleballfans:35482",
+   "kind": "tournament",
    "name": "Open K100 de Printemps AULNAY",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wgtedub158rkphtwjmpe.jpg",
    "imageIsLogo": false,
@@ -9502,6 +9948,7 @@
   },
   {
    "id": "pickleballfans:35041",
+   "kind": "tournament",
    "name": "Tournoi interne (St Eloy, Montaigut, Neuf Eglise et St Gervais)",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/ghlmotg2lprb8uhabzn9.png",
    "imageIsLogo": false,
@@ -9575,10 +10022,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:34564",
+   "kind": "tournament",
    "name": "Burgholzhausen International Open 2027 – Frankfurt",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1793773939TVB_logo_rund-768x792.jpg",
    "imageIsLogo": false,
@@ -9649,10 +10098,12 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": null
   },
   {
    "id": "pickleballfans:35491",
+   "kind": "tournament",
    "name": "NVZ Tour 2027 – Stage 3 – Martina Franca",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-2.jpg",
    "imageIsLogo": false,
@@ -9690,6 +10141,7 @@
   },
   {
    "id": "pickleballfans:32513",
+   "kind": "tournament",
    "name": "3rd Düsseldorf Open",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/1779271783WhatsApp_Image_2026_05_20_at_12.09.03-768x768.jpg",
    "imageIsLogo": false,
@@ -9774,10 +10226,12 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Malta"
   },
   {
    "id": "raqt:906",
+   "kind": "tournament",
    "name": "TPT 2^ STAGE - SIENA",
    "image": "https://cdn.raqt.com/tournament/Untitled-Design-3-ddddc3937e48.w800.webp",
    "imageIsLogo": false,
@@ -9864,10 +10318,12 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:34725",
+   "kind": "tournament",
    "name": "K100 de printemps de Foulain",
    "image": null,
    "imageIsLogo": false,
@@ -9938,6 +10394,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Malta"
   },
   {
@@ -9975,6 +10432,7 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -10012,10 +10470,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "tournated:11720",
+   "kind": "tournament",
    "name": "SPT 2027 - 2nd Stage - Tennis & Squash Grüze, Winterthur",
    "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
    "imageIsLogo": false,
@@ -10053,6 +10513,7 @@
   },
   {
    "id": "pickleballfans:35045",
+   "kind": "tournament",
    "name": "1er tournoi de pickleball de l’ESP Mouscron",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1000043789-768x1004.jpg",
    "imageIsLogo": false,
@@ -10090,6 +10551,7 @@
   },
   {
    "id": "pickleball-global:2571",
+   "kind": "tournament",
    "name": "EPIC 2027 – International Pickleball Italy Open – Carrara | €5,000 PRIZE MONEY",
    "image": "https://pickleball.global/media/social_game_photos/1797498443EPIC_Carrara_campionato_internazionale_di_pickleball.png",
    "imageIsLogo": false,
@@ -10160,6 +10622,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -10197,6 +10660,7 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Norway"
   },
   {
@@ -10236,10 +10700,12 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:35493",
+   "kind": "tournament",
    "name": "NVZ Tour 2027 – Stage 4 – Casalborsetti",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-3.jpg",
    "imageIsLogo": false,
@@ -10312,10 +10778,12 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "tournated:11722",
+   "kind": "tournament",
    "name": "SPT 2027 - 3rd Stage - Racket City, Derendingen, Solothurn",
    "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
    "imageIsLogo": false,
@@ -10388,10 +10856,12 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:35411",
+   "kind": "tournament",
    "name": "Roma Milano Open Tour 1° Round",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042883Roma_1T-768x543.png",
    "imageIsLogo": false,
@@ -10435,6 +10905,7 @@
   },
   {
    "id": "raqt:871",
+   "kind": "tournament",
    "name": "REBALLUTION CUP 2027 (SENIORS)",
    "image": "https://cdn.raqt.com/tournament/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87.w800.webp",
    "imageIsLogo": false,
@@ -10487,6 +10958,7 @@
   },
   {
    "id": "pickleballfans:34856",
+   "kind": "tournament",
    "name": "REBALLUTION CUP 2027 (SENIORS)",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87-768x768.jpg",
    "imageIsLogo": false,
@@ -10526,6 +10998,7 @@
   },
   {
    "id": "raqt:872",
+   "kind": "tournament",
    "name": "REBALLUTION CUP 2027 (AMATEUR)",
    "image": "https://cdn.raqt.com/tournament/f677c326-4a27-4b6e-b03e-d6b024a34d15-e9aab83b00e1.w800.webp",
    "imageIsLogo": false,
@@ -10578,6 +11051,7 @@
   },
   {
    "id": "raqt:873",
+   "kind": "tournament",
    "name": "REBALLUTION CUP 2027 (PRO: 16+, 40+)",
    "image": "https://cdn.raqt.com/tournament/ae3cb7d1-a470-4fd8-8a98-0ecb592fc7e4-f500691d2430.w800.webp",
    "imageIsLogo": false,
@@ -10629,6 +11103,7 @@
   },
   {
    "id": "raqt:870",
+   "kind": "tournament",
    "name": "REBALLUTION CUP 2027 (JUNIORS)",
    "image": "https://cdn.raqt.com/tournament/4da72f33-4ef1-4528-8c33-c600dca6ca38-377e885e11a0.w800.webp",
    "imageIsLogo": false,
@@ -10674,6 +11149,7 @@
   },
   {
    "id": "pickleballfans:35413",
+   "kind": "tournament",
    "name": "Roma Milano Open Tour 2° Round",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042950Milano_2T-768x543.png",
    "imageIsLogo": false,
@@ -10717,6 +11193,7 @@
   },
   {
    "id": "pickleballfans:35055",
+   "kind": "tournament",
    "name": "The Hague Open 2027",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament.jpg",
    "imageIsLogo": false,
@@ -10760,6 +11237,7 @@
   },
   {
    "id": "pickleball-global:2369",
+   "kind": "tournament",
    "name": "WPC SERIES - ISTANBUL",
    "image": "https://pickleball.global/media/social_game_photos/1773899656WPC_SERIES_LOGO.png",
    "imageIsLogo": false,
@@ -10830,10 +11308,12 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
    "id": "pickleballfans:35495",
+   "kind": "tournament",
    "name": "NVZ Tour 2027 – Grand Finals – Trieste",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-4.jpg",
    "imageIsLogo": false,
@@ -10871,6 +11351,7 @@
   },
   {
    "id": "pickleballfans:34216",
+   "kind": "tournament",
    "name": "NRW-Landesmeisterschaften 2027",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/1792029839Logo_Landesmeisterschaften_2027-768x768.jpg",
    "imageIsLogo": false,
@@ -10908,6 +11389,7 @@
   },
   {
    "id": "tournated:11723",
+   "kind": "tournament",
    "name": "Swiss Pickleball Championship 2027",
    "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
    "imageIsLogo": false,
@@ -10936,6 +11418,44 @@
    },
    "note": null,
    "url": "https://tournated.com/tournament/11723",
+   "source": {
+    "id": "tournated",
+    "name": "Tournated"
+   },
+   "alsoListedOn": [],
+   "countryName": "Switzerland"
+  },
+  {
+   "id": "tournated:11756",
+   "kind": "league",
+   "name": "The League 2027",
+   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/c219835b-fc4d-467c-9086-98efc40badd2.webp",
+   "imageIsLogo": false,
+   "startDate": "2027-08-01",
+   "endDate": "2027-11-30",
+   "datePrecision": "day",
+   "venue": "Swiss Pickleball Association",
+   "address": "Zürich",
+   "city": "Zürich",
+   "country": "CH",
+   "lat": 47.3744489,
+   "lng": 8.5410422,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Swiss Pickleball Association",
+   "tour": "Swiss Pickleball Association",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": "2027-01-01T08:00:00.000Z",
+    "closes": "2027-07-25T23:59:00.000Z"
+   },
+   "note": null,
+   "url": "https://tournated.com/tournament/11756",
    "source": {
     "id": "tournated",
     "name": "Tournated"
@@ -10978,6 +11498,7 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Sweden"
   },
   {
@@ -11017,6 +11538,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -11054,6 +11576,7 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
@@ -11091,6 +11614,7 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": null
   },
   {
@@ -11128,10 +11652,12 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2572",
+   "kind": "tournament",
    "name": "EPIC 2027 – Riccione Italy Riviera Open",
    "image": "https://pickleball.global/media/social_game_photos/1797504683Destination_Riccione_2027__Riviera_d_oro.png",
    "imageIsLogo": false,

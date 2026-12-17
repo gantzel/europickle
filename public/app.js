@@ -11,12 +11,12 @@ const state = {
   all: [],
   sources: null,
   view: 'list',
+  kind: 'tournament',
   q: '',
   country: '',
   month: '',
   reg: '',
   fmt: '',
-  source: '',
   past: false,
   calMonth: null, // 'YYYY-MM'
 };
@@ -31,7 +31,8 @@ const STR = {
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
     anyFormat: 'Any format', grpFormat: 'Format', optSingles: 'Singles', optDoubles: 'Doubles', optMixed: 'Mixed doubles', optSenior: 'Senior (50+)', optJunior: 'Junior',
     grpDupr: 'DUPR level', optDupr: 'DUPR-rated', optDuprLo: 'DUPR up to 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
-    allSources: 'All sources', showPast: 'Show past', reset: 'Reset', list: 'List', calendar: 'Calendar', map: 'Map',
+    allSources: 'All sources', tabTournaments: 'Tournaments', tabLeagues: 'Leagues', tabClinics: 'Clinics', aKind: 'Event type',
+    nLeagues: (n) => `${n} league${n > 1 ? 's' : ''}`, nClinics: (n) => `${n} clinic${n > 1 ? 's' : ''}`, showPast: 'Show past', reset: 'Reset', list: 'List', calendar: 'Calendar', map: 'Map',
     aCountry: 'Country', aMonth: 'Month', aReg: 'Registration', aFmt: 'Format and level', aSource: 'Source', aView: 'View', aMap: 'Map of tournaments', close: 'Close',
     footer: "Aggregated from public listings. Always confirm dates and entry details on the organiser's page before you travel.", dataSources: 'Data sources', lastUpdated: 'Last updated {d}',
     statUpcoming: 'upcoming tournaments', statCountries: 'countries', statOpen: 'open for registration',
@@ -56,7 +57,8 @@ const STR = {
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
     anyFormat: 'Alle formater', grpFormat: 'Format', optSingles: 'Single', optDoubles: 'Double', optMixed: 'Mixed double', optSenior: 'Senior (50+)', optJunior: 'Junior',
     grpDupr: 'DUPR-niveau', optDupr: 'DUPR-ratet', optDuprLo: 'DUPR op til 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
-    allSources: 'Alle kilder', showPast: 'Vis afsluttede', reset: 'Nulstil', list: 'Liste', calendar: 'Kalender', map: 'Kort',
+    allSources: 'Alle kilder', tabTournaments: 'Turneringer', tabLeagues: 'Ligaer', tabClinics: 'Clinics', aKind: 'Type',
+    nLeagues: (n) => `${n} ${n > 1 ? 'ligaer' : 'liga'}`, nClinics: (n) => `${n} ${n > 1 ? 'clinics' : 'clinic'}`, showPast: 'Vis afsluttede', reset: 'Nulstil', list: 'Liste', calendar: 'Kalender', map: 'Kort',
     aCountry: 'Land', aMonth: 'Måned', aReg: 'Tilmelding', aFmt: 'Format og niveau', aSource: 'Kilde', aView: 'Visning', aMap: 'Kort over turneringer', close: 'Luk',
     footer: 'Samlet fra offentlige opslag. Tjek altid datoer og tilmelding på arrangørens side, før du rejser.', dataSources: 'Datakilder', lastUpdated: 'Sidst opdateret {d}',
     statUpcoming: 'kommende turneringer', statCountries: 'lande', statOpen: 'åbne for tilmelding',
@@ -156,6 +158,7 @@ function fmtDateTime(iso) {
 }
 
 const place = (t) => [t.venue, t.city].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ');
+const kindOf = (t) => t.kind || 'tournament';
 const end = (t) => t.endDate || (t.datePrecision === 'month' ? monthEnd(t.startDate) : t.startDate);
 const monthEnd = (s) => {
   const d = parseDay(s);
@@ -245,12 +248,12 @@ const formatChips = (t) =>
 function filtered({ ignoreMonth = false } = {}) {
   const q = state.q.trim().toLowerCase();
   return state.all.filter((t) => {
+    if (kindOf(t) !== state.kind) return false;
     if (!state.past && timing(t) === 'past') return false;
     if (state.country && t.country !== state.country) return false;
     if (!ignoreMonth && state.month && !(t.startDate.slice(0, 7) <= state.month && end(t).slice(0, 7) >= state.month)) return false;
     if (state.reg && regState(t) !== state.reg) return false;
     if (state.fmt && !matchesFormat(t, state.fmt)) return false;
-    if (state.source && t.source.id !== state.source && !t.alsoListedOn.some((a) => a.id === state.source)) return false;
     if (q) {
       const hay = [t.name, t.city, t.venue, t.address, t.countryName, cname(t), t.tour, t.organizer, t.level, formatLabels(t).join(' '), t.source.name].join(' ').toLowerCase();
       if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
@@ -311,7 +314,7 @@ function renderList(items) {
   el.innerHTML = [...groups]
     .map(
       ([k, ts]) => `<section class="month">
-        <header class="month__head"><h2>${monthLabel(k)}</h2><span>${STR[LANG].nTournaments(ts.length)}</span></header>
+        <header class="month__head"><h2>${monthLabel(k)}</h2><span>${STR[LANG][{ league: 'nLeagues', clinic: 'nClinics' }[state.kind] || 'nTournaments'](ts.length)}</span></header>
         <div class="grid">${ts.map(card).join('')}</div>
       </section>`
     )
@@ -574,25 +577,21 @@ function fillSelect(sel, options) {
 }
 
 function buildFilters() {
-  const visible = state.all.filter((t) => state.past || timing(t) !== 'past');
+  const visible = state.all.filter((t) => kindOf(t) === state.kind && (state.past || timing(t) !== 'past'));
   const countries = [...new Map(visible.filter((t) => t.country).map((t) => [t.country, cname(t)])).entries()].sort((a, b) => a[1].localeCompare(b[1], LOCALE));
   fillSelect($('#f-country'), countries.map(([c, n]) => [c, `${flag(c)} ${n} (${visible.filter((t) => t.country === c).length})`]));
   const months = [...new Set(visible.map((t) => monthKey(t.startDate)))].sort();
   fillSelect($('#f-month'), months.map((m) => [m, monthLabel(m)]));
-  const srcs = [...new Map(state.all.flatMap((t) => [[t.source.id, t.source.name], ...t.alsoListedOn.map((a) => [a.id, a.name])])).entries()].sort((a, b) =>
-    a[1].localeCompare(b[1], 'en', { sensitivity: 'base' })
-  );
-  fillSelect($('#f-source'), srcs.map(([id, n]) => [id, n]));
   $('#f-country').value = state.country;
   $('#f-month').value = state.month;
-  $('#f-source').value = state.source;
 }
 
 function syncUrl() {
   const p = new URLSearchParams();
-  for (const k of ['q', 'country', 'month', 'reg', 'fmt', 'source']) if (state[k]) p.set(k, state[k]);
+  for (const k of ['q', 'country', 'month', 'reg', 'fmt']) if (state[k]) p.set(k, state[k]);
   if (state.past) p.set('past', '1');
   if (state.view !== 'list') p.set('view', state.view);
+  if (state.kind !== 'tournament') p.set('kind', state.kind);
   if (new URLSearchParams(location.search).has('lang')) p.set('lang', LANG);
   const qs = p.toString();
   history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
@@ -600,20 +599,27 @@ function syncUrl() {
 
 function readUrl() {
   const p = new URLSearchParams(location.search);
-  for (const k of ['q', 'country', 'month', 'reg', 'fmt', 'source']) state[k] = p.get(k) || '';
+  for (const k of ['q', 'country', 'month', 'reg', 'fmt']) state[k] = p.get(k) || '';
   state.past = p.get('past') === '1';
   state.view = ['list', 'calendar', 'map'].includes(p.get('view')) ? p.get('view') : 'list';
+  state.kind = ['league', 'clinic'].includes(p.get('kind')) ? p.get('kind') : 'tournament';
 }
 
 function render() {
   const items = filtered();
-  const upcoming = state.all.filter((t) => timing(t) !== 'past');
+  const upcomingAll = state.all.filter((t) => timing(t) !== 'past');
+  const upcoming = upcomingAll.filter((t) => kindOf(t) === 'tournament');
+  $$('.kinds button').forEach((b) => {
+    b.setAttribute('aria-selected', String(b.dataset.kind === state.kind));
+    const n = upcomingAll.filter((t) => kindOf(t) === b.dataset.kind).length;
+    $('small', b).textContent = n ? String(n) : '';
+  });
   const open = upcoming.filter((t) => regState(t) === 'open').length;
   const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
   $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr('statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
 
-  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt'], ['#f-source', 'source']]) $(id).classList.toggle('is-set', !!state[key]);
-  $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.fmt || state.source || state.past);
+  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt']]) $(id).classList.toggle('is-set', !!state[key]);
+  $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.fmt || state.past);
 
   $$('.seg button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.view === state.view)));
   $('#view-list').hidden = state.view !== 'list';
@@ -627,7 +633,7 @@ function render() {
 }
 
 function reset() {
-  Object.assign(state, { q: '', country: '', month: '', reg: '', fmt: '', source: '', past: false });
+  Object.assign(state, { q: '', country: '', month: '', reg: '', fmt: '', past: false });
   $('#q').value = '';
   $('#f-reg').value = '';
   $('#f-fmt').value = '';
@@ -645,7 +651,7 @@ function bind() {
       render();
     }, 120);
   });
-  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt'], ['#f-source', 'source']]) {
+  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt']]) {
     $(id).addEventListener('change', (e) => {
       state[key] = e.target.value;
       if (key === 'month' && e.target.value) state.calMonth = e.target.value;
@@ -659,6 +665,16 @@ function bind() {
   });
   $('#f-reset').addEventListener('click', reset);
   $$('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  $$('.kinds button').forEach((b) =>
+    b.addEventListener('click', () => {
+      if (state.kind === b.dataset.kind) return;
+      state.kind = b.dataset.kind;
+      state.country = state.month = '';
+      state.calMonth = null;
+      buildFilters();
+      render();
+    })
+  );
   $$('.seg button').forEach((b) =>
     b.addEventListener('click', () => {
       state.view = b.dataset.view;

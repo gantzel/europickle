@@ -316,3 +316,16 @@ a { color: inherit; }
 .legend span { display: flex; align-items: center; gap: 8px; }
 .legend__pin { display: inline-block; width: 12px; height: 12px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--ink); border: 2px solid var(--ball); }
 .legend__pin.is-open { background: var(--open); }
+
+/* ---------- event-type tabs ---------- */
+.kinds { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter); overflow-x: auto; scrollbar-width: none; }
+.kinds::-webkit-scrollbar { display: none; }
+.kinds button { position: relative; display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; height: 46px; padding: 0 12px; font: 600 15px/1 var(--display); color: var(--muted); cursor: pointer; white-space: nowrap; }
+.kinds button:hover { color: var(--ink); }
+.kinds button[aria-selected='true'] { color: var(--ink); }
+.kinds button[aria-selected='true']::after { content: ''; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 3px; border-radius: 3px 3px 0 0; background: var(--ink); }
+.kinds small { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: #ecebe4; color: var(--ink-2); font: 600 11px/20px Inter, system-ui, sans-serif; text-align: center; }
+.kinds small:empty { display: none; }
+.kinds button[aria-selected='true'] small { background: var(--ball); color: var(--ball-ink); }
+.kinds button:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; border-radius: 8px; }
+@media (min-width: 768px) { .kinds { margin: 0; padding: 0; } }

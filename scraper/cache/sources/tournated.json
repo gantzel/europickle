@@ -1,6 +1,7 @@
 [
  {
   "id": "tournated:9599",
+  "kind": "tournament",
   "name": "RTA Pickleball Clinics - Arlberg Pickleball Championship 2026",
   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/9957fc68-0cc5-4338-bbd1-bd7003722733-beitragsbild_loOTlit7e.webp",
   "imageIsLogo": false,
@@ -38,6 +39,7 @@
  },
  {
   "id": "tournated:8525",
+  "kind": "tournament",
   "name": "RTA European Finals - Arlberg Pickleball Championship 2026",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ab5b9411-5b12-404e-a75a-3172e5e289ff.png",
   "imageIsLogo": false,
@@ -75,6 +77,7 @@
  },
  {
   "id": "tournated:9820",
+  "kind": "tournament",
   "name": "Amateur Team Event - Arlberg Pickleball Championship 2026",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/cac98bdb-b9b8-4775-b97f-e84dfa04ebbe.webp",
   "imageIsLogo": false,
@@ -112,6 +115,7 @@
  },
  {
   "id": "tournated:12134",
+  "kind": "tournament",
   "name": "Grenchen XMAS Fun Tournament",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/7c1576e0-f45e-4cca-ad0a-f6b01ebc9568.webp",
   "imageIsLogo": false,
@@ -149,6 +153,7 @@
  },
  {
   "id": "tournated:11698",
+  "kind": "tournament",
   "name": "SPT 2027 - 1st Stage - Vitis Schlieren, Zürich",
   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
   "imageIsLogo": false,
@@ -186,6 +191,7 @@
  },
  {
   "id": "tournated:11720",
+  "kind": "tournament",
   "name": "SPT 2027 - 2nd Stage - Tennis & Squash Grüze, Winterthur",
   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
   "imageIsLogo": false,
@@ -223,6 +229,7 @@
  },
  {
   "id": "tournated:11722",
+  "kind": "tournament",
   "name": "SPT 2027 - 3rd Stage - Racket City, Derendingen, Solothurn",
   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
   "imageIsLogo": false,
@@ -260,6 +267,7 @@
  },
  {
   "id": "tournated:11723",
+  "kind": "tournament",
   "name": "Swiss Pickleball Championship 2027",
   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
   "imageIsLogo": false,
@@ -296,7 +304,46 @@
   "alsoListedOn": []
  },
  {
+  "id": "tournated:11756",
+  "kind": "league",
+  "name": "The League 2027",
+  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/c219835b-fc4d-467c-9086-98efc40badd2.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-08-01",
+  "endDate": "2027-11-30",
+  "datePrecision": "day",
+  "venue": "Swiss Pickleball Association",
+  "address": "Zürich",
+  "city": "Zürich",
+  "country": "CH",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Swiss Pickleball Association",
+  "tour": "Swiss Pickleball Association",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2027-01-01T08:00:00.000Z",
+   "closes": "2027-07-25T23:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/11756",
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "tournated:12321",
+  "kind": "tournament",
   "name": "Winter Camp Tournament",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/252527ad-a639-4ac1-a4c7-020b4c53f8a9.png",
   "imageIsLogo": false,
@@ -334,6 +381,7 @@
  },
  {
   "id": "tournated:12109",
+  "kind": "tournament",
   "name": "Vítkov Cup",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/345d06ba-9bab-4644-ba50-8ea2bbe46a26.jpg",
   "imageIsLogo": false,
@@ -371,6 +419,7 @@
  },
  {
   "id": "tournated:12330",
+  "kind": "tournament",
   "name": "Prague Pickleball Open III. 2027",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/bd033dab-829c-44cd-a58b-32e2647cf130.jpeg",
   "imageIsLogo": false,
@@ -408,6 +457,7 @@
  },
  {
   "id": "tournated:12126",
+  "kind": "tournament",
   "name": "Estonian Winter Cup 2026",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/7e18d84d-d7cc-4b17-ba3d-ceefd94bb282.jpg",
   "imageIsLogo": false,
@@ -445,6 +495,7 @@
  },
  {
   "id": "tournated:12123",
+  "kind": "tournament",
   "name": "Tampereen välipäivien pickleturnaus 27.12.2026",
   "image": null,
   "imageIsLogo": false,
@@ -482,6 +533,7 @@
  },
  {
   "id": "tournated:12230",
+  "kind": "tournament",
   "name": "Uudenvuoden picklenelurit - Eura Sportcenter",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ca4cb8ba-ba21-48f9-9ecc-9b0172d3adad.png",
   "imageIsLogo": false,
@@ -518,7 +570,46 @@
   "alsoListedOn": []
  },
  {
+  "id": "tournated:11217",
+  "kind": "league",
+  "name": "Pikl.lt komandinė rudens lyga",
+  "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/b2ff0b35-200c-41d3-a5a1-c6e9cac98d51-ChatGPT_Image_Jul_21__2026__12_32_38_PM_Ttgytf2Wh.png",
+  "imageIsLogo": false,
+  "startDate": "2026-09-20",
+  "endDate": "2026-12-20",
+  "datePrecision": "day",
+  "venue": "PlayDate Social Club",
+  "address": null,
+  "city": "Vilnius",
+  "country": "LT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Lithuania",
+  "tour": "Pickleball Lithuania",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-07-21T08:29:00.000Z",
+   "closes": "2026-08-20T16:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/11217",
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "tournated:12030",
+  "kind": "tournament",
   "name": "ICM Group Lithuanian Pickleball Open 2027 powered by JOOLA",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/c7a63c2a-e481-458d-8f3e-86ad5a95977a.webp",
   "imageIsLogo": false,
@@ -556,6 +647,7 @@
  },
  {
   "id": "tournated:12029",
+  "kind": "tournament",
   "name": "Rzeszów Open PPT 50",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/2f749c1c-2693-4b32-a59b-67666ddd3c1d.jpeg",
   "imageIsLogo": false,
@@ -593,6 +685,7 @@
  },
  {
   "id": "tournated:12195",
+  "kind": "tournament",
   "name": "РІЗДВЯНИЙ КУБОК з ПІКЛБОЛУ, 2026",
   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/a5a0691f-34a0-40d5-83d9-c33c20757d3f.jpg",
   "imageIsLogo": false,

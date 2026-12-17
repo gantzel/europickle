@@ -88,3 +88,7 @@ All 12 EPF member federations from the original candidate list were investigated
 ## Format & level tags
 
 Each tournament can carry `formats` (singles, doubles, mixed, senior, junior, dupr) and a `dupr` {min,max} range, computed in `scraper/lib/formats.mjs` for every source. Tags come only from what a source states: structured category data (RAQT classes: type, gender, age and DUPR limits; Pickleball England's DUPR field) or explicit words in the name, tour or category names (multilingual). Nothing is guessed; tournaments without such signals get no tags.
+
+## Tournaments, leagues and clinics
+
+Every record has a `kind`: `tournament`, `league` (anything running over 60 days: season-long leagues and ladders, listed as one entry because sources don't publish the individual match days as separate events) or `clinic` (the source says so, or the name says clinic/camp/workshop without a competition word such as tournament/open/cup). The site shows them in separate tabs; records of different kinds are never merged.

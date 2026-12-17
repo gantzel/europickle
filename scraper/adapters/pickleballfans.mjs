@@ -14,9 +14,9 @@ import { clean, decodeEntities } from '../lib/util.mjs';
 const LIST = 'https://pickleballfans.eu/nl/tournaments/';
 
 // Things the source lists that are not competitions.
-const NON_COMPETITION = /\b(clinics?|camp|training|social play|trip|travel|workshop|stage de|initiation|cours)\b/i;
+const CLINIC = /\b(clinics?|camps?|training|workshop|stage de|initiation|cours)\b/i;
+const NOT_AN_EVENT = /\b(social play|trip|travel)\b/i; // holidays and open play: not listed at all
 const STATUS = { open: 'open', binnenkort: 'upcoming', gesloten: 'closed', vol: 'closed' };
-const MAX_DAYS = 60; // longer "events" are ongoing ladders or leagues, not tournaments
 
 // Keep a city or address only if it is written in a script used in Europe (Latin, Greek or Cyrillic).
 // The source sometimes geocodes to the wrong place, for example a French event with a Thai city name.
@@ -49,15 +49,17 @@ export default {
       const start = (e.start || '').slice(0, 10);
       const end = (e.end || e.start || '').slice(0, 10);
       if (!name || !start) continue;
-      if (e.soort_lbl === 'Clinic' || NON_COMPETITION.test(name) || days(start, end) > MAX_DAYS) {
+      if (NOT_AN_EVENT.test(name)) {
         skipped++;
         continue;
       }
+      const isClinic = e.soort_lbl === 'Clinic' || CLINIC.test(name);
       const v = e.venues?.[0] || {};
       const country = (e.land || '').toUpperCase() || null;
       out.push({
         sourceId: String(e.id),
         name,
+        kind: isClinic ? 'clinic' : undefined,
         url: e.url,
         image: posters.get(e.slug) || null,
         startDate: start,
@@ -73,7 +75,7 @@ export default {
         registrationStatus: STATUS[e.status] ?? null,
       });
     }
-    log(`${events.length} events listed, ${out.length} competitions, ${skipped} clinics/camps/trips/long-running skipped, ${posters.size} posters`);
+    log(`${events.length} events listed, ${out.length} competitions, ${skipped} trips/social play skipped, ${posters.size} posters`);
     return { tournaments: out };
   },
 };
