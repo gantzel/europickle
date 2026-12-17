@@ -31,7 +31,7 @@ Status as of 17 Dec 2026. Order = merge priority.
 
 | Source | Method | Status |
 |---|---|---|
-| **RAQT** raqt.com | Public listing (`/en?page=N`) and detail pages embed tournament JSON in the server-rendered query cache. The `/bff/` API is robots-disallowed and not used. | ✅ 29 |
+| **RAQT** raqt.com | Public listing (`/en?page=N`) and detail pages embed tournament JSON in the server-rendered query cache. The `/bff/` API is robots-disallowed and not used. | ✅ 29 ¹ |
 | **RTA Pickleball Tour** | WordPress REST API for the list and images, plus the rendered cards for dates and venue. Crawl-delay 10 s honoured. | ✅ 3 |
 | **Tournated** tournated.com | Server-rendered listing `/tournaments?sport=6&country=XX`, one request per European country (URLs from its own sitemap). Covers federations in Latvia, Lithuania, Estonia, Poland, Ukraine, Czechia, Finland and Switzerland. | ✅ 19 |
 | **PickleBook** picklebook.org | Public GeoJSON behind the Event locator map, with coordinates and registration stage. Competitions only; training sessions are skipped. | ✅ 12 |
@@ -51,6 +51,8 @@ Status as of 17 Dec 2026. Order = merge priority.
 | Svenska Pickleballförbundet | Wix, rendered client-side. The Swedish tour is covered by RAQT. | ⛔ (covered) |
 | Slovak Pickleball | Wix, rendered client-side. | ⛔ |
 | Georgian Pickleball Federation | Static page with no upcoming events. | ⛔ |
+
+¹ RAQT sometimes answers 403 to GitHub's data-centre IPs, while the same request works from a home connection. When that happens the last good RAQT data is kept, marked stale, and still merges with the other sources. It is not worked around.
 
 Latvia's federation page links to Tournated, so it's covered there. Every run re-checks the live sources; `sources.json` and the site's **Data sources** panel show the current state.
 

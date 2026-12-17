@@ -1,0 +1,107 @@
+[
+ {
+  "id": "rta:4185",
+  "name": "Amateur Team Event – Arlberg Pickleball Championship 2026",
+  "image": "https://rtapickleballtour.com/wp-content/uploads/2024/12/Logo-APC-Team-Event-500px.webp",
+  "imageIsLogo": false,
+  "startDate": "2026-12-18",
+  "endDate": "2026-12-20",
+  "datePrecision": "day",
+  "venue": "Arlberg WellCom",
+  "address": null,
+  "city": "St. Anton am Arlberg",
+  "country": "AT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "RTA Pickleball Tour",
+  "tour": "RTA Fun Events",
+  "level": null,
+  "courts": 6,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://rtapickleballtour.com/tournaments/amateur-team-event-arlberg-pickleball-championship-2026/",
+  "source": {
+   "id": "rta",
+   "name": "RTA Pickleball Tour"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "rta:4183",
+  "name": "Pickleball Clinics Pickle & Ski 2026",
+  "image": "https://rtapickleballtour.com/wp-content/uploads/2024/12/Logo-PickleSki-500px.webp",
+  "imageIsLogo": false,
+  "startDate": "2026-12-13",
+  "endDate": "2026-12-17",
+  "datePrecision": "day",
+  "venue": "Arlberg WellCom",
+  "address": null,
+  "city": "St. Anton am Arlberg",
+  "country": "AT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "RTA Pickleball Tour",
+  "tour": "RTA Academy",
+  "level": null,
+  "courts": 6,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://rtapickleballtour.com/tournaments/pickle-ski-2026/",
+  "source": {
+   "id": "rta",
+   "name": "RTA Pickleball Tour"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "rta:2798",
+  "name": "Arlberg Pickleball Championship 2026",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2026-12-18",
+  "endDate": "2026-12-20",
+  "datePrecision": "day",
+  "venue": "Arlberg WellCom",
+  "address": null,
+  "city": "St. Anton am Arlberg",
+  "country": "AT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "RTA Pickleball Tour",
+  "tour": "RTA Pro Tour",
+  "level": "Arlberg Pickleball Championship",
+  "courts": 6,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://rtapickleballtour.com/tournaments/arlberg-pickleball-championship-2026/",
+  "source": {
+   "id": "rta",
+   "name": "RTA Pickleball Tour"
+  },
+  "alsoListedOn": []
+ }
+]

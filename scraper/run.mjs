@@ -126,17 +126,22 @@ const geocoder = await createGeocoder(join(ROOT, 'scraper', 'cache', 'geocode.js
 const sourceReports = [];
 const perSource = new Map();
 
+// Each source's own last good events (before merging) live in scraper/cache/sources/<id>.json,
+// so a skipped or failing source can be carried over and re-merged cleanly.
+const SNAP_DIR = join(ROOT, 'scraper', 'cache', 'sources');
+await mkdir(SNAP_DIR, { recursive: true });
+async function lastGood(id) {
+  const snap = await readJson(join(SNAP_DIR, `${id}.json`), null);
+  if (snap) return snap;
+  // first run after upgrading: fall back to the published file (this source's own records only)
+  return prevT.tournaments.filter((t) => t.source.id === id).map((t) => ({ ...t, alsoListedOn: [], stale: undefined }));
+}
+
 for (const adapter of adapters) {
   const prevReport = prevS.sources.find((s) => s.id === adapter.id);
   if (only.length && !only.includes(adapter.id)) {
     if (prevReport) sourceReports.push(prevReport);
-    // Carry over last run's events; forget links to sources being re-run now so they can merge in again.
-    perSource.set(
-      adapter.id,
-      prevT.tournaments
-        .filter((t) => t.source.id === adapter.id)
-        .map((t) => ({ ...t, alsoListedOn: t.alsoListedOn.filter((a) => !only.includes(a.id)) }))
-    );
+    perSource.set(adapter.id, await lastGood(adapter.id));
     continue;
   }
   const logLines = [];
@@ -154,11 +159,12 @@ for (const adapter of adapters) {
     if (dropped) log(`${dropped} draft(s) dropped for missing name/date/url`);
     // A source that had events last time and suddenly returns none was most likely
     // served a block/challenge page or changed its layout — don't wipe its data.
-    const prevCount = prevT.tournaments.filter((t) => t.source.id === adapter.id).length;
+    const prevCount = (await lastGood(adapter.id)).length;
     if (!items.length && !res.status && prevCount > 0) {
       throw new Error(`returned 0 tournaments (had ${prevCount} last run) — page probably blocked or changed; keeping last good data`);
     }
     perSource.set(adapter.id, items);
+    await writeFile(join(SNAP_DIR, `${adapter.id}.json`), JSON.stringify(items, null, 1));
     Object.assign(report, {
       status: res.status || (items.length ? 'ok' : 'empty'),
       count: items.length,
@@ -168,7 +174,7 @@ for (const adapter of adapters) {
   } catch (err) {
     log(`FAILED: ${err.message}`);
     // keep the last good data for this source, flagged as stale
-    const stale = prevT.tournaments.filter((t) => t.source.id === adapter.id).map((t) => ({ ...t, stale: true }));
+    const stale = (await lastGood(adapter.id)).map((t) => ({ ...t, stale: true }));
     perSource.set(adapter.id, stale);
     Object.assign(report, {
       status: err.status === 403 || err.name === 'RobotsDisallowedError' ? 'blocked' : 'error',
@@ -191,11 +197,8 @@ for (const adapter of adapters) {
 // Merge in registry order (priority), de-duplicating across sources.
 const merged = [];
 for (const adapter of adapters) {
-  for (const t of perSource.get(adapter.id) || []) {
-    if (t.alsoListedOn.length && only.length && !only.includes(adapter.id)) {
-      merged.push(t); // carried over with its existing merges intact
-      continue;
-    }
+  for (const src of perSource.get(adapter.id) || []) {
+    const t = { ...structuredClone(src), alsoListedOn: [] }; // merges are always recomputed from scratch
     // Best-scoring existing event from another source that hasn't already absorbed one from this source.
     let dupe = null, best = 0;
     for (const m of merged) {

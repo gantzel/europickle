@@ -1,0 +1,37 @@
+[
+ {
+  "id": "pickleball-ireland:155",
+  "name": "Munster Open 2027",
+  "image": "https://www.pickleballireland.ie/wp-content/uploads/2026/10/Pickleball-Ireland-2027-event-poster.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-02-13",
+  "endDate": "2027-02-14",
+  "datePrecision": "day",
+  "venue": "MTU (North Campus)",
+  "address": "Dromtacker",
+  "city": "Tralee",
+  "country": "IE",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Ireland",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.picklebook.org/a/pbi/events/ULzjHbbLw6KbJvcS/book",
+  "source": {
+   "id": "pickleball-ireland",
+   "name": "Pickleball Ireland"
+  },
+  "alsoListedOn": []
+ }
+]

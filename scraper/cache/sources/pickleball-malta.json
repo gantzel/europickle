@@ -1,0 +1,142 @@
+[
+ {
+  "id": "pickleball-malta:1126",
+  "name": "DUTCH JUNIOR OPEN – FEBRUARY 2027",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-02-27",
+  "endDate": "2027-02-28",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": null,
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball-malta.com/index.php/event/dutch-junior-open-february-2027/",
+  "source": {
+   "id": "pickleball-malta",
+   "name": "Pickleball Malta"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-malta:1116",
+  "name": "FRANKFURT OPEN – MARCH 2027",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-03-12",
+  "endDate": "2027-03-14",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": null,
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball-malta.com/index.php/event/frankfurt-open-march-2027/",
+  "source": {
+   "id": "pickleball-malta",
+   "name": "Pickleball Malta"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-malta:1118",
+  "name": "NATIONAL SINGLES & DOUBLES TOURNAMENT – MARCH 2027",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-03-13",
+  "endDate": "2027-03-14",
+  "datePrecision": "day",
+  "venue": "Pickleball HUB MT – Gharghur",
+  "address": "Triq Stiefnu Zerafa",
+  "city": "Gharghur",
+  "country": "MT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball-malta.com/index.php/event/national-singles-tournament-march-2027/",
+  "source": {
+   "id": "pickleball-malta",
+   "name": "Pickleball Malta"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-malta:1122",
+  "name": "MALTA PICKLEBALL SANCTIONED TOURNAMENT – APRIL 2027",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-04-02",
+  "endDate": "2027-04-04",
+  "datePrecision": "day",
+  "venue": "Pickleball HUB MT – Gharghur",
+  "address": "Triq Stiefnu Zerafa",
+  "city": "Gharghur",
+  "country": "MT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Steffi Pace Girard",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball-malta.com/index.php/event/malta-pickleball-sanctioned-tournament-april-2027/",
+  "source": {
+   "id": "pickleball-malta",
+   "name": "Pickleball Malta"
+  },
+  "alsoListedOn": []
+ }
+]

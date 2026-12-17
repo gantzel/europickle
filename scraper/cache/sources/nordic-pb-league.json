@@ -1,0 +1,248 @@
+[
+ {
+  "id": "nordic-pb-league:NPL 2027 – Nyköping Open",
+  "name": "NPL 2027 – Nyköping Open",
+  "image": "https://www.nordicpbleague.com/assets/npl-event-2027-1.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-02-19",
+  "endDate": "2027-02-21",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": "Nyköping",
+  "country": null,
+  "countryHint": [
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "IS"
+  ],
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Nordic Pickleball League",
+  "tour": "Nordic Pickleball League",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.nordicpbleague.com/#tour",
+  "source": {
+   "id": "nordic-pb-league",
+   "name": "Nordic Pickleball League"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "nordic-pb-league:NPL 2027 – Trondheim Open",
+  "name": "NPL 2027 – Trondheim Open",
+  "image": "https://www.nordicpbleague.com/assets/npl-event-2027-3.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-05-01",
+  "endDate": null,
+  "datePrecision": "month",
+  "venue": null,
+  "address": null,
+  "city": "Trondheim",
+  "country": null,
+  "countryHint": [
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "IS"
+  ],
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Nordic Pickleball League",
+  "tour": "Nordic Pickleball League",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": "Exact dates to be announced",
+  "url": "https://www.nordicpbleague.com/#tour",
+  "source": {
+   "id": "nordic-pb-league",
+   "name": "Nordic Pickleball League"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "nordic-pb-league:NPL 2027 – Hillerød Open",
+  "name": "NPL 2027 – Hillerød Open",
+  "image": "https://www.nordicpbleague.com/assets/npl-event-2027-4.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-06-11",
+  "endDate": "2027-06-13",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": "Hillerød",
+  "country": null,
+  "countryHint": [
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "IS"
+  ],
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Nordic Pickleball League",
+  "tour": "Nordic Pickleball League",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.nordicpbleague.com/#tour",
+  "source": {
+   "id": "nordic-pb-league",
+   "name": "Nordic Pickleball League"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "nordic-pb-league:NPL 2027 – Kalmar Open",
+  "name": "NPL 2027 – Kalmar Open",
+  "image": "https://www.nordicpbleague.com/assets/npl-event-2027-5.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-08-06",
+  "endDate": "2027-08-08",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": "Kalmar",
+  "country": null,
+  "countryHint": [
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "IS"
+  ],
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Nordic Pickleball League",
+  "tour": "Nordic Pickleball League",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.nordicpbleague.com/#tour",
+  "source": {
+   "id": "nordic-pb-league",
+   "name": "Nordic Pickleball League"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "nordic-pb-league:NPL 2027 – Aarhus Open",
+  "name": "NPL 2027 – Aarhus Open",
+  "image": "https://www.nordicpbleague.com/assets/npl-event-2027-6.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-09-01",
+  "endDate": null,
+  "datePrecision": "month",
+  "venue": null,
+  "address": null,
+  "city": "Aarhus",
+  "country": null,
+  "countryHint": [
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "IS"
+  ],
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Nordic Pickleball League",
+  "tour": "Nordic Pickleball League",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": "Exact dates to be announced",
+  "url": "https://www.nordicpbleague.com/#tour",
+  "source": {
+   "id": "nordic-pb-league",
+   "name": "Nordic Pickleball League"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "nordic-pb-league:NPL 2027 – The Grand Final",
+  "name": "NPL 2027 – The Grand Final",
+  "image": "https://www.nordicpbleague.com/assets/npl-event-2027-7.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-11-01",
+  "endDate": null,
+  "datePrecision": "month",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": null,
+  "countryHint": [
+   "SE",
+   "NO",
+   "DK",
+   "FI",
+   "IS"
+  ],
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Nordic Pickleball League",
+  "tour": "Nordic Pickleball League",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": "Host city to be announced",
+  "url": "https://www.nordicpbleague.com/#tour",
+  "source": {
+   "id": "nordic-pb-league",
+   "name": "Nordic Pickleball League"
+  },
+  "alsoListedOn": []
+ }
+]
