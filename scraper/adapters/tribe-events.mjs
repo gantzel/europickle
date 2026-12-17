@@ -118,3 +118,12 @@ export const serbia = tribeEvents({
   defaultCountry: 'RS',
   include: competitionsOnly,
 });
+
+export const germany = tribeEvents({
+  id: 'dpv',
+  name: 'Deutscher Pickleball Verband',
+  homepage: 'https://deutscher-pickleball-verband.de/events/',
+  base: 'https://deutscher-pickleball-verband.de',
+  defaultCountry: 'DE',
+  include: competitionsOnly,
+});

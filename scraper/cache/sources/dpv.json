@@ -1,0 +1,37 @@
+[
+ {
+  "id": "dpv:1573",
+  "name": "3. Düsseldorf Open",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-03-13",
+  "endDate": "2027-03-14",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": null,
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "SFD75 Düsseldorf",
+  "tour": "Turnier",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball.global/tour/3rd-d--sseldorf-open-2440/about",
+  "source": {
+   "id": "dpv",
+   "name": "Deutscher Pickleball Verband"
+  },
+  "alsoListedOn": []
+ }
+]

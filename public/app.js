@@ -421,11 +421,11 @@ function renderSources() {
           </div>`;
         })
         .join('')}
-      <div class="src">
+      ${s.candidates?.length ? `<div class="src">
         <div class="src__head"><strong>Not investigated yet</strong></div>
         <p>Member federations of the European Pickleball Federation whose sites haven't been checked for a calendar yet:</p>
         <ul class="cands">${s.candidates.map((c) => `<li>${flag(c.country)} <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a></li>`).join('')}</ul>
-      </div>
+      </div>` : ''}
     </div>`;
 }
 

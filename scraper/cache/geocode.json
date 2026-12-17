@@ -458,5 +458,22 @@
   "city": null,
   "country": "AT",
   "type": "state"
- }
+ },
+ "ซอยศิริไพบูลย์, 50000 เทศบาลนครเชียงใหม่, france|fr": null,
+ "50000 เทศบาลนครเชียงใหม่, france|fr": null,
+ "taradeau, france|fr": {
+  "lat": 43.4543397,
+  "lng": 6.4273623,
+  "city": "Taradeau",
+  "country": "FR",
+  "type": "village"
+ },
+ "angoulême, france|fr": {
+  "lat": 45.6484505,
+  "lng": 0.1561947,
+  "city": "Angoulême",
+  "country": "FR",
+  "type": "city"
+ },
+ "pickleball time, france|fr": null
 }

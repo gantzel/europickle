@@ -27,7 +27,7 @@ public/                   the website (index.html, styles.css, app.js, data/)
 
 ## Sources — how each exposes data
 
-Status as of 17 Dec 2026. Order = merge priority.
+Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them upcoming. Order = merge priority.
 
 | Source | Method | Status |
 |---|---|---|
@@ -35,8 +35,10 @@ Status as of 17 Dec 2026. Order = merge priority.
 | **RTA Pickleball Tour** | WordPress REST API for the list and images, plus the rendered cards for dates and venue. Crawl-delay 10 s honoured. | ✅ 3 |
 | **Tournated** tournated.com | Server-rendered listing `/tournaments?sport=6&country=XX`, one request per European country (URLs from its own sitemap). Covers federations in Latvia, Lithuania, Estonia, Poland, Ukraine, Czechia, Finland and Switzerland. | ✅ 19 |
 | **PickleBook** picklebook.org | Public GeoJSON behind the Event locator map, with coordinates and registration stage. Competitions only; training sessions are skipped. | ✅ 12 |
+| **PickleballFans** pickleballfans.eu | Public list page: the event JSON it embeds (`#pbfv2-events-data`) with venue coordinates, organiser and status. Clinics, camps and trips are skipped, and non-European city or address text is dropped. `/wp-json/` is robots-disallowed and not used. Main source for France's K25/K100 circuit. | ✅ 90 (62 unique) |
 | **Pickleball England** | Three TablePress HTML tables. | ✅ 15 |
 | **Pickleball Scotland** | The Yoast sitemap of event posts, then each post page's Start/Finish/Venue fields. `/wp-json/` is robots-disallowed and not used. | ✅ 14 |
+| **Deutscher Pickleball Verband** | Events Calendar REST API. | ✅ 1 |
 | **Pickleball Ireland** (.ie) | Events Calendar REST API. | ✅ 1 |
 | **Pickleball Malta** | Events Calendar REST API. Clinics, schools and festivals are filtered out. | ✅ 4 |
 | **Swiss Pickleball Association** | Events Calendar REST API. Swiss tournaments mostly come via Tournated. | ⚪ 0 upcoming |
@@ -44,20 +46,31 @@ Status as of 17 Dec 2026. Order = merge priority.
 | **Dansk Tennis Forbund** | List on a WordPress page. The linked tournamentsoftware pages are cookie-walled and not scraped. | ✅ 6 (past season) |
 | **Nordic Pickleball League** | Static HTML timeline. | ✅ 6 |
 | **European Pickleball Federation** | Events Calendar REST API. | ⚪ not updated since 2024 |
-| PickleballTournaments.com | Private server actions and a CloudFront bot block. | ⛔ |
+| PickleballTournaments.com | Private server actions and a CloudFront bot block. The Europe region search (tried 17 Dec 2026) returns only the page frame, with no tournaments in the HTML. | ⛔ |
 | Pickleball Global | robots.txt `Disallow: /` (Googlebot only). | ⛔ |
 | Pickleball Austria | Events Calendar, but the REST API is disabled, the iCal feed is empty and the list renders client-side. | ⛔ needs a browser adapter |
 | Pickleball France | JavaScript single-page app, no public API found. | ⛔ |
 | Svenska Pickleballförbundet | Wix, rendered client-side. The Swedish tour is covered by RAQT. | ⛔ (covered) |
 | Slovak Pickleball | Wix, rendered client-side. | ⛔ |
 | Georgian Pickleball Federation | Static page with no upcoming events. | ⛔ |
+| Pickleball Holland / KNLTB | The KNLTB calendar loads from `/api/`, which robots.txt disallows. Entries are on tournamentsoftware. Covered by PickleballFans and PickleBook. | ⛔ (covered) |
+| Pickleball Belgium | No calendar; links to Pickleball Global and PickleballFans. | ➖ (covered) |
+| Pickleball Norge | No tournament calendar. | ➖ |
+| Pickleball Suomi | pbsuomi.fi now serves casino content. Finland is covered by Tournated. | ⛔ |
+| AP Pickle (Portugal) | appickle.org redirects to a gambling site. | ⛔ |
+| FITP Pickleball (Italy) | 403 to our crawler. Covered by RAQT and PickleballFans. | ⛔ (covered) |
+| Pickleball Croatia | Blog only, no calendar. | ➖ |
+| Pickleball Hungary | Only 2024 PDFs; the portal needs a login and is robots-disallowed. | ⛔ |
+| Czech Pickleball Association | Publishes on Tournated. | ➖ (covered) |
+| Pickleball Wales | Publishes on PickleBook. | ➖ (covered) |
+| Pickleball Türkiye | News reports of past events only. | ➖ |
+| Danske Pickleballers (Copenhagen) | Weekly schedule only. Club tournaments are on Holdsport behind login. | ⛔ |
 
 ¹ RAQT sometimes answers 403 to GitHub's data-centre IPs, while the same request works from a home connection. When that happens the last good RAQT data is kept, marked stale, and still merges with the other sources. It is not worked around.
 
 Latvia's federation page links to Tournated, so it's covered there. Every run re-checks the live sources; `sources.json` and the site's **Data sources** panel show the current state.
 
-### Not investigated yet
-Germany, Netherlands, Belgium, Norway, Finland, Portugal, Italy (FITP), Croatia, Hungary, Czechia, Wales and Türkiye (federations on EPF's member list; see `CANDIDATE_SOURCES` in `adapters/index.mjs`). Several of these countries already appear through RAQT, Tournated or PickleBook.
+All 12 EPF member federations from the original candidate list were investigated on 17 Dec 2026 (see the rows above).
 
 ## Data rules
 - **Nothing is invented.** If a source doesn't state a field, it stays `null` and the UI hides it. A row is skipped when its year can't be read from the source.

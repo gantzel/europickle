@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T13:20:14.136Z",
- "count": 100,
+ "generatedAt": "2026-12-17T14:16:30.290Z",
+ "count": 161,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -791,6 +791,41 @@
    "countryName": "Estonia"
   },
   {
+   "id": "pickleballfans:34917",
+   "name": "K100 de Noël – Dink’it",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/byu9grp0gigkcnheomsr.png",
+   "imageIsLogo": false,
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Dink'it",
+   "address": "103 Route de St Malo, La Chapelle-des-Fougeretz",
+   "city": "La Chapelle-des-Fougeretz",
+   "country": "FR",
+   "lat": 48.190945,
+   "lng": -1.729816,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Dinkit Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-de-noel-dinkit/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "raqt:770",
    "name": "Lafuente Open",
    "image": "https://cdn.raqt.com/tournament/41dff9da-44fa-4787-98b4-bcfebf9f974e-5fe1f61f9bee.w800.webp",
@@ -824,6 +859,41 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
+  },
+  {
+   "id": "pickleballfans:35367",
+   "name": "Americano Noël — ALC Pickleball",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "datePrecision": "day",
+   "venue": "Complexe de la Neustrie",
+   "address": "Bouguenais",
+   "city": "Bouguenais",
+   "country": "FR",
+   "lat": 47.179301,
+   "lng": -1.623369,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "ALC Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-noel-alc-pickleball/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "picklebook:QELZccxC1bnOXUuM",
@@ -868,13 +938,13 @@
    "startDate": "2026-12-19",
    "endDate": "2026-12-20",
    "datePrecision": "day",
-   "venue": null,
-   "address": null,
+   "venue": "II Open de Pickleball Nadal 2026",
+   "address": "Santiago de Compostela",
    "city": "Santiago de Compostela",
    "country": "ES",
-   "lat": 42.9064576,
-   "lng": -8.5192983,
-   "geoPrecision": "city",
+   "lat": 42.906458,
+   "lng": -8.519298,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pickleball Camiño Stellae",
    "tour": null,
@@ -892,8 +962,84 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/ii-open-de-pickleball-nadal-2026/"
+    }
+   ],
    "countryName": "Spain"
+  },
+  {
+   "id": "pickleballfans:34878",
+   "name": "K25 Caussade",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/kjdu3c0tybabbgasbw9t.jpg",
+   "imageIsLogo": false,
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "datePrecision": "day",
+   "venue": "Gymnase municipal",
+   "address": "77bis Avenue Marcel Lacassagne, Septfonds",
+   "city": "Septfonds",
+   "country": "FR",
+   "lat": 44.173559,
+   "lng": 1.605499,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Quercy Caussadais",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-caussade/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34630",
+   "name": "K25 Tregunc Pickleball",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "datePrecision": "day",
+   "venue": "Halle de la pinède",
+   "address": "Rue de la Gare, Trégunc",
+   "city": "Trégunc",
+   "country": "FR",
+   "lat": 47.856409,
+   "lng": -3.849358,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TC Bannalec",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-tregunc-pickleball/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "raqt:904",
@@ -905,11 +1051,11 @@
    "datePrecision": "day",
    "venue": "SPORTLAND Colle Val d'Elsa",
    "address": "via liguria, 1 Colle Val d'Elsa (siena)",
-   "city": "Colle di Val d'Elsa",
+   "city": "Colle Val d'Elsa (siena)",
    "country": "IT",
    "lat": 43.422298,
-   "lng": 11.1386972,
-   "geoPrecision": "address",
+   "lng": 11.138697,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pickleball Colle",
    "tour": null,
@@ -927,8 +1073,49 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/next-gen-pickleball-tour/"
+    }
+   ],
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:34486",
+   "name": "PICKLEBELLS 2026",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/picklebells-2026-768x1019.jpg",
+   "imageIsLogo": false,
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "datePrecision": "day",
+   "venue": "PICKLEBELLS 2026",
+   "address": "Rosmalen",
+   "city": "Rosmalen",
+   "country": "NL",
+   "lat": 51.71866,
+   "lng": 5.362924,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Den Bosch",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/picklebells-2026/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Netherlands"
   },
   {
    "id": "tournated:12029",
@@ -966,6 +1153,41 @@
    "countryName": "Poland"
   },
   {
+   "id": "pickleballfans:34880",
+   "name": "Sainte luce tennis",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-20",
+   "datePrecision": "day",
+   "venue": "Complexe sportif du Patisseau",
+   "address": "Rue du Patisseau, Sainte-Luce-sur-Loire",
+   "city": "Sainte-Luce-sur-Loire",
+   "country": "FR",
+   "lat": 47.245055,
+   "lng": -1.481318,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Sainte luce tennis",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/sainte-luce-tennis/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "raqt:916",
    "name": "V TORNEO NAVIDAD",
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-17-at-22.00.52-865e49d676ff.w800.webp",
@@ -974,12 +1196,12 @@
    "endDate": "2026-12-20",
    "datePrecision": "day",
    "venue": "PABELLÓN POLIDEPORTIVO RUBÉN RUZAFA",
-   "address": null,
+   "address": "TORRE DE BENAGALBÓN - RINCÓN DE LA VICTORIA",
    "city": "TORRE DE BENAGALBÓN - RINCÓN DE LA VICTORIA",
    "country": "ES",
-   "lat": 36.7175157,
-   "lng": -4.2480397,
-   "geoPrecision": "city",
+   "lat": 36.717516,
+   "lng": -4.24804,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Club Pickleball Axarquía",
    "tour": null,
@@ -997,7 +1219,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/v-torneo-navidad/"
+    }
+   ],
    "countryName": "Spain"
   },
   {
@@ -1036,6 +1264,181 @@
    "countryName": "Ukraine"
   },
   {
+   "id": "pickleballfans:34936",
+   "name": "CD 68 K25 1ère Edition",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Centre de Tennis de Haute Alsace",
+   "address": "Rue Arthur Ashe, Brunstatt-Didenheim",
+   "city": "Brunstatt-Didenheim",
+   "country": "FR",
+   "lat": 47.72644,
+   "lng": 7.315063,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "CD 68 Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/cd-68-k25-1ere-edition/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35016",
+   "name": "DINK & MERRY CHRISTMAS",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Marsala Pickleball Team",
+   "address": "Via Mazara, 105, Marsala, TP, Italia",
+   "city": "Marsala",
+   "country": "IT",
+   "lat": 37.783524,
+   "lng": 12.454304,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Gianluca Pace",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/dink-merry-christmas/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:35054",
+   "name": "K25 de Noël",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Tennis Club Airaines",
+   "address": "Avenue Jules Lévis, Airaines",
+   "city": "Airaines",
+   "country": "FR",
+   "lat": 49.96934,
+   "lng": 1.941713,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TC Airaines",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-de-noel/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34942",
+   "name": "K25 DOUBLE MIXTE – TC AURAY",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Tennis Club d'Auray",
+   "address": "11 Avenue Yves Kerroux, Auray",
+   "city": "Auray",
+   "country": "FR",
+   "lat": 47.675478,
+   "lng": -2.989464,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Club d'Auray",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-double-mixte-tc-auray/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35053",
+   "name": "K25 Neufchâtel en Bray",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Gymnase Jacques Anquetil",
+   "address": "1 rue Léon Blum, Neufchâtel-en-Bray",
+   "city": "Neufchâtel-en-Bray",
+   "country": "FR",
+   "lat": 49.736577,
+   "lng": 1.440046,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Club de Neufchâtel en Bray",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-neufchatel-en-bray/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "picklebook:pdoHJgdthy1XwkMQ",
    "name": "SE Doubles League 20 Dec 2026",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/pM8t3mw6YC.png",
@@ -1071,6 +1474,181 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleballfans:34376",
+   "name": "TC NEVERS K100",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Stade Jacky Terreau",
+   "address": "8 avenue patrick guillot 58000 nevers, Nevers",
+   "city": "Nevers",
+   "country": "FR",
+   "lat": 46.981207,
+   "lng": 3.123819,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TC NEVERS",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tc-nevers-k100/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34588",
+   "name": "Tournoi en simple DUPR",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/nlighkor4g5ypjfelo1f.jpg",
+   "imageIsLogo": false,
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "datePrecision": "day",
+   "venue": "Gymnase Milliat",
+   "address": "21 Boulevard du Général Brosset, Lure",
+   "city": "Lure",
+   "country": "FR",
+   "lat": 47.686967,
+   "lng": 6.505862,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Les Raquettes Luronnes",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-en-simple-dupr/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35477",
+   "name": "Tournoi amical Simple Hommes – Lundi 21 décembre – 19h à 21h",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-3.png",
+   "imageIsLogo": false,
+   "startDate": "2026-12-21",
+   "endDate": "2026-12-22",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": "174 RUE DU PIED FERME, Nîmes",
+   "city": "Nîmes",
+   "country": "FR",
+   "lat": 43.805732,
+   "lng": 4.326933,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-amical-simple-hommes-lundi-21-decembre-19h-a-21h/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35071",
+   "name": "Americano tous niveaux 22 Décembre (19h-21h)",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-1.png",
+   "imageIsLogo": false,
+   "startDate": "2026-12-22",
+   "endDate": "2026-12-23",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-tous-niveaux-22-decembre-19h-21h/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34188",
+   "name": "JINGLE BALLS",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/5011-2-768x768.jpg",
+   "imageIsLogo": false,
+   "startDate": "2026-12-26",
+   "endDate": "2026-12-27",
+   "datePrecision": "day",
+   "venue": "De Mixx",
+   "address": "Asbroek 1H, 2230 Herselt, België",
+   "city": "Herselt",
+   "country": "BE",
+   "lat": 51.059765,
+   "lng": 4.880645,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleballfans",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/christmas-party-jingle-balls/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Belgium"
+  },
+  {
    "id": "raqt:901",
    "name": "BOX 60 December",
    "image": "https://cdn.raqt.com/tournament/Box-60-Dec-eddf9d2a0cdd.w800.webp",
@@ -1080,11 +1658,11 @@
    "datePrecision": "day",
    "venue": "Elfsborgs Racketcenter",
    "address": null,
-   "city": "Borås",
+   "city": null,
    "country": "SE",
-   "lat": 57.7352487,
+   "lat": 57.735249,
    "lng": 12.932224,
-   "geoPrecision": "venue",
+   "geoPrecision": "source",
    "mapUrl": "https://maps.app.goo.gl/p18KD7zPzAE5ao6u5",
    "organizer": "Pickleball Borås BK",
    "tour": null,
@@ -1102,7 +1680,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/box-60-december/"
+    }
+   ],
    "countryName": "Sweden"
   },
   {
@@ -1141,6 +1725,41 @@
    "countryName": "Switzerland"
   },
   {
+   "id": "pickleballfans:34782",
+   "name": "Open K100 de Noël",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-27",
+   "endDate": "2026-12-28",
+   "datePrecision": "day",
+   "venue": "Ecole de Tennis de Niort",
+   "address": "168 route de St Symphorien, Niort",
+   "city": "Niort",
+   "country": "FR",
+   "lat": 46.261172,
+   "lng": -0.443873,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Ecole de Tennis de Niort",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/open-k100-de-noel/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "tournated:12123",
    "name": "Tampereen välipäivien pickleturnaus 27.12.2026",
    "image": null,
@@ -1174,6 +1793,76 @@
    },
    "alsoListedOn": [],
    "countryName": "Finland"
+  },
+  {
+   "id": "pickleballfans:35037",
+   "name": "K25 Mirecourt",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-12-30",
+   "endDate": "2026-12-31",
+   "datePrecision": "day",
+   "venue": "club de tennis de Mirecourt",
+   "address": "ruelle souham, Mirecourt",
+   "city": "Mirecourt",
+   "country": "FR",
+   "lat": 48.29499,
+   "lng": 6.135269,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Club Mirecourt",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-mirecourt/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34943",
+   "name": "Tournoi Nouvel An 2027",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/jxqosxsr8tlvsgth0dti.jpg",
+   "imageIsLogo": false,
+   "startDate": "2026-12-30",
+   "endDate": "2027-01-04",
+   "datePrecision": "day",
+   "venue": "Terrains du tournoi",
+   "address": "12 rue de Sevres, Ville-d'Avray",
+   "city": "Ville-d'Avray",
+   "country": "FR",
+   "lat": 48.825972,
+   "lng": 2.199133,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Paris Ouest",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-nouvel-an-2027/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "tournated:12321",
@@ -1219,12 +1908,12 @@
    "endDate": "2027-01-03",
    "datePrecision": "day",
    "venue": "Advantage Padel - Mudeford",
-   "address": null,
+   "address": "Mudeford",
    "city": "Mudeford",
    "country": "GB",
-   "lat": 50.7303721,
-   "lng": -1.7430808,
-   "geoPrecision": "city",
+   "lat": 50.730372,
+   "lng": -1.743081,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Thaddea Lock Pickleball",
    "tour": null,
@@ -1242,8 +1931,119 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
+    }
+   ],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35479",
+   "name": "TMC K25 Pickleball",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "datePrecision": "day",
+   "venue": "Zone de loisirs - Chemin de Saulcy",
+   "address": "Damelevières",
+   "city": "Damelevières",
+   "country": "FR",
+   "lat": 48.557112,
+   "lng": 6.387127,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Amicale Cheminots Blainville Damelevières ACBD",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tmc-k25-pickleball/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34631",
+   "name": "Tournoi de la Bonne année 1ère édition",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-04",
+   "datePrecision": "day",
+   "venue": "Salle de tennis",
+   "address": "Clos du Four à Chaux, Saint-Hilaire-Saint-Mesmin",
+   "city": "Saint-Hilaire-Saint-Mesmin",
+   "country": "FR",
+   "lat": 47.863147,
+   "lng": 1.835548,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis club St Hilaire St Mesmin",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-de-la-bonne-annee-1ere-edition/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34873",
+   "name": "PICKLEBALL DEVENTER NEW YEARS OPEN 2027",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1000043048-768x1114.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-04",
+   "datePrecision": "day",
+   "venue": "PICKLEBALL DEVENTER NEW YEARS OPEN 2027",
+   "address": "Garderegimentsweg 23, 7433 MA Schalkhaar",
+   "city": "Schalkhaar",
+   "country": "NL",
+   "lat": 52.276543,
+   "lng": 6.202698,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Deventer",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/pickleball-deventer-new-years-open-2027/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Netherlands"
   },
   {
    "id": "raqt:927",
@@ -1254,12 +2054,12 @@
    "endDate": "2027-01-06",
    "datePrecision": "day",
    "venue": "GETFIT - Via Pinerolo 76 - MILANO",
-   "address": null,
+   "address": "Via Pinerolo 76, 20151 Milano",
    "city": "Milano",
    "country": "IT",
-   "lat": 45.4827467,
-   "lng": 9.1148921,
-   "geoPrecision": "venue",
+   "lat": 45.482747,
+   "lng": 9.114892,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pickleball Italy ASD",
    "tour": "NVZ Tour 2027",
@@ -1277,8 +2077,119 @@
     "id": "raqt",
     "name": "RAQT"
    },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
+    }
+   ],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:35441",
+   "name": "Torneo della Befana",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/17972170028d866e75_5f9c_49b0_aabd_040eb061da4f-768x735.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-06",
+   "endDate": "2027-01-07",
+   "datePrecision": "day",
+   "venue": "Pickleball Bologna",
+   "address": "Grand Tour Italia, Via Paolo Canali, Bologna, BO, Italia",
+   "city": "Bologna",
+   "country": "IT",
+   "lat": 44.516774,
+   "lng": 11.409693,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Simone De Cicco",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/torneo-della-befana/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
    "alsoListedOn": [],
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:34834",
+   "name": "K100 PICKLEBALL TIME 8 / 9 / 10 JANVIER",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-8.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-11",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-pickleball-time-8-9-10-janvier/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34594",
+   "name": "K250 TC RIEZ OCÉAN",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/duq5hnipujwycweekokm.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-11",
+   "datePrecision": "day",
+   "venue": "Tennis Club Riez Ocean",
+   "address": "Rue des tressanges, Saint-Hilaire-de-Riez",
+   "city": "Saint-Hilaire-de-Riez",
+   "country": "FR",
+   "lat": 46.709847,
+   "lng": -1.96731,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Club Riez Océan",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k250-tc-riez-ocean/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "picklebook:oGRdGjL21jdx4j5A",
@@ -1330,12 +2241,12 @@
    "endDate": "2027-01-10",
    "datePrecision": "day",
    "venue": "Antwerp Pickleball Open",
-   "address": null,
+   "address": "Ranstsesteenweg, 2520 Ranst",
    "city": "Antwerp (Merksem)",
    "country": "BE",
-   "lat": null,
-   "lng": null,
-   "geoPrecision": null,
+   "lat": 51.163823,
+   "lng": 4.57325,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Red Foxes",
    "tour": "Pickleball Tour",
@@ -1353,7 +2264,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
+    }
+   ],
    "countryName": "Belgium"
   },
   {
@@ -1365,12 +2282,12 @@
    "endDate": "2027-01-10",
    "datePrecision": "day",
    "venue": "Sportland , Colle Val d'elsa",
-   "address": null,
+   "address": "SIENA",
    "city": "SIENA",
    "country": "IT",
-   "lat": 43.1672059,
+   "lat": 43.167206,
    "lng": 11.467561,
-   "geoPrecision": "city",
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pickleball Colle",
    "tour": null,
@@ -1388,7 +2305,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
+    }
+   ],
    "countryName": "Italy"
   },
   {
@@ -1493,7 +2416,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
+    }
+   ],
    "countryName": "Sweden"
   },
   {
@@ -1505,12 +2434,12 @@
    "endDate": "2027-01-17",
    "datePrecision": "day",
    "venue": "Vila Pickleball",
-   "address": null,
+   "address": "Sabadell",
    "city": "Sabadell",
    "country": "ES",
-   "lat": 41.5460801,
-   "lng": 2.1083214,
-   "geoPrecision": "city",
+   "lat": 41.54608,
+   "lng": 2.108321,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Vila Pickleball",
    "tour": "Four Seasons Vila Pickleball",
@@ -1528,7 +2457,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
+    }
+   ],
    "countryName": "Spain"
   },
   {
@@ -1567,39 +2502,115 @@
    "countryName": "United Kingdom"
   },
   {
-   "id": "pickleball-england:2027-01-16:Game Set Match Doubles Weekend 2027",
+   "id": "pickleballfans:32509",
    "name": "Game Set Match Doubles Weekend 2027",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/GSM-Logo-Black-02.png",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/17877252711000060767-768x576.jpg",
    "imageIsLogo": true,
    "startDate": "2027-01-16",
-   "endDate": "2027-01-17",
+   "endDate": "2027-01-18",
    "datePrecision": "day",
-   "venue": "John Charles Centre for Sport",
-   "address": "John Charles Centre for Sport, Middleton Grove, Leeds, West Yorkshire LS11 5DJ",
+   "venue": "Game Set Match Leeds",
+   "address": "Leeds, UK",
    "city": "Leeds",
    "country": "GB",
-   "lat": 53.764693,
-   "lng": -1.5422539,
-   "geoPrecision": "address",
+   "lat": 53.797419,
+   "lng": -1.543794,
+   "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": null,
+   "organizer": "Michal Cicvak",
    "tour": null,
    "level": null,
    "courts": null,
    "duprRated": true,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/game-set-match-doubles-weekend-2027/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleball-england",
+     "name": "Pickleball England",
+     "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about"
+    }
+   ],
+   "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:34993",
+   "name": "K 100 ECAC Chaumont",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/0ae227ab-2ba4-41ec-aa13-872b3b9e9426.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-16",
+   "endDate": "2027-01-18",
+   "datePrecision": "day",
+   "venue": "ECA Tennis",
+   "address": "35bis Avenue Victor Hugo, Chaumont",
+   "city": "Chaumont",
+   "country": "FR",
+   "lat": 48.10415,
+   "lng": 5.137456,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "ECAC Chaumont tennis",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
    "registration": {
     "status": null,
     "opens": null,
     "closes": null
    },
    "note": null,
-   "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about",
+   "url": "https://pickleballfans.eu/nl/tournaments/k-100-ecac-chaumont/",
    "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
+    "id": "pickleballfans",
+    "name": "PickleballFans"
    },
    "alsoListedOn": [],
-   "countryName": "United Kingdom"
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35058",
+   "name": "K25 de Janvier – Dink’it Pickleball",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-16",
+   "endDate": "2027-01-18",
+   "datePrecision": "day",
+   "venue": "Dink'it",
+   "address": "103 Route de St Malo, La Chapelle-des-Fougeretz",
+   "city": "La Chapelle-des-Fougeretz",
+   "country": "FR",
+   "lat": 48.190945,
+   "lng": -1.729816,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Dinkit Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-de-janvier-dinkit-pickleball/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleball-england:2027-01-16:The Wrexham Challenge Cup",
@@ -1645,12 +2656,12 @@
    "endDate": "2027-01-16",
    "datePrecision": "day",
    "venue": "Sportaculair Wielsbeke",
-   "address": null,
+   "address": "Tumulusstraat 1, 8710 Wielsbeke",
    "city": "Wielsbeke",
    "country": "BE",
-   "lat": 50.9053404,
-   "lng": 3.3715593,
-   "geoPrecision": "venue",
+   "lat": 50.905291,
+   "lng": 3.371836,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pickleball Wielsbeke",
    "tour": "Pickleball Tour",
@@ -1668,8 +2679,49 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
+    }
+   ],
    "countryName": "Belgium"
+  },
+  {
+   "id": "pickleballfans:34952",
+   "name": "K 100 ETANG SUR ARROUX",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-17",
+   "endDate": "2027-01-18",
+   "datePrecision": "day",
+   "venue": "Salle Des Guillemaux",
+   "address": "14 Rue des Guillemaux, Étang-sur-Arroux",
+   "city": "Étang-sur-Arroux",
+   "country": "FR",
+   "lat": 46.864863,
+   "lng": 4.178867,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TENNIS CLUB ETANGEOIS",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k-100-etang-sur-arroux/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleball-england:2027-01-17:Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
@@ -1715,12 +2767,12 @@
    "endDate": "2027-01-24",
    "datePrecision": "day",
    "venue": "ARENA ROMA PICKLEBALLL",
-   "address": null,
+   "address": "ROMA",
    "city": "ROMA",
    "country": "IT",
-   "lat": 41.8933203,
-   "lng": 12.4829321,
-   "geoPrecision": "city",
+   "lat": 41.89332,
+   "lng": 12.482932,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "RomaPickleball",
    "tour": "Grand Slam Singles",
@@ -1738,7 +2790,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
+    }
+   ],
    "countryName": "Italy"
   },
   {
@@ -1750,12 +2808,12 @@
    "endDate": "2027-01-23",
    "datePrecision": "day",
    "venue": "Sporthal Dageraad",
-   "address": null,
+   "address": "Stasegemsesteenweg 21, 8530 Harelbeke",
    "city": "Harelbeke",
    "country": "BE",
-   "lat": 50.8466617,
+   "lat": 50.846662,
    "lng": 3.311541,
-   "geoPrecision": "venue",
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Harelbeke Pickleball",
    "tour": "Pickleball Tour",
@@ -1773,7 +2831,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
+    }
+   ],
    "countryName": "Belgium"
   },
   {
@@ -1788,9 +2852,9 @@
    "address": "V Chobotě 2112/21",
    "city": "Říčany u Prahy",
    "country": "CZ",
-   "lat": 49.9821733,
-   "lng": 14.6572483,
-   "geoPrecision": "address",
+   "lat": 50.087465,
+   "lng": 14.421254,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Czech Pickleball Association",
    "tour": "Tournated",
@@ -1798,7 +2862,7 @@
    "courts": null,
    "duprRated": null,
    "registration": {
-    "status": null,
+    "status": "open",
     "opens": "2026-01-11T23:00:00.000Z",
     "closes": "2027-01-15T22:59:00.000Z"
    },
@@ -1808,7 +2872,13 @@
     "id": "tournated",
     "name": "Tournated"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/prague-pickleball-open-iii-2027/"
+    }
+   ],
    "countryName": "Czechia"
   },
   {
@@ -1845,6 +2915,111 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35409",
+   "name": "Taradeau Pickleball Téléthon",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-24",
+   "endDate": "2027-01-25",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Taradeau",
+   "country": "FR",
+   "lat": 43.4543397,
+   "lng": 6.4273623,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Taradeau Tennis Club",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/taradeau-pickleball-telethon/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35060",
+   "name": "K100 de Janvier – Dink’it Pickleball",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-1.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-29",
+   "endDate": "2027-02-01",
+   "datePrecision": "day",
+   "venue": "103 Route de St Malo",
+   "address": "103 Route de St Malo, La Chapelle-des-Fougeretz",
+   "city": "La Chapelle-des-Fougeretz",
+   "country": "FR",
+   "lat": 48.190945,
+   "lng": -1.729816,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Dinkit Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-de-janvier-dinkit-pickleball/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34850",
+   "name": "K100 PICKLEBALL TIME 29/30/31 JANVIER",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-12.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-29",
+   "endDate": "2027-02-01",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-pickleball-time-29-30-31-janvier/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "picklebook:PEvMBIDVEQiJerpn",
@@ -1896,12 +3071,12 @@
    "endDate": "2027-01-30",
    "datePrecision": "day",
    "venue": "Sportaculair Wielsbeke",
-   "address": null,
+   "address": "Tumulusstraat 1, 8710 Wielsbeke",
    "city": "Wielsbeke",
    "country": "BE",
-   "lat": 50.9053404,
-   "lng": 3.3715593,
-   "geoPrecision": "venue",
+   "lat": 50.905291,
+   "lng": 3.371836,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pickleball Wielsbeke",
    "tour": null,
@@ -1919,7 +3094,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
+    }
+   ],
    "countryName": "Belgium"
   },
   {
@@ -1931,12 +3112,12 @@
    "endDate": "2027-01-30",
    "datePrecision": "day",
    "venue": "Nyköpings Tennisklubb",
-   "address": null,
+   "address": "Nyköping",
    "city": "Nyköping",
    "country": "SE",
-   "lat": 58.7545409,
-   "lng": 17.0120656,
-   "geoPrecision": "city",
+   "lat": 58.754541,
+   "lng": 17.012066,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pink Pickleball",
    "tour": null,
@@ -1954,8 +3135,119 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
+    }
+   ],
    "countryName": "Sweden"
+  },
+  {
+   "id": "pickleballfans:34836",
+   "name": "K100 PICKLEBALL TIME 5 /6 /7 Février",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-9.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-05",
+   "endDate": "2027-02-08",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-pickleball-time-5-6-7-fevrier/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35073",
+   "name": "Open d’Angouleme K100 DUPR 2/3",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/luaczbscgw2pcvyd6le2.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-05",
+   "endDate": "2027-02-08",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Angoulême",
+   "country": "FR",
+   "lat": 45.6484505,
+   "lng": 0.1561947,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "JEUNESSE SPORTIVE D'ANGOULEME TENNIS",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/open-dangouleme-k100-dupr-2-3/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34852",
+   "name": "K100 d’hiver de Valencin",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/fixeqxn1qd7ayw9fipgr.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-06",
+   "endDate": "2027-02-07",
+   "datePrecision": "day",
+   "venue": "Gymnase municipal",
+   "address": "Chemin des Gounaches, 38540 Valencin",
+   "city": "Valencin",
+   "country": "FR",
+   "lat": 45.614319,
+   "lng": 5.024802,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Club de Valencin",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-dhiver-de-valencin/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "picklebook:LCbIxsXasYXLKEga",
@@ -1991,6 +3283,111 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35443",
+   "name": "Tournoi de Pickleball K100 CTC",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1e844b4c-7be6-4564-b4df-6f1c620c11da.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-02-06",
+   "endDate": "2027-02-08",
+   "datePrecision": "day",
+   "venue": "Complexe sportif arc en ciel chantonnay 85110",
+   "address": "Chantonnay",
+   "city": "Chantonnay",
+   "country": "FR",
+   "lat": 46.686812,
+   "lng": -1.050551,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Cercle de Tennis Chantonnaisien (CTC)",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-de-pickleball-k100-ctc/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35445",
+   "name": "K100 + 50 ans février – Dink’it Picklkeball",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-2.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-12",
+   "endDate": "2027-02-15",
+   "datePrecision": "day",
+   "venue": "Dink'it",
+   "address": "103 Route De Saint-Malo, La Chapelle-des-Fougeretz",
+   "city": "La Chapelle-des-Fougeretz",
+   "country": "FR",
+   "lat": 48.190945,
+   "lng": -1.729816,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Dinkit Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-50-ans-fevrier-dinkit-picklkeball/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35390",
+   "name": "Circuit K25 Route d’Argent",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-02-13",
+   "endDate": "2027-02-14",
+   "datePrecision": "day",
+   "venue": "Hall des sports de la Primaube",
+   "address": "Route de la Vallée, Luc-la-Primaube",
+   "city": "Luc-la-Primaube",
+   "country": "FR",
+   "lat": 44.286842,
+   "lng": 2.561147,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Padel Route d'Argent",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/circuit-k25-route-dargent/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/glasgow-wests-6th-annual-pickleball-festival/",
@@ -2037,7 +3434,7 @@
    "datePrecision": "day",
    "venue": "PickleballColle",
    "address": "Sportland , via Liguria,1 Colle Val d'Elsa (Siena)",
-   "city": "Colle di Val d'Elsa",
+   "city": "Colle Val d'Elsa (Siena)",
    "country": "IT",
    "lat": 43.422298,
    "lng": 11.1386972,
@@ -2059,8 +3456,49 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
+    }
+   ],
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:35004",
+   "name": "Love at First Dink Valentine’s Pickleball Tournament",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/valentijntoernooi-768x841.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-02-13",
+   "endDate": "2027-02-14",
+   "datePrecision": "day",
+   "venue": "Sporthal de Blookberg",
+   "address": "Blookbergstraat 7, 3690 Zutendaal",
+   "city": "Zutendaal",
+   "country": "BE",
+   "lat": 50.927553,
+   "lng": 5.572905,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleballfans",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/love-at-first-dink-valentines-pickleball-tournament/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Belgium"
   },
   {
    "id": "picklebook:ULzjHbbLw6KbJvcS",
@@ -2174,6 +3612,111 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleballfans:35486",
+   "name": "Tournoi K100 Mixte de la Saint Valentin",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-15",
+   "datePrecision": "day",
+   "venue": "NINON TC",
+   "address": "11 Avenue de Saint Sébastien, Pornichet",
+   "city": "Pornichet",
+   "country": "FR",
+   "lat": 47.258432,
+   "lng": -2.331507,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "NINON TC",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-k100-mixte-de-la-saint-valentin/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34882",
+   "name": "Valentijn Tornooi",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1000043187-768x1077.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-02-14",
+   "endDate": "2027-02-15",
+   "datePrecision": "day",
+   "venue": "Valentijn Tornooi",
+   "address": "Baalsebaan 291, 3128 Tremelo",
+   "city": "Tremelo",
+   "country": "BE",
+   "lat": 50.995253,
+   "lng": 4.749822,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Damiaan",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/valentijn-tornooi/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Belgium"
+  },
+  {
+   "id": "pickleballfans:35480",
+   "name": "K500 OPEN SKINUP",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/vthtgcnuxvgrd17qynpe.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-19",
+   "endDate": "2027-02-22",
+   "datePrecision": "day",
+   "venue": "SKINUP ACADEMY",
+   "address": "19 rue Gustave Eiffel, Azay-le-Rideau",
+   "city": "Azay-le-Rideau",
+   "country": "FR",
+   "lat": 47.271743,
+   "lng": 0.475099,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "SKINUP ACADEMY",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k500-open-skinup/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "raqt:913",
    "name": "Nyköping Open",
    "image": "https://cdn.raqt.com/tournament/AB06F6E9-2E68-4555-8706-5CA54B0A5AD2-c7e43165b327.w800.webp",
@@ -2181,13 +3724,13 @@
    "startDate": "2027-02-19",
    "endDate": "2027-02-21",
    "datePrecision": "day",
-   "venue": null,
-   "address": null,
+   "venue": "Nyköping Open",
+   "address": "Nyköping",
    "city": "Nyköping",
    "country": "SE",
-   "lat": 58.7545409,
-   "lng": 17.0120656,
-   "geoPrecision": "city",
+   "lat": 58.754541,
+   "lng": 17.012066,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Nordic Pickleball League",
    "tour": "Nordic Pickleball League",
@@ -2206,6 +3749,11 @@
     "name": "RAQT"
    },
    "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/nykoping-open/"
+    },
     {
      "id": "nordic-pb-league",
      "name": "Nordic Pickleball League",
@@ -2258,12 +3806,12 @@
    "endDate": "2027-02-21",
    "datePrecision": "day",
    "venue": "Maaswijkweg 50, 3207 JL Spijkenisse",
-   "address": null,
+   "address": "Spijkenisse",
    "city": "Spijkenisse",
    "country": "NL",
-   "lat": 51.8378864,
-   "lng": 4.3739744,
-   "geoPrecision": "venue",
+   "lat": 51.837886,
+   "lng": 4.373974,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "JOY Pickleball",
    "tour": null,
@@ -2281,8 +3829,84 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
+    }
+   ],
    "countryName": "Netherlands"
+  },
+  {
+   "id": "pickleballfans:34838",
+   "name": "K25 PICKLEBALL TIME 20/21 FEVRIER",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-10.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-20",
+   "endDate": "2027-02-22",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-pickleball-time-20-21-fevrier/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35410",
+   "name": "K25 Tregunc Pickleball Février",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-02-20",
+   "endDate": "2027-02-21",
+   "datePrecision": "day",
+   "venue": "Halle de la pinède",
+   "address": "Rue de la Gare, Trégunc",
+   "city": "Trégunc",
+   "country": "FR",
+   "lat": 47.856825,
+   "lng": -3.850117,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tregunc Tennis Club",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-tregunc-pickleball-fevrier/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "tournated:11698",
@@ -2357,8 +3981,8 @@
   {
    "id": "picklebook:tCodnjMl7ce3dimF",
    "name": "Dutch Open 2027",
-   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/XsQ14Er5Tr.png",
-   "imageIsLogo": true,
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/6239-768x956.png",
+   "imageIsLogo": false,
    "startDate": "2027-02-26",
    "endDate": "2027-02-28",
    "datePrecision": "day",
@@ -2386,8 +4010,49 @@
     "id": "picklebook",
     "name": "PickleBook"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/dutch-open/"
+    }
+   ],
    "countryName": "Netherlands"
+  },
+  {
+   "id": "pickleballfans:35447",
+   "name": "K100 de février – Dink’it Pickleball",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-3.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-26",
+   "endDate": "2027-03-01",
+   "datePrecision": "day",
+   "venue": "Dink'it",
+   "address": "103 Route de St Malo, La Chapelle-des-Fougeretz",
+   "city": "La Chapelle-des-Fougeretz",
+   "country": "FR",
+   "lat": 48.190945,
+   "lng": -1.729816,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Dinkit Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-de-fevrier-dinkit-pickleball/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "picklebook:ZBZApSmA7S6BkbHM",
@@ -2474,12 +4139,12 @@
    "endDate": "2027-02-28",
    "datePrecision": "day",
    "venue": "ARENA ROMA PICKLEBALLL",
-   "address": null,
+   "address": "ROMA",
    "city": "ROMA",
    "country": "IT",
-   "lat": 41.8933203,
-   "lng": 12.4829321,
-   "geoPrecision": "city",
+   "lat": 41.89332,
+   "lng": 12.482932,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "RomaPickleball",
    "tour": "Grand Slam Singles",
@@ -2496,6 +4161,117 @@
    "source": {
     "id": "raqt",
     "name": "RAQT"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
+    }
+   ],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:35022",
+   "name": "K100 Laneuveville-devant-Nancy",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-03-05",
+   "endDate": "2027-03-07",
+   "datePrecision": "day",
+   "venue": "Club de Tennis",
+   "address": "Rue Robert Damery, Laneuveville-devant-Nancy",
+   "city": "Laneuveville-devant-Nancy",
+   "country": "FR",
+   "lat": 48.658706,
+   "lng": 6.224593,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Club Mirecourt",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-laneuveville-devant-nancy/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:34840",
+   "name": "K100 PICKLEBALL TIME 5/6/7 MARS",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/wukbyz2drv4vr9hqyhq4-11.png",
+   "imageIsLogo": false,
+   "startDate": "2027-03-05",
+   "endDate": "2027-03-08",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-pickleball-time-5-6-7-mars/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35489",
+   "name": "NVZ Tour 2027 – Stage 2 – Winterthur, Switzerland",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-1.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-03-05",
+   "endDate": "2027-03-08",
+   "datePrecision": "day",
+   "venue": "Pickleball Italy Asd",
+   "address": "Partinico, PA, Italia",
+   "city": "Partinico",
+   "country": "IT",
+   "lat": 38.043896,
+   "lng": 13.119821,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Deborah Graci",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-2-winterthur-switzerland/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
    },
    "alsoListedOn": [],
    "countryName": "Italy"
@@ -2532,7 +4308,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
+    }
+   ],
    "countryName": "Sweden"
   },
   {
@@ -2544,12 +4326,12 @@
    "endDate": "2027-03-06",
    "datePrecision": "day",
    "venue": "Lafuente Pickleball HUB",
-   "address": "Lafuente Pickleball HUB, Madrid, Spain",
+   "address": "Madrid",
    "city": "Madrid",
    "country": "ES",
    "lat": 40.416782,
    "lng": -3.703507,
-   "geoPrecision": "city",
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Pickleball Growth",
    "tour": null,
@@ -2568,6 +4350,11 @@
     "name": "RAQT"
    },
    "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/pickleball-world-challenge-cup-60/"
+    },
     {
      "id": "pickleball-england",
      "name": "Pickleball England",
@@ -2612,6 +4399,76 @@
    "countryName": "Lithuania"
   },
   {
+   "id": "pickleballfans:35482",
+   "name": "Open K100 de Printemps AULNAY",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wgtedub158rkphtwjmpe.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-03-06",
+   "endDate": "2027-03-08",
+   "datePrecision": "day",
+   "venue": "Gymnase d'Aulnay",
+   "address": "Rue Romane, Aulnay",
+   "city": "Aulnay",
+   "country": "FR",
+   "lat": 46.024128,
+   "lng": -0.354307,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Aulnay Loulay Tennis Club",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/open-k100-de-printemps-aulnay/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35041",
+   "name": "Tournoi interne (St Eloy, Montaigut, Neuf Eglise et St Gervais)",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/ghlmotg2lprb8uhabzn9.png",
+   "imageIsLogo": false,
+   "startDate": "2027-03-06",
+   "endDate": "2027-03-07",
+   "datePrecision": "day",
+   "venue": "Rue du collége 63700 St Eloy les Mines",
+   "address": "Rue de chez Ponet, 63700 Saint-Éloy-les-Mines",
+   "city": "Saint-Éloy-les-Mines",
+   "country": "FR",
+   "lat": 46.163947,
+   "lng": 2.823502,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TPP Montaicutain",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-interne-st-eloy-montaigut-neuf-eglise-et-st-gervais/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/east-lothian-pickleball-clubs-open-mixed-doubles-tournament/",
    "name": "East Lothian Pickleball Club’s Open Mixed Doubles Tournament",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/11/Poster.jpeg",
@@ -2647,6 +4504,41 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleballfans:34564",
+   "name": "Burgholzhausen International Open 2027 – Frankfurt",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/1793773939TVB_logo_rund-768x792.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-15",
+   "datePrecision": "day",
+   "venue": "Tv Burgholzhausen",
+   "address": "TV Burgholzhausen 1893 e.V., Peter-Geibel-Straße, Friedrichsdorf, Deutschland",
+   "city": "Friedrichsdorf",
+   "country": "DE",
+   "lat": 50.256184,
+   "lng": 8.67113,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TVB Burgholzhausen",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/burgholzhausen-international-open-2027-frankfurt/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
    "id": "pickleball-malta:1116",
    "name": "FRANKFURT OPEN – MARCH 2027",
    "image": null,
@@ -2680,6 +4572,82 @@
    },
    "alsoListedOn": [],
    "countryName": null
+  },
+  {
+   "id": "pickleballfans:35491",
+   "name": "NVZ Tour 2027 – Stage 3 – Martina Franca",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-2.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-15",
+   "datePrecision": "day",
+   "venue": "Pickleball Italy Asd",
+   "address": "Partinico, PA, Italia",
+   "city": "Partinico",
+   "country": "IT",
+   "lat": 38.043896,
+   "lng": 13.119821,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Deborah Graci",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-3-martina-franca/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:32513",
+   "name": "3rd Düsseldorf Open",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/1779271783WhatsApp_Image_2026_05_20_at_12.09.03-768x768.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-03-13",
+   "endDate": "2027-03-15",
+   "datePrecision": "day",
+   "venue": "SFD´75 Düsseldorf",
+   "address": "Melanchthonstraße 2, Düsseldorf-Stadtbezirk 9, Deutschland",
+   "city": "Düsseldorf",
+   "country": "DE",
+   "lat": 51.167091,
+   "lng": 6.867268,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Dieter Mundschenk",
+   "tour": "Turnier",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "upcoming",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/3rd-dusseldorf-open/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [
+    {
+     "id": "dpv",
+     "name": "Deutscher Pickleball Verband",
+     "url": "https://pickleball.global/tour/3rd-d--sseldorf-open-2440/about"
+    }
+   ],
+   "countryName": "Germany"
   },
   {
    "id": "pickleball-malta:1118",
@@ -2726,7 +4694,7 @@
    "datePrecision": "day",
    "venue": "PICKLEBALLCOLLE",
    "address": "SPORTLAND via Liguria,1 Colle Val d'Elsa (Siena)",
-   "city": "Colle di Val d'Elsa",
+   "city": "Colle Val d'Elsa (Siena)",
    "country": "IT",
    "lat": 43.4277969,
    "lng": 11.1324326,
@@ -2748,7 +4716,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
+    }
+   ],
    "countryName": "Italy"
   },
   {
@@ -2785,6 +4759,41 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:34725",
+   "name": "K100 de printemps de Foulain",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-03-27",
+   "endDate": "2027-03-29",
+   "datePrecision": "day",
+   "venue": "Terrains du tournoi",
+   "address": "20 Rue de Moiron, Foulain",
+   "city": "Foulain",
+   "country": "FR",
+   "lat": 48.039805,
+   "lng": 5.215609,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TAMIS FOULINOIS",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-de-printemps-de-foulain/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleball-malta:1122",
@@ -2927,6 +4936,41 @@
    "countryName": "Switzerland"
   },
   {
+   "id": "pickleballfans:35045",
+   "name": "1er tournoi de pickleball de l’ESP Mouscron",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1000043789-768x1004.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-04-25",
+   "endDate": "2027-04-26",
+   "datePrecision": "day",
+   "venue": "1er tournoi de pickleball de l’ESP Mouscron",
+   "address": "rue des Olympiades, 50, Mouscron",
+   "city": "Mouscron",
+   "country": "BE",
+   "lat": 50.729288,
+   "lng": 3.205444,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "ENEO SPORT PICKLEBALL MOUSCRON",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/1er-tournoi-de-pickleball-de-lesp-mouscron-2/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Belgium"
+  },
+  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/edinburgh-open-2027/",
    "name": "Edinburgh Open 2027",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-02-at-14.03.15-2.jpeg",
@@ -3030,6 +5074,41 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35493",
+   "name": "NVZ Tour 2027 – Stage 4 – Casalborsetti",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-3.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-05-21",
+   "endDate": "2027-05-24",
+   "datePrecision": "day",
+   "venue": "Pickleball Italy Asd",
+   "address": "Partinico, PA, Italia",
+   "city": "Partinico",
+   "country": "IT",
+   "lat": 38.043896,
+   "lng": 13.119821,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Deborah Graci",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-4-casalborsetti/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
   },
   {
    "id": "pickleball-england:2027-05-22:North East Pickleball UK Spring Tournament",
@@ -3137,6 +5216,41 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleballfans:35411",
+   "name": "Roma Milano Open Tour 1° Round",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042883Roma_1T-768x543.png",
+   "imageIsLogo": false,
+   "startDate": "2027-05-28",
+   "endDate": "2027-05-31",
+   "datePrecision": "day",
+   "venue": "New Country Club-Pickleballroma",
+   "address": "Via dell'Acqua Acetosa, 2, Frascati, RM, Italia",
+   "city": "Frascati",
+   "country": "IT",
+   "lat": 41.821071,
+   "lng": 12.631632,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Roberto Gramiccia",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/roma-milano-open-tour-1-round/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
    "id": "raqt:871",
    "name": "REBALLUTION CUP 2027 (SENIORS)",
    "image": "https://cdn.raqt.com/tournament/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87.w800.webp",
@@ -3146,11 +5260,11 @@
    "datePrecision": "day",
    "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
    "address": "Rota, Cádiz (Spain)",
-   "city": "Rota",
+   "city": "Cádiz (Spain)",
    "country": "ES",
-   "lat": 36.6228636,
-   "lng": -6.3599595,
-   "geoPrecision": "address",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Reballution",
    "tour": "Reballution Cup 2026",
@@ -3168,6 +5282,47 @@
     "id": "raqt",
     "name": "RAQT"
    },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
+    }
+   ],
+   "countryName": "Spain"
+  },
+  {
+   "id": "pickleballfans:34856",
+   "name": "REBALLUTION CUP 2027 (SENIORS)",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87-768x768.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-01",
+   "endDate": "2027-06-04",
+   "datePrecision": "day",
+   "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
+   "address": "Rota, Cádiz (Spain)",
+   "city": "Cádiz (Spain)",
+   "country": "ES",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-seniors/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
    "alsoListedOn": [],
    "countryName": "Spain"
   },
@@ -3181,11 +5336,11 @@
    "datePrecision": "day",
    "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
    "address": "Rota, Cádiz (Spain)",
-   "city": "Rota",
+   "city": "Cádiz (Spain)",
    "country": "ES",
-   "lat": 36.6228636,
-   "lng": -6.3599595,
-   "geoPrecision": "address",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Reballution",
    "tour": "Reballution Cup 2026",
@@ -3203,7 +5358,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/"
+    }
+   ],
    "countryName": "Spain"
   },
   {
@@ -3216,11 +5377,11 @@
    "datePrecision": "day",
    "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
    "address": "Rota, Cádiz (Spain)",
-   "city": "Rota",
+   "city": "Cádiz (Spain)",
    "country": "ES",
-   "lat": 36.6228636,
-   "lng": -6.3599595,
-   "geoPrecision": "address",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Reballution",
    "tour": "Reballution Cup 2026",
@@ -3238,7 +5399,13 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/"
+    }
+   ],
    "countryName": "Spain"
   },
   {
@@ -3251,11 +5418,11 @@
    "datePrecision": "day",
    "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
    "address": "Rota, Cádiz (Spain)",
-   "city": "Rota",
+   "city": "Cádiz (Spain)",
    "country": "ES",
-   "lat": 36.6228636,
-   "lng": -6.3599595,
-   "geoPrecision": "address",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Reballution",
    "tour": "Reballution Cup 2026",
@@ -3273,8 +5440,84 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/"
+    }
+   ],
    "countryName": "Spain"
+  },
+  {
+   "id": "pickleballfans:35413",
+   "name": "Roma Milano Open Tour 2° Round",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042950Milano_2T-768x543.png",
+   "imageIsLogo": false,
+   "startDate": "2027-06-04",
+   "endDate": "2027-06-07",
+   "datePrecision": "day",
+   "venue": "159 Pickleball",
+   "address": "Via Mario Albino Bonicalza, 159, 21012 Cassano Magnago, VA, Italia",
+   "city": "Cassano Magnago",
+   "country": "IT",
+   "lat": 45.674506,
+   "lng": 8.830258,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Roberto Gramiccia",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/roma-milano-open-tour-2-round/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:35055",
+   "name": "The Hague Open 2027",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-05",
+   "endDate": "2027-06-06",
+   "datePrecision": "day",
+   "venue": "Pickleball Den Haag",
+   "address": "Sportcampus Zuiderpark, Meester P. Droogleever Fortuynweg, The Hague, Netherlands",
+   "city": "The Hague",
+   "country": "NL",
+   "lat": 52.053257,
+   "lng": 4.289937,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball The Hague",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": "upcoming",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/the-hague-open-2027/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Netherlands"
   },
   {
    "id": "nordic-pb-league:NPL 2027 – Hillerød Open",
@@ -3310,6 +5553,76 @@
    },
    "alsoListedOn": [],
    "countryName": "Denmark"
+  },
+  {
+   "id": "pickleballfans:35495",
+   "name": "NVZ Tour 2027 – Grand Finals – Trieste",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-4.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-17",
+   "endDate": "2027-06-21",
+   "datePrecision": "day",
+   "venue": "Pickleball Italy Asd",
+   "address": "Partinico, PA, Italia",
+   "city": "Partinico",
+   "country": "IT",
+   "lat": 38.043896,
+   "lng": 13.119821,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Deborah Graci",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-grand-finals-trieste/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:34216",
+   "name": "NRW-Landesmeisterschaften 2027",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/1792029839Logo_Landesmeisterschaften_2027-768x768.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-19",
+   "endDate": "2027-06-21",
+   "datePrecision": "day",
+   "venue": "Players Lounge Courts",
+   "address": "Players Lounge Bowling, Werksweg, Finnentrop, Deutschland",
+   "city": "Finnentrop",
+   "country": "DE",
+   "lat": 51.167133,
+   "lng": 7.968162,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Karsten Wischermann",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/nrw-landesmeisterschaften-2027/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "tournated:11723",

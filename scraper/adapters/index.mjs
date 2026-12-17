@@ -20,10 +20,14 @@ import tournated from './tournated.mjs';
 import picklebook from './picklebook.mjs';
 import pickleballEngland from './pickleball-england.mjs';
 import scotland from './pickleball-scotland.mjs';
-import { epf, ireland, malta, switzerland, serbia } from './tribe-events.mjs';
+import { epf, ireland, malta, switzerland, serbia, germany } from './tribe-events.mjs';
+import pickleballfans from './pickleballfans.mjs';
 import nordic from './nordic-pb-league.mjs';
 import tennisDk from './tennis-dk.mjs';
-import { pickleballGlobal, pickleballTournaments, austria, france, sweden, slovakia, georgia } from './restricted.mjs';
+import {
+  pickleballGlobal, pickleballTournaments, austria, france, sweden, slovakia, georgia,
+  netherlands, belgium, norway, finland, portugal, italy, croatia, hungary, czechia, wales, turkiye, danskePickleballers,
+} from './restricted.mjs';
 
 export default [
   // platforms & tours
@@ -31,9 +35,11 @@ export default [
   rta,
   tournated,
   picklebook,
+  pickleballfans,
   // national federations
   pickleballEngland,
   scotland,
+  germany,
   ireland,
   malta,
   switzerland,
@@ -49,20 +55,19 @@ export default [
   sweden,
   slovakia,
   georgia,
+  netherlands,
+  belgium,
+  norway,
+  finland,
+  portugal,
+  italy,
+  croatia,
+  hungary,
+  czechia,
+  wales,
+  turkiye,
+  danskePickleballers,
 ];
 
-// Federations on EPF's member list that have not been investigated yet.
-export const CANDIDATE_SOURCES = [
-  { country: 'DE', name: 'Deutscher Pickleball Verband', url: 'https://deutscher-pickleball-verband.de/' },
-  { country: 'NL', name: 'Pickleball Holland', url: 'https://pickleballholland.nl' },
-  { country: 'BE', name: 'Pickleball Belgium', url: 'https://www.pickleballbelgium.be/en/' },
-  { country: 'NO', name: 'Pickleball Norge', url: 'https://www.pickleballnorge.com/' },
-  { country: 'FI', name: 'Pickleball Suomi', url: 'https://pbsuomi.fi/' },
-  { country: 'PT', name: 'AP Pickle', url: 'https://appickle.org' },
-  { country: 'IT', name: 'FITP Pickleball', url: 'https://www.fitp.it/pickleball' },
-  { country: 'HR', name: 'Pickleball Croatia', url: 'https://pickleballcroatia.com/' },
-  { country: 'HU', name: 'Pickleball Hungary', url: 'https://pickleball.hu/' },
-  { country: 'CZ', name: 'Czech Pickleball', url: 'http://www.piklebal.cz' },
-  { country: 'GB', name: 'Pickleball Wales', url: 'https://www.pickleballwales.org/' },
-  { country: 'TR', name: 'Pickleball Türkiye', url: 'https://pickleballturkiye.com/' },
-];
+// Federations on EPF's member list that have not been investigated yet. (All 12 from the first list were checked on 17 Dec 2026.)
+export const CANDIDATE_SOURCES = [];
