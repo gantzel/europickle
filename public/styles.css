@@ -59,11 +59,7 @@ a { color: inherit; }
 .topbar__inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 600 20px/1 var(--display); letter-spacing: -0.01em; }
 .brand b { font-weight: 800; color: var(--ball); }
-.brand__ball {
-  width: 26px; height: 26px; border-radius: 50%; background: var(--ball);
-  background-image: radial-gradient(circle at 35% 35%, var(--ink) 1.6px, transparent 2px), radial-gradient(circle at 65% 35%, var(--ink) 1.6px, transparent 2px),
-    radial-gradient(circle at 50% 55%, var(--ink) 1.6px, transparent 2px), radial-gradient(circle at 35% 72%, var(--ink) 1.6px, transparent 2px), radial-gradient(circle at 65% 72%, var(--ink) 1.6px, transparent 2px);
-}
+.brand__ball { width: 30px; height: 30px; display: block; }
 .topbar .linkbtn { color: #fff; opacity: 0.85; }
 .topbar .linkbtn:hover { opacity: 1; }
 
