@@ -275,7 +275,7 @@ function card(t) {
   <button class="card ${timing(t) === 'past' ? 'is-past' : ''}" data-id="${esc(t.id)}" type="button">
     <div class="card__media ${t.imageIsLogo ? 'is-logo' : ''}">
       ${media(t)}
-      <div class="card__date">${dateBadge}</div>
+      ${kindOf(t) === 'league' ? '' : `<div class="card__date">${dateBadge}</div>`}
       <div class="card__badges">${timingPill(t)}</div>
     </div>
     <div class="card__body">
