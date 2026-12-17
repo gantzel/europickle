@@ -4,6 +4,63 @@
 
 import { get, robotsAllows } from '../lib/http.mjs';
 
+/**
+ * A source we investigated and cannot collect with plain HTTP. No request is made;
+ * the finding (and date) is documented so the site's Data sources panel is honest.
+ */
+function documented({ id, name, homepage, method, limitation }) {
+  return {
+    id,
+    name,
+    homepage,
+    method,
+    async fetch() {
+      return { tournaments: [], status: 'unsupported', limitation };
+    },
+  };
+}
+
+export const austria = documented({
+  id: 'pickleball-austria',
+  name: 'Pickleball Austria',
+  homepage: 'https://www.playpickleball.at/upcoming-events/',
+  method: 'None yet — investigated 17 Dec 2026.',
+  limitation:
+    'Uses The Events Calendar, but its REST API is disabled and the iCal feed returns no events; the list is rendered client-side. Needs a browser-based adapter or a feed from the federation.',
+});
+
+export const france = documented({
+  id: 'pickleball-france',
+  name: 'Pickleball France',
+  homepage: 'https://www.pickleballfrance.org/page/2656197-les-tournois',
+  method: 'None yet — investigated 17 Dec 2026.',
+  limitation: 'Single-page JavaScript app ("What The Web" platform); the HTML contains no tournament data and no public API was found.',
+});
+
+export const sweden = documented({
+  id: 'pickleball-sweden',
+  name: 'Svenska Pickleballförbundet',
+  homepage: 'https://www.pickleballsweden.org/t%C3%A4vlingskalendern',
+  method: 'None — covered via RAQT.',
+  limitation: 'Wix page whose calendar is rendered client-side. The Swedish Pickleball Tour itself is published on RAQT, which is collected.',
+});
+
+export const slovakia = documented({
+  id: 'slovak-pickleball',
+  name: 'Slovak Pickleball',
+  homepage: 'https://www.slovakpickleball.com/kalend%C3%A1r',
+  method: 'None yet — investigated 17 Dec 2026.',
+  limitation: 'Wix page whose calendar is rendered client-side; the HTML contains no dated events.',
+});
+
+export const georgia = documented({
+  id: 'georgian-pickleball',
+  name: 'Georgian Pickleball Federation',
+  homepage: 'https://www.georgianpickleballfederation.org/upcoming-events',
+  method: 'None yet — investigated 17 Dec 2026.',
+  limitation: 'Small static Squarespace page with no upcoming events at the time of checking (last listed: Tbilisi Open, June 2026). Not worth a parser until it lists more.',
+});
+
 export const pickleballGlobal = {
   id: 'pickleball-global',
   name: 'Pickleball Global',

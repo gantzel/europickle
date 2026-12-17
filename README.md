@@ -27,21 +27,35 @@ public/                   the website (index.html, styles.css, app.js, data/)
 
 ## Sources — how each exposes data
 
-| Source | Method | Status (17 Dec 2026) |
+Status as of 17 Dec 2026. Order = merge priority.
+
+| Source | Method | Status |
 |---|---|---|
-| **RAQT** raqt.com | Public listing (`/en?page=N`) and detail pages embed the tournament JSON in the server-rendered query cache. The JSON API under `/bff/` is **disallowed by robots.txt**, so it is not used. | ✅ 29. The scraper identifies itself in standard crawler format (`Mozilla/5.0 (compatible; EuropeanPickleballHub/0.1)`). Our first plain bot name got HTTP 403, and this format is accepted. Set `HUB_CONTACT_URL` to add a contact link once the site is public. |
-| **RTA Pickleball Tour** | WordPress REST API `/wp-json/wp/v2/tournaments` for the post list, categories and images. Dates and venue are not in the API (private ACF fields), so they come from the rendered event cards. Crawl-delay 10 s honoured. | ✅ 3 upcoming |
-| **European Pickleball Federation** | Official REST API from The Events Calendar (`/wp-json/tribe/events/v1/events`), with venue, geo coordinates and organiser. | ⚪ API works, but the calendar hasn't been updated since 2024 (0 upcoming) |
-| **Pickleball England** | Three TablePress HTML tables. The organiser is a logo image only, shown as the thumbnail. | ✅ 15 |
-| **Dansk Tennis Forbund** | Hand-written list on a WordPress page. Linked tournamentsoftware.com pages are behind a cookie-consent wall, which we don't automate, so venues are only what tennis.dk states. | ✅ 6 (all of the 2026 season is now past) |
-| **Nordic Pickleball League** | Static HTML timeline cards. Some events are month-only ("dates TBC"), and the Final has no host city yet. | ✅ 6 |
-| **PickleballTournaments.com** | US-centric. Results come through private Next.js server actions (no API; `/api/feed` is the blog), and tournament pages return 403 via CloudFront bot protection. A Europe map search showed 0 events. | ⛔ not collectable |
-| **Pickleball Global** | robots.txt is `Disallow: /` for every agent except Googlebot. | ⛔ respected, not fetched |
+| **RAQT** raqt.com | Public listing (`/en?page=N`) and detail pages embed tournament JSON in the server-rendered query cache. The `/bff/` API is robots-disallowed and not used. | ✅ 29 |
+| **RTA Pickleball Tour** | WordPress REST API for the list and images, plus the rendered cards for dates and venue. Crawl-delay 10 s honoured. | ✅ 3 |
+| **Tournated** tournated.com | Server-rendered listing `/tournaments?sport=6&country=XX`, one request per European country (URLs from its own sitemap). Covers federations in Latvia, Lithuania, Estonia, Poland, Ukraine, Czechia, Finland and Switzerland. | ✅ 19 |
+| **PickleBook** picklebook.org | Public GeoJSON behind the Event locator map, with coordinates and registration stage. Competitions only; training sessions are skipped. | ✅ 12 |
+| **Pickleball England** | Three TablePress HTML tables. | ✅ 15 |
+| **Pickleball Scotland** | The Yoast sitemap of event posts, then each post page's Start/Finish/Venue fields. `/wp-json/` is robots-disallowed and not used. | ✅ 14 |
+| **Pickleball Ireland** (.ie) | Events Calendar REST API. | ✅ 1 |
+| **Pickleball Malta** | Events Calendar REST API. Clinics, schools and festivals are filtered out. | ✅ 4 |
+| **Swiss Pickleball Association** | Events Calendar REST API. Swiss tournaments mostly come via Tournated. | ⚪ 0 upcoming |
+| **Pickleball Serbia** | Events Calendar REST API. | ⚪ 0 upcoming |
+| **Dansk Tennis Forbund** | List on a WordPress page. The linked tournamentsoftware pages are cookie-walled and not scraped. | ✅ 6 (past season) |
+| **Nordic Pickleball League** | Static HTML timeline. | ✅ 6 |
+| **European Pickleball Federation** | Events Calendar REST API. | ⚪ not updated since 2024 |
+| PickleballTournaments.com | Private server actions and a CloudFront bot block. | ⛔ |
+| Pickleball Global | robots.txt `Disallow: /` (Googlebot only). | ⛔ |
+| Pickleball Austria | Events Calendar, but the REST API is disabled, the iCal feed is empty and the list renders client-side. | ⛔ needs a browser adapter |
+| Pickleball France | JavaScript single-page app, no public API found. | ⛔ |
+| Svenska Pickleballförbundet | Wix, rendered client-side. The Swedish tour is covered by RAQT. | ⛔ (covered) |
+| Slovak Pickleball | Wix, rendered client-side. | ⛔ |
+| Georgian Pickleball Federation | Static page with no upcoming events. | ⛔ |
 
-Every run re-checks these limitations, so `sources.json` and the site's **Data sources** panel always show the current state.
+Latvia's federation page links to Tournated, so it's covered there. Every run re-checks the live sources; `sources.json` and the site's **Data sources** panel show the current state.
 
-### Next sources to add
-The EPF's *Tournaments by Country* page links national calendars. Good candidates: Switzerland, Austria, France, Ireland, Sweden, Slovakia, Latvia, Scotland, Serbia, Malta and Georgia (listed in `adapters/index.mjs`). PickleBook (picklebook.org) handles registrations for EPF and Pickleball England, and would be worth an official integration.
+### Not investigated yet
+Germany, Netherlands, Belgium, Norway, Finland, Portugal, Italy (FITP), Croatia, Hungary, Czechia, Wales and Türkiye (federations on EPF's member list; see `CANDIDATE_SOURCES` in `adapters/index.mjs`). Several of these countries already appear through RAQT, Tournated or PickleBook.
 
 ## Data rules
 - **Nothing is invented.** If a source doesn't state a field, it stays `null` and the UI hides it. A row is skipped when its year can't be read from the source.
@@ -52,5 +66,5 @@ The EPF's *Tournaments by Country* page links national calendars. Good candidate
 
 ## Adding a source
 1. Create `scraper/adapters/<id>.mjs` exporting `{ id, name, homepage, method, fetch({ log }) }`.
-2. Return `{ tournaments: Draft[] }`. Field list: `adapters/index.mjs`. Use `get()` from `lib/http.mjs`, which handles robots.txt and rate limits for you.
+2. Return `{ tournaments: Draft[] }`. Field list: `adapters/index.mjs`. Use `get()` from `lib/http.mjs`, which handles robots.txt and rate limits for you. A WordPress site with The Events Calendar needs only one `tribeEvents({...})` call in `adapters/tribe-events.mjs`.
 3. Register it in `adapters/index.mjs`.

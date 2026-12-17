@@ -239,5 +239,224 @@
   "city": "Rota",
   "country": "ES",
   "type": "town"
+ },
+ "flughafenstrasse 38, switzerland|ch": {
+  "lat": 47.5678794,
+  "lng": 7.5708647,
+  "city": "Basel",
+  "country": "CH",
+  "type": "place"
+ },
+ "vitis sportcenter, zürich, switzerland|ch": null,
+ "zürich, switzerland|ch": {
+  "lat": 47.3744489,
+  "lng": 8.5410422,
+  "city": "Zurich",
+  "country": "CH",
+  "type": "city"
+ },
+ "tennis und squash grüze ag, winterthur, switzerland|ch": null,
+ "winterthur, switzerland|ch": {
+  "lat": 47.4991723,
+  "lng": 8.7291498,
+  "city": "Winterthur",
+  "country": "CH",
+  "type": "city"
+ },
+ "racket city derendingen - indoor, derendingen, switzerland|ch": null,
+ "derendingen, switzerland|ch": {
+  "lat": 47.1944967,
+  "lng": 7.5865899,
+  "city": "Derendingen",
+  "country": "CH",
+  "type": "village"
+ },
+ "sportovní 1530, czechia|cz": {
+  "lat": 49.5804835,
+  "lng": 18.3642512,
+  "city": "Frýdlant nad Ostravicí",
+  "country": "CZ",
+  "type": "place"
+ },
+ "kalašova 196, czechia|cz": {
+  "lat": 50.0635158,
+  "lng": 14.5894915,
+  "city": "Prague",
+  "country": "CZ",
+  "type": "place"
+ },
+ "v chobotě 2112/21, czechia|cz": {
+  "lat": 49.9821733,
+  "lng": 14.6572483,
+  "city": "Říčany",
+  "country": "CZ",
+  "type": "place"
+ },
+ "sõpruse tee 15, estonia|ee": {
+  "lat": 59.5048612,
+  "lng": 24.8268575,
+  "city": "Haabneeme alevik",
+  "country": "EE",
+  "type": "shop"
+ },
+ "kuntokatu 12, finland|fi": {
+  "lat": 60.985603,
+  "lng": 25.5962709,
+  "city": "Lahti",
+  "country": "FI",
+  "type": "building"
+ },
+ "mäkitie 4, finland|fi": {
+  "lat": 61.5133225,
+  "lng": 23.9290884,
+  "city": "Tampere",
+  "country": "FI",
+  "type": "building"
+ },
+ "playdate social club, vilnius, lithuania|lt": null,
+ "vilnius, lithuania|lt": {
+  "lat": 54.6870458,
+  "lng": 25.2829111,
+  "city": "Vilnius",
+  "country": "LT",
+  "type": "city"
+ },
+ "ąžuolyno gatvė 7, lithuania|lt": null,
+ "seb arena, vilnius, lithuania|lt": {
+  "lat": 54.7077617,
+  "lng": 25.2336624,
+  "city": "Vilnius",
+  "country": "LT",
+  "type": "leisure"
+ },
+ "podpromie 10, poland|pl": {
+  "lat": 50.0293208,
+  "lng": 22.001207,
+  "city": "Rzeszów",
+  "country": "PL",
+  "type": "leisure"
+ },
+ "kyiv, ukraine|ua": {
+  "lat": 50.4500336,
+  "lng": 30.5241361,
+  "city": "Kyiv",
+  "country": "UA",
+  "type": "city"
+ },
+ "triq stiefnu zerafa, malta|mt": {
+  "lat": 35.9219313,
+  "lng": 14.4515709,
+  "city": "Għargħur",
+  "country": "MT",
+  "type": "residential"
+ },
+ "allander leisure centre, bearsden club: bearsden and milngavie, united kingdom|gb": null,
+ "bearsden club: bearsden and milngavie, united kingdom|gb": null,
+ "national badminton academy, scotstoun glasgow west, united kingdom|gb": null,
+ "scotstoun glasgow west, united kingdom|gb": null,
+ "aberdeen sports village club: grampian, united kingdom|gb": null,
+ "meadowmill sports centre, tranent, united kingdom|gb": {
+  "lat": 55.9529892,
+  "lng": -2.9641042,
+  "city": "Tranent",
+  "country": "GB",
+  "type": "recreation_ground"
+ },
+ "meadowbank sports centre, edinburgh and that’s a wrap on the, united kingdom|gb": null,
+ "edinburgh and that’s a wrap on the, united kingdom|gb": null,
+ "meadowbank sports centre, edinburgh, united kingdom|gb": {
+  "lat": 55.9566918,
+  "lng": -3.1575249,
+  "city": "City of Edinburgh",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "allander sports centre, milngavie, united kingdom|gb": {
+  "lat": 55.931821,
+  "lng": -4.3111226,
+  "city": "Milngavie",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "aberdeen sports village, ab24 5ru, united kingdom|gb": {
+  "lat": 57.1627207,
+  "lng": -2.093937,
+  "city": "Aberdeen City",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "scotstoun sports centre, glaagow mark your calendars!, united kingdom|gb": null,
+ "glaagow mark your calendars!, united kingdom|gb": null,
+ "the peak, stirling fk7 7uj, united kingdom|gb": {
+  "lat": 56.1185961,
+  "lng": -3.9146188,
+  "city": "Stirling",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "national badminton academy, glasgow glasgow west's 6th annual, united kingdom|gb": null,
+ "glasgow glasgow west's 6th annual, united kingdom|gb": null,
+ "allander leisure centre, bearsden, united kingdom|gb": {
+  "lat": 55.931821,
+  "lng": -4.3111226,
+  "city": "Milngavie",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "national badminton academy, scotstoun, united kingdom|gb": null,
+ "scotstoun, united kingdom|gb": {
+  "lat": 55.8827899,
+  "lng": -4.3515772,
+  "city": "Glasgow",
+  "country": "GB",
+  "type": "suburb"
+ },
+ "aberdeen sports village, united kingdom|gb": {
+  "lat": 57.1627207,
+  "lng": -2.093937,
+  "city": "Aberdeen City",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "aberdeen sports village, linksfield road, aberdeen, ab24 5ru, united kingdom|gb": {
+  "lat": 57.1627207,
+  "lng": -2.093937,
+  "city": "Aberdeen City",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "scotstoun sports centre, glaagow, united kingdom|gb": null,
+ "glaagow, united kingdom|gb": null,
+ "the peak, forthbank stadium, stirling fk7 7uj, united kingdom|gb": null,
+ "fk7 7uj, united kingdom|gb": {
+  "lat": 56.1189351,
+  "lng": -3.9123202,
+  "city": null,
+  "country": "GB",
+  "type": "postcode"
+ },
+ "national badminton academy, scotstoun, glasgow, united kingdom|gb": null,
+ "scotstoun, glasgow, united kingdom|gb": {
+  "lat": 55.8827899,
+  "lng": -4.3515772,
+  "city": "Glasgow",
+  "country": "GB",
+  "type": "suburb"
+ },
+ "hannes-schneider-weg 11, 6580 st. anton am arlberg, austria|at": {
+  "lat": 47.1301212,
+  "lng": 10.2651606,
+  "city": "Sankt Jakob am Arlberg",
+  "country": "AT",
+  "type": "amenity"
+ },
+ "hannes-schneider-weg 11, 6580 st. anton am arlberg, österreich, austria|at": null,
+ "6580 st. anton am arlberg, österreich, austria|at": null,
+ "österreich, austria|at": {
+  "lat": 48.2817813,
+  "lng": 15.7632457,
+  "city": null,
+  "country": "AT",
+  "type": "state"
  }
 }

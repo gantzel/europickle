@@ -82,13 +82,26 @@ const tokens = (s) =>
   );
 const overlap = (a, b) => [...a].filter((x) => b.has(x)).length;
 
-function sameEvent(a, b) {
-  if (a.url === b.url) return true;
-  if (a.startDate !== b.startDate) return false;
+const jaccard = (a, b) => {
+  const inter = overlap(a, b);
+  return inter / (a.size + b.size - inter || 1);
+};
+
+/** 0 = different events; higher = more confident they are the same event. */
+function matchScore(a, b) {
+  if (a.url === b.url) return 10;
+  if (a.startDate !== b.startDate) return 0;
   const ta = tokens(a.name), tb = tokens(b.name);
+  const shared = overlap(ta, tb);
   const cityA = (a.city || '').toLowerCase(), cityB = (b.city || '').toLowerCase();
-  if (cityA && cityA === cityB && overlap(ta, tb) >= 1) return true;
-  return overlap(ta, tb) >= Math.max(2, Math.min(ta.size, tb.size));
+  if (cityA && cityA === cityB && shared >= 1) return 1 + jaccard(ta, tb);
+  // Same venue (e.g. "Hampshire Court Hotel" vs "The Hampshire Court Hotel & Spa") on the same day.
+  if (shared >= 1 && overlap(tokens(a.venue), tokens(b.venue)) >= 2) return 1 + jaccard(ta, tb);
+  // One name is fully contained in the other ("PickleB Series Event 1" ⊂ "PickleB Series - Event 1 - Jan 8-10th").
+  const small = ta.size <= tb.size ? ta : tb, large = small === ta ? tb : ta;
+  if (small.size >= 1 && overlap(small, large) === small.size && (cityA === cityB || !cityA || !cityB || a.country === b.country)) return 1 + jaccard(ta, tb);
+  if (shared >= Math.max(2, Math.min(ta.size, tb.size))) return 1 + jaccard(ta, tb);
+  return 0;
 }
 
 function merge(primary, other) {
@@ -117,7 +130,13 @@ for (const adapter of adapters) {
   const prevReport = prevS.sources.find((s) => s.id === adapter.id);
   if (only.length && !only.includes(adapter.id)) {
     if (prevReport) sourceReports.push(prevReport);
-    perSource.set(adapter.id, prevT.tournaments.filter((t) => t.source.id === adapter.id || t.alsoListedOn.some((x) => x.id === adapter.id)));
+    // Carry over last run's events; forget links to sources being re-run now so they can merge in again.
+    perSource.set(
+      adapter.id,
+      prevT.tournaments
+        .filter((t) => t.source.id === adapter.id)
+        .map((t) => ({ ...t, alsoListedOn: t.alsoListedOn.filter((a) => !only.includes(a.id)) }))
+    );
     continue;
   }
   const logLines = [];
@@ -173,12 +192,17 @@ for (const adapter of adapters) {
 const merged = [];
 for (const adapter of adapters) {
   for (const t of perSource.get(adapter.id) || []) {
-    if (t.source.id !== adapter.id) {
-      // carried over from a previous run (partial run) — re-insert as-is
-      if (!merged.some((m) => m.id === t.id)) merged.push(t);
+    if (t.alsoListedOn.length && only.length && !only.includes(adapter.id)) {
+      merged.push(t); // carried over with its existing merges intact
       continue;
     }
-    const dupe = merged.find((m) => m.source.id !== t.source.id && sameEvent(m, t));
+    // Best-scoring existing event from another source that hasn't already absorbed one from this source.
+    let dupe = null, best = 0;
+    for (const m of merged) {
+      if (m.source.id === t.source.id || m.alsoListedOn.some((a) => a.id === t.source.id)) continue;
+      const score = matchScore(m, t);
+      if (score > best) [dupe, best] = [m, score];
+    }
     if (dupe) {
       merge(dupe, t);
       console.log(`  ↳ merged "${t.name}" (${t.source.id}) into "${dupe.name}" (${dupe.source.id})`);

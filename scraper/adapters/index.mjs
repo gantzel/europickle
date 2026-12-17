@@ -1,5 +1,6 @@
 // Source registry. To add a source:
 //   1. Create adapters/<id>.mjs exporting { id, name, homepage, method, fetch(ctx) }
+//      (WordPress + The Events Calendar sites: one line with tribeEvents({...}))
 //   2. fetch() returns { tournaments: Draft[], status?, limitation? }
 //   3. Add it below. Order = merge priority when the same event appears twice
 //      (earlier sources win for conflicting fields; later ones only fill gaps).
@@ -15,26 +16,53 @@
 
 import raqt from './raqt.mjs';
 import rta from './rta.mjs';
-import epf from './epf.mjs';
+import tournated from './tournated.mjs';
+import picklebook from './picklebook.mjs';
 import pickleballEngland from './pickleball-england.mjs';
+import scotland from './pickleball-scotland.mjs';
+import { epf, ireland, malta, switzerland, serbia } from './tribe-events.mjs';
 import nordic from './nordic-pb-league.mjs';
 import tennisDk from './tennis-dk.mjs';
-import { pickleballGlobal, pickleballTournaments } from './restricted.mjs';
+import { pickleballGlobal, pickleballTournaments, austria, france, sweden, slovakia, georgia } from './restricted.mjs';
 
-export default [raqt, rta, epf, pickleballEngland, tennisDk, nordic, pickleballTournaments, pickleballGlobal];
+export default [
+  // platforms & tours
+  raqt,
+  rta,
+  tournated,
+  picklebook,
+  // national federations
+  pickleballEngland,
+  scotland,
+  ireland,
+  malta,
+  switzerland,
+  serbia,
+  tennisDk,
+  nordic,
+  epf,
+  // investigated, not collectable
+  pickleballTournaments,
+  pickleballGlobal,
+  austria,
+  france,
+  sweden,
+  slovakia,
+  georgia,
+];
 
-// Discovered via EPF's "Tournaments by Country" page — candidates for future adapters.
+// Federations on EPF's member list that have not been investigated yet.
 export const CANDIDATE_SOURCES = [
-  { country: 'AT', name: 'Pickleball Austria', url: 'https://www.playpickleball.at/upcoming-events/' },
-  { country: 'CH', name: 'Swiss Pickleball', url: 'https://pickleballverband.ch/en/pickleball-tournaments/' },
-  { country: 'FR', name: 'Pickleball France', url: 'https://www.pickleballfrance.org/page/2656197-les-tournois' },
-  { country: 'IE', name: 'Pickleball Ireland', url: 'https://www.pickleballireland.org/competitions' },
-  { country: 'SE', name: 'Svenska Pickleballförbundet', url: 'https://www.pickleballsweden.org/t%C3%A4vlingskalender' },
-  { country: 'SK', name: 'Slovak Pickleball', url: 'https://www.slovakpickleball.com/kalend%C3%A1r' },
-  { country: 'LV', name: 'Latvian Pickleball', url: 'https://www.piklbols.lv/turniri' },
-  { country: 'GB', name: 'Pickleball Scotland', url: 'https://www.pickleballscotland.org/regional-club-events' },
-  { country: 'RS', name: 'Pickleball Serbia', url: 'https://pickleballserbia.org/events-page/' },
-  { country: 'MT', name: 'Pickleball Malta', url: 'https://pickleball-malta.com/index.php/events/' },
-  { country: 'GE', name: 'Georgian Pickleball Federation', url: 'https://www.georgianpickleballfederation.org/upcoming-events' },
-  { country: 'EU', name: 'PickleBook (used by EPF & Pickleball England for registrations)', url: 'https://www.picklebook.org/' },
+  { country: 'DE', name: 'Deutscher Pickleball Verband', url: 'https://deutscher-pickleball-verband.de/' },
+  { country: 'NL', name: 'Pickleball Holland', url: 'https://pickleballholland.nl' },
+  { country: 'BE', name: 'Pickleball Belgium', url: 'https://www.pickleballbelgium.be/en/' },
+  { country: 'NO', name: 'Pickleball Norge', url: 'https://www.pickleballnorge.com/' },
+  { country: 'FI', name: 'Pickleball Suomi', url: 'https://pbsuomi.fi/' },
+  { country: 'PT', name: 'AP Pickle', url: 'https://appickle.org' },
+  { country: 'IT', name: 'FITP Pickleball', url: 'https://www.fitp.it/pickleball' },
+  { country: 'HR', name: 'Pickleball Croatia', url: 'https://pickleballcroatia.com/' },
+  { country: 'HU', name: 'Pickleball Hungary', url: 'https://pickleball.hu/' },
+  { country: 'CZ', name: 'Czech Pickleball', url: 'http://www.piklebal.cz' },
+  { country: 'GB', name: 'Pickleball Wales', url: 'https://www.pickleballwales.org/' },
+  { country: 'TR', name: 'Pickleball Türkiye', url: 'https://pickleballturkiye.com/' },
 ];

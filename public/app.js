@@ -275,7 +275,7 @@ function renderMap(items) {
     return;
   }
   if (!map) {
-    map = L.map('map', { scrollWheelZoom: true, zoomControl: true }).setView([50.5, 10], 4);
+    map = L.map('map', { scrollWheelZoom: true, zoomControl: true, zoomSnap: 0.25, zoomDelta: 0.5 }).setView([50.5, 10], 4);
     L.tileLayer(TILE_URL, { maxZoom: 16, attribution: TILE_ATTR }).addTo(map);
     layer = L.layerGroup().addTo(map);
   }
@@ -299,7 +299,7 @@ function renderMap(items) {
     ts.forEach((x) => markers.set(x.id, mk));
   }
   map.invalidateSize();
-  if (located.length) map.fitBounds(L.latLngBounds(located.map((t) => [t.lat, t.lng])).pad(0.2), { maxZoom: 8 });
+  if (located.length) map.fitBounds(L.latLngBounds(located.map((t) => [t.lat, t.lng])).pad(0.08), { maxZoom: 8 });
 
   side.innerHTML = `
     <p class="mapview__note">${located.length} on the map${unlocated.length ? ` · ${unlocated.length} without a published location` : ''}. Dashed pins are city-level.</p>
@@ -400,7 +400,7 @@ function openDetail(id) {
 
 // ---------- sources sheet ----------
 
-const STATUS_LABEL = { ok: ['open', 'Live'], empty: ['tbc', 'No upcoming events'], blocked: ['closed', 'Not collectable'], error: ['live', 'Error'], 'needs-adapter': ['upcoming', 'Needs adapter'] };
+const STATUS_LABEL = { ok: ['open', 'Live'], empty: ['tbc', 'No upcoming events'], blocked: ['closed', 'Not collectable'], unsupported: ['closed', 'Not collectable yet'], error: ['live', 'Error'], 'needs-adapter': ['upcoming', 'Needs adapter'] };
 
 function renderSources() {
   const s = state.sources;
@@ -422,8 +422,8 @@ function renderSources() {
         })
         .join('')}
       <div class="src">
-        <div class="src__head"><strong>Next sources to add</strong></div>
-        <p>National associations listed by the European Pickleball Federation that publish their own calendars:</p>
+        <div class="src__head"><strong>Not investigated yet</strong></div>
+        <p>Member federations of the European Pickleball Federation whose sites haven't been checked for a calendar yet:</p>
         <ul class="cands">${s.candidates.map((c) => `<li>${flag(c.country)} <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a></li>`).join('')}</ul>
       </div>
     </div>`;
