@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:43:28.746Z",
+ "generatedAt": "2026-12-17T14:49:16.799Z",
  "sources": [
   {
    "id": "raqt",
@@ -89,16 +89,35 @@
    "id": "the-app",
    "name": "The APP (Pickleball Global)",
    "homepage": "https://www.theapp.global/tour",
-   "method": "The APP's public tour schedule on theapp.global (Webflow cards). European events are picked by the card's own Europe/* time zone. pickleball.global itself is robots-disallowed and not used.",
-   "checkedAt": "2026-12-17T14:43:18.326Z",
+   "method": "The APP's public tour schedule on theapp.global (Webflow cards). European events are picked by the card's own Europe/* time zone. pickleball.global's own tournaments come from the separate Pickleball Global source.",
+   "checkedAt": "2026-12-17T14:49:16.518Z",
    "status": "ok",
    "count": 1,
    "limitation": null,
-   "lastSuccessAt": "2026-12-17T14:43:18.326Z",
+   "lastSuccessAt": "2026-12-17T14:49:16.518Z",
    "log": [
     "123 events on the schedule, 1 in Europe"
    ],
-   "durationMs": 215
+   "durationMs": 257
+  },
+  {
+   "id": "pickleball-global",
+   "name": "Pickleball Global",
+   "homepage": "https://pickleball.global/tournaments",
+   "method": "Collected with permission from Pickleball Global (granted to EuroPickle's owner, Dec 2026). Its robots.txt only admits Googlebot, so the robots check is skipped for this source only. Data: the JSON list endpoint behind the public /tournaments page, region Europe, this year and next.",
+   "checkedAt": "2026-12-17T14:48:56.439Z",
+   "status": "ok",
+   "count": 112,
+   "limitation": null,
+   "lastSuccessAt": "2026-12-17T14:48:56.439Z",
+   "log": [
+    "2026 page 1: 48 (total 113)",
+    "2026 page 2: 48 (total 113)",
+    "2026 page 3: 17 (total 113)",
+    "2027 page 1: 11 (total 11)",
+    "113 European events listed, 112 kept"
+   ],
+   "durationMs": 14253
   },
   {
    "id": "pickleball-england",
@@ -268,19 +287,6 @@
     "detail-page probe: reachable"
    ],
    "durationMs": 1082
-  },
-  {
-   "id": "pickleball-global",
-   "name": "Pickleball Global",
-   "homepage": "https://www.pickleball.global/",
-   "method": "None — robots.txt disallows all crawlers except Googlebot.",
-   "checkedAt": "2026-12-17T14:43:28.185Z",
-   "status": "blocked",
-   "count": 0,
-   "limitation": "robots.txt disallows all user agents except Googlebot (`Disallow: /`), so we do not collect from the site. Partly covered elsewhere: The APP's own European events come from theapp.global, and PickleballFans lists many tournaments whose registration is on pickleball.global, linking to them. Full coverage needs permission from The APP.",
-   "lastSuccessAt": "2026-12-17T14:43:28.185Z",
-   "log": [],
-   "durationMs": 530
   },
   {
    "id": "pickleball-austria",

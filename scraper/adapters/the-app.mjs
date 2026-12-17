@@ -1,7 +1,7 @@
 // The APP (Association of Pickleball Players), theapp.global.
 //
-// The APP runs pickleball.global, whose robots.txt blocks every crawler except
-// Googlebot. Its own tour site, theapp.global, has no robots restrictions and no
+// The APP runs pickleball.global (collected separately, with permission; see
+// pickleball-global.mjs). Its own tour site, theapp.global, has no robots restrictions and no
 // scraping clause in its terms, and it publishes The APP's schedule, including
 // the big European events (European Pickleball Open, English Open, …).
 //
@@ -77,7 +77,7 @@ export default {
   id: 'the-app',
   name: 'The APP (Pickleball Global)',
   homepage: 'https://www.theapp.global/tour',
-  method: "The APP's public tour schedule on theapp.global (Webflow cards). European events are picked by the card's own Europe/* time zone. pickleball.global itself is robots-disallowed and not used.",
+  method: "The APP's public tour schedule on theapp.global (Webflow cards). European events are picked by the card's own Europe/* time zone. pickleball.global's own tournaments come from the separate Pickleball Global source.",
 
   async fetch({ log }) {
     const cards = parseCards(await get(`${BASE}/tour`));

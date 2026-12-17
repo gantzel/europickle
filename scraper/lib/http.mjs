@@ -94,11 +94,13 @@ export async function robotsAllows(url) {
 }
 
 /**
- * fetch wrapper. Options: { as: 'text'|'json', headers, retries, ignoreRobots }
- * `ignoreRobots` exists ONLY for third-party services we use by their own
- * published policy (e.g. the Nominatim geocoder) — never for sources.
+ * fetch wrapper. Options: { as: 'text'|'json', headers, retries, ignoreRobots, method, body }
+ * `ignoreRobots` exists ONLY for (a) third-party services we use by their own
+ * published policy (e.g. the Nominatim geocoder) and (b) sources whose owner has
+ * given the hub's owner explicit permission. Such an adapter must say so in its
+ * `permission` field, which is shown on the site.
  */
-export async function get(url, { as = 'text', headers = {}, retries = 2, ignoreRobots = false, minDelayMs } = {}) {
+export async function get(url, { as = 'text', headers = {}, retries = 2, ignoreRobots = false, minDelayMs, method = 'GET', body } = {}) {
   const u = new URL(url);
   const robots = ignoreRobots ? { rules: [], crawlDelayMs: 0 } : await getRobots(u.origin);
   if (!isAllowed(robots.rules, u.pathname + u.search)) throw new RobotsDisallowedError(url);
@@ -112,6 +114,8 @@ export async function get(url, { as = 'text', headers = {}, retries = 2, ignoreR
     lastHit.set(u.host, Date.now());
     try {
       const res = await fetch(url, {
+        method,
+        body,
         headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'en', ...headers },
         signal: AbortSignal.timeout(30_000),
       });

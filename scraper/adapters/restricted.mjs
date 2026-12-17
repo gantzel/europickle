@@ -162,25 +162,6 @@ export const danskePickleballers = documented({
     'Club site with a weekly training/play schedule only. Its "Find upcoming tournaments" button goes to Holdsport, where activities are only visible after logging in, so they cannot be collected. Danish tournaments are covered through DTF, RAQT and the Nordic Pickleball League.',
 });
 
-export const pickleballGlobal = {
-  id: 'pickleball-global',
-  name: 'Pickleball Global',
-  homepage: 'https://www.pickleball.global/',
-  method: 'None — robots.txt disallows all crawlers except Googlebot.',
-
-  async fetch({ log }) {
-    if (await robotsAllows('https://www.pickleball.global/')) {
-      log('robots.txt now allows crawling — an adapter can be written.');
-      return { tournaments: [], status: 'needs-adapter', limitation: 'robots.txt now permits crawling; a parser has not been written yet.' };
-    }
-    return {
-      tournaments: [],
-      status: 'blocked',
-      limitation:
-        'robots.txt disallows all user agents except Googlebot (`Disallow: /`), so we do not collect from the site. Partly covered elsewhere: The APP\'s own European events come from theapp.global, and PickleballFans lists many tournaments whose registration is on pickleball.global, linking to them. Full coverage needs permission from The APP.',
-    };
-  },
-};
 
 export const pickleballTournaments = {
   id: 'pickleballtournaments',
