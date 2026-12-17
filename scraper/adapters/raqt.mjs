@@ -58,7 +58,30 @@ function parseDetail(html, id) {
   const i = html.search(new RegExp(`=\\{id:${id},name:"`));
   if (i < 0) return {};
   const seg = html.slice(i, i + 8000);
-  return { tourName: field(seg, 'tourName'), communityName: field(seg, 'communityName'), timeZone: field(seg, 'timeZone') };
+  return { tourName: field(seg, 'tourName'), communityName: field(seg, 'communityName'), timeZone: field(seg, 'timeZone'), classes: parseClasses(html) };
+}
+
+// Tournament classes (categories): type 1 = singles, 2 = doubles; gender 3 = mixed; age and DUPR limits.
+function parseClasses(html) {
+  const num = (v) => (v == null || v === 'null' ? null : Number(v));
+  const out = [];
+  for (const m of html.matchAll(/gender:(\d),minAge:([\d.]+|null),maxAge:([\d.]+|null),minDupr:([\d.]+|null),maxDupr:([\d.]+|null)/g)) {
+    const before = html.slice(Math.max(0, m.index - 700), m.index);
+    const name = [...before.matchAll(/name:"([^"]*)"/g)].pop()?.[1];
+    const type = [...before.matchAll(/\btype:(\d+)/g)].pop()?.[1];
+    const after = html.slice(m.index, m.index + 2500);
+    out.push({
+      name: name || null,
+      type: type === '1' ? 'singles' : type === '2' ? 'doubles' : null,
+      mixed: m[1] === '3',
+      minAge: num(m[2]),
+      maxAge: num(m[3]),
+      minDupr: num(m[4]),
+      maxDupr: num(m[5]),
+      isDupr: /^[^}]*?isDupr:!0/.test(after),
+    });
+  }
+  return out;
 }
 
 export function registrationStatus(opens, closes, now = new Date()) {
@@ -118,6 +141,7 @@ export default {
         mapUrl: looksLikeUrl(pin) ? pin : null,
         organizer: detail.communityName,
         tour: detail.tourName,
+        classes: detail.classes,
         registrationOpens: it.registrationOpen,
         registrationCloses: it.registrationClose,
         registrationStatus: registrationStatus(it.registrationOpen, it.registrationClose),

@@ -171,6 +171,7 @@ a { color: inherit; }
 .pill--plain::before { display: none; }
 .chip { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 6px; background: #f0efe9; color: var(--ink-2); font-size: 12px; font-weight: 500; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .chip--level { background: var(--ball); color: var(--ball-ink); font-weight: 600; }
+.chip--fmt { background: #e8eefc; color: #2b3f7a; }
 
 .empty { display: grid; place-items: center; gap: 12px; padding: 60px 20px; text-align: center; color: var(--muted); }
 .empty h2 { margin: 0; color: var(--ink); font: 800 24px/1.1 var(--display); }

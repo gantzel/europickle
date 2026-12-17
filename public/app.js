@@ -15,6 +15,7 @@ const state = {
   country: '',
   month: '',
   reg: '',
+  fmt: '',
   source: '',
   past: false,
   calMonth: null, // 'YYYY-MM'
@@ -103,6 +104,35 @@ const media = (t, cls = '') =>
 
 // ---------- filtering ----------
 
+// ---------- format & level ----------
+
+const FORMAT_LABEL = { singles: 'Singles', doubles: 'Doubles', mixed: 'Mixed', senior: '50+', junior: 'Junior', dupr: 'DUPR' };
+const formatLabels = (t) => (t.formats || []).map((f) => FORMAT_LABEL[f]).filter(Boolean);
+const r1 = (x) => (Math.round(x * 10) / 10).toFixed(1);
+function duprRange(t) {
+  const lo = t.dupr?.min || null;
+  const hi = t.dupr?.max ?? null;
+  if (lo && hi) return `DUPR ${r1(lo)}–${r1(hi)}`;
+  if (hi) return `DUPR up to ${r1(hi)}`;
+  if (lo) return `DUPR ${r1(lo)}+`;
+  return '';
+}
+function matchesFormat(t, f) {
+  const has = (x) => (t.formats || []).includes(x);
+  if (f === 'doubles') return has('doubles') || has('mixed');
+  if (f.startsWith('dupr-')) {
+    if (!t.dupr) return false;
+    const lo = t.dupr.min || 0;
+    const hi = t.dupr.max ?? 99;
+    if (f === 'dupr-lo') return lo < 3.5;
+    if (f === 'dupr-mid') return lo < 4.5 && hi >= 3.5;
+    return hi >= 4.5;
+  }
+  return has(f);
+}
+const formatChips = (t) =>
+  [...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean).map((l) => `<span class="chip chip--fmt">${esc(l)}</span>`).join('');
+
 function filtered({ ignoreMonth = false } = {}) {
   const q = state.q.trim().toLowerCase();
   return state.all.filter((t) => {
@@ -110,9 +140,10 @@ function filtered({ ignoreMonth = false } = {}) {
     if (state.country && t.country !== state.country) return false;
     if (!ignoreMonth && state.month && !(t.startDate.slice(0, 7) <= state.month && end(t).slice(0, 7) >= state.month)) return false;
     if (state.reg && regState(t) !== state.reg) return false;
+    if (state.fmt && !matchesFormat(t, state.fmt)) return false;
     if (state.source && t.source.id !== state.source && !t.alsoListedOn.some((a) => a.id === state.source)) return false;
     if (q) {
-      const hay = [t.name, t.city, t.venue, t.address, t.countryName, t.tour, t.organizer, t.level, t.source.name].join(' ').toLowerCase();
+      const hay = [t.name, t.city, t.venue, t.address, t.countryName, t.tour, t.organizer, t.level, formatLabels(t).join(' '), t.source.name].join(' ').toLowerCase();
       if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -144,6 +175,7 @@ function card(t) {
       <div class="card__foot">
         ${regPill(t)}
         ${t.level ? `<span class="chip chip--level">${esc(t.level)}</span>` : ''}
+        ${t.formats?.length ? `<span class="chip chip--fmt">${esc([...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean).join(' · '))}</span>` : ''}
         ${t.tour && t.tour !== t.organizer ? `<span class="chip">${esc(t.tour)}</span>` : ''}
         <span class="card__src">via ${esc(t.source.name)}${t.alsoListedOn.length ? ` +${t.alsoListedOn.length}` : ''}</span>
       </div>
@@ -363,7 +395,7 @@ function openDetail(id) {
   $('#detail-body').innerHTML = `
     <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
     <div class="d__body">
-      <div class="d__badges">${timingPill(t)}${regPill(t)}${t.level ? `<span class="chip chip--level">${esc(t.level)}</span>` : ''}</div>
+      <div class="d__badges">${timingPill(t)}${regPill(t)}${t.level ? `<span class="chip chip--level">${esc(t.level)}</span>` : ''}${formatChips(t)}</div>
       <h2 class="d__title" id="d-title">${esc(t.name)}</h2>
       <p class="d__when">${esc(dateRange(t))}</p>
       <dl class="d__facts">
@@ -441,7 +473,7 @@ function buildFilters() {
 
 function syncUrl() {
   const p = new URLSearchParams();
-  for (const k of ['q', 'country', 'month', 'reg', 'source']) if (state[k]) p.set(k, state[k]);
+  for (const k of ['q', 'country', 'month', 'reg', 'fmt', 'source']) if (state[k]) p.set(k, state[k]);
   if (state.past) p.set('past', '1');
   if (state.view !== 'list') p.set('view', state.view);
   const qs = p.toString();
@@ -450,7 +482,7 @@ function syncUrl() {
 
 function readUrl() {
   const p = new URLSearchParams(location.search);
-  for (const k of ['q', 'country', 'month', 'reg', 'source']) state[k] = p.get(k) || '';
+  for (const k of ['q', 'country', 'month', 'reg', 'fmt', 'source']) state[k] = p.get(k) || '';
   state.past = p.get('past') === '1';
   state.view = ['list', 'calendar', 'map'].includes(p.get('view')) ? p.get('view') : 'list';
 }
@@ -462,8 +494,8 @@ function render() {
   const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
   $('#stats').innerHTML = `<span><b>${upcoming.length}</b>upcoming tournaments</span><span><b>${countries}</b>countries</span><span><b>${open}</b>open for registration</span>`;
 
-  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-source', 'source']]) $(id).classList.toggle('is-set', !!state[key]);
-  $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.source || state.past);
+  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt'], ['#f-source', 'source']]) $(id).classList.toggle('is-set', !!state[key]);
+  $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.fmt || state.source || state.past);
 
   $$('.seg button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.view === state.view)));
   $('#view-list').hidden = state.view !== 'list';
@@ -477,9 +509,10 @@ function render() {
 }
 
 function reset() {
-  Object.assign(state, { q: '', country: '', month: '', reg: '', source: '', past: false });
+  Object.assign(state, { q: '', country: '', month: '', reg: '', fmt: '', source: '', past: false });
   $('#q').value = '';
   $('#f-reg').value = '';
+  $('#f-fmt').value = '';
   $('#f-past').checked = false;
   buildFilters();
   render();
@@ -494,7 +527,7 @@ function bind() {
       render();
     }, 120);
   });
-  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-source', 'source']]) {
+  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt'], ['#f-source', 'source']]) {
     $(id).addEventListener('change', (e) => {
       state[key] = e.target.value;
       if (key === 'month' && e.target.value) state.calMonth = e.target.value;
@@ -540,6 +573,7 @@ async function init() {
   readUrl();
   $('#q').value = state.q;
   $('#f-reg').value = state.reg;
+  $('#f-fmt').value = state.fmt;
   $('#f-past').checked = state.past;
   bind();
   try {

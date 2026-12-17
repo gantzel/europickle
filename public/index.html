@@ -48,6 +48,22 @@
           <option value="upcoming">Opens soon</option>
           <option value="closed">Registration closed</option>
         </select>
+        <select id="f-fmt" aria-label="Format and level">
+          <option value="">Any format</option>
+          <optgroup label="Format">
+            <option value="singles">Singles</option>
+            <option value="doubles">Doubles</option>
+            <option value="mixed">Mixed doubles</option>
+            <option value="senior">Senior (50+)</option>
+            <option value="junior">Junior</option>
+          </optgroup>
+          <optgroup label="DUPR level">
+            <option value="dupr">DUPR-rated</option>
+            <option value="dupr-lo">DUPR up to 3.5</option>
+            <option value="dupr-mid">DUPR 3.5–4.5</option>
+            <option value="dupr-hi">DUPR 4.5+</option>
+          </optgroup>
+        </select>
         <select id="f-source" aria-label="Source"><option value="">All sources</option></select>
         <label class="toggle"><input id="f-past" type="checkbox" /> <span>Show past</span></label>
         <button id="f-reset" class="linkbtn" type="button" hidden>Reset</button>

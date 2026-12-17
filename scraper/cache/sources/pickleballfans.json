@@ -21,6 +21,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -56,6 +58,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -91,6 +95,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": null,
@@ -126,6 +132,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": null,
@@ -161,6 +169,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -196,6 +206,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -231,6 +243,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -266,6 +280,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": null,
@@ -301,6 +317,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -336,6 +354,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -371,6 +391,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -406,6 +428,11 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "doubles",
+   "mixed"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": null,
@@ -441,6 +468,11 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles",
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": null,
@@ -476,6 +508,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -511,6 +545,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": null,
@@ -546,6 +582,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -581,6 +619,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -616,6 +658,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -651,6 +695,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -686,6 +732,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -721,6 +769,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -756,6 +806,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -791,6 +843,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -826,6 +880,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "senior"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -861,6 +919,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -896,6 +956,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -931,6 +993,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -966,6 +1030,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1001,6 +1067,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1036,6 +1104,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1071,6 +1141,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1106,6 +1178,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1141,6 +1217,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1176,6 +1254,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1211,6 +1291,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1246,6 +1328,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1281,6 +1365,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1316,6 +1402,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "doubles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1351,6 +1441,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1386,6 +1478,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1421,6 +1515,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1456,6 +1554,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1491,6 +1591,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1526,6 +1628,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1561,6 +1665,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1596,6 +1702,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1631,6 +1739,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "upcoming",
    "opens": null,
@@ -1666,6 +1776,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1701,6 +1813,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1736,6 +1852,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1771,6 +1889,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1806,6 +1926,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1841,6 +1963,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "senior"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1876,6 +2002,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1911,6 +2039,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1946,6 +2076,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -1981,6 +2115,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "mixed"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2016,6 +2154,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2051,6 +2191,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "upcoming",
    "opens": null,
@@ -2086,6 +2228,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2121,6 +2265,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2156,6 +2302,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2191,6 +2339,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2226,6 +2376,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2261,6 +2413,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2296,6 +2450,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2331,6 +2489,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "upcoming",
    "opens": null,
@@ -2366,6 +2526,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "senior"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2401,6 +2565,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2436,6 +2602,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2471,6 +2639,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2506,6 +2676,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2541,6 +2713,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2576,6 +2750,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2611,6 +2787,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2646,6 +2824,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2681,6 +2861,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "upcoming",
    "opens": null,
@@ -2716,6 +2898,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2751,6 +2935,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2786,6 +2972,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2821,6 +3009,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2856,6 +3046,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2891,6 +3083,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "senior"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2926,6 +3122,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2961,6 +3159,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -2996,6 +3196,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -3031,6 +3233,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "junior"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": null,
@@ -3066,6 +3272,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "upcoming",
    "opens": null,
@@ -3101,6 +3309,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -3136,6 +3346,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,

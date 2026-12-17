@@ -21,6 +21,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-12-17",
@@ -56,6 +58,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-18",
@@ -91,6 +95,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "upcoming",
    "opens": "2027-02-27",
@@ -126,6 +132,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-12-12",
@@ -161,6 +169,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-12-12",
@@ -196,6 +206,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-12-17",
@@ -231,6 +243,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "upcoming",
    "opens": "2027-01-01",
@@ -266,6 +280,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-12-04",
@@ -301,6 +317,10 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "doubles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-08-24",
@@ -336,6 +356,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-12-14",
@@ -371,6 +393,8 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-11-30",
@@ -406,6 +430,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-11-17",
@@ -441,6 +467,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-11-30",
@@ -476,6 +504,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-01",
@@ -511,6 +541,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-09-08",
@@ -546,6 +578,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-10-28",
@@ -581,6 +615,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-07-15",
@@ -616,6 +652,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-10-20",
@@ -651,6 +689,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-09-09",
@@ -686,6 +726,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-07-14",
@@ -721,6 +765,8 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-10-18",
@@ -756,6 +802,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-09-07",
@@ -791,6 +839,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-10-07",
@@ -826,6 +878,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-08-02",
@@ -861,6 +915,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-09-11",
@@ -896,6 +952,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-08-09",
@@ -931,6 +989,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -966,6 +1026,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": null,
@@ -1001,6 +1063,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-15",
@@ -1036,6 +1100,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-01",
@@ -1071,6 +1137,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-29",
@@ -1106,6 +1176,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-07-03",
@@ -1141,6 +1213,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1176,6 +1252,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-07-30",
@@ -1211,6 +1291,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-07-13",
@@ -1246,6 +1328,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-15",
@@ -1281,6 +1365,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-07-04",
@@ -1316,6 +1402,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-07-21",
@@ -1351,6 +1439,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-09",
@@ -1386,6 +1476,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-25",
@@ -1421,6 +1513,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-08",
@@ -1456,6 +1552,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-05",
@@ -1491,6 +1589,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -1526,6 +1628,8 @@
   "level": "Tier 4",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-01",
@@ -1561,6 +1665,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "senior"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-27",
@@ -1596,6 +1704,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-26",
@@ -1631,6 +1741,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-15",
@@ -1666,6 +1778,8 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-01",
@@ -1701,6 +1815,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-27",
@@ -1736,6 +1854,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-24",
@@ -1771,6 +1893,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-24",
@@ -1806,6 +1932,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-06-14",
@@ -1841,6 +1969,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-08",
@@ -1876,6 +2008,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-22",
@@ -1911,6 +2045,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-01",
@@ -1946,6 +2082,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-16",
@@ -1981,6 +2119,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-30",
@@ -2016,6 +2156,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2051,6 +2195,8 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-13",
@@ -2086,6 +2232,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-13",
@@ -2121,6 +2271,11 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "doubles",
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-13",
@@ -2156,6 +2311,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-15",
@@ -2191,6 +2350,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-02",
@@ -2226,6 +2389,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-09",
@@ -2261,6 +2428,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-12-25",
@@ -2296,6 +2465,11 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-11",
@@ -2331,6 +2505,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-16",
@@ -2366,6 +2542,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-01",
@@ -2401,6 +2579,11 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-05-10",
@@ -2436,6 +2619,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-06",
@@ -2471,6 +2656,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-16",
@@ -2506,6 +2693,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-23",
@@ -2541,6 +2732,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "doubles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-20",
@@ -2576,6 +2771,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-08",
@@ -2611,6 +2810,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-11",
@@ -2646,6 +2847,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-14",
@@ -2681,6 +2884,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2716,6 +2921,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -2751,6 +2958,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-29",
@@ -2786,6 +2997,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-14",
@@ -2821,6 +3034,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-04-11",
@@ -2856,6 +3071,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-28",
@@ -2891,6 +3110,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-15",
@@ -2926,6 +3147,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-15",
@@ -2961,6 +3186,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-25",
@@ -2996,6 +3225,10 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-18",
@@ -3031,6 +3264,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-24",
@@ -3066,6 +3303,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-03-11",
@@ -3101,6 +3340,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-01",
@@ -3136,6 +3377,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-10-18",
@@ -3171,6 +3416,8 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-09",
@@ -3206,6 +3453,11 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "mixed",
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-24",
@@ -3241,6 +3493,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-28",
@@ -3276,6 +3532,8 @@
   "level": "Tier 4",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-08",
@@ -3311,6 +3569,10 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-13",
@@ -3346,6 +3608,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-14",
@@ -3381,6 +3645,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-19",
@@ -3416,6 +3682,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-20",
@@ -3451,6 +3719,8 @@
   "level": "Tier 0",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-13",
@@ -3486,6 +3756,10 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-31",
@@ -3521,6 +3795,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-01",
@@ -3556,6 +3832,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-01",
@@ -3591,6 +3871,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-25",
@@ -3626,6 +3910,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-02-01",
@@ -3661,6 +3949,10 @@
   "level": "Tier 2",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-28",
@@ -3696,6 +3988,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-01",
@@ -3731,6 +4025,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-27",
@@ -3766,6 +4064,8 @@
   "level": "Tier 1",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-27",
@@ -3801,6 +4101,10 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-19",
@@ -3836,6 +4140,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-01-15",
@@ -3871,6 +4177,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-12-26",
@@ -3906,6 +4214,8 @@
   "level": "Tier 3",
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2025-11-17",

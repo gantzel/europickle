@@ -11,6 +11,7 @@ import { dirname, join } from 'node:path';
 import adapters, { CANDIDATE_SOURCES } from './adapters/index.mjs';
 import { createGeocoder } from './lib/geocode.mjs';
 import { EUROPE, clean } from './lib/util.mjs';
+import { deriveFormats, mergeFormats } from './lib/formats.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'public', 'data');
@@ -56,6 +57,7 @@ function normalise(draft, adapter) {
     level: clean(draft.level),
     courts: draft.courts ?? null,
     duprRated: draft.duprRated ?? null,
+    ...deriveFormats({ name, tour: draft.tour, level: draft.level, classes: draft.classes, duprRated: draft.duprRated }),
     registration: {
       status: draft.registrationStatus || null,
       opens: draft.registrationOpens || null,
@@ -106,7 +108,7 @@ function matchScore(a, b) {
 
 function merge(primary, other) {
   for (const [k, v] of Object.entries(other)) {
-    if (['id', 'source', 'alsoListedOn', 'registration'].includes(k)) continue;
+    if (['id', 'source', 'alsoListedOn', 'registration', 'formats', 'dupr'].includes(k)) continue;
     if ((primary[k] == null || primary[k] === false) && v != null) primary[k] = v;
   }
   for (const k of ['status', 'opens', 'closes']) primary.registration[k] ??= other.registration[k];
@@ -114,6 +116,7 @@ function merge(primary, other) {
     primary.image = other.image;
     primary.imageIsLogo = false;
   }
+  mergeFormats(primary, other);
   primary.alsoListedOn.push({ ...other.source, url: other.url });
 }
 

@@ -84,3 +84,7 @@ All 12 EPF member federations from the original candidate list were investigated
 1. Create `scraper/adapters/<id>.mjs` exporting `{ id, name, homepage, method, fetch({ log }) }`.
 2. Return `{ tournaments: Draft[] }`. Field list: `adapters/index.mjs`. Use `get()` from `lib/http.mjs`, which handles robots.txt and rate limits for you. A WordPress site with The Events Calendar needs only one `tribeEvents({...})` call in `adapters/tribe-events.mjs`.
 3. Register it in `adapters/index.mjs`.
+
+## Format & level tags
+
+Each tournament can carry `formats` (singles, doubles, mixed, senior, junior, dupr) and a `dupr` {min,max} range, computed in `scraper/lib/formats.mjs` for every source. Tags come only from what a source states: structured category data (RAQT classes: type, gender, age and DUPR limits; Pickleball England's DUPR field) or explicit words in the name, tour or category names (multilingual). Nothing is guessed; tournaments without such signals get no tags.

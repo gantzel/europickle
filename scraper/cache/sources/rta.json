@@ -21,6 +21,8 @@
   "level": null,
   "courts": 6,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -56,6 +58,8 @@
   "level": null,
   "courts": 6,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -91,6 +95,8 @@
   "level": "Arlberg Pickleball Championship",
   "courts": 6,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,

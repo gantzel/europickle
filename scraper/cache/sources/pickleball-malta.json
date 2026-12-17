@@ -21,6 +21,10 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "junior"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -56,6 +60,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -91,6 +97,11 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles"
+  ],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,
@@ -126,6 +137,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": null,

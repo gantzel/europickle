@@ -21,6 +21,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-07-01T07:00:00.000Z",
@@ -56,6 +58,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2026-10-11T19:00:00.000Z",
@@ -91,6 +95,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-07-01T07:00:00.000Z",
@@ -126,6 +132,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-12-04T08:17:00.000Z",
@@ -161,6 +169,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-11-01T08:00:00.000Z",
@@ -196,6 +206,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-11-01T08:00:00.000Z",
@@ -231,6 +243,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-11-01T08:00:00.000Z",
@@ -266,6 +280,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "closed",
    "opens": "2027-05-01T07:00:00.000Z",
@@ -301,6 +317,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2027-01-01T08:00:00.000Z",
@@ -336,6 +354,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-12-10T12:11:00.000Z",
@@ -371,6 +391,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-12-01T23:00:00.000Z",
@@ -406,6 +428,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-01-11T23:00:00.000Z",
@@ -441,6 +465,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-12-01T12:12:00.000Z",
@@ -476,6 +502,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-12-03T22:00:00.000Z",
@@ -511,6 +539,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-12-08T22:00:00.000Z",
@@ -546,6 +576,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-07-21T08:29:00.000Z",
@@ -581,6 +613,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-11-27T06:00:00.000Z",
@@ -616,6 +650,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-11-26T13:25:00.000Z",
@@ -651,6 +687,8 @@
   "level": null,
   "courts": null,
   "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": null,
    "opens": "2026-12-04T12:43:00.000Z",
