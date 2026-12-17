@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T13:11:51.575Z",
- "count": 100,
+ "generatedAt": "2026-12-17T13:16:14.224Z",
+ "count": 102,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -560,7 +560,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
@@ -823,7 +824,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "picklebook:QELZccxC1bnOXUuM",
@@ -893,7 +895,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "raqt:904",
@@ -928,7 +931,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "stale": true
   },
   {
    "id": "tournated:12029",
@@ -998,7 +1002,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "tournated:12195",
@@ -1103,7 +1108,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "stale": true
   },
   {
    "id": "tournated:12134",
@@ -1243,7 +1249,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "United Kingdom"
+   "countryName": "United Kingdom",
+   "stale": true
   },
   {
    "id": "raqt:927",
@@ -1278,7 +1285,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "stale": true
   },
   {
    "id": "picklebook:oGRdGjL21jdx4j5A",
@@ -1354,7 +1362,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Belgium"
+   "countryName": "Belgium",
+   "stale": true
   },
   {
    "id": "raqt:903",
@@ -1389,7 +1398,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "stale": true
   },
   {
    "id": "tournated:12230",
@@ -1415,7 +1425,7 @@
    "registration": {
     "status": null,
     "opens": "2026-12-08T22:00:00.000Z",
-    "closes": "2027-01-01T21:55:00.000Z"
+    "closes": "2027-01-05T21:55:00.000Z"
    },
    "note": null,
    "url": "https://tournated.com/tournament/12230",
@@ -1494,7 +1504,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "stale": true
   },
   {
    "id": "raqt:929",
@@ -1529,7 +1540,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "pickleball-england:2027-01-16:Cornwall and West Country Pickleball UK Winter Tournament",
@@ -1669,7 +1681,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Belgium"
+   "countryName": "Belgium",
+   "stale": true
   },
   {
    "id": "pickleball-england:2027-01-17:Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
@@ -1739,7 +1752,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "stale": true
   },
   {
    "id": "raqt:884",
@@ -1774,7 +1788,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Belgium"
+   "countryName": "Belgium",
+   "stale": true
   },
   {
    "id": "tournated:12330",
@@ -1920,7 +1935,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Belgium"
+   "countryName": "Belgium",
+   "stale": true
   },
   {
    "id": "raqt:938",
@@ -1955,7 +1971,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "stale": true
   },
   {
    "id": "picklebook:LCbIxsXasYXLKEga",
@@ -2060,7 +2077,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "stale": true
   },
   {
    "id": "picklebook:ULzjHbbLw6KbJvcS",
@@ -2174,6 +2192,41 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "nordic-pb-league:NPL 2027 – Nyköping Open",
+   "name": "NPL 2027 – Nyköping Open",
+   "image": "https://www.nordicpbleague.com/assets/npl-event-2027-1.jpeg",
+   "imageIsLogo": false,
+   "startDate": "2027-02-19",
+   "endDate": "2027-02-21",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Nyköping",
+   "country": "SE",
+   "lat": 58.7545409,
+   "lng": 17.0120656,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Nordic Pickleball League",
+   "tour": "Nordic Pickleball League",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.nordicpbleague.com/#tour",
+   "source": {
+    "id": "nordic-pb-league",
+    "name": "Nordic Pickleball League"
+   },
+   "alsoListedOn": [],
+   "countryName": "Sweden"
+  },
+  {
    "id": "raqt:913",
    "name": "Nyköping Open",
    "image": "https://cdn.raqt.com/tournament/AB06F6E9-2E68-4555-8706-5CA54B0A5AD2-c7e43165b327.w800.webp",
@@ -2212,7 +2265,8 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "stale": true
   },
   {
    "id": "picklebook:MuKIPJ2EKSmjSrAZ",
@@ -2282,7 +2336,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Netherlands"
+   "countryName": "Netherlands",
+   "stale": true
   },
   {
    "id": "tournated:11698",
@@ -2352,7 +2407,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "stale": true
   },
   {
    "id": "picklebook:tCodnjMl7ce3dimF",
@@ -2498,7 +2554,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "stale": true
   },
   {
    "id": "raqt:730",
@@ -2533,7 +2590,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "stale": true
   },
   {
    "id": "raqt:917",
@@ -2574,6 +2632,42 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
+   "countryName": "Spain",
+   "stale": true
+  },
+  {
+   "id": "pickleball-england:2027-03-05:Pickleball World Challenge Cup 60+!",
+   "name": "Pickleball World Challenge Cup 60+!",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/PB-Growth.png",
+   "imageIsLogo": true,
+   "startDate": "2027-03-05",
+   "endDate": "2027-03-06",
+   "datePrecision": "day",
+   "venue": "Lafuente Pickleball HUB",
+   "address": "Lafuente Pickleball HUB, Madrid, Spain",
+   "city": "Madrid",
+   "country": "ES",
+   "lat": 40.416782,
+   "lng": -3.703507,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://raqt.com/en/tournament/917",
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [],
    "countryName": "Spain"
   },
   {
@@ -2749,7 +2843,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "stale": true
   },
   {
    "id": "picklebook:qKCwVnH0Od4nxWUD",
@@ -3169,7 +3264,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "raqt:872",
@@ -3204,7 +3300,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "raqt:873",
@@ -3239,7 +3336,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "raqt:870",
@@ -3274,7 +3372,8 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "stale": true
   },
   {
    "id": "nordic-pb-league:NPL 2027 – Hillerød Open",
