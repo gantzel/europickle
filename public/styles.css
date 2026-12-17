@@ -328,7 +328,10 @@ a { color: inherit; }
 .kinds small:empty { display: none; }
 .kinds button[aria-selected='true'] small { background: var(--ball); color: var(--ball-ink); }
 .kinds button:focus-visible { outline: 2px solid var(--ball); outline-offset: -6px; border-radius: 10px; }
-.topbar .kinds { margin-right: auto; margin-left: 12px; }
+@media (min-width: 768px) {
+  .topbar__inner { display: grid; grid-template-columns: 1fr auto 1fr; }
+  .topbar .lang { justify-self: end; }
+}
 @media (max-width: 767px) {
   .topbar__inner { flex-wrap: wrap; height: auto; padding-top: 10px; row-gap: 0; }
   .topbar .kinds { order: 3; flex: 0 0 calc(100% + 2 * var(--gutter)); margin: 6px calc(-1 * var(--gutter)) 0; padding: 0 calc(var(--gutter) - 12px); border-top: 1px solid rgb(255 255 255 / 10%); overflow-x: auto; scrollbar-width: none; }
