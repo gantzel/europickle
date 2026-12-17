@@ -26,7 +26,8 @@ const state = {
 const STR = {
   en: {
     pageTitle: 'EuroPickle — every pickleball tournament in Europe',
-    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title2: 'One calendar.',
+    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.',
+    statLeagues: 'upcoming leagues', statClinics: 'upcoming clinics', title2: 'One calendar.',
     search: 'Search tournaments, cities, tours, organisers…', searchAria: 'Search',
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
     anyFormat: 'Any format', grpFormat: 'Format', optSingles: 'Singles', optDoubles: 'Doubles', optMixed: 'Mixed doubles', optSenior: 'Senior (50+)', optJunior: 'Junior',
@@ -52,7 +53,8 @@ const STR = {
   },
   da: {
     pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
-    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title2: 'Én kalender.',
+    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.',
+    statLeagues: 'kommende ligaer', statClinics: 'kommende clinics', title2: 'Én kalender.',
     search: 'Søg i turneringer, byer, tours, arrangører…', searchAria: 'Søg',
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
     anyFormat: 'Alle formater', grpFormat: 'Format', optSingles: 'Single', optDoubles: 'Double', optMixed: 'Mixed double', optSenior: 'Senior (50+)', optJunior: 'Junior',
@@ -610,13 +612,14 @@ function readUrl() {
 function render() {
   const items = filtered();
   const upcomingAll = state.all.filter((t) => timing(t) !== 'past');
-  const upcoming = upcomingAll.filter((t) => kindOf(t) === 'tournament');
+  const upcoming = upcomingAll.filter((t) => kindOf(t) === state.kind);
+  $('.hero__l1').textContent = tr({ league: 'title1League', clinic: 'title1Clinic' }[state.kind] || 'title1');
   $$('.kinds button').forEach((b) => {
     b.setAttribute('aria-selected', String(b.dataset.kind === state.kind));
   });
   const open = upcoming.filter((t) => regState(t) === 'open').length;
   const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
-  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr('statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
+  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr({ league: 'statLeagues', clinic: 'statClinics' }[state.kind] || 'statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
 
   for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt']]) $(id).classList.toggle('is-set', !!state[key]);
   $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.fmt || state.past);
