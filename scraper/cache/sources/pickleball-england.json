@@ -1,6 +1,7 @@
 [
  {
   "id": "pickleball-england:2027-08-11:2027 English OPEN",
+  "kind": "tournament",
   "name": "2027 English OPEN",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2023/04/Pickleball-logo-189x300.jpg",
   "imageIsLogo": true,
@@ -40,6 +41,7 @@
  },
  {
   "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
+  "kind": "tournament",
   "name": "PickleB 2026 Series: Event Nine",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
   "imageIsLogo": true,
@@ -79,6 +81,7 @@
  },
  {
   "id": "pickleball-england:2027-01-08:PickleB 2027 Series: Event 1",
+  "kind": "tournament",
   "name": "PickleB 2027 Series: Event 1",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
   "imageIsLogo": true,
@@ -118,6 +121,7 @@
  },
  {
   "id": "pickleball-england:2027-01-29:PickleB 2027 Series: Event 2",
+  "kind": "tournament",
   "name": "PickleB 2027 Series: Event 2",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
   "imageIsLogo": true,
@@ -157,6 +161,7 @@
  },
  {
   "id": "pickleball-england:2027-02-26:PickleB 2027 Series: Event 3",
+  "kind": "tournament",
   "name": "PickleB 2027 Series: Event 3",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
   "imageIsLogo": true,
@@ -196,6 +201,7 @@
  },
  {
   "id": "pickleball-england:2027-01-16:Cornwall and West Country Pickleball UK Winter Tournament",
+  "kind": "tournament",
   "name": "Cornwall and West Country Pickleball UK Winter Tournament",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
   "imageIsLogo": true,
@@ -235,6 +241,7 @@
  },
  {
   "id": "pickleball-england:2027-01-16:Game Set Match Doubles Weekend 2027",
+  "kind": "tournament",
   "name": "Game Set Match Doubles Weekend 2027",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/GSM-Logo-Black-02.png",
   "imageIsLogo": true,
@@ -275,6 +282,7 @@
  },
  {
   "id": "pickleball-england:2027-01-16:The Wrexham Challenge Cup",
+  "kind": "tournament",
   "name": "The Wrexham Challenge Cup",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/WTC-Logo-scaled-1-300x200.jpg",
   "imageIsLogo": true,
@@ -314,6 +322,7 @@
  },
  {
   "id": "pickleball-england:2027-01-17:Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
+  "kind": "tournament",
   "name": "Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/11/PickleDhamakaLogo-300x300.png",
   "imageIsLogo": true,
@@ -355,6 +364,7 @@
  },
  {
   "id": "pickleball-england:2027-01-23:Tournival",
+  "kind": "tournament",
   "name": "Tournival",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
   "imageIsLogo": true,
@@ -392,6 +402,7 @@
  },
  {
   "id": "pickleball-england:2027-02-13:Somerset Pickleball UK Winter Tournament",
+  "kind": "tournament",
   "name": "Somerset Pickleball UK Winter Tournament",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
   "imageIsLogo": true,
@@ -430,7 +441,48 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleball-england:2027-02-20:Boston Pickleball Open 2027",
+  "kind": "tournament",
+  "name": "Boston Pickleball Open 2027",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/04/Boston.png",
+  "imageIsLogo": true,
+  "startDate": "2027-02-20",
+  "endDate": "2027-02-21",
+  "datePrecision": "day",
+  "venue": "Boston Tennis Centre",
+  "address": "Boston Tennis Centre, Sleaford Road, Boston, Lincolnshire. PE21 8EY",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.picklebook.org/c/ev2vkc586/advevents/MuKIPJ2EKSmjSrAZ/page/home",
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleball-england:2027-03-05:Pickleball World Challenge Cup 60+!",
+  "kind": "tournament",
   "name": "Pickleball World Challenge Cup 60+!",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/PB-Growth.png",
   "imageIsLogo": true,
@@ -471,6 +523,7 @@
  },
  {
   "id": "pickleball-england:2027-05-08:The Wrexham Challenge Cup Heat Two",
+  "kind": "tournament",
   "name": "The Wrexham Challenge Cup Heat Two",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/WTC-Logo-scaled-1-300x200.jpg",
   "imageIsLogo": true,
@@ -510,6 +563,7 @@
  },
  {
   "id": "pickleball-england:2027-05-22:North East Pickleball UK Spring Tournament",
+  "kind": "tournament",
   "name": "North East Pickleball UK Spring Tournament",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
   "imageIsLogo": true,
@@ -549,6 +603,7 @@
  },
  {
   "id": "pickleball-england:2027-05-23:3rd Seniors Tournament",
+  "kind": "tournament",
   "name": "3rd Seniors Tournament",
   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
   "imageIsLogo": true,

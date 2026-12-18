@@ -1,6 +1,7 @@
 [
  {
   "id": "pickleballtournaments:b9a8e212-769e-471e-baf1-ee6c53b075e9",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/c38c43bd-42c5-49cb-ae81-b1e36a38b390/b9a8e212-769e-471e-baf1-ee6c53b075e9_1791952953_Logo.png",
   "imageIsLogo": true,
@@ -38,6 +39,7 @@
  },
  {
   "id": "pickleballtournaments:bb546437-e1a4-46a3-afec-acef68448a0a",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/c38c43bd-42c5-49cb-ae81-b1e36a38b390/bb546437-e1a4-46a3-afec-acef68448a0a_1791953005_Logo.png",
   "imageIsLogo": true,
@@ -75,6 +77,7 @@
  },
  {
   "id": "pickleballtournaments:35114577-ff29-4fb7-afd2-9aeb7d0c063e",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League @TOTPADEL",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/0e15a366-6b3f-40d3-877b-0e0fee920286/35114577-ff29-4fb7-afd2-9aeb7d0c063e_1792931370_Logo.png",
   "imageIsLogo": true,
@@ -112,6 +115,7 @@
  },
  {
   "id": "pickleballtournaments:dc218643-0f9a-4470-aad9-6a7a5d88a009",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Zaragoza",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/d51da825-fc80-4b3a-8d9e-8771ae9b1775/dc218643-0f9a-4470-aad9-6a7a5d88a009_1792125032_Logo.png",
   "imageIsLogo": true,
@@ -149,6 +153,7 @@
  },
  {
   "id": "pickleballtournaments:04a30133-11cc-4280-97f7-3027404c05b3",
+  "kind": "tournament",
   "name": "PPA TOUR EUROPE - P125 LILLE",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/457a867e-8efd-4f69-ac81-39b67472343b/04a30133-11cc-4280-97f7-3027404c05b3_1791444158_Logo.jpeg",
   "imageIsLogo": true,
@@ -186,6 +191,7 @@
  },
  {
   "id": "pickleballtournaments:039a81bf-a0b5-4ab2-8f4c-2504ac655609",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Bon pastor",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/3099ed54-0eb5-488a-85af-f78ca919ad18/039a81bf-a0b5-4ab2-8f4c-2504ac655609_1791951717_Logo.png",
   "imageIsLogo": true,
@@ -223,6 +229,7 @@
  },
  {
   "id": "pickleballtournaments:d4ab233b-5505-43b2-bd4b-6fac2ecddf73",
+  "kind": "tournament",
   "name": "ITALY The Dink Minor League Pickleball @ Bologna",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/a30d098c-3ef7-4f41-bc56-5fc11856d8e0/d4ab233b-5505-43b2-bd4b-6fac2ecddf73_1786094911_Logo.png",
   "imageIsLogo": true,
@@ -260,6 +267,7 @@
  },
  {
   "id": "pickleballtournaments:0817c4c0-95e9-403a-b995-eb60dbb2c689",
+  "kind": "tournament",
   "name": "RICCIONE ITALY RIVIERA OPEN 2026",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/dc5a057d-9977-4167-9795-59764f007989/0817c4c0-95e9-403a-b995-eb60dbb2c689_1785704465_Logo.jpeg",
   "imageIsLogo": true,
@@ -297,6 +305,7 @@
  },
  {
   "id": "pickleballtournaments:85719f34-7001-49a0-a826-34630aed3e71",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Tot Padel Castellgali",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/0e15a366-6b3f-40d3-877b-0e0fee920286/85719f34-7001-49a0-a826-34630aed3e71_1790654351_Logo.jpeg",
   "imageIsLogo": true,
@@ -334,6 +343,7 @@
  },
  {
   "id": "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
+  "kind": "tournament",
   "name": "PPA TOUR EUROPE - P250 BARCELONA",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/6205756f-d121-4af5-85fe-bea1e6a6ce24/1655a7c9-904a-44c9-aa29-b279fca900e8_1786534225_Logo.jpeg",
   "imageIsLogo": true,
@@ -371,6 +381,7 @@
  },
  {
   "id": "pickleballtournaments:d136124d-3c33-4c64-8508-7f222023c45b",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Zaragoza",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/d51da825-fc80-4b3a-8d9e-8771ae9b1775/d136124d-3c33-4c64-8508-7f222023c45b_1788778421_Logo.png",
   "imageIsLogo": true,
@@ -408,6 +419,7 @@
  },
  {
   "id": "pickleballtournaments:0ca7aee1-de6b-4095-bb1b-74324e56babf",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/0ca7aee1-de6b-4095-bb1b-74324e56babf_1786974260_Logo.jpg",
   "imageIsLogo": true,
@@ -445,6 +457,7 @@
  },
  {
   "id": "pickleballtournaments:9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8",
+  "kind": "tournament",
   "name": "PPA Italy P125 Portoroz",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/2ff88a9d-000d-4ecf-a87c-01b4100c0210/9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8_1773893079_Logo.png",
   "imageIsLogo": true,
@@ -482,6 +495,7 @@
  },
  {
   "id": "pickleballtournaments:4f7f18be-d9d9-4df9-8762-3aa4e753b26e",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Vila Pickleball ~ Barcelona (MiLP)",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/4f7f18be-d9d9-4df9-8762-3aa4e753b26e_1772692032_Logo.png",
   "imageIsLogo": true,
@@ -519,6 +533,7 @@
  },
  {
   "id": "pickleballtournaments:887648e7-38bc-493d-96b2-925db1162bcc",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Cuarte (MiLP)",
   "image": "https://images.pickleball.com/placeholder/pickleball.png",
   "imageIsLogo": true,
@@ -556,6 +571,7 @@
  },
  {
   "id": "pickleballtournaments:b2ef84ab-7bdc-4ab8-9375-45b4b053724f",
+  "kind": "tournament",
   "name": "The Dink Minor League Pickleball ITALY @ PICKLEXPERIENCE - Regional Forte Dei Marmi (MiLP)",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/b2ef84ab-7bdc-4ab8-9375-45b4b053724f_1744918735_Logo.png",
   "imageIsLogo": true,
@@ -593,6 +609,7 @@
  },
  {
   "id": "pickleballtournaments:156d919b-f7ff-4f0c-bf60-4ca940f41b63",
+  "kind": "tournament",
   "name": "The Dink Minor League Pickleball ITALY@ PICKLEXPERIENCE - Regional Courmayeur (MiLP)",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/156d919b-f7ff-4f0c-bf60-4ca940f41b63_1744918131_Logo.png",
   "imageIsLogo": true,
@@ -630,6 +647,7 @@
  },
  {
   "id": "pickleballtournaments:c6dc9b83-4785-4b6a-a25e-9b450ad14f6d",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ SEVILLA (MiLP)",
   "image": "https://images.pickleball.com/placeholder/pickleball.png",
   "imageIsLogo": true,
@@ -667,6 +685,7 @@
  },
  {
   "id": "pickleballtournaments:de169309-e54c-452e-ba1e-80057da69cdc",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Madrid 2, hosted by Wild Pickleball Agency (MiLP)",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/de169309-e54c-452e-ba1e-80057da69cdc_1747643561_Logo.png",
   "imageIsLogo": true,
@@ -704,6 +723,7 @@
  },
  {
   "id": "pickleballtournaments:c073ae7a-cb9a-40a9-9a16-482e04192260",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Madrid 1, hosted by Wild Pickleball Agency (MiLP)",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/c073ae7a-cb9a-40a9-9a16-482e04192260_1747644184_Logo.png",
   "imageIsLogo": true,
@@ -741,6 +761,7 @@
  },
  {
   "id": "pickleballtournaments:42a2606d-afee-4132-b56f-24f4de65c834",
+  "kind": "tournament",
   "name": "The Dink Minor League Pickleball ITALY @ PICKLEXPERIENCE - Regional Milano",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/42a2606d-afee-4132-b56f-24f4de65c834_1744917808_Logo.png",
   "imageIsLogo": true,
@@ -778,6 +799,7 @@
  },
  {
   "id": "pickleballtournaments:ae8a2d63-ae57-4561-91ac-2d84db041258",
+  "kind": "tournament",
   "name": "The Dink Minor League Pickleball ITALY@ PICKLEXPERIENCE - Roma Regional (MiLP)",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/ae8a2d63-ae57-4561-91ac-2d84db041258_1743035542_Logo.png",
   "imageIsLogo": true,
@@ -815,6 +837,7 @@
  },
  {
   "id": "pickleballtournaments:396fc0a2-5f93-41bc-93f2-91594c5fb2a4",
+  "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/396fc0a2-5f93-41bc-93f2-91594c5fb2a4_1792988714_Logo.jpg",
   "imageIsLogo": true,
@@ -838,7 +861,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "open",
+   "status": "closed",
    "opens": "2026-10-24",
    "closes": "2026-12-17"
   },

@@ -1,8 +1,9 @@
 [
  {
   "id": "pickleball-ireland:155",
+  "kind": "tournament",
   "name": "Munster Open 2027",
-  "image": "https://www.pickleballireland.ie/wp-content/uploads/2026/10/Pickleball-Ireland-2027-event-poster.webp",
+  "image": "https://www.pickleballireland.ie/wp-content/uploads/2026/10/Sqaure-MO27-Logo.webp",
   "imageIsLogo": false,
   "startDate": "2027-02-13",
   "endDate": "2027-02-14",

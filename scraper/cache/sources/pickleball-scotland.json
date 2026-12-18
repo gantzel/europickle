@@ -1,6 +1,7 @@
 [
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
+  "kind": "tournament",
   "name": "Dave Strang East of Scotland Open",
   "image": null,
   "imageIsLogo": false,
@@ -38,6 +39,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open-2/",
+  "kind": "tournament",
   "name": "Dave Strang East of Scotland Open",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/53853139102_c96e910884_h.jpg",
   "imageIsLogo": false,
@@ -75,6 +77,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball4paws-charity-team-competition/",
+  "kind": "tournament",
   "name": "Pickleball4Paws Charity Team Competition",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/54052306918_5d562a1476_h.jpg",
   "imageIsLogo": false,
@@ -112,6 +115,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/glasgow-west-pickleball-festival/",
+  "kind": "tournament",
   "name": "Glasgow West Pickleball Festival",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/54052307668_9b5eb71506_h.jpg",
   "imageIsLogo": false,
@@ -149,6 +153,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/grampian-pickleball-festival/",
+  "kind": "tournament",
   "name": "Grampian Pickleball Festival",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/53853139102_c96e910884_h.jpg",
   "imageIsLogo": false,
@@ -186,6 +191,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/elpc-2nd-open-gender-doubles-tournament/",
+  "kind": "tournament",
   "name": "ELPC 2nd Open Gender Doubles Tournament",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/06/September-Comp-Square.jpg",
   "imageIsLogo": false,
@@ -225,6 +231,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/the-scottish-open-2026/",
+  "kind": "tournament",
   "name": "The Scottish Open 2026",
   "image": "https://pickleballscotland.org/wp-content/uploads/2025/08/Scottish-closed-2025-1.jpg",
   "imageIsLogo": false,
@@ -262,6 +269,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/edinburgh-open-2027/",
+  "kind": "tournament",
   "name": "Edinburgh Open 2027",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-02-at-14.03.15-2.jpeg",
   "imageIsLogo": false,
@@ -299,6 +307,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/bampicklefest/",
+  "kind": "tournament",
   "name": "BAMPickleFest",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/09/BAM-Festival.jpg",
   "imageIsLogo": false,
@@ -336,6 +345,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball-festival-2027/",
+  "kind": "tournament",
   "name": "Pickleball Festival 2027",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/10/GPC-Festival-2027-Poster-1.jpg",
   "imageIsLogo": false,
@@ -373,6 +383,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/the-scottish-nationals-2026/",
+  "kind": "tournament",
   "name": "The Scottish Nationals 2026",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-02-at-14.03.15-1.jpeg",
   "imageIsLogo": false,
@@ -410,6 +421,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball-stirling-fun-team-event/",
+  "kind": "tournament",
   "name": "Pickleball Stirling Fun Team Event",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/11/4f599406-52ad-4e8e-9182-c02e8611a537.jpg",
   "imageIsLogo": false,
@@ -447,6 +459,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/glasgow-wests-6th-annual-pickleball-festival/",
+  "kind": "tournament",
   "name": "Glasgow West's 6th Annual Pickleball Festival",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/11/Glasgow-West-Pickleball.jpg",
   "imageIsLogo": false,
@@ -484,6 +497,7 @@
  },
  {
   "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/east-lothian-pickleball-clubs-open-mixed-doubles-tournament/",
+  "kind": "tournament",
   "name": "East Lothian Pickleball Club’s Open Mixed Doubles Tournament",
   "image": "https://pickleballscotland.org/wp-content/uploads/2026/11/Poster.jpeg",
   "imageIsLogo": false,

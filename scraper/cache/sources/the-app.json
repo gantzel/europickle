@@ -1,6 +1,7 @@
 [
  {
   "id": "the-app:/tour-schedule/2026-european-open",
+  "kind": "tournament",
   "name": "2026 European Pickleball Open Powered by The APP",
   "image": "https://cdn.prod.website-files.com/68e800e3aa220f4a03b512ad/6a7b476f9b7837bf4d000fdb_EPO2026_Logo_Vector_APP.avif",
   "imageIsLogo": true,

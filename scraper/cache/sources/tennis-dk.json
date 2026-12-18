@@ -1,6 +1,7 @@
 [
  {
   "id": "tennis-dk:2026:Randers Open",
+  "kind": "tournament",
   "name": "Randers Open",
   "image": null,
   "imageIsLogo": false,
@@ -38,6 +39,7 @@
  },
  {
   "id": "tennis-dk:2026:Nordsjælland Open",
+  "kind": "tournament",
   "name": "Nordsjælland Open",
   "image": null,
   "imageIsLogo": false,
@@ -75,6 +77,7 @@
  },
  {
   "id": "tennis-dk:2026:Bakken Open",
+  "kind": "tournament",
   "name": "Bakken Open",
   "image": null,
   "imageIsLogo": false,
@@ -112,6 +115,7 @@
  },
  {
   "id": "tennis-dk:2026:Copenhagen Open",
+  "kind": "tournament",
   "name": "Copenhagen Open",
   "image": null,
   "imageIsLogo": false,
@@ -149,6 +153,7 @@
  },
  {
   "id": "tennis-dk:2026:DTF Pickleball Master",
+  "kind": "tournament",
   "name": "DTF Pickleball Master",
   "image": null,
   "imageIsLogo": false,
@@ -186,6 +191,7 @@
  },
  {
   "id": "tennis-dk:2026:DM",
+  "kind": "tournament",
   "name": "DM i Pickleball 2026 (Danish Championships)",
   "image": null,
   "imageIsLogo": false,

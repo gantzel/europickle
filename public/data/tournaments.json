@@ -1,9 +1,10 @@
 {
- "generatedAt": "2026-12-17T18:54:49.613Z",
- "count": 292,
+ "generatedAt": "2026-12-18T11:30:57.509Z",
+ "count": 293,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
+   "kind": "tournament",
    "name": "Dave Strang East of Scotland Open",
    "image": null,
    "imageIsLogo": false,
@@ -37,11 +38,11 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballtournaments:ae8a2d63-ae57-4561-91ac-2d84db041258",
+   "kind": "tournament",
    "name": "The Dink Minor League Pickleball ITALY@ PICKLEXPERIENCE - Roma Regional (MiLP)",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/ae8a2d63-ae57-4561-91ac-2d84db041258_1743035542_Logo.png",
    "imageIsLogo": true,
@@ -75,11 +76,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Italy"
   },
   {
    "id": "pickleballtournaments:42a2606d-afee-4132-b56f-24f4de65c834",
+   "kind": "tournament",
    "name": "The Dink Minor League Pickleball ITALY @ PICKLEXPERIENCE - Regional Milano",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/42a2606d-afee-4132-b56f-24f4de65c834_1744917808_Logo.png",
    "imageIsLogo": true,
@@ -113,11 +114,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Italy"
   },
   {
    "id": "pickleballtournaments:c073ae7a-cb9a-40a9-9a16-482e04192260",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Madrid 1, hosted by Wild Pickleball Agency (MiLP)",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/c073ae7a-cb9a-40a9-9a16-482e04192260_1747644184_Logo.png",
    "imageIsLogo": true,
@@ -151,11 +152,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleballtournaments:de169309-e54c-452e-ba1e-80057da69cdc",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Madrid 2, hosted by Wild Pickleball Agency (MiLP)",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/de169309-e54c-452e-ba1e-80057da69cdc_1747643561_Logo.png",
    "imageIsLogo": true,
@@ -189,11 +190,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleballtournaments:c6dc9b83-4785-4b6a-a25e-9b450ad14f6d",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ SEVILLA (MiLP)",
    "image": "https://images.pickleball.com/placeholder/pickleball.png",
    "imageIsLogo": true,
@@ -227,11 +228,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleballtournaments:156d919b-f7ff-4f0c-bf60-4ca940f41b63",
+   "kind": "tournament",
    "name": "The Dink Minor League Pickleball ITALY@ PICKLEXPERIENCE - Regional Courmayeur (MiLP)",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/156d919b-f7ff-4f0c-bf60-4ca940f41b63_1744918131_Logo.png",
    "imageIsLogo": true,
@@ -265,11 +266,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Italy"
   },
   {
    "id": "pickleballtournaments:b2ef84ab-7bdc-4ab8-9375-45b4b053724f",
+   "kind": "tournament",
    "name": "The Dink Minor League Pickleball ITALY @ PICKLEXPERIENCE - Regional Forte Dei Marmi (MiLP)",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/b2ef84ab-7bdc-4ab8-9375-45b4b053724f_1744918735_Logo.png",
    "imageIsLogo": true,
@@ -303,11 +304,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Italy"
   },
   {
    "id": "pickleballtournaments:887648e7-38bc-493d-96b2-925db1162bcc",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Cuarte (MiLP)",
    "image": "https://images.pickleball.com/placeholder/pickleball.png",
    "imageIsLogo": true,
@@ -341,7 +342,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -1084,6 +1084,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/glasgow-west-pickleball-festival/",
+   "kind": "tournament",
    "name": "Glasgow West Pickleball Festival",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/54052307668_9b5eb71506_h.jpg",
    "imageIsLogo": false,
@@ -1117,7 +1118,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -1397,6 +1397,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open-2/",
+   "kind": "tournament",
    "name": "Dave Strang East of Scotland Open",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/53853139102_c96e910884_h.jpg",
    "imageIsLogo": false,
@@ -1430,7 +1431,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -1515,6 +1515,7 @@
   },
   {
    "id": "tennis-dk:2026:Randers Open",
+   "kind": "tournament",
    "name": "Randers Open",
    "image": null,
    "imageIsLogo": false,
@@ -1548,7 +1549,6 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
@@ -1593,6 +1593,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball4paws-charity-team-competition/",
+   "kind": "tournament",
    "name": "Pickleball4Paws Charity Team Competition",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/54052306918_5d562a1476_h.jpg",
    "imageIsLogo": false,
@@ -1626,7 +1627,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -1825,6 +1825,7 @@
   },
   {
    "id": "pickleballtournaments:4f7f18be-d9d9-4df9-8762-3aa4e753b26e",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Vila Pickleball ~ Barcelona (MiLP)",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/7036c2a4-2e9b-488e-a614-46537f19798b/4f7f18be-d9d9-4df9-8762-3aa4e753b26e_1772692032_Logo.png",
    "imageIsLogo": true,
@@ -1858,7 +1859,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -2095,6 +2095,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/grampian-pickleball-festival/",
+   "kind": "tournament",
    "name": "Grampian Pickleball Festival",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/01/53853139102_c96e910884_h.jpg",
    "imageIsLogo": false,
@@ -2128,7 +2129,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -2565,6 +2565,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/the-scottish-open-2026/",
+   "kind": "tournament",
    "name": "The Scottish Open 2026",
    "image": "https://pickleballscotland.org/wp-content/uploads/2025/08/Scottish-closed-2025-1.jpg",
    "imageIsLogo": false,
@@ -2598,11 +2599,11 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "tennis-dk:2026:Nordsjælland Open",
+   "kind": "tournament",
    "name": "Nordsjælland Open",
    "image": null,
    "imageIsLogo": false,
@@ -2636,7 +2637,6 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
@@ -3110,6 +3110,7 @@
   },
   {
    "id": "tennis-dk:2026:DM",
+   "kind": "tournament",
    "name": "DM i Pickleball 2026 (Danish Championships)",
    "image": null,
    "imageIsLogo": false,
@@ -3143,7 +3144,6 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
@@ -3466,6 +3466,7 @@
   },
   {
    "id": "pickleballtournaments:9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8",
+   "kind": "tournament",
    "name": "PPA Italy P125 Portoroz",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/2ff88a9d-000d-4ecf-a87c-01b4100c0210/9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8_1773893079_Logo.png",
    "imageIsLogo": true,
@@ -3499,7 +3500,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Slovenia"
   },
   {
@@ -3620,6 +3620,7 @@
   },
   {
    "id": "tennis-dk:2026:Bakken Open",
+   "kind": "tournament",
    "name": "Bakken Open",
    "image": null,
    "imageIsLogo": false,
@@ -3653,7 +3654,6 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
@@ -3848,6 +3848,7 @@
   },
   {
    "id": "pickleballtournaments:0ca7aee1-de6b-4095-bb1b-74324e56babf",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/0ca7aee1-de6b-4095-bb1b-74324e56babf_1786974260_Logo.jpg",
    "imageIsLogo": true,
@@ -3881,11 +3882,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/elpc-2nd-open-gender-doubles-tournament/",
+   "kind": "tournament",
    "name": "ELPC 2nd Open Gender Doubles Tournament",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/06/September-Comp-Square.jpg",
    "imageIsLogo": false,
@@ -3921,7 +3922,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -4160,6 +4160,7 @@
   },
   {
    "id": "pickleballtournaments:d136124d-3c33-4c64-8508-7f222023c45b",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Zaragoza",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/d51da825-fc80-4b3a-8d9e-8771ae9b1775/d136124d-3c33-4c64-8508-7f222023c45b_1788778421_Logo.png",
    "imageIsLogo": true,
@@ -4193,7 +4194,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -4240,6 +4240,7 @@
   },
   {
    "id": "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
+   "kind": "tournament",
    "name": "PPA TOUR EUROPE - P250 BARCELONA",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/6205756f-d121-4af5-85fe-bea1e6a6ce24/1655a7c9-904a-44c9-aa29-b279fca900e8_1786534225_Logo.jpeg",
    "imageIsLogo": true,
@@ -4273,7 +4274,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -4392,6 +4392,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/the-scottish-nationals-2026/",
+   "kind": "tournament",
    "name": "The Scottish Nationals 2026",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-02-at-14.03.15-1.jpeg",
    "imageIsLogo": false,
@@ -4425,7 +4426,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -4468,6 +4468,7 @@
   },
   {
    "id": "pickleballtournaments:85719f34-7001-49a0-a826-34630aed3e71",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Tot Padel Castellgali",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/0e15a366-6b3f-40d3-877b-0e0fee920286/85719f34-7001-49a0-a826-34630aed3e71_1790654351_Logo.jpeg",
    "imageIsLogo": true,
@@ -4501,7 +4502,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -4550,6 +4550,7 @@
   },
   {
    "id": "tennis-dk:2026:Copenhagen Open",
+   "kind": "tournament",
    "name": "Copenhagen Open",
    "image": null,
    "imageIsLogo": false,
@@ -4583,7 +4584,6 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
@@ -4628,6 +4628,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/bampicklefest/",
+   "kind": "tournament",
    "name": "BAMPickleFest",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/09/BAM-Festival.jpg",
    "imageIsLogo": false,
@@ -4661,11 +4662,11 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleballtournaments:d4ab233b-5505-43b2-bd4b-6fac2ecddf73",
+   "kind": "tournament",
    "name": "ITALY The Dink Minor League Pickleball @ Bologna",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/a30d098c-3ef7-4f41-bc56-5fc11856d8e0/d4ab233b-5505-43b2-bd4b-6fac2ecddf73_1786094911_Logo.png",
    "imageIsLogo": true,
@@ -4699,7 +4700,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Italy"
   },
   {
@@ -4858,6 +4858,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -4938,6 +4939,7 @@
   },
   {
    "id": "pickleballtournaments:039a81bf-a0b5-4ab2-8f4c-2504ac655609",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Bon pastor",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/3099ed54-0eb5-488a-85af-f78ca919ad18/039a81bf-a0b5-4ab2-8f4c-2504ac655609_1791951717_Logo.png",
    "imageIsLogo": true,
@@ -4971,7 +4973,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -5014,6 +5015,7 @@
   },
   {
    "id": "the-app:/tour-schedule/2026-european-open",
+   "kind": "tournament",
    "name": "2026 European Pickleball Open Powered by The APP",
    "image": "https://cdn.prod.website-files.com/68e800e3aa220f4a03b512ad/6a7b476f9b7837bf4d000fdb_EPO2026_Logo_Vector_APP.avif",
    "imageIsLogo": true,
@@ -5047,11 +5049,11 @@
     "name": "The APP (Pickleball Global)"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Türkiye"
   },
   {
    "id": "pickleballtournaments:04a30133-11cc-4280-97f7-3027404c05b3",
+   "kind": "tournament",
    "name": "PPA TOUR EUROPE - P125 LILLE",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/457a867e-8efd-4f69-ac81-39b67472343b/04a30133-11cc-4280-97f7-3027404c05b3_1791444158_Logo.jpeg",
    "imageIsLogo": true,
@@ -5085,11 +5087,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "France"
   },
   {
    "id": "pickleballtournaments:dc218643-0f9a-4470-aad9-6a7a5d88a009",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Zaragoza",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/d51da825-fc80-4b3a-8d9e-8771ae9b1775/dc218643-0f9a-4470-aad9-6a7a5d88a009_1792125032_Logo.png",
    "imageIsLogo": true,
@@ -5123,7 +5125,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -5242,6 +5243,7 @@
   },
   {
    "id": "pickleballtournaments:35114577-ff29-4fb7-afd2-9aeb7d0c063e",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League @TOTPADEL",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/0e15a366-6b3f-40d3-877b-0e0fee920286/35114577-ff29-4fb7-afd2-9aeb7d0c063e_1792931370_Logo.png",
    "imageIsLogo": true,
@@ -5275,11 +5277,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
+   "kind": "tournament",
    "name": "PickleB 2026 Series: Event Nine",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
    "imageIsLogo": true,
@@ -5315,11 +5317,11 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "tennis-dk:2026:DTF Pickleball Master",
+   "kind": "tournament",
    "name": "DTF Pickleball Master",
    "image": null,
    "imageIsLogo": false,
@@ -5353,7 +5355,6 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Denmark"
   },
   {
@@ -5396,6 +5397,7 @@
   },
   {
    "id": "pickleballtournaments:bb546437-e1a4-46a3-afec-acef68448a0a",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/c38c43bd-42c5-49cb-ae81-b1e36a38b390/bb546437-e1a4-46a3-afec-acef68448a0a_1791953005_Logo.png",
    "imageIsLogo": true,
@@ -5429,11 +5431,11 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
    "id": "pickleballtournaments:b9a8e212-769e-471e-baf1-ee6c53b075e9",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/c38c43bd-42c5-49cb-ae81-b1e36a38b390/b9a8e212-769e-471e-baf1-ee6c53b075e9_1791952953_Logo.png",
    "imageIsLogo": true,
@@ -5467,7 +5469,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -5764,6 +5765,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5806,6 +5808,7 @@
   },
   {
    "id": "picklebook:QELZccxC1bnOXUuM",
+   "kind": "tournament",
    "name": "Hampshire Doubles League",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/dvYMO4mlrT.png",
    "imageIsLogo": true,
@@ -5841,7 +5844,6 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -5891,6 +5893,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/ii-open-de-pickleball-nadal-2026/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6011,6 +6014,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/next-gen-pickleball-tour/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -6134,6 +6138,7 @@
   },
   {
    "id": "pickleballtournaments:396fc0a2-5f93-41bc-93f2-91594c5fb2a4",
+   "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
    "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/396fc0a2-5f93-41bc-93f2-91594c5fb2a4_1792988714_Logo.jpg",
    "imageIsLogo": true,
@@ -6156,7 +6161,7 @@
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": "closed",
     "opens": "2026-10-24",
     "closes": "2026-12-17"
    },
@@ -6167,7 +6172,6 @@
     "name": "PickleballTournaments.com"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Spain"
   },
   {
@@ -6219,6 +6223,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/v-torneo-navidad/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6458,6 +6463,7 @@
   },
   {
    "id": "picklebook:pdoHJgdthy1XwkMQ",
+   "kind": "tournament",
    "name": "SE Doubles League 20 Dec 2026",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/pM8t3mw6YC.png",
    "imageIsLogo": true,
@@ -6493,7 +6499,6 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -6521,7 +6526,7 @@
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": "closed",
+    "status": null,
     "opens": null,
     "closes": null
    },
@@ -6778,6 +6783,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/box-60-december/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -7070,6 +7076,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7237,6 +7244,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7368,6 +7376,7 @@
   },
   {
    "id": "picklebook:oGRdGjL21jdx4j5A",
+   "kind": "tournament",
    "name": "PickleB 2027 Series - Event 1 - Jan 8-10th",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/ngJNDzLHtJ.png",
    "imageIsLogo": true,
@@ -7409,7 +7418,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -7458,6 +7466,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -7508,6 +7517,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7647,6 +7657,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -7699,10 +7710,12 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
    "id": "pickleball-england:2027-01-16:Cornwall and West Country Pickleball UK Winter Tournament",
+   "kind": "tournament",
    "name": "Cornwall and West Country Pickleball UK Winter Tournament",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
    "imageIsLogo": true,
@@ -7738,7 +7751,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -7881,12 +7893,12 @@
    "endDate": "2027-01-17",
    "datePrecision": "day",
    "venue": "Clube de Ténis de Santarém",
-   "address": null,
+   "address": "Largo Dom Manuel I, 2150-132 Santarém",
    "city": "Santarém",
    "country": "PT",
-   "lat": 39.4018315,
-   "lng": -8.4899633,
-   "geoPrecision": "venue",
+   "lat": 39.401832,
+   "lng": -8.489963,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "PTPICKLE - Portugal",
    "tour": "Portugal Pickleball Tour (PPT) 26/27 Season",
@@ -7915,11 +7927,19 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
+    }
+   ],
+   "stale": true,
    "countryName": "Portugal"
   },
   {
    "id": "pickleball-england:2027-01-16:The Wrexham Challenge Cup",
+   "kind": "tournament",
    "name": "The Wrexham Challenge Cup",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/WTC-Logo-scaled-1-300x200.jpg",
    "imageIsLogo": true,
@@ -7955,7 +7975,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -8007,6 +8026,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8049,6 +8069,7 @@
   },
   {
    "id": "pickleball-england:2027-01-17:Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
+   "kind": "tournament",
    "name": "Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/11/PickleDhamakaLogo-300x300.png",
    "imageIsLogo": true,
@@ -8086,7 +8107,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -8138,6 +8158,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -8189,6 +8210,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8251,6 +8273,7 @@
   },
   {
    "id": "pickleball-england:2027-01-23:Tournival",
+   "kind": "tournament",
    "name": "Tournival",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
    "imageIsLogo": true,
@@ -8284,7 +8307,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -8403,6 +8425,7 @@
   },
   {
    "id": "picklebook:PEvMBIDVEQiJerpn",
+   "kind": "tournament",
    "name": "PickleB 2027 Series - Event 2 - Jan 29-31st",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/ngJNDzLHtJ.png",
    "imageIsLogo": true,
@@ -8444,7 +8467,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -8489,6 +8511,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8535,6 +8558,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -8655,6 +8679,7 @@
   },
   {
    "id": "picklebook:LCbIxsXasYXLKEga",
+   "kind": "tournament",
    "name": "Resolution 27",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/oTbWFbXasO.png",
    "imageIsLogo": true,
@@ -8688,7 +8713,6 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -8809,6 +8833,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/glasgow-wests-6th-annual-pickleball-festival/",
+   "kind": "tournament",
    "name": "Glasgow West's 6th Annual Pickleball Festival",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/11/Glasgow-West-Pickleball.jpg",
    "imageIsLogo": false,
@@ -8842,7 +8867,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -8894,6 +8918,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -8936,8 +8961,9 @@
   },
   {
    "id": "picklebook:ULzjHbbLw6KbJvcS",
+   "kind": "tournament",
    "name": "Munster Open 2027",
-   "image": "https://www.pickleballireland.ie/wp-content/uploads/2026/10/Pickleball-Ireland-2027-event-poster.webp",
+   "image": "https://www.pickleballireland.ie/wp-content/uploads/2026/10/Sqaure-MO27-Logo.webp",
    "imageIsLogo": false,
    "startDate": "2027-02-13",
    "endDate": "2027-02-14",
@@ -8975,11 +9001,11 @@
      "url": "https://www.picklebook.org/a/pbi/events/ULzjHbbLw6KbJvcS/book"
     }
    ],
-   "kind": "tournament",
    "countryName": "Ireland"
   },
   {
    "id": "pickleball-england:2027-02-13:Somerset Pickleball UK Winter Tournament",
+   "kind": "tournament",
    "name": "Somerset Pickleball UK Winter Tournament",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
    "imageIsLogo": true,
@@ -9015,11 +9041,11 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "picklebook:0MoLmKE1D750Nw7M",
+   "kind": "tournament",
    "name": "Three Counties Doubles League February 2027",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/.png",
    "imageIsLogo": true,
@@ -9055,7 +9081,6 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -9229,10 +9254,12 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
    "id": "picklebook:MuKIPJ2EKSmjSrAZ",
+   "kind": "tournament",
    "name": "Boston Pickleball Open 2027 at the Boston Tennis Club",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/2ngdenr00i.png",
    "imageIsLogo": true,
@@ -9251,8 +9278,10 @@
    "tour": null,
    "level": null,
    "courts": null,
-   "duprRated": null,
-   "formats": [],
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -9265,8 +9294,13 @@
     "id": "picklebook",
     "name": "PickleBook"
    },
-   "alsoListedOn": [],
-   "kind": "tournament",
+   "alsoListedOn": [
+    {
+     "id": "pickleball-england",
+     "name": "Pickleball England",
+     "url": "https://www.picklebook.org/c/ev2vkc586/advevents/MuKIPJ2EKSmjSrAZ/page/home"
+    }
+   ],
    "countryName": "United Kingdom"
   },
   {
@@ -9318,6 +9352,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
+   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -9482,6 +9517,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9524,6 +9560,7 @@
   },
   {
    "id": "picklebook:tCodnjMl7ce3dimF",
+   "kind": "tournament",
    "name": "Dutch Open 2027",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/6239-768x956.png",
    "imageIsLogo": false,
@@ -9563,7 +9600,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/dutch-open/"
     }
    ],
-   "kind": "tournament",
    "countryName": "Netherlands"
   },
   {
@@ -9606,6 +9642,7 @@
   },
   {
    "id": "picklebook:ZBZApSmA7S6BkbHM",
+   "kind": "tournament",
    "name": "PickleB 2027 Series - Event 3 - Feb 26-28th",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/ngJNDzLHtJ.png",
    "imageIsLogo": true,
@@ -9647,11 +9684,11 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-malta:1126",
+   "kind": "tournament",
    "name": "DUTCH JUNIOR OPEN – FEBRUARY 2027",
    "image": null,
    "imageIsLogo": false,
@@ -9687,7 +9724,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": null
   },
   {
@@ -9739,6 +9775,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -9901,6 +9938,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9958,6 +9996,7 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10086,6 +10125,7 @@
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/east-lothian-pickleball-clubs-open-mixed-doubles-tournament/",
+   "kind": "tournament",
    "name": "East Lothian Pickleball Club’s Open Mixed Doubles Tournament",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/11/Poster.jpeg",
    "imageIsLogo": false,
@@ -10122,7 +10162,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -10165,6 +10204,7 @@
   },
   {
    "id": "pickleball-malta:1116",
+   "kind": "tournament",
    "name": "FRANKFURT OPEN – MARCH 2027",
    "image": null,
    "imageIsLogo": false,
@@ -10198,7 +10238,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": null
   },
   {
@@ -10296,6 +10335,7 @@
   },
   {
    "id": "pickleball-malta:1118",
+   "kind": "tournament",
    "name": "NATIONAL SINGLES & DOUBLES TOURNAMENT – MARCH 2027",
    "image": null,
    "imageIsLogo": false,
@@ -10332,7 +10372,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Malta"
   },
   {
@@ -10387,10 +10426,12 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
    "id": "picklebook:qKCwVnH0Od4nxWUD",
+   "kind": "tournament",
    "name": "PickleB 2027 Series - Event 4 - Mar 19-21st",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/ngJNDzLHtJ.png",
    "imageIsLogo": true,
@@ -10424,8 +10465,45 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35502",
+   "kind": "tournament",
+   "name": "GOOPY SPRING OPEN K100",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/vh77rnmmgz7o5pqe6aif.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-03-20",
+   "endDate": "2027-03-22",
+   "datePrecision": "day",
+   "venue": "GYMNASE DE LA GAITE",
+   "address": "43 rue de la Gaîté, Le Perreux-sur-Marne",
+   "city": "Le Perreux-sur-Marne",
+   "country": "FR",
+   "lat": 48.847379,
+   "lng": 2.504223,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Le perreux pickleball club",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/goopy-spring-open-k100/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleballfans:34725",
@@ -10467,6 +10545,7 @@
   },
   {
    "id": "pickleball-malta:1122",
+   "kind": "tournament",
    "name": "MALTA PICKLEBALL SANCTIONED TOURNAMENT – APRIL 2027",
    "image": null,
    "imageIsLogo": false,
@@ -10500,11 +10579,11 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "Malta"
   },
   {
    "id": "picklebook:k1pZxg0nY3IUMgRc",
+   "kind": "tournament",
    "name": "Dreambreaker Newport Spring Open",
    "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/NShHcjt3gK.png",
    "imageIsLogo": true,
@@ -10538,11 +10617,11 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball-festival-2027/",
+   "kind": "tournament",
    "name": "Pickleball Festival 2027",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/10/GPC-Festival-2027-Poster-1.jpg",
    "imageIsLogo": false,
@@ -10576,7 +10655,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -10662,17 +10740,17 @@
    "countryName": "Belgium"
   },
   {
-   "id": "pickleball-global:2571",
+   "id": "pickleballfans:35504",
    "kind": "tournament",
    "name": "EPIC 2027 – International Pickleball Italy Open – Carrara | €5,000 PRIZE MONEY",
-   "image": "https://pickleball.global/media/social_game_photos/1797498443EPIC_Carrara_campionato_internazionale_di_pickleball.png",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797498443EPIC_Carrara_campionato_internazionale_di_pickleball-768x432.png",
    "imageIsLogo": false,
    "startDate": "2027-04-28",
-   "endDate": "2027-05-02",
+   "endDate": "2027-05-03",
    "datePrecision": "day",
    "venue": "CarraraFiere",
    "address": "CarraraFiere, Via Maestri del Marmo, Marina di Carrara, Province of Massa and Carrara, Italy",
-   "city": null,
+   "city": "Province of Massa and Carrara",
    "country": "IT",
    "lat": 44.0435489,
    "lng": 10.029271,
@@ -10700,16 +10778,23 @@
     "closes": "2027-04-26"
    },
    "note": null,
-   "url": "https://pickleball.global/tour/epic-2027-----international-pickleball-italy-open-----carrara------5-000-prize-money-2571/about",
+   "url": "https://pickleballfans.eu/nl/tournaments/epic-2027-international-pickleball-italy-open-carrara-e5000-prize-money/",
    "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
+    "id": "pickleballfans",
+    "name": "PickleballFans"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-global",
+     "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/epic-2027-----international-pickleball-italy-open-----carrara------5-000-prize-money-2571/about"
+    }
+   ],
    "countryName": "Italy"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/edinburgh-open-2027/",
+   "kind": "tournament",
    "name": "Edinburgh Open 2027",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-02-at-14.03.15-2.jpeg",
    "imageIsLogo": false,
@@ -10743,7 +10828,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -10782,10 +10866,12 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
+   "stale": true,
    "countryName": "Norway"
   },
   {
    "id": "pickleball-england:2027-05-08:The Wrexham Challenge Cup Heat Two",
+   "kind": "tournament",
    "name": "The Wrexham Challenge Cup Heat Two",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/WTC-Logo-scaled-1-300x200.jpg",
    "imageIsLogo": true,
@@ -10821,7 +10907,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -10864,6 +10949,7 @@
   },
   {
    "id": "pickleball-england:2027-05-22:North East Pickleball UK Spring Tournament",
+   "kind": "tournament",
    "name": "North East Pickleball UK Spring Tournament",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
    "imageIsLogo": true,
@@ -10899,7 +10985,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -10948,6 +11033,7 @@
   },
   {
    "id": "pickleball-england:2027-05-23:3rd Seniors Tournament",
+   "kind": "tournament",
    "name": "3rd Seniors Tournament",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
    "imageIsLogo": true,
@@ -10983,7 +11069,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -11091,6 +11176,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11184,6 +11270,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11236,6 +11323,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11282,6 +11370,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11463,6 +11552,7 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
+   "stale": true,
    "countryName": "Denmark"
   },
   {
@@ -11490,7 +11580,7 @@
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": null,
+    "status": "open",
     "opens": null,
     "closes": null
    },
@@ -11665,10 +11755,12 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
+   "stale": true,
    "countryName": "Sweden"
   },
   {
    "id": "pickleball-england:2027-08-11:2027 English OPEN",
+   "kind": "tournament",
    "name": "2027 English OPEN",
    "image": "https://www.pickleballengland.org/wp-content/uploads/2023/04/Pickleball-logo-189x300.jpg",
    "imageIsLogo": true,
@@ -11704,7 +11796,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
@@ -11743,6 +11834,7 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
+   "stale": true,
    "countryName": "Denmark"
   },
   {
@@ -11781,10 +11873,12 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
+   "stale": true,
    "countryName": null
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball-stirling-fun-team-event/",
+   "kind": "tournament",
    "name": "Pickleball Stirling Fun Team Event",
    "image": "https://pickleballscotland.org/wp-content/uploads/2026/11/4f599406-52ad-4e8e-9182-c02e8611a537.jpg",
    "imageIsLogo": false,
@@ -11818,24 +11912,23 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "kind": "tournament",
    "countryName": "United Kingdom"
   },
   {
-   "id": "pickleball-global:2572",
+   "id": "pickleballfans:35506",
    "kind": "tournament",
    "name": "EPIC 2027 – Riccione Italy Riviera Open",
-   "image": "https://pickleball.global/media/social_game_photos/1797504683Destination_Riccione_2027__Riviera_d_oro.png",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797504683Destination_Riccione_2027__Riviera_d_oro-768x432.png",
    "imageIsLogo": false,
    "startDate": "2027-12-09",
-   "endDate": "2027-12-12",
+   "endDate": "2027-12-13",
    "datePrecision": "day",
-   "venue": "Riccione playhall",
+   "venue": "Pickleball Italy Asd",
    "address": "Riccione playhall, Viale Carpi, 24, Riccione, RN, Italia",
-   "city": null,
+   "city": "Riccione",
    "country": "IT",
-   "lat": 44.0040054,
-   "lng": 12.6424431,
+   "lat": 43.998274,
+   "lng": 12.647437,
    "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Deborah Graci",
@@ -11860,12 +11953,18 @@
     "closes": "2027-12-07"
    },
    "note": null,
-   "url": "https://pickleball.global/tour/epic-2027-----riccione-italy-riviera-open-2572/about",
+   "url": "https://pickleballfans.eu/nl/tournaments/epic-2027-riccione-italy-riviera-open/",
    "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
+    "id": "pickleballfans",
+    "name": "PickleballFans"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-global",
+     "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/epic-2027-----riccione-italy-riviera-open-2572/about"
+    }
+   ],
    "countryName": "Italy"
   }
  ]

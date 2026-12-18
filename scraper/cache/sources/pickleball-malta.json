@@ -1,6 +1,7 @@
 [
  {
   "id": "pickleball-malta:1126",
+  "kind": "tournament",
   "name": "DUTCH JUNIOR OPEN – FEBRUARY 2027",
   "image": null,
   "imageIsLogo": false,
@@ -40,6 +41,7 @@
  },
  {
   "id": "pickleball-malta:1116",
+  "kind": "tournament",
   "name": "FRANKFURT OPEN – MARCH 2027",
   "image": null,
   "imageIsLogo": false,
@@ -77,6 +79,7 @@
  },
  {
   "id": "pickleball-malta:1118",
+  "kind": "tournament",
   "name": "NATIONAL SINGLES & DOUBLES TOURNAMENT – MARCH 2027",
   "image": null,
   "imageIsLogo": false,
@@ -117,6 +120,7 @@
  },
  {
   "id": "pickleball-malta:1122",
+  "kind": "tournament",
   "name": "MALTA PICKLEBALL SANCTIONED TOURNAMENT – APRIL 2027",
   "image": null,
   "imageIsLogo": false,
