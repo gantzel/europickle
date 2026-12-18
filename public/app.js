@@ -1,5 +1,7 @@
 // EuroPickle frontend — vanilla JS, reads data/tournaments.json + data/sources.json.
 
+import { clinicsEnabled, loadClinics, renderClinicForm } from './clinics.js';
+
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -50,6 +52,13 @@ const STR = {
     checked: 'Checked {d}', stOk: 'Live', stEmpty: 'No upcoming events', stBlocked: 'Not collectable', stUnsupported: 'Not collectable yet', stError: 'Error', stNeeds: 'Needs adapter',
     notInvestigated: 'Not investigated yet', candidatesLead: "Member federations of the European Pickleball Federation whose sites haven't been checked for a calendar yet:",
     loadFail: "Couldn't load tournaments",
+    addClinic: 'Add your clinic', clinicAsk: 'Running a clinic?', byOrganizer: 'Added by the organiser', goSignup: 'Go to sign-up',
+    lv_all: 'All levels', lv_beginner: 'Beginner', lv_intermediate: 'Intermediate', lv_advanced: 'Advanced',
+    cfLead: 'Free to list. We check every clinic before it appears on the site.',
+    cfName: 'Clinic name', cfStart: 'Start date', cfEnd: 'End date', cfEndHint: 'Leave empty for one day', cfVenue: 'Venue or club', cfCity: 'Town or city', cfChoose: 'Choose country',
+    cfLevel: 'Level', cfDesc: 'Short description (optional)', cfUrl: 'Link for signing up', cfImage: 'Picture (optional)', cfEmail: 'Your email', cfEmailHint: 'Not shown on the site. Only used if we have a question about the clinic.',
+    cfSend: 'Send for approval', cfSending: 'Sending…', cfDone: 'Thanks, we have your clinic', cfDoneText: 'It appears on the Clinics page once it has been approved.',
+    cfErr: "Your clinic wasn't sent. Check your connection and try again.", cfErrImage: "That picture couldn't be used. Try a JPG or PNG, or send without it.", cfErrBusy: "We've received a lot of clinics right now. Please try again in an hour.", cfErrDate: 'Choose a date between today and two years from now.', cfErrLong: 'A clinic can last 60 days at most, and the end date must come after the start date.',
   },
   da: {
     pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
@@ -77,6 +86,13 @@ const STR = {
     checked: 'Tjekket {d}', stOk: 'Live', stEmpty: 'Ingen kommende turneringer', stBlocked: 'Kan ikke indsamles', stUnsupported: 'Kan ikke indsamles endnu', stError: 'Fejl', stNeeds: 'Mangler adapter',
     notInvestigated: 'Ikke undersøgt endnu', candidatesLead: 'Medlemsforbund i European Pickleball Federation, hvis sider endnu ikke er tjekket for en kalender:',
     loadFail: 'Turneringerne kunne ikke indlæses',
+    addClinic: 'Opret din clinic', clinicAsk: 'Holder du en clinic?', byOrganizer: 'Oprettet af arrangøren', goSignup: 'Gå til tilmelding',
+    lv_all: 'Alle niveauer', lv_beginner: 'Begynder', lv_intermediate: 'Øvet', lv_advanced: 'Avanceret',
+    cfLead: 'Det er gratis. Vi kigger hver clinic igennem, før den kommer på siden.',
+    cfName: 'Clinicens navn', cfStart: 'Startdato', cfEnd: 'Slutdato', cfEndHint: 'Lad feltet stå tomt ved én dag', cfVenue: 'Klub eller hal', cfCity: 'By', cfChoose: 'Vælg land',
+    cfLevel: 'Niveau', cfDesc: 'Kort beskrivelse (valgfri)', cfUrl: 'Link til tilmelding', cfImage: 'Billede (valgfrit)', cfEmail: 'Din e-mail', cfEmailHint: 'Vises ikke på siden. Bruges kun, hvis vi har spørgsmål til clinicen.',
+    cfSend: 'Send til godkendelse', cfSending: 'Sender…', cfDone: 'Tak, vi har modtaget din clinic', cfDoneText: 'Den kommer på Clinics-siden, når den er godkendt.',
+    cfErr: 'Din clinic blev ikke sendt. Tjek din forbindelse, og prøv igen.', cfErrImage: 'Billedet kunne ikke bruges. Prøv en JPG eller PNG, eller send uden billede.', cfErrBusy: 'Vi har modtaget mange clinics lige nu. Prøv igen om en time.', cfErrDate: 'Vælg en dato mellem i dag og to år frem.', cfErrLong: 'En clinic kan højst vare 60 dage, og slutdatoen skal ligge efter startdatoen.',
   },
 };
 const LANGS = ['en', 'da'];
@@ -131,6 +147,7 @@ function setLang(l) {
   const m = location.hash.match(/^#t=(.+)$/);
   if (m && !$('#detail').hidden) openDetail(decodeURIComponent(m[1]));
   if (!$('#sources').hidden) renderSources();
+  if (!$('#clinic-form').hidden) showClinicForm(true);
 }
 
 // ---------- formatting ----------
@@ -247,6 +264,8 @@ function matchesFormat(t, f) {
 const formatChips = (t) =>
   [...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean).map((l) => `<span class="chip chip--fmt">${esc(l)}</span>`).join('');
 
+const viaLabel = (t) => (t.submitted ? t.source.name : `via ${t.source.name}${t.alsoListedOn.length ? ` +${t.alsoListedOn.length}` : ''}`);
+
 function filtered({ ignoreMonth = false } = {}) {
   const q = state.q.trim().toLowerCase();
   return state.all.filter((t) => {
@@ -302,7 +321,7 @@ function leagueCard(t) {
       </div>
       <div class="lcard__foot">
         ${fmts.map((l) => `<span class="chip chip--fmt">${esc(l)}</span>`).join('')}
-        <span class="card__src">via ${esc(t.source.name)}${t.alsoListedOn.length ? ` +${t.alsoListedOn.length}` : ''}</span>
+        <span class="card__src">${esc(viaLabel(t))}</span>
       </div>
     </div>
   </button>`;
@@ -335,7 +354,7 @@ function card(t) {
         ${t.level ? `<span class="chip chip--level">${esc(t.level)}</span>` : ''}
         ${t.formats?.length ? `<span class="chip chip--fmt">${esc([...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean).join(' · '))}</span>` : ''}
         ${t.tour && t.tour !== t.organizer ? `<span class="chip">${esc(t.tour)}</span>` : ''}
-        <span class="card__src">via ${esc(t.source.name)}${t.alsoListedOn.length ? ` +${t.alsoListedOn.length}` : ''}</span>
+        <span class="card__src">${esc(viaLabel(t))}</span>
       </div>
     </div>
   </button>`;
@@ -345,7 +364,7 @@ function emptyState() {
   return `<div class="empty">
     <h2>${tr('noMatch')}</h2>
     <p>${tr('tryOther')}</p>
-    <button class="btn btn--ghost" type="button" data-action="reset">${tr('clear')}</button>
+    <div class="empty__actions"><button class="btn btn--ghost" type="button" data-action="reset">${tr('clear')}</button>${state.kind === 'clinic' && clinicsEnabled ? `<button class="btn" type="button" data-action="add-clinic">${tr('addClinic')}</button>` : ''}</div>
   </div>`;
 }
 
@@ -558,7 +577,7 @@ function openDetail(id) {
     .filter(Boolean)
     .join(', ');
   const isRaqtLink = /raqt\.com/.test(t.url);
-  const cta = regState(t) === 'open' ? tr('register') : tr('viewT');
+  const cta = t.submitted ? tr('goSignup') : regState(t) === 'open' ? tr('register') : tr('viewT');
   $('#detail-body').innerHTML = `
     <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
     <div class="d__body">
@@ -572,8 +591,9 @@ function openDetail(id) {
         ${fact(tr('dOrganizer'), esc(t.organizer))}
         ${fact(tr('dOpens'), r.opens ? esc(fmtDateTime(r.opens)) : '')}
         ${fact(tr('dDeadline'), r.closes ? esc(fmtDateTime(r.closes)) : '')}
-        ${fact(tr('dSource'), `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source.name)}</a>`)}
+        ${fact(tr('dSource'), t.submitted ? esc(t.source.name) : `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source.name)}</a>`)}
       </dl>
+      ${t.description ? `<p class="d__desc">${esc(t.description)}</p>` : ''}
       <div class="d__actions">
         <a class="btn ${regState(t) === 'open' ? 'btn--ball' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener">${cta}${isRaqtLink ? tr('onRaqt') : ''} ↗</a>
       </div>
@@ -583,6 +603,12 @@ function openDetail(id) {
     </div>`;
   openSheet('detail');
   history.replaceState(null, '', '#t=' + encodeURIComponent(t.id));
+}
+
+// ---------- add a clinic ----------
+
+function showClinicForm(keep = false) {
+  renderClinicForm($('#clinic-form-body'), { tr, locale: LOCALE, today: TODAY, keep });
 }
 
 // ---------- sources sheet ----------
@@ -661,6 +687,7 @@ function render() {
   $$('.kinds button').forEach((b) => {
     b.setAttribute('aria-selected', String(b.dataset.kind === state.kind));
   });
+  $('#clinic-cta').hidden = !(clinicsEnabled && state.kind === 'clinic');
   const open = upcoming.filter((t) => regState(t) === 'open').length;
   const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
   $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr({ league: 'statLeagues', clinic: 'statClinics' }[state.kind] || 'statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
@@ -738,6 +765,10 @@ function bind() {
       return openSheet(open.dataset.open);
     }
     if (t.closest('[data-action="reset"]')) return reset();
+    if (t.closest('[data-action="add-clinic"]')) {
+      showClinicForm();
+      return openSheet('clinic-form');
+    }
     const cal = t.closest('[data-cal]');
     if (cal && cal.dataset.cal) {
       state.calMonth = cal.dataset.cal;
@@ -763,6 +794,18 @@ async function init() {
     const [t, s] = await Promise.all([fetch('data/tournaments.json').then((r) => r.json()), fetch('data/sources.json').then((r) => r.json()).catch(() => null)]);
     state.all = t.tournaments;
     state.sources = s;
+    // The calendar must work even when the clinic database doesn't answer.
+    if (clinicsEnabled)
+      loadClinics(t.tournaments, tr)
+        .then((own) => {
+          if (!own.length) return;
+          state.all = [...state.all, ...own].sort((a, b) => a.startDate.localeCompare(b.startDate));
+          buildFilters();
+          render();
+          const m = location.hash.match(/^#t=(organizer.+)$/);
+          if (m && $('#detail').hidden) openDetail(decodeURIComponent(m[1]));
+        })
+        .catch((e) => console.warn('clinics unavailable:', e.message));
     state.generatedAt = t.generatedAt;
     $('#updated').textContent = tr('lastUpdated', { d: fmtDateTime(t.generatedAt) });
   } catch (err) {

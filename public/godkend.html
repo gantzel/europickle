@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Godkend clinic — EuroPickle</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar"><div class="wrap topbar__inner"><a class="brand" href="./?kind=clinic"><img class="brand__ball" src="logo.svg" alt="" width="30" height="30" /><span class="brand__name">Euro<b>Pickle</b></span></a></div></header>
+  <main class="wrap review" id="review" aria-live="polite"><p>Henter clinic …</p></main>
+
+  <script type="module">
+    import { rpc, clinicsEnabled } from './clinics.js';
+
+    const root = document.getElementById('review');
+    const token = location.hash.slice(1);
+    const el = (tag, props = {}, ...kids) => {
+      const n = Object.assign(document.createElement(tag), props);
+      n.append(...kids);
+      return n;
+    };
+    const message = (title, text) => root.replaceChildren(el('h1', { textContent: title }), el('p', { textContent: text }));
+    const day = (s) => new Date(s + 'T12:00:00').toLocaleDateString('da-DK', { day: 'numeric', month: 'long', year: 'numeric' });
+    const LEVEL = { all: 'Alle niveauer', beginner: 'Begynder', intermediate: 'Øvet', advanced: 'Avanceret' };
+
+    async function decide(decision, title, text) {
+      root.querySelectorAll('button').forEach((b) => (b.disabled = true));
+      try {
+        await rpc('decide_clinic', { p_token: token, p_decision: decision });
+        message(title, text);
+      } catch {
+        message('Det lykkedes ikke', 'Genindlæs siden, og prøv igen.');
+      }
+    }
+
+    function show(c) {
+      const live = c.status === 'approved';
+      const facts = [
+        ['Dato', c.start_date === c.end_date ? day(c.start_date) : `${day(c.start_date)} – ${day(c.end_date)}`],
+        ['Sted', `${c.venue}, ${c.city}, ${new Intl.DisplayNames(['da'], { type: 'region' }).of(c.country)}`],
+        ['Arrangør', c.organizer],
+        ['Niveau', LEVEL[c.level]],
+        ['Tilmelding', /^https?:\/\//i.test(c.url) ? el('a', { href: c.url, target: '_blank', rel: 'noopener noreferrer', textContent: c.url }) : c.url],
+        ['Kontakt (vises ikke)', c.contact_email],
+        ['Beskrivelse', c.description],
+      ].filter(([, v]) => v);
+      const dl = el('dl', { className: 'd__facts' }, ...facts.map(([k, v]) => el('div', { className: 'd__fact' }, el('dt', { textContent: k }), el('dd', {}, v))));
+      const no = el('button', { className: 'btn btn--ghost', type: 'button', textContent: live ? 'Fjern fra siden' : 'Afvis og slet' });
+      no.onclick = () => confirm('Clinicen bliver slettet og kan ikke hentes frem igen. Fortsæt?') && decide('reject', 'Clinicen er slettet', 'Den vises ikke på EuroPickle.');
+      const actions = el('div', { className: 'd__actions' });
+      if (!live) {
+        const yes = el('button', { className: 'btn btn--ball', type: 'button', textContent: 'Godkend' });
+        yes.onclick = () => decide('approve', 'Clinicen er live', 'Den ligger nu på Clinics-siden. Åbn det samme link igen, hvis du senere vil fjerne den.');
+        actions.append(yes);
+      }
+      actions.append(no);
+      root.replaceChildren(
+        el('p', { className: 'review__status', textContent: live ? 'Godkendt og vist på siden' : 'Venter på din godkendelse' }),
+        el('h1', { textContent: c.name }),
+        ...(c.image ? [el('img', { src: c.image, alt: '', className: 'review__img' })] : []),
+        dl, actions
+      );
+    }
+
+    if (!clinicsEnabled || !/^[0-9a-f-]{36}$/i.test(token)) message('Linket virker ikke', 'Brug linket fra mailen om den nye clinic.');
+    else
+      rpc('get_clinic_for_review', { p_token: token })
+        .then((c) => (c ? show(c) : message('Clinicen findes ikke', 'Den er sandsynligvis allerede slettet.')))
+        .catch(() => message('Clinicen kunne ikke hentes', 'Genindlæs siden om lidt.'));
+  </script>
+</body>
+</html>

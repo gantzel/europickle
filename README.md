@@ -92,3 +92,7 @@ Each tournament can carry `formats` (singles, doubles, mixed, senior, junior, du
 ## Tournaments, leagues and clinics
 
 Every record has a `kind`: `tournament`, `league` (anything running over 60 days: season-long leagues and ladders, listed as one entry because sources don't publish the individual match days as separate events) or `clinic` (the source says so, or the name says clinic/camp/workshop without a competition word such as tournament/open/cup). The site shows them in separate tabs; records of different kinds are never merged.
+
+## Organiser-submitted clinics
+
+Organisers can add a clinic from the Clinics tab. Submissions go to a Supabase database and stay hidden until the site owner approves them through a private link sent by email (`public/godkend.html`). Approved clinics are loaded in the browser and labelled "Added by the organiser"; contact emails are never returned to the site. If the database is unreachable, the rest of the calendar still works. Setup: [supabase/README.md](supabase/README.md). The button is hidden until `public/config.js` is filled in.

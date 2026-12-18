@@ -363,3 +363,34 @@ a { color: inherit; }
   .lcard { grid-template-columns: 42% 1fr; min-height: 280px; }
   .lcard__media { aspect-ratio: auto; height: 100%; }
 }
+
+/* ---------- add a clinic ---------- */
+.cta { display: flex; flex-direction: column; gap: 10px; margin: 0 0 24px; }
+.cta[hidden] { display: none; }
+.cta p { margin: 0; color: var(--ink-2); font-weight: 500; }
+.empty__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.d__desc { margin: 0 0 18px; white-space: pre-line; overflow-wrap: anywhere; line-height: 1.55; }
+.cform { display: grid; gap: 16px; }
+.cform .s__lead { margin: 0; }
+#clinic-form .sheet__close { display: block; float: none; margin-left: auto; }
+#clinic-form .s__body { margin-top: -50px; }
+#clinic-form h2 { padding-right: 44px; }
+.f { display: grid; align-content: start; gap: 6px; min-width: 0; }
+.f__label { font-size: 14px; font-weight: 600; }
+.f small { color: var(--muted); font-size: 13px; }
+.f input, .f select, .f textarea { width: 100%; min-width: 0; min-height: 46px; padding: 10px 12px; border: 1px solid #8b95a6; border-radius: var(--radius-sm); background: #fff; color: var(--ink); font: 400 16px/1.4 var(--body); }
+.f textarea { resize: vertical; }
+.f input:focus-visible, .f select:focus-visible, .f textarea:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.f-row { display: grid; gap: 16px; }
+@media (min-width: 480px) { .f-row { grid-template-columns: 1fr 1fr; } }
+.f-hp { position: absolute; left: -9999px; }
+.f-error { margin: 0; padding: 12px 14px; border-radius: var(--radius-sm); background: var(--live-bg); color: #9a3412; font-size: 14px; font-weight: 500; }
+.btn:disabled { opacity: 0.6; cursor: default; }
+.cform__done:focus { outline: none; }
+.review { max-width: 640px; padding-top: 32px; padding-bottom: 64px; }
+.review h1 { margin: 0 0 16px; font: 800 32px/1.1 var(--display); letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.review dd { overflow-wrap: anywhere; white-space: pre-line; }
+.review__status { margin: 0 0 6px; color: var(--muted); font-weight: 600; }
+.review__img { display: block; width: 100%; margin: 0 0 18px; border-radius: var(--radius); }
+@media (max-width: 599px) { .cta .btn, .cform [type='submit'] { width: 100%; } }
+@media (min-width: 600px) { .cta { flex-direction: row; align-items: center; justify-content: flex-end; gap: 16px; } }

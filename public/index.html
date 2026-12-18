@@ -85,6 +85,10 @@
   </div>
 
   <main id="results" class="wrap results">
+    <div class="cta" id="clinic-cta" hidden>
+      <p data-i18n="clinicAsk">Running a clinic?</p>
+      <button class="btn" type="button" data-action="add-clinic" data-i18n="addClinic">Add your clinic</button>
+    </div>
     <div id="view-list" class="view"></div>
     <div id="view-calendar" class="view" hidden></div>
     <div id="view-map" class="view" hidden>
@@ -108,6 +112,14 @@
     <article class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="d-title" tabindex="-1">
       <button class="sheet__close" data-close aria-label="Close" data-i18n-aria="close">×</button>
       <div id="detail-body"></div>
+    </article>
+  </div>
+
+  <div class="sheet" id="clinic-form" hidden>
+    <div class="sheet__backdrop" data-close></div>
+    <article class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="c-title" tabindex="-1">
+      <button class="sheet__close" data-close aria-label="Close" data-i18n-aria="close">×</button>
+      <div id="clinic-form-body"></div>
     </article>
   </div>
 
