@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T11:30:57.509Z",
- "count": 293,
+ "generatedAt": "2026-12-18T12:35:52.161Z",
+ "count": 294,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -4858,7 +4858,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5765,7 +5764,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5893,7 +5891,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/ii-open-de-pickleball-nadal-2026/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6014,7 +6011,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/next-gen-pickleball-tour/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -6223,7 +6219,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/v-torneo-navidad/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6783,7 +6778,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/box-60-december/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -7076,7 +7070,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7244,7 +7237,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7466,7 +7458,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -7517,7 +7508,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7657,7 +7647,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -7710,7 +7699,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -7934,7 +7922,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
-   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -8026,7 +8013,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8158,7 +8144,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -8210,7 +8195,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8511,7 +8495,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8558,7 +8541,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -8638,6 +8620,49 @@
    },
    "alsoListedOn": [],
    "countryName": "France"
+  },
+  {
+   "id": "tennis-dk:2027:Randers Open",
+   "kind": "tournament",
+   "name": "Randers Open",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-02-05",
+   "endDate": "2027-02-07",
+   "datePrecision": "day",
+   "venue": "Arena Randers",
+   "address": "Fynsgade 1, 8900 Randers",
+   "city": "Randers",
+   "country": "DK",
+   "lat": 56.4639532,
+   "lng": 10.0341109,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Dansk Tennis Forbund",
+   "tour": "DTF Pickleball Tour",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": "2026-12-01T00:00:00+01:00",
+    "closes": "2027-01-18T23:59:00+01:00"
+   },
+   "note": null,
+   "url": "https://dtf.tournamentsoftware.com/tournament/B143FAE5-6197-4ED1-8A0C-0B8E7318D3D3",
+   "source": {
+    "id": "tennis-dk",
+    "name": "Dansk Tennis Forbund – Pickleball Tour"
+   },
+   "alsoListedOn": [],
+   "countryName": "Denmark"
   },
   {
    "id": "pickleballfans:34852",
@@ -8918,7 +8943,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -9254,7 +9278,6 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9352,7 +9375,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
-   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -9517,7 +9539,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9775,7 +9796,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -9938,7 +9958,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9996,7 +10015,6 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10426,7 +10444,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -10866,7 +10883,6 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
-   "stale": true,
    "countryName": "Norway"
   },
   {
@@ -11176,7 +11192,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11270,7 +11285,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11323,7 +11337,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11370,7 +11383,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11552,7 +11564,6 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
-   "stale": true,
    "countryName": "Denmark"
   },
   {
@@ -11755,7 +11766,6 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -11834,7 +11844,6 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
-   "stale": true,
    "countryName": "Denmark"
   },
   {
@@ -11873,7 +11882,6 @@
    },
    "alsoListedOn": [],
    "kind": "tournament",
-   "stale": true,
    "countryName": null
   },
   {

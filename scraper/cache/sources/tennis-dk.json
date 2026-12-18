@@ -226,5 +226,48 @@
    "name": "Dansk Tennis Forbund – Pickleball Tour"
   },
   "alsoListedOn": []
+ },
+ {
+  "id": "tennis-dk:2027:Randers Open",
+  "kind": "tournament",
+  "name": "Randers Open",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-02-05",
+  "endDate": "2027-02-07",
+  "datePrecision": "day",
+  "venue": "Arena Randers",
+  "address": "Fynsgade 1, 8900 Randers",
+  "city": "Randers",
+  "country": "DK",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Dansk Tennis Forbund",
+  "tour": "DTF Pickleball Tour",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-12-01T00:00:00+01:00",
+   "closes": "2027-01-18T23:59:00+01:00"
+  },
+  "note": null,
+  "url": "https://dtf.tournamentsoftware.com/tournament/B143FAE5-6197-4ED1-8A0C-0B8E7318D3D3",
+  "source": {
+   "id": "tennis-dk",
+   "name": "Dansk Tennis Forbund – Pickleball Tour"
+  },
+  "alsoListedOn": []
  }
 ]

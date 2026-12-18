@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:30:57.513Z",
+ "generatedAt": "2026-12-18T12:35:52.165Z",
  "sources": [
   {
    "id": "raqt",
@@ -248,16 +248,16 @@
    "id": "tennis-dk",
    "name": "Dansk Tennis Forbund – Pickleball Tour",
    "homepage": "https://tennis.dk/pickleball-tour/",
-   "method": "HTML parsing of the tour list (WordPress page). Linked tournamentsoftware pages are behind a cookie wall and not scraped.",
-   "checkedAt": "2026-12-18T11:30:53.873Z",
+   "method": "HTML parsing of the tour list (WordPress page). Linked tournamentsoftware pages are behind a cookie wall and not scraped; single events are added by hand on request.",
+   "checkedAt": "2026-12-18T12:35:50.182Z",
    "status": "ok",
-   "count": 6,
+   "count": 7,
    "limitation": null,
-   "lastSuccessAt": "2026-12-18T11:30:53.873Z",
+   "lastSuccessAt": "2026-12-18T12:35:50.182Z",
    "log": [
     "6 events across 1 season list(s)"
    ],
-   "durationMs": 758
+   "durationMs": 626
   },
   {
    "id": "nordic-pb-league",

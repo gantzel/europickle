@@ -489,5 +489,13 @@
   "city": "Golegã",
   "country": "PT",
   "type": "building"
+ },
+ "fynsgade 1, 8900 randers, denmark|dk": null,
+ "8900 randers, denmark|dk": {
+  "lat": 56.4639532,
+  "lng": 10.0341109,
+  "city": "Randers Municipality",
+  "country": "DK",
+  "type": "postcode"
  }
 }

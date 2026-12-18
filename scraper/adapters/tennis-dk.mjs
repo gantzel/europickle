@@ -12,6 +12,30 @@ import { clean, decodeEntities, monthFromName, ymd } from '../lib/util.mjs';
 
 const URL_ = 'https://tennis.dk/pickleball-tour/';
 
+// Added by hand from the tournament page, at the site owner's request. tournamentsoftware's
+// robots.txt disallows /tournament/, so these are never fetched: correct them here if
+// the organiser changes something. Once tennis.dk links the same page, it is not listed twice.
+const BY_HAND = [
+  {
+    sourceId: '2027:Randers Open',
+    name: 'Randers Open', // page read 18 Dec 2026
+    url: 'https://dtf.tournamentsoftware.com/tournament/B143FAE5-6197-4ED1-8A0C-0B8E7318D3D3',
+    startDate: '2027-02-05',
+    endDate: '2027-02-07',
+    datePrecision: 'day',
+    venue: 'Arena Randers',
+    address: 'Fynsgade 1, 8900 Randers',
+    city: 'Randers',
+    country: 'DK',
+    organizer: 'Dansk Tennis Forbund',
+    tour: 'DTF Pickleball Tour',
+    registrationOpens: '2026-12-01T00:00:00+01:00',
+    registrationCloses: '2027-01-18T23:59:00+01:00',
+    classes: [{ name: 'Singles' }, { name: 'Doubles' }, { name: 'Mixed doubles' }, { name: '50+' }],
+  },
+];
+const pageId = (url) => url.match(/tournament\/([0-9a-f-]{36})/i)?.[1].toLowerCase();
+
 const DA_MONTHS = { januar: 1, februar: 2, marts: 3, april: 4, maj: 5, juni: 6, juli: 7, august: 8, september: 9, oktober: 10, november: 11, december: 12 };
 const mo = (s) => DA_MONTHS[s.toLowerCase()] ?? monthFromName(s);
 
@@ -30,7 +54,7 @@ export default {
   id: 'tennis-dk',
   name: 'Dansk Tennis Forbund – Pickleball Tour',
   homepage: URL_,
-  method: 'HTML parsing of the tour list (WordPress page). Linked tournamentsoftware pages are behind a cookie wall and not scraped.',
+  method: 'HTML parsing of the tour list (WordPress page). Linked tournamentsoftware pages are behind a cookie wall and not scraped; single events are added by hand on request.',
 
   async fetch({ log }) {
     const html = await get(URL_);
@@ -86,7 +110,9 @@ export default {
         });
       }
     }
-    log(`${out.length} events across ${sections.length} season list(s)`);
-    return { tournaments: out };
+    const byHand = new Set(BY_HAND.map((t) => pageId(t.url)));
+    const listed = out.filter((t) => !byHand.has(pageId(t.url)));
+    log(`${listed.length} events across ${sections.length} season list(s)`);
+    return { tournaments: [...listed, ...BY_HAND] };
   },
 };
