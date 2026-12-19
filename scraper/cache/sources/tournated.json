@@ -744,6 +744,50 @@
   "alsoListedOn": []
  },
  {
+  "id": "tournated:12369",
+  "kind": "tournament",
+  "name": "CZTERY KORONY CZĘSTOCHOWY – PPT 50",
+  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/165f043e-f6a5-4ef5-8c03-afa578fb5948.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-01-09",
+  "endDate": "2027-01-10",
+  "datePrecision": "day",
+  "venue": "Pickleball Częstochowa",
+  "address": "Częstochowa",
+  "city": "Częstochowa",
+  "country": "PL",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Związek Polskiego Pickleballu",
+  "tour": "Polski Pickleball",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "junior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-12-19T11:00:00.000Z",
+   "closes": "2027-01-05T13:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12369",
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "tournated:12195",
   "kind": "tournament",
   "name": "РІЗДВЯНИЙ КУБОК з ПІКЛБОЛУ, 2026",

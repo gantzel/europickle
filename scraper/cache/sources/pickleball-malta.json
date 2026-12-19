@@ -155,5 +155,81 @@
    "name": "Pickleball Malta"
   },
   "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-malta:1157",
+  "kind": "tournament",
+  "name": "NATIONAL SELECTION FOR THE ENGLISH OPEN – AUGUST 2027",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-08-02",
+  "endDate": "2027-08-19",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": null,
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball-malta.com/index.php/event/the-english-open-august-2027/",
+  "source": {
+   "id": "pickleball-malta",
+   "name": "Pickleball Malta"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-malta:1160",
+  "kind": "tournament",
+  "name": "NATIONAL SELECTION FOR THE HUNGARIAN JOOLA OPEN",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-08-06",
+  "endDate": "2027-08-08",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": null,
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball-malta.com/index.php/event/national-selection-for-the-hungarian-joola-open/",
+  "source": {
+   "id": "pickleball-malta",
+   "name": "Pickleball Malta"
+  },
+  "alsoListedOn": []
  }
 ]

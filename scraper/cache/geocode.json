@@ -497,5 +497,12 @@
   "city": "Randers Municipality",
   "country": "DK",
   "type": "postcode"
+ },
+ "częstochowa, poland|pl": {
+  "lat": 50.8089997,
+  "lng": 19.1244089,
+  "city": null,
+  "country": "PL",
+  "type": "administrative"
  }
 }

@@ -1,6 +1,7 @@
 [
  {
   "id": "nordic-pb-league:NPL 2027 – Nyköping Open",
+  "kind": "tournament",
   "name": "NPL 2027 – Nyköping Open",
   "image": "https://www.nordicpbleague.com/assets/npl-event-2027-1.jpeg",
   "imageIsLogo": false,
@@ -44,6 +45,7 @@
  },
  {
   "id": "nordic-pb-league:NPL 2027 – Trondheim Open",
+  "kind": "tournament",
   "name": "NPL 2027 – Trondheim Open",
   "image": "https://www.nordicpbleague.com/assets/npl-event-2027-3.jpeg",
   "imageIsLogo": false,
@@ -87,6 +89,7 @@
  },
  {
   "id": "nordic-pb-league:NPL 2027 – Hillerød Open",
+  "kind": "tournament",
   "name": "NPL 2027 – Hillerød Open",
   "image": "https://www.nordicpbleague.com/assets/npl-event-2027-4.jpeg",
   "imageIsLogo": false,
@@ -130,6 +133,7 @@
  },
  {
   "id": "nordic-pb-league:NPL 2027 – Kalmar Open",
+  "kind": "tournament",
   "name": "NPL 2027 – Kalmar Open",
   "image": "https://www.nordicpbleague.com/assets/npl-event-2027-5.jpeg",
   "imageIsLogo": false,
@@ -173,6 +177,7 @@
  },
  {
   "id": "nordic-pb-league:NPL 2027 – Aarhus Open",
+  "kind": "tournament",
   "name": "NPL 2027 – Aarhus Open",
   "image": "https://www.nordicpbleague.com/assets/npl-event-2027-6.jpeg",
   "imageIsLogo": false,
@@ -216,6 +221,7 @@
  },
  {
   "id": "nordic-pb-league:NPL 2027 – The Grand Final",
+  "kind": "tournament",
   "name": "NPL 2027 – The Grand Final",
   "image": "https://www.nordicpbleague.com/assets/npl-event-2027-7.jpeg",
   "imageIsLogo": false,
