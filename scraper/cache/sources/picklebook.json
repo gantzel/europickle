@@ -1,45 +1,5 @@
 [
  {
-  "id": "picklebook:QELZccxC1bnOXUuM",
-  "kind": "tournament",
-  "name": "Hampshire Doubles League",
-  "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/dvYMO4mlrT.png",
-  "imageIsLogo": true,
-  "startDate": "2026-12-19",
-  "endDate": "2026-12-19",
-  "datePrecision": "day",
-  "venue": "Dinks Pickleball Club",
-  "address": "Unit D, Omega Enterprise Park, Chandler's Ford, SO53 4SE",
-  "city": "Chandler's Ford",
-  "country": "GB",
-  "countryHint": null,
-  "lat": 50.9827574,
-  "lng": -1.3862875,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": "Pickleball England",
-  "tour": "League",
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "doubles"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://www.picklebook.org/a/pbe/events/QELZccxC1bnOXUuM",
-  "source": {
-   "id": "picklebook",
-   "name": "PickleBook"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "picklebook:pdoHJgdthy1XwkMQ",
   "kind": "tournament",
   "name": "SE Doubles League 20 Dec 2026",
@@ -67,7 +27,7 @@
   ],
   "dupr": null,
   "registration": {
-   "status": "open",
+   "status": "closed",
    "opens": null,
    "closes": null
   },
@@ -417,6 +377,46 @@
   },
   "note": null,
   "url": "https://www.picklebook.org/c/mxdaic1387/advevents/qKCwVnH0Od4nxWUD",
+  "source": {
+   "id": "picklebook",
+   "name": "PickleBook"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "picklebook:35P41KIAgqyXnPHg",
+  "kind": "tournament",
+  "name": "GSM Doubles Weekend: The Rematch",
+  "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/Xz5DvlBfrO.png",
+  "imageIsLogo": true,
+  "startDate": "2027-03-20",
+  "endDate": "2027-03-21",
+  "datePrecision": "day",
+  "venue": "Home of GSM - John Charles Centre for Sports - Tennis Centre",
+  "address": "Middleton Grove, Leeds, LS11 5DJ",
+  "city": "Leeds",
+  "country": "GB",
+  "countryHint": null,
+  "lat": 53.7654841,
+  "lng": -1.5448106,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Game Set Match Leeds",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "doubles"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.picklebook.org/c/k8ol7/advevents/35P41KIAgqyXnPHg",
   "source": {
    "id": "picklebook",
    "name": "PickleBook"

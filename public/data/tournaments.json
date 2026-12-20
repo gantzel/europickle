@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T10:56:11.598Z",
- "count": 298,
+ "generatedAt": "2026-12-20T10:59:17.056Z",
+ "count": 295,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -5769,84 +5769,6 @@
    "countryName": "Spain"
   },
   {
-   "id": "pickleballfans:35367",
-   "kind": "tournament",
-   "name": "Americano Noël — ALC Pickleball",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "Complexe de la Neustrie",
-   "address": "Bouguenais",
-   "city": "Bouguenais",
-   "country": "FR",
-   "lat": 47.179301,
-   "lng": -1.623369,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "ALC Pickleball",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/americano-noel-alc-pickleball/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "picklebook:QELZccxC1bnOXUuM",
-   "kind": "tournament",
-   "name": "Hampshire Doubles League",
-   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/dvYMO4mlrT.png",
-   "imageIsLogo": true,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-19",
-   "datePrecision": "day",
-   "venue": "Dinks Pickleball Club",
-   "address": "Unit D, Omega Enterprise Park, Chandler's Ford, SO53 4SE",
-   "city": "Chandler's Ford",
-   "country": "GB",
-   "lat": 50.9827574,
-   "lng": -1.3862875,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball England",
-   "tour": "League",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.picklebook.org/a/pbe/events/QELZccxC1bnOXUuM",
-   "source": {
-    "id": "picklebook",
-    "name": "PickleBook"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
    "id": "raqt:911",
    "kind": "tournament",
    "name": "II Open de Pickleball Nadal 2026",
@@ -5897,82 +5819,6 @@
    "countryName": "Spain"
   },
   {
-   "id": "pickleballfans:34878",
-   "kind": "tournament",
-   "name": "K25 Caussade",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/kjdu3c0tybabbgasbw9t.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "Gymnase municipal",
-   "address": "77bis Avenue Marcel Lacassagne, Septfonds",
-   "city": "Septfonds",
-   "country": "FR",
-   "lat": 44.173559,
-   "lng": 1.605499,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tennis Quercy Caussadais",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k25-caussade/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "pickleballfans:34630",
-   "kind": "tournament",
-   "name": "K25 Tregunc Pickleball",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "Halle de la pinède",
-   "address": "Rue de la Gare, Trégunc",
-   "city": "Trégunc",
-   "country": "FR",
-   "lat": 47.856409,
-   "lng": -3.849358,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "TC Bannalec",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k25-tregunc-pickleball/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
    "id": "raqt:904",
    "kind": "tournament",
    "name": "NEXT GEN PICKLEBALL TOUR",
@@ -6018,125 +5864,6 @@
    "countryName": "Italy"
   },
   {
-   "id": "pickleballfans:34486",
-   "kind": "tournament",
-   "name": "PICKLEBELLS 2026",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/picklebells-2026-768x1019.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "PICKLEBELLS 2026",
-   "address": "Rosmalen",
-   "city": "Rosmalen",
-   "country": "NL",
-   "lat": 51.71866,
-   "lng": 5.362924,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Den Bosch",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/picklebells-2026/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "Netherlands"
-  },
-  {
-   "id": "tournated:12029",
-   "kind": "tournament",
-   "name": "Rzeszów Open PPT 50",
-   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/2f749c1c-2693-4b32-a59b-67666ddd3c1d.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-19",
-   "datePrecision": "day",
-   "venue": "Rzeszów Club",
-   "address": "Podpromie 10",
-   "city": "Rzeszów",
-   "country": "PL",
-   "lat": 50.0293208,
-   "lng": 22.001207,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "Polski Pickleball",
-   "tour": "Polski Pickleball",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "formats": [
-    "singles",
-    "doubles",
-    "mixed",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2026-11-26T13:25:00.000Z",
-    "closes": "2026-12-17T14:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/12029",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
-   "countryName": "Poland"
-  },
-  {
-   "id": "pickleballfans:34880",
-   "kind": "tournament",
-   "name": "Sainte luce tennis",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "Complexe sportif du Patisseau",
-   "address": "Rue du Patisseau, Sainte-Luce-sur-Loire",
-   "city": "Sainte-Luce-sur-Loire",
-   "country": "FR",
-   "lat": 47.245055,
-   "lng": -1.481318,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Sainte luce tennis",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/sainte-luce-tennis/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
    "id": "pickleballtournaments:396fc0a2-5f93-41bc-93f2-91594c5fb2a4",
    "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
@@ -6145,15 +5872,15 @@
    "startDate": "2026-12-19",
    "endDate": "2026-12-19",
    "datePrecision": "day",
-   "venue": "Pickleball Center Manlleu",
-   "address": "Carrer del Pirineu 8, Manlleu, 08510",
+   "venue": null,
+   "address": null,
    "city": "Manlleu",
    "country": "ES",
    "lat": 41.995583,
    "lng": 2.2965944,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": "Pickleball Center Manlleu",
+   "organizer": null,
    "tour": null,
    "level": null,
    "courts": null,
@@ -6162,8 +5889,8 @@
    "dupr": null,
    "registration": {
     "status": "closed",
-    "opens": "2026-10-24",
-    "closes": "2026-12-17"
+    "opens": null,
+    "closes": null
    },
    "note": null,
    "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-manlleu-barcelona-1",
@@ -6225,48 +5952,6 @@
    ],
    "stale": true,
    "countryName": "Spain"
-  },
-  {
-   "id": "tournated:12195",
-   "kind": "tournament",
-   "name": "РІЗДВЯНИЙ КУБОК з ПІКЛБОЛУ, 2026",
-   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/a5a0691f-34a0-40d5-83d9-c33c20757d3f.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-19",
-   "datePrecision": "day",
-   "venue": "Гідропарк",
-   "address": "Kyiv",
-   "city": "Kyiv",
-   "country": "UA",
-   "lat": 50.4500336,
-   "lng": 30.5241361,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "Ukranian Pickleball Federation",
-   "tour": "Tournated",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "formats": [
-    "doubles",
-    "mixed",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2026-12-04T12:43:00.000Z",
-    "closes": "2026-12-19T21:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/12195",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
-   "countryName": "Ukraine"
   },
   {
    "id": "pickleballfans:34936",
@@ -6488,7 +6173,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": "closed",
     "opens": null,
     "closes": null
    },
@@ -8682,6 +8367,44 @@
    "countryName": "Sweden"
   },
   {
+   "id": "pickleballfans:35556",
+   "kind": "tournament",
+   "name": "Tournoi de pickle de Janvier",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-30",
+   "endDate": "2027-02-01",
+   "datePrecision": "day",
+   "venue": "Gymnase Jeannie longo",
+   "address": "Rue de Chapotte, 07300 Tournon-sur-Rhône",
+   "city": "Tournon-sur-Rhône",
+   "country": "FR",
+   "lat": 45.060466,
+   "lng": 4.845622,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tctt",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-de-pickle-de-janvier/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "pickleballfans:34836",
    "kind": "tournament",
    "name": "K100 PICKLEBALL TIME 5 /6 /7 Février",
@@ -10404,6 +10127,47 @@
    "countryName": null
   },
   {
+   "id": "pickleball-malta:1118",
+   "kind": "tournament",
+   "name": "NATIONAL SINGLES & DOUBLES TOURNAMENT – MARCH 2027",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-14",
+   "datePrecision": "day",
+   "venue": "Pickleball HUB MT – Gharghur",
+   "address": "Triq Stiefnu Zerafa",
+   "city": "Gharghur",
+   "country": "MT",
+   "lat": 35.9219313,
+   "lng": 14.4515709,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-malta.com/index.php/event/national-singles-tournament-march-2027/",
+   "source": {
+    "id": "pickleball-malta",
+    "name": "Pickleball Malta"
+   },
+   "alsoListedOn": [],
+   "countryName": "Malta"
+  },
+  {
    "id": "pickleballfans:35491",
    "kind": "tournament",
    "name": "NVZ Tour 2027 – Stage 3 – Martina Franca",
@@ -10495,47 +10259,6 @@
     }
    ],
    "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-malta:1118",
-   "kind": "tournament",
-   "name": "NATIONAL SINGLES & DOUBLES TOURNAMENT – MARCH 2027",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2027-03-13",
-   "endDate": "2027-03-14",
-   "datePrecision": "day",
-   "venue": "Pickleball HUB MT – Gharghur",
-   "address": "Triq Stiefnu Zerafa",
-   "city": "Gharghur",
-   "country": "MT",
-   "lat": 35.9219313,
-   "lng": 14.4515709,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "doubles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball-malta.com/index.php/event/national-singles-tournament-march-2027/",
-   "source": {
-    "id": "pickleball-malta",
-    "name": "Pickleball Malta"
-   },
-   "alsoListedOn": [],
-   "countryName": "Malta"
   },
   {
    "id": "raqt:906",
@@ -10667,6 +10390,46 @@
    },
    "alsoListedOn": [],
    "countryName": "France"
+  },
+  {
+   "id": "picklebook:35P41KIAgqyXnPHg",
+   "kind": "tournament",
+   "name": "GSM Doubles Weekend: The Rematch",
+   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/Xz5DvlBfrO.png",
+   "imageIsLogo": true,
+   "startDate": "2027-03-20",
+   "endDate": "2027-03-21",
+   "datePrecision": "day",
+   "venue": "Home of GSM - John Charles Centre for Sports - Tennis Centre",
+   "address": "Middleton Grove, Leeds, LS11 5DJ",
+   "city": "Leeds",
+   "country": "GB",
+   "lat": 53.7654841,
+   "lng": -1.5448106,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Game Set Match Leeds",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "doubles"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/c/k8ol7/advevents/35P41KIAgqyXnPHg",
+   "source": {
+    "id": "picklebook",
+    "name": "PickleBook"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
   },
   {
    "id": "pickleballfans:34725",
@@ -10990,7 +10753,13 @@
     "id": "pickleball-scotland",
     "name": "Pickleball Scotland"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-malta",
+     "name": "Pickleball Malta",
+     "url": "https://pickleball-malta.com/index.php/event/edinburgh-open-2027/"
+    }
+   ],
    "countryName": "United Kingdom"
   },
   {
@@ -11679,6 +11448,48 @@
    "countryName": "Türkiye"
   },
   {
+   "id": "pickleball-malta:1177",
+   "kind": "tournament",
+   "name": "NATIONAL SINGLES & MIXED DOUBLES TOURNAMENT – JUNE 2027",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-06-11",
+   "endDate": "2027-06-13",
+   "datePrecision": "day",
+   "venue": "Pickleball HUB MT – Gharghur",
+   "address": "Triq Stiefnu Zerafa",
+   "city": "Gharghur",
+   "country": "MT",
+   "lat": 35.9219313,
+   "lng": 14.4515709,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Steffi Pace Girard",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-malta.com/index.php/event/national-singles-mixed-doubles-tournament-june-2027/",
+   "source": {
+    "id": "pickleball-malta",
+    "name": "Pickleball Malta"
+   },
+   "alsoListedOn": [],
+   "countryName": "Malta"
+  },
+  {
    "id": "nordic-pb-league:NPL 2027 – Hillerød Open",
    "kind": "tournament",
    "name": "NPL 2027 – Hillerød Open",
@@ -11753,6 +11564,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleballfans:34216",
+   "kind": "tournament",
+   "name": "NRW-Landesmeisterschaften 2027",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/1792029839Logo_Landesmeisterschaften_2027-768x768.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-19",
+   "endDate": "2027-06-21",
+   "datePrecision": "day",
+   "venue": "Players Lounge Courts",
+   "address": "Players Lounge Bowling, Werksweg, Finnentrop, Deutschland",
+   "city": "Finnentrop",
+   "country": "DE",
+   "lat": 51.167133,
+   "lng": 7.968162,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Karsten Wischermann",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/nrw-landesmeisterschaften-2027/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "tournated:11723",
@@ -11845,7 +11694,7 @@
   {
    "id": "pickleball-malta:1157",
    "kind": "tournament",
-   "name": "NATIONAL SELECTION FOR THE ENGLISH OPEN – AUGUST 2027",
+   "name": "THE ENGLISH OPEN – AUGUST 2027",
    "image": null,
    "imageIsLogo": false,
    "startDate": "2027-08-02",
@@ -11873,44 +11722,6 @@
    },
    "note": null,
    "url": "https://pickleball-malta.com/index.php/event/the-english-open-august-2027/",
-   "source": {
-    "id": "pickleball-malta",
-    "name": "Pickleball Malta"
-   },
-   "alsoListedOn": [],
-   "countryName": null
-  },
-  {
-   "id": "pickleball-malta:1160",
-   "kind": "tournament",
-   "name": "NATIONAL SELECTION FOR THE HUNGARIAN JOOLA OPEN",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2027-08-06",
-   "endDate": "2027-08-08",
-   "datePrecision": "day",
-   "venue": null,
-   "address": null,
-   "city": null,
-   "country": null,
-   "lat": null,
-   "lng": null,
-   "geoPrecision": null,
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball-malta.com/index.php/event/national-selection-for-the-hungarian-joola-open/",
    "source": {
     "id": "pickleball-malta",
     "name": "Pickleball Malta"
@@ -11955,6 +11766,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Sweden"
+  },
+  {
+   "id": "pickleball-malta:1160",
+   "kind": "tournament",
+   "name": "THE HUNGARIAN JOOLA OPEN",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-08-06",
+   "endDate": "2027-08-08",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": null,
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-malta.com/index.php/event/national-selection-for-the-hungarian-joola-open/",
+   "source": {
+    "id": "pickleball-malta",
+    "name": "Pickleball Malta"
+   },
+   "alsoListedOn": [],
+   "countryName": null
   },
   {
    "id": "pickleball-england:2027-08-11:2027 English OPEN",
@@ -12035,6 +11884,44 @@
    "countryName": "Denmark"
   },
   {
+   "id": "pickleball-malta:1175",
+   "kind": "tournament",
+   "name": "MALTA PICKLEBALL SANCTIONED TOURNAMENT – SEPTEMBER 2027",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-09-24",
+   "endDate": "2027-09-26",
+   "datePrecision": "day",
+   "venue": "Pickleball HUB MT – Gharghur",
+   "address": "Triq Stiefnu Zerafa",
+   "city": "Gharghur",
+   "country": "MT",
+   "lat": 35.9219313,
+   "lng": 14.4515709,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Steffi Pace Girard",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-malta.com/index.php/event/malta-pickleball-sanctioned-tournament-september-2027/",
+   "source": {
+    "id": "pickleball-malta",
+    "name": "Pickleball Malta"
+   },
+   "alsoListedOn": [],
+   "countryName": "Malta"
+  },
+  {
    "id": "nordic-pb-league:NPL 2027 – The Grand Final",
    "kind": "tournament",
    "name": "NPL 2027 – The Grand Final",
@@ -12111,20 +11998,20 @@
    "countryName": "United Kingdom"
   },
   {
-   "id": "pickleball-global:2572",
+   "id": "pickleballfans:35506",
    "kind": "tournament",
    "name": "EPIC 2027 – Riccione Italy Riviera Open",
-   "image": "https://pickleball.global/media/social_game_photos/1797504683Destination_Riccione_2027__Riviera_d_oro.png",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797504683Destination_Riccione_2027__Riviera_d_oro-768x432.png",
    "imageIsLogo": false,
    "startDate": "2027-12-09",
-   "endDate": "2027-12-12",
+   "endDate": "2027-12-13",
    "datePrecision": "day",
-   "venue": "Riccione playhall",
+   "venue": "Pickleball Italy Asd",
    "address": "Riccione playhall, Viale Carpi, 24, Riccione, RN, Italia",
-   "city": null,
+   "city": "Riccione",
    "country": "IT",
-   "lat": 44.0040054,
-   "lng": 12.6424431,
+   "lat": 43.998274,
+   "lng": 12.647437,
    "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Deborah Graci",
@@ -12149,12 +12036,18 @@
     "closes": "2027-12-07"
    },
    "note": null,
-   "url": "https://pickleball.global/tour/epic-2027-----riccione-italy-riviera-open-2572/about",
+   "url": "https://pickleballfans.eu/nl/tournaments/epic-2027-riccione-italy-riviera-open/",
    "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
+    "id": "pickleballfans",
+    "name": "PickleballFans"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-global",
+     "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/epic-2027-----riccione-italy-riviera-open-2572/about"
+    }
+   ],
    "countryName": "Italy"
   }
  ]

@@ -701,49 +701,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "tournated:12029",
-  "kind": "tournament",
-  "name": "Rzeszów Open PPT 50",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/2f749c1c-2693-4b32-a59b-67666ddd3c1d.jpeg",
-  "imageIsLogo": false,
-  "startDate": "2026-12-19",
-  "endDate": "2026-12-19",
-  "datePrecision": "day",
-  "venue": "Rzeszów Club",
-  "address": "Podpromie 10",
-  "city": "Rzeszów",
-  "country": "PL",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Polski Pickleball",
-  "tour": "Polski Pickleball",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "singles",
-   "doubles",
-   "mixed",
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-11-26T13:25:00.000Z",
-   "closes": "2026-12-17T14:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/12029",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "tournated:12369",
   "kind": "tournament",
   "name": "CZTERY KORONY CZĘSTOCHOWY – PPT 50",
@@ -781,48 +738,6 @@
   },
   "note": null,
   "url": "https://tournated.com/tournament/12369",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "tournated:12195",
-  "kind": "tournament",
-  "name": "РІЗДВЯНИЙ КУБОК з ПІКЛБОЛУ, 2026",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/a5a0691f-34a0-40d5-83d9-c33c20757d3f.jpg",
-  "imageIsLogo": false,
-  "startDate": "2026-12-19",
-  "endDate": "2026-12-19",
-  "datePrecision": "day",
-  "venue": "Гідропарк",
-  "address": "Kyiv",
-  "city": "Kyiv",
-  "country": "UA",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Ukranian Pickleball Federation",
-  "tour": "Tournated",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "doubles",
-   "mixed",
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-12-04T12:43:00.000Z",
-   "closes": "2026-12-19T21:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/12195",
   "source": {
    "id": "tournated",
    "name": "Tournated"

@@ -1,5 +1,43 @@
 [
  {
+  "id": "pickleballtournaments:396fc0a2-5f93-41bc-93f2-91594c5fb2a4",
+  "kind": "tournament",
+  "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
+  "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/396fc0a2-5f93-41bc-93f2-91594c5fb2a4_1792988714_Logo.jpg",
+  "imageIsLogo": true,
+  "startDate": "2026-12-19",
+  "endDate": "2026-12-19",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": "Manlleu",
+  "country": "ES",
+  "countryHint": null,
+  "lat": 41.995583,
+  "lng": 2.2965944,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "closed",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-manlleu-barcelona-1",
+  "source": {
+   "id": "pickleballtournaments",
+   "name": "PickleballTournaments.com"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballtournaments:b9a8e212-769e-471e-baf1-ee6c53b075e9",
   "kind": "tournament",
   "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
@@ -829,44 +867,6 @@
   },
   "note": null,
   "url": "https://pickleballtournaments.com/tournaments/the-dink-minor-league-pickleball-italyat-picklexperience-roma-regional-milp",
-  "source": {
-   "id": "pickleballtournaments",
-   "name": "PickleballTournaments.com"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "pickleballtournaments:396fc0a2-5f93-41bc-93f2-91594c5fb2a4",
-  "kind": "tournament",
-  "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
-  "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/54cda613-a32b-4506-acee-994da4988b4b/396fc0a2-5f93-41bc-93f2-91594c5fb2a4_1792988714_Logo.jpg",
-  "imageIsLogo": true,
-  "startDate": "2026-12-19",
-  "endDate": "2026-12-19",
-  "datePrecision": "day",
-  "venue": "Pickleball Center Manlleu",
-  "address": "Carrer del Pirineu 8, Manlleu, 08510",
-  "city": "Manlleu",
-  "country": "ES",
-  "countryHint": null,
-  "lat": 41.995583,
-  "lng": 2.2965944,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": "Pickleball Center Manlleu",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": "2026-10-24",
-   "closes": "2026-12-17"
-  },
-  "note": null,
-  "url": "https://pickleballtournaments.com/tournaments/spain-the-dink-minor-league-pickleball-at-manlleu-barcelona-1",
   "source": {
    "id": "pickleballtournaments",
    "name": "PickleballTournaments.com"
