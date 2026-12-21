@@ -364,6 +364,8 @@ a { color: inherit; }
 .lcard__who { margin: 0; font-size: 14px; font-weight: 600; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lcard__loc { margin: 0; font-size: 14px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .season { margin-top: 10px; padding: 12px 14px; border-radius: 12px; background: #f6f5f0; }
+.d__body .season { margin: 16px 0 24px; } /* tour detail panel: room before the facts below */
+.d__body .season + .d__facts { border-top: 0; } /* the season box already separates them */
 .season__row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 12px; color: var(--muted); }
 .season__row b { font-size: 13px; color: var(--ink); }
 .season__row > span:first-child { text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; font-size: 11px; }
