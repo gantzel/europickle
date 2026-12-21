@@ -540,10 +540,12 @@ function renderMap(items) {
   }
   for (const ts of byPos.values()) {
     const t = ts[0];
+    const one = ts.length === 1;
+    const pic = (x) => (x.image ? `<div class="pop__img${x.imageIsLogo ? ' is-logo' : ''}"><img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"></div>` : '');
     const html = ts
-      .map((x) => `<div style="margin-bottom:8px"><strong>${esc(x.name)}</strong>${esc(dateRange(x))}<br>${esc([x.venue, x.city].filter(Boolean).join(', '))}<br><button data-id="${esc(x.id)}">${tr('details')}</button></div>`)
+      .map((x) => `<div class="pop${one ? '' : ' pop--row'}">${pic(x)}<div class="pop__body"><strong>${esc(x.name)}</strong>${esc(dateRange(x))}<br>${esc([x.venue, x.city].filter(Boolean).join(', '))}<br><button data-id="${esc(x.id)}">${tr('details')}</button></div></div>`)
       .join('');
-    const mk = L.marker([t.lat, t.lng], { icon: pinIcon(t), title: ts.map((x) => x.name).join(' · ') }).bindPopup(html, { maxWidth: 260 });
+    const mk = L.marker([t.lat, t.lng], { icon: pinIcon(t), title: ts.map((x) => x.name).join(' · ') }).bindPopup(html, { maxWidth: 260, minWidth: one && t.image ? 240 : 50, className: one && t.image ? 'has-img' : '' });
     mk.addTo(layer);
     ts.forEach((x) => markers.set(x.id, mk));
   }

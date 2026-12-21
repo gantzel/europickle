@@ -237,6 +237,17 @@ a { color: inherit; }
 .pin { width: 30px; height: 30px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--open); box-shadow: 0 4px 10px rgb(0 0 0 / 30%); }
 .leaflet-popup-content { font: 13px/1.4 var(--body); margin: 12px 14px; }
 .leaflet-popup-content strong { display: block; font: 600 15px/1.25 var(--display); margin-bottom: 2px; }
+.pop + .pop { margin-top: 12px; }
+.pop__img { background: #1b2638; }
+.pop__img img { display: block; width: 100%; height: auto; max-height: 160px; object-fit: contain; }
+.pop__img.is-logo { background: #fff; }
+.has-img .leaflet-popup-content-wrapper { padding: 0; overflow: hidden; }
+.has-img .leaflet-popup-content { margin: 0; width: 240px !important; }
+.has-img .pop__body { padding: 12px 14px; }
+.pop--row { display: flex; gap: 10px; align-items: flex-start; }
+.pop--row .pop__img { flex: 0 0 56px; height: 56px; border-radius: 8px; overflow: hidden; }
+.pop--row .pop__img img { width: 56px; height: 56px; max-height: none; object-fit: cover; }
+.pop--row .pop__img.is-logo img { object-fit: contain; }
 .leaflet-popup-content button { margin-top: 8px; border: 0; background: var(--ink); color: #fff; border-radius: 999px; padding: 6px 12px; font-weight: 600; cursor: pointer; }
 
 /* ---------- sheets (detail + sources) ---------- */
