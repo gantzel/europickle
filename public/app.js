@@ -198,6 +198,11 @@ const timing = (t) => (end(t) < TODAY ? 'past' : t.startDate <= TODAY && t.dateP
 
 /** Registration state, recomputed from the stated window when we have one. */
 function regState(t) {
+  // A tour is open when any of its stops is, else opening soon when any stop will open.
+  if (kindOf(t) === 'tour') {
+    const states = stopsOf(t).map(regState);
+    return states.includes('open') ? 'open' : states.includes('upcoming') ? 'upcoming' : null;
+  }
   const r = t.registration || {};
   if (timing(t) === 'past') return null;
   const now = Date.now();
