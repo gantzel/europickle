@@ -96,6 +96,8 @@ Each tournament can carry `formats` (singles, doubles, mixed, senior, junior, du
 
 Every record has a `kind`: `tournament`, `league` (anything running over 60 days: season-long leagues and ladders, listed as one entry because sources don't publish the individual match days as separate events) or `clinic` (the source says so, or the name says clinic/camp/workshop without a competition word such as tournament/open/cup). The site shows them in separate tabs; records of different kinds are never merged.
 
+**Tours** are series of separate tournaments (stops) under one name. Sources use their "tour" field for many other things (platform names, team-entry lists, one event split by division), so tours come from a hand-checked list in `scraper/lib/tours.mjs`: a tournament joins a tour only when its own tour field or name says so, and a tour is shown only with at least two stops. `tournaments.json` carries them in a separate `tours` array (first to last stop, stop ids); each stop keeps its place in the Tournaments tab and gets a `tourId`. The Tours tab shows the tours, and its calendar and map show their stops.
+
 ## Organiser-submitted clinics
 
 Organisers can add a clinic from the Clinics tab. Submissions go to a Supabase database and stay hidden until the site owner approves them through a private link sent by email (`public/godkend.html`). Approved clinics are loaded in the browser and labelled "Added by the organiser"; contact emails are never returned to the site. If the database is unreachable, the rest of the calendar still works. Setup: [supabase/README.md](supabase/README.md). The button is hidden until `public/config.js` is filled in.

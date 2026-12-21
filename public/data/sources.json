@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:49:26.009Z",
+ "generatedAt": "2026-12-21T14:57:14.998Z",
  "sources": [
   {
    "id": "raqt",
@@ -137,15 +137,15 @@
    "name": "PPA Tour",
    "homepage": "https://ppatoureurope.com/",
    "method": "Event objects in the public ppatour.com/events page data, European stops only. PPA Spain's five announced, dated stops are added by hand until they are listed.",
-   "checkedAt": "2026-12-21T14:49:03.855Z",
+   "checkedAt": "2026-12-21T14:57:14.465Z",
    "status": "ok",
    "count": 8,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T14:49:03.855Z",
+   "lastSuccessAt": "2026-12-21T14:57:14.465Z",
    "log": [
     "190 events, 3 in Europe"
    ],
-   "durationMs": 351
+   "durationMs": 493
   },
   {
    "id": "pickleball-dach",

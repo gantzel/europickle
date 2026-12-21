@@ -21,6 +21,7 @@ const state = {
   fmt: '',
   past: false,
   calMonth: null, // 'YYYY-MM'
+  index: new Map(), // id → event or tour
 };
 
 // ---------- language ----------
@@ -28,7 +29,7 @@ const state = {
 const STR = {
   en: {
     pageTitle: 'EuroPickle — every pickleball tournament in Europe',
-    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.',
+    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.', title1Tour: 'Every pickleball tour in Europe.', statTours: 'upcoming tours', tabTours: 'Tours', nStops: (n) => `${n} stop${n === 1 ? '' : 's'}`, nextStop: 'Next stop', lastStop: 'Last stop', dStops: 'Stops', dCountries: 'Countries', viewTour: 'Go to the tour', dPartOf: 'Tour',
     statLeagues: 'upcoming leagues', season: 'Season', startsIn: 'Starts in {x}', endsIn: 'Ends in {x}', endsToday: 'Ends today', seasonOver: 'Season finished', inDays: (n) => `${n} day${n === 1 ? '' : 's'}`, inWeeks: (n) => `${n} weeks`, inMonths: (n) => `${n} month${n === 1 ? '' : 's'}`, statClinics: 'upcoming clinics', title2: 'One calendar.',
     search: 'Search tournaments, cities, tours, organisers…', searchAria: 'Search',
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
@@ -62,7 +63,7 @@ const STR = {
   },
   da: {
     pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
-    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.',
+    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.', title1Tour: 'Alle pickleball-tours i Europa.', statTours: 'kommende tours', tabTours: 'Tours', nStops: (n) => `${n} stop`, nextStop: 'Næste stop', lastStop: 'Sidste stop', dStops: 'Stop', dCountries: 'Lande', viewTour: 'Gå til touren', dPartOf: 'Tour',
     statLeagues: 'kommende ligaer', season: 'Sæson', startsIn: 'Starter om {x}', endsIn: 'Slutter om {x}', endsToday: 'Slutter i dag', seasonOver: 'Sæsonen er slut', inDays: (n) => `${n} ${n === 1 ? 'dag' : 'dage'}`, inWeeks: (n) => `${n} uger`, inMonths: (n) => `${n} ${n === 1 ? 'måned' : 'måneder'}`, statClinics: 'kommende clinics', title2: 'Én kalender.',
     search: 'Søg i turneringer, byer, tours, arrangører…', searchAria: 'Søg',
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
@@ -166,7 +167,8 @@ function dateRange(t) {
   if (sameDay) return fmt(t.startDate, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
   if (s.getMonth() === e.getMonth() && s.getFullYear() === e.getFullYear())
     return `${s.getDate()}–${e.getDate()} ${fmt(t.startDate, { month: 'short', year: 'numeric' })}`;
-  return `${fmt(t.startDate, { day: 'numeric', month: 'short' })} – ${fmt(t.endDate, { day: 'numeric', month: 'short', year: 'numeric' })}`;
+  const startYear = s.getFullYear() !== e.getFullYear() ? { year: 'numeric' } : {};
+  return `${fmt(t.startDate, { day: 'numeric', month: 'short', ...startYear })} – ${fmt(t.endDate, { day: 'numeric', month: 'short', year: 'numeric' })}`;
 }
 
 function fmtDateTime(iso) {
@@ -178,6 +180,13 @@ function fmtDateTime(iso) {
 
 const place = (t) => [t.venue, t.city].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ');
 const kindOf = (t) => t.kind || 'tournament';
+const byId = (id) => state.index.get(id);
+const stopsOf = (tour) => (tour.stops || []).map(byId).filter(Boolean);
+/** A tour lies in a country when any of its stops does. */
+const inCountry = (t, c) => t.country === c || (t.countries || []).includes(c);
+/** Season-style views (list) show tours; date and place views (calendar, map) show their stops. */
+const asStops = (items) =>
+  state.kind === 'tour' ? [...new Map(items.flatMap(stopsOf).filter((s) => state.past || timing(s) !== 'past').map((s) => [s.id, s])).values()] : items;
 const end = (t) => t.endDate || (t.datePrecision === 'month' ? monthEnd(t.startDate) : t.startDate);
 const monthEnd = (s) => {
   const d = parseDay(s);
@@ -271,12 +280,12 @@ function filtered({ ignoreMonth = false } = {}) {
   return state.all.filter((t) => {
     if (kindOf(t) !== state.kind) return false;
     if (!state.past && timing(t) === 'past') return false;
-    if (state.country && t.country !== state.country) return false;
+    if (state.country && !inCountry(t, state.country)) return false;
     if (!ignoreMonth && state.month && !(t.startDate.slice(0, 7) <= state.month && end(t).slice(0, 7) >= state.month)) return false;
     if (state.reg && regState(t) !== state.reg) return false;
     if (state.fmt && !matchesFormat(t, state.fmt)) return false;
     if (q) {
-      const hay = [t.name, t.city, t.venue, t.address, t.countryName, cname(t), t.tour, t.organizer, t.level, formatLabels(t).join(' '), t.source.name].join(' ').toLowerCase();
+      const hay = [t.name, t.city, t.venue, t.address, t.countryName, cname(t), t.tour, t.organizer, t.level, formatLabels(t).join(' '), t.source.name, ...(t.countries || []).map(countryLabel), ...stopsOf(t).flatMap((x) => [x.name, x.city])].join(' ').toLowerCase();
       if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -293,7 +302,7 @@ function humanSpan(days) {
 }
 
 /** Leagues run for a season: a wide card with a season progress bar instead of a date badge. */
-function leagueCard(t) {
+function leagueCard(t, opts = {}) {
   const start = parseDay(t.startDate).getTime();
   const stop = parseDay(end(t)).getTime();
   const now = parseDay(TODAY).getTime();
@@ -303,8 +312,9 @@ function leagueCard(t) {
     : now > stop ? tr('seasonOver')
     : stop === now ? tr('endsToday')
     : tr('endsIn', { x: humanSpan(Math.round((stop - now) / DAY)) });
-  const loc = [place(t), cname(t)].filter(Boolean).join(' · ');
-  const who = t.organizer || (t.tour !== t.organizer ? t.tour : null);
+  const loc = opts.loc ?? esc([place(t), cname(t)].filter(Boolean).join(' · '));
+  const named = t.organizer || (t.tour !== t.organizer ? t.tour : null);
+  const who = named && named !== t.name ? named : null; // a tour run by a body of the same name
   const fmts = [...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean);
   return `
   <button class="lcard ${timing(t) === 'past' ? 'is-past' : ''}" data-id="${esc(t.id)}" type="button">
@@ -313,7 +323,8 @@ function leagueCard(t) {
       <div class="lcard__top">${timingPill(t)}${regPill(t)}</div>
       <h3 class="lcard__title">${esc(t.name)}</h3>
       ${who ? `<p class="lcard__who">${esc(who)}</p>` : ''}
-      ${loc ? `<p class="lcard__loc">${flag(t.country) || '📍'} ${esc(loc)}</p>` : ''}
+      ${loc ? `<p class="lcard__loc">${opts.loc ? loc : `${flag(t.country) || '📍'} ${loc}`}</p>` : ''}
+      ${opts.extra || ''}
       <div class="season" aria-label="${esc(tr('season'))}: ${esc(dateRange(t))}">
         <div class="season__row"><span>${esc(tr('season'))}</span><b>${esc(status)}</b></div>
         <div class="season__bar"><i style="width:${pct.toFixed(1)}%"></i></div>
@@ -325,6 +336,26 @@ function leagueCard(t) {
       </div>
     </div>
   </button>`;
+}
+
+// ---------- tour card ----------
+
+const countryLabel = (c) => cname({ country: c, countryName: c });
+const countryLine = (t) =>
+  t.countries?.length > 1
+    ? t.countries.length > 3
+      ? `${t.countries.map(flag).join(' ')}`
+      : t.countries.map((c) => `${flag(c)} ${esc(countryLabel(c))}`).join(' · ')
+    : t.country ? `${flag(t.country)} ${esc(cname(t))}` : '';
+
+/** A tour is a series of stops: the league card's season bar, plus the stop count and the next stop. */
+function tourCard(t) {
+  const stops = stopsOf(t);
+  const next = stops.find((s) => timing(s) !== 'past');
+  const nextLine = next
+    ? `<p class="lcard__next"><span>${esc(tr('nextStop'))}</span> ${esc(next.name)} · ${esc(fmt(next.startDate, { day: 'numeric', month: 'short' }))}${next.city ? ` · ${esc(next.city)}` : ''}</p>`
+    : '';
+  return leagueCard(t, { loc: countryLine(t), extra: `<p class="lcard__stops">${esc(STR[LANG].nStops(stops.length))}</p>${nextLine}` });
 }
 
 // ---------- list view ----------
@@ -372,7 +403,8 @@ function renderList(items) {
   const el = $('#view-list');
   if (!items.length) return (el.innerHTML = emptyState());
   // Leagues run for months: one flat grid, no month headings.
-  if (state.kind === 'league') return (el.innerHTML = `<div class="lgrid">${items.map(leagueCard).join('')}</div>`);
+  if (state.kind === 'league') return (el.innerHTML = `<div class="lgrid">${items.map((t) => leagueCard(t)).join('')}</div>`);
+  if (state.kind === 'tour') return (el.innerHTML = `<div class="lgrid">${items.map(tourCard).join('')}</div>`);
   const groups = new Map();
   for (const t of items) {
     const k = monthKey(t.startDate);
@@ -569,9 +601,40 @@ function fact(label, value) {
   return value ? `<div class="d__fact"><dt>${label}</dt><dd>${value}</dd></div>` : '';
 }
 
+function openTourDetail(t) {
+  const stops = stopsOf(t);
+  $('#detail-body').innerHTML = `
+    <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
+    <div class="d__body">
+      <div class="d__badges">${timingPill(t)}${formatChips(t)}</div>
+      <h2 class="d__title" id="d-title">${esc(t.name)}</h2>
+      <p class="d__when">${esc(dateRange(t))} · ${esc(STR[LANG].nStops(stops.length))}</p>
+      <dl class="d__facts">
+        ${fact(tr(t.countries.length > 1 ? 'dCountries' : 'dCountry'), countryLine(t))}
+        ${fact(tr('dOrganizer'), esc(t.organizer))}
+        ${fact(tr('dSource'), [t.source, ...t.alsoListedOn].map((x) => esc(x.name)).join(', '))}
+      </dl>
+      <h3 class="d__sub">${esc(tr('dStops'))}</h3>
+      <ol class="stops">${stops
+        .map(
+          (s) => `<li><button type="button" class="stop ${timing(s) === 'past' ? 'is-past' : ''}" data-stop="${esc(s.id)}">
+            <span class="stop__date">${esc(dateRange(s))}</span>
+            <span class="stop__name">${esc(s.name)}</span>
+            <span class="stop__where">${[flag(s.country), esc([s.city, cname(s)].filter(Boolean).join(', '))].filter(Boolean).join(' ')}</span>
+            <span class="stop__pills">${timingPill(s)}${regPill(s)}</span>
+          </button></li>`
+        )
+        .join('')}</ol>
+      ${t.url ? `<div class="d__actions"><a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">${tr('viewTour')} ↗</a></div>` : ''}
+    </div>`;
+  openSheet('detail');
+  history.replaceState(null, '', '#t=' + encodeURIComponent(t.id));
+}
+
 function openDetail(id) {
-  const t = state.all.find((x) => x.id === id);
+  const t = byId(id);
   if (!t) return;
+  if (kindOf(t) === 'tour') return openTourDetail(t);
   const r = t.registration || {};
   const loc = [t.venue, t.address && t.address !== t.venue ? t.address.replace(t.venue + ', ', '') : null, t.city && !(t.address || '').includes(t.city) ? t.city : null]
     .filter(Boolean)
@@ -587,7 +650,7 @@ function openDetail(id) {
       <dl class="d__facts">
         ${fact(tr('dCountry'), t.countryName ? `${flag(t.country)} ${esc(cname(t))}` : '')}
         ${fact(tr('dLocation'), esc(loc))}
-        ${fact(tr('dTour'), esc(t.tour))}
+        ${fact(tr('dTour'), t.tourId && byId(t.tourId) ? `<button type="button" class="linkish" data-stop="${esc(t.tourId)}">${esc(byId(t.tourId).name)} →</button>` : esc(t.tour))}
         ${fact(tr('dOrganizer'), esc(t.organizer))}
         ${fact(tr('dOpens'), r.opens ? esc(fmtDateTime(r.opens)) : '')}
         ${fact(tr('dDeadline'), r.closes ? esc(fmtDateTime(r.closes)) : '')}
@@ -652,8 +715,9 @@ function fillSelect(sel, options) {
 
 function buildFilters() {
   const visible = state.all.filter((t) => kindOf(t) === state.kind && (state.past || timing(t) !== 'past'));
-  const countries = [...new Map(visible.filter((t) => t.country).map((t) => [t.country, cname(t)])).entries()].sort((a, b) => a[1].localeCompare(b[1], LOCALE));
-  fillSelect($('#f-country'), countries.map(([c, n]) => [c, `${flag(c)} ${n} (${visible.filter((t) => t.country === c).length})`]));
+  const codes = [...new Set(visible.flatMap((t) => (t.countries?.length ? t.countries : [t.country])).filter(Boolean))];
+  const countries = codes.map((c) => [c, countryLabel(c)]).sort((a, b) => a[1].localeCompare(b[1], LOCALE));
+  fillSelect($('#f-country'), countries.map(([c, n]) => [c, `${flag(c)} ${n} (${visible.filter((t) => inCountry(t, c)).length})`]));
   const months = [...new Set(visible.map((t) => monthKey(t.startDate)))].sort();
   fillSelect($('#f-month'), months.map((m) => [m, monthLabel(m)]));
   $('#f-country').value = state.country;
@@ -676,21 +740,21 @@ function readUrl() {
   for (const k of ['q', 'country', 'month', 'reg', 'fmt']) state[k] = p.get(k) || '';
   state.past = p.get('past') === '1';
   state.view = ['list', 'calendar', 'map'].includes(p.get('view')) ? p.get('view') : 'list';
-  state.kind = ['league', 'clinic'].includes(p.get('kind')) ? p.get('kind') : 'tournament';
+  state.kind = ['league', 'tour', 'clinic'].includes(p.get('kind')) ? p.get('kind') : 'tournament';
 }
 
 function render() {
   const items = filtered();
   const upcomingAll = state.all.filter((t) => timing(t) !== 'past');
   const upcoming = upcomingAll.filter((t) => kindOf(t) === state.kind);
-  $('.hero__l1').textContent = tr({ league: 'title1League', clinic: 'title1Clinic' }[state.kind] || 'title1');
+  $('.hero__l1').textContent = tr({ league: 'title1League', tour: 'title1Tour', clinic: 'title1Clinic' }[state.kind] || 'title1');
   $$('.kinds button').forEach((b) => {
     b.setAttribute('aria-selected', String(b.dataset.kind === state.kind));
   });
   $('#clinic-cta').hidden = !(clinicsEnabled && state.kind === 'clinic');
   const open = upcoming.filter((t) => regState(t) === 'open').length;
-  const countries = new Set(upcoming.map((t) => t.country).filter(Boolean)).size;
-  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr({ league: 'statLeagues', clinic: 'statClinics' }[state.kind] || 'statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
+  const countries = new Set(upcoming.flatMap((t) => (t.countries?.length ? t.countries : [t.country])).filter(Boolean)).size;
+  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr({ league: 'statLeagues', tour: 'statTours', clinic: 'statClinics' }[state.kind] || 'statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
 
   for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt']]) $(id).classList.toggle('is-set', !!state[key]);
   $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.fmt || state.past);
@@ -701,8 +765,8 @@ function render() {
   $('#view-map').hidden = state.view !== 'map';
 
   if (state.view === 'list') renderList(items);
-  if (state.view === 'calendar') renderCalendar(items);
-  if (state.view === 'map') renderMap(items);
+  if (state.view === 'calendar') renderCalendar(asStops(items));
+  if (state.view === 'map') renderMap(asStops(items));
   syncUrl();
 }
 
@@ -774,6 +838,8 @@ function bind() {
       state.calMonth = cal.dataset.cal;
       return render();
     }
+    const stop = t.closest('[data-stop]');
+    if (stop) return openDetail(stop.dataset.stop);
     const item = t.closest('[data-id]');
     if (item && !t.closest('#detail')) openDetail(item.dataset.id);
   });
@@ -792,7 +858,8 @@ async function init() {
   bind();
   try {
     const [t, s] = await Promise.all([fetch('data/tournaments.json').then((r) => r.json()), fetch('data/sources.json').then((r) => r.json()).catch(() => null)]);
-    state.all = t.tournaments;
+    state.all = [...t.tournaments, ...(t.tours || [])];
+    state.index = new Map(state.all.map((x) => [x.id, x]));
     state.sources = s;
     // The calendar must work even when the clinic database doesn't answer.
     if (clinicsEnabled)
@@ -800,6 +867,7 @@ async function init() {
         .then((own) => {
           if (!own.length) return;
           state.all = [...state.all, ...own].sort((a, b) => a.startDate.localeCompare(b.startDate));
+          for (const x of own) state.index.set(x.id, x);
           buildFilters();
           render();
           const m = location.hash.match(/^#t=(organizer.+)$/);

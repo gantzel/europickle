@@ -12,6 +12,7 @@ import adapters, { CANDIDATE_SOURCES } from './adapters/index.mjs';
 import { createGeocoder } from './lib/geocode.mjs';
 import { EUROPE, clean } from './lib/util.mjs';
 import { deriveFormats, mergeFormats } from './lib/formats.mjs';
+import { buildTours } from './lib/tours.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'public', 'data');
@@ -248,9 +249,11 @@ for (const t of merged) {
   t.countryName = t.country ? EUROPE[t.country] ?? t.country : null;
 }
 merged.sort((a, b) => a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));
+const tours = buildTours(merged, (c) => EUROPE[c] ?? c);
+console.log(`\n▶ Tours: ${tours.map((t) => `${t.name} (${t.stops.length})`).join(', ')}`);
 
 await mkdir(OUT_DIR, { recursive: true });
-await writeFile(T_PATH, JSON.stringify({ generatedAt: new Date().toISOString(), count: merged.length, tournaments: merged }, null, 1));
+await writeFile(T_PATH, JSON.stringify({ generatedAt: new Date().toISOString(), count: merged.length, tournaments: merged, tours }, null, 1));
 await writeFile(S_PATH, JSON.stringify({ generatedAt: new Date().toISOString(), sources: sourceReports, candidates: CANDIDATE_SOURCES }, null, 1));
 
 console.log(`\n✔ ${merged.length} tournaments written to public/data/tournaments.json`);

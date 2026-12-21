@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:49:26.006Z",
+ "generatedAt": "2026-12-21T14:57:14.995Z",
  "count": 311,
  "tournaments": [
   {
@@ -612,7 +612,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Czechia"
+   "countryName": "Czechia",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-global:2304",
@@ -772,7 +773,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "pickleball-global:2283",
@@ -1080,7 +1082,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/glasgow-west-pickleball-festival/",
@@ -1355,7 +1358,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "pickleball-global:2360",
@@ -1549,7 +1553,8 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:dtf-pickleball-tour"
   },
   {
    "id": "pickleball-global:2301",
@@ -1589,7 +1594,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball4paws-charity-team-competition/",
@@ -1665,7 +1671,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-global:2386",
@@ -1705,7 +1712,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "pickleball-global:2367",
@@ -1783,7 +1791,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "pickleball-global:2366",
@@ -2013,7 +2022,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "pickleball-global:2362",
@@ -2207,7 +2217,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-global:2338",
@@ -2521,7 +2532,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "pickleball-global:2437",
@@ -2637,7 +2649,8 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:dtf-pickleball-tour"
   },
   {
    "id": "pickleball-global:2401",
@@ -2950,7 +2963,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "pickleball-global:2416",
@@ -3222,7 +3236,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "pickleball-global:2466",
@@ -3298,7 +3313,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-global:2410",
@@ -3338,7 +3354,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-global:2320",
@@ -3376,7 +3393,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Poland"
+   "countryName": "Poland",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-global:2493",
@@ -3506,7 +3524,8 @@
      "url": "https://pickleballtournaments.com/tournaments/ppa-italy-p125-portoroz"
     }
    ],
-   "countryName": "Slovenia"
+   "countryName": "Slovenia",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "pickleball-global:2438",
@@ -3660,7 +3679,8 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:dtf-pickleball-tour"
   },
   {
    "id": "pickleball-global:2297",
@@ -3774,7 +3794,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "pickleball-global:2469",
@@ -3850,7 +3871,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "pickleballtournaments:0ca7aee1-de6b-4095-bb1b-74324e56babf",
@@ -4320,7 +4342,8 @@
      "url": "https://pickleballtournaments.com/tournaments/ppa-tour-europe-p250-barcelona"
     }
    ],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "pickleball-global:2173",
@@ -4434,7 +4457,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/the-scottish-nationals-2026/",
@@ -4630,7 +4654,8 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:dtf-pickleball-tour"
   },
   {
    "id": "pickleball-global:2534",
@@ -4670,7 +4695,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/bampicklefest/",
@@ -4822,7 +4848,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "england-league:1xSAwEVA2r8WRjXy",
@@ -4900,7 +4927,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "england-league:txh7cA1OmmuQMqXn",
@@ -5132,7 +5160,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "the-app:/tour-schedule/2026-european-open",
@@ -5214,7 +5243,8 @@
      "url": "https://pickleballtournaments.com/tournaments/ppa-tour-europe-p125-lille"
     }
    ],
-   "countryName": "France"
+   "countryName": "France",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "pickleballtournaments:dc218643-0f9a-4470-aad9-6a7a5d88a009",
@@ -5404,7 +5434,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleballtournaments:35114577-ff29-4fb7-afd2-9aeb7d0c063e",
@@ -5482,7 +5513,8 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "countryName": "United Kingdom"
+   "countryName": "United Kingdom",
+   "tourId": "tour:pickleb-series"
   },
   {
    "id": "tennis-dk:2026:DTF Pickleball Master",
@@ -5520,7 +5552,8 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:dtf-pickleball-tour"
   },
   {
    "id": "pickleball-global:2552",
@@ -6568,7 +6601,8 @@
     "name": "PickleballDACH"
    },
    "alsoListedOn": [],
-   "countryName": "Germany"
+   "countryName": "Germany",
+   "tourId": "tour:dpv-ranglistenturniere"
   },
   {
    "id": "pickleballfans:35479",
@@ -6735,7 +6769,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:nvz-tour"
   },
   {
    "id": "pickleballfans:35441",
@@ -6908,7 +6943,8 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "countryName": "United Kingdom"
+   "countryName": "United Kingdom",
+   "tourId": "tour:pickleb-series"
   },
   {
    "id": "raqt:885",
@@ -7307,7 +7343,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "tourId": "tour:swedish-pickleball-tour"
   },
   {
    "id": "raqt:929",
@@ -7847,7 +7884,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:grand-slam-singles"
   },
   {
    "id": "raqt:884",
@@ -7940,7 +7978,8 @@
     "name": "PickleballDACH"
    },
    "alsoListedOn": [],
-   "countryName": "Germany"
+   "countryName": "Germany",
+   "tourId": "tour:dpv-ranglistenturniere"
   },
   {
    "id": "tournated:12330",
@@ -8118,7 +8157,8 @@
     "name": "PPA Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "pickleballfans:35060",
@@ -8240,7 +8280,8 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "countryName": "United Kingdom"
+   "countryName": "United Kingdom",
+   "tourId": "tour:pickleb-series"
   },
   {
    "id": "pickleball-dach:top-pickleball-open-januar-edition",
@@ -8574,7 +8615,8 @@
     "name": "Dansk Tennis Forbund – Pickleball Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:dtf-pickleball-tour"
   },
   {
    "id": "pickleballfans:34852",
@@ -9187,7 +9229,8 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "tourId": "tour:nordic-pickleball-league"
   },
   {
    "id": "picklebook:MuKIPJ2EKSmjSrAZ",
@@ -9410,7 +9453,8 @@
      "url": "https://play.pickleballverband.ch/tournament/11698"
     }
    ],
-   "countryName": "Switzerland"
+   "countryName": "Switzerland",
+   "tourId": "tour:swiss-pickleball-tour"
   },
   {
    "id": "pickleball-dach:1-berliner-frauen-pickleball-turnier",
@@ -9576,7 +9620,8 @@
     "name": "PPA Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "picklebook:tCodnjMl7ce3dimF",
@@ -9704,7 +9749,8 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "countryName": "United Kingdom"
+   "countryName": "United Kingdom",
+   "tourId": "tour:pickleb-series"
   },
   {
    "id": "pickleball-malta:1126",
@@ -9795,7 +9841,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:grand-slam-singles"
   },
   {
    "id": "pickleballfans:35022",
@@ -9909,7 +9956,8 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:nvz-tour"
   },
   {
    "id": "raqt:730",
@@ -9957,7 +10005,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "tourId": "tour:swedish-pickleball-tour"
   },
   {
    "id": "raqt:917",
@@ -10344,7 +10393,8 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:nvz-tour"
   },
   {
    "id": "pickleballfans:32513",
@@ -10503,7 +10553,8 @@
     "name": "PPA Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "picklebook:qKCwVnH0Od4nxWUD",
@@ -10541,7 +10592,8 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
-   "countryName": "United Kingdom"
+   "countryName": "United Kingdom",
+   "tourId": "tour:pickleb-series"
   },
   {
    "id": "pickleballfans:35502",
@@ -10777,7 +10829,8 @@
     "name": "PPA Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "pickleball-dach:8-deutsche-pickleball-meisterschaften-2027",
@@ -10907,7 +10960,8 @@
      "url": "https://play.pickleballverband.ch/tournament/11720"
     }
    ],
-   "countryName": "Switzerland"
+   "countryName": "Switzerland",
+   "tourId": "tour:swiss-pickleball-tour"
   },
   {
    "id": "pickleballfans:35045",
@@ -11042,7 +11096,8 @@
     "name": "PickleballDACH"
    },
    "alsoListedOn": [],
-   "countryName": "Germany"
+   "countryName": "Germany",
+   "tourId": "tour:dpv-ranglistenturniere"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/edinburgh-open-2027/",
@@ -11124,7 +11179,8 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
-   "countryName": "Norway"
+   "countryName": "Norway",
+   "tourId": "tour:nordic-pickleball-league"
   },
   {
    "id": "ppa-tour:ppa-spain-500-barcelona-2027",
@@ -11168,7 +11224,8 @@
     "name": "PPA Tour"
    },
    "alsoListedOn": [],
-   "countryName": "Spain"
+   "countryName": "Spain",
+   "tourId": "tour:ppa-tour-europe"
   },
   {
    "id": "pickleball-england:2027-05-08:The Wrexham Challenge Cup Heat Two",
@@ -11246,7 +11303,8 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:nvz-tour"
   },
   {
    "id": "pickleball-england:2027-05-22:North East Pickleball UK Spring Tournament",
@@ -11336,7 +11394,8 @@
      "url": "https://play.pickleballverband.ch/tournament/11722"
     }
    ],
-   "countryName": "Switzerland"
+   "countryName": "Switzerland",
+   "tourId": "tour:swiss-pickleball-tour"
   },
   {
    "id": "pickleball-england:2027-05-23:3rd Seniors Tournament",
@@ -11470,7 +11529,8 @@
      "url": "https://pickleball.global/tour/roma-milano-open-tour-1---round-2564/about"
     }
    ],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:roma-milano-open-tour"
   },
   {
    "id": "pickleballfans:33371",
@@ -11766,7 +11826,8 @@
      "url": "https://pickleball.global/tour/roma-milano-open-tour-2---round-2565/about"
     }
    ],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:roma-milano-open-tour"
   },
   {
    "id": "pickleballfans:35055",
@@ -11855,7 +11916,8 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Türkiye"
+   "countryName": "Türkiye",
+   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-malta:1177",
@@ -11935,7 +11997,8 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:nordic-pickleball-league"
   },
   {
    "id": "pickleball-dach:altstadtfest-open-2027",
@@ -12015,7 +12078,8 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
-   "countryName": "Italy"
+   "countryName": "Italy",
+   "tourId": "tour:nvz-tour"
   },
   {
    "id": "pickleballfans:34216",
@@ -12273,7 +12337,8 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
-   "countryName": "Sweden"
+   "countryName": "Sweden",
+   "tourId": "tour:nordic-pickleball-league"
   },
   {
    "id": "pickleball-malta:1160",
@@ -12472,7 +12537,8 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
-   "countryName": "Denmark"
+   "countryName": "Denmark",
+   "tourId": "tour:nordic-pickleball-league"
   },
   {
    "id": "pickleball-dach:4-nrw-open-2027",
@@ -12590,7 +12656,8 @@
     "name": "Nordic Pickleball League"
    },
    "alsoListedOn": [],
-   "countryName": null
+   "countryName": null,
+   "tourId": "tour:nordic-pickleball-league"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball-stirling-fun-team-event/",
@@ -12724,6 +12791,598 @@
     }
    ],
    "countryName": "Italy"
+  }
+ ],
+ "tours": [
+  {
+   "id": "tour:ppa-tour-europe",
+   "kind": "tour",
+   "name": "PPA Tour Europe",
+   "organizer": "PPA Tour Europe",
+   "url": "https://ppatoureurope.com/",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/2ff88a9d-000d-4ecf-a87c-01b4100c0210/9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8_1773893079_Logo.png",
+   "imageIsLogo": true,
+   "startDate": "2026-07-22",
+   "endDate": "2027-05-09",
+   "datePrecision": "day",
+   "country": null,
+   "countries": [
+    "SI",
+    "ES",
+    "FR"
+   ],
+   "countryName": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "pickleballtournaments:9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8",
+    "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
+    "pickleballtournaments:04a30133-11cc-4280-97f7-3027404c05b3",
+    "ppa-tour:ppa-spain-125-2027-01-27",
+    "ppa-tour:ppa-spain-250-2027-02-24",
+    "ppa-tour:ppa-spain-500-2027-03-17",
+    "ppa-tour:ppa-spain-250-2027-04-21",
+    "ppa-tour:ppa-spain-500-barcelona-2027"
+   ],
+   "source": {
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
+   },
+   "alsoListedOn": [
+    {
+     "id": "ppa-tour",
+     "name": "PPA Tour",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "tour:nordic-pickleball-league",
+   "kind": "tour",
+   "name": "Nordic Pickleball League",
+   "organizer": "Nordic Pickleball League",
+   "url": "https://www.nordicpbleague.com/#tour",
+   "image": "https://cdn.raqt.com/tournament/AB06F6E9-2E68-4555-8706-5CA54B0A5AD2-c7e43165b327.w800.webp",
+   "imageIsLogo": false,
+   "startDate": "2027-02-19",
+   "endDate": "2027-11-01",
+   "datePrecision": "day",
+   "country": null,
+   "countries": [
+    "SE",
+    "NO",
+    "DK"
+   ],
+   "countryName": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "raqt:913",
+    "nordic-pb-league:NPL 2027 – Trondheim Open",
+    "nordic-pb-league:NPL 2027 – Hillerød Open",
+    "nordic-pb-league:NPL 2027 – Kalmar Open",
+    "nordic-pb-league:NPL 2027 – Aarhus Open",
+    "nordic-pb-league:NPL 2027 – The Grand Final"
+   ],
+   "source": {
+    "id": "raqt",
+    "name": "RAQT"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/nykoping-open/"
+    },
+    {
+     "id": "nordic-pb-league",
+     "name": "Nordic Pickleball League",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "tour:dtf-pickleball-tour",
+   "kind": "tour",
+   "name": "DTF Pickleball Tour",
+   "organizer": "Dansk Tennis Forbund",
+   "url": "https://tennis.dk/pickleball-tour/",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-03-27",
+   "endDate": "2027-02-07",
+   "datePrecision": "day",
+   "country": "DK",
+   "countries": [
+    "DK"
+   ],
+   "countryName": "Denmark",
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "tennis-dk:2026:Randers Open",
+    "tennis-dk:2026:Nordsjælland Open",
+    "tennis-dk:2026:Bakken Open",
+    "tennis-dk:2026:Copenhagen Open",
+    "tennis-dk:2026:DTF Pickleball Master",
+    "tennis-dk:2027:Randers Open"
+   ],
+   "source": {
+    "id": "tennis-dk",
+    "name": "Dansk Tennis Forbund – Pickleball Tour"
+   },
+   "alsoListedOn": []
+  },
+  {
+   "id": "tour:swiss-pickleball-tour",
+   "kind": "tour",
+   "name": "Swiss Pickleball Tour",
+   "organizer": "Swiss Pickleball Association",
+   "url": "https://pickleballverband.ch/",
+   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/78ee926c-6f95-4b07-87ea-06a9e187a8f9-SPT2026-logo-no_bg_Ii-6tQ93-z.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-20",
+   "endDate": "2027-05-23",
+   "datePrecision": "day",
+   "country": "CH",
+   "countries": [
+    "CH"
+   ],
+   "countryName": "Switzerland",
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "tournated:11698",
+    "tournated:11720",
+    "tournated:11722"
+   ],
+   "source": {
+    "id": "tournated",
+    "name": "Tournated"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://play.pickleballverband.ch/tournament/11722"
+    }
+   ]
+  },
+  {
+   "id": "tour:pickleb-series",
+   "kind": "tour",
+   "name": "PickleB Series",
+   "organizer": null,
+   "url": null,
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
+   "imageIsLogo": true,
+   "startDate": "2026-12-04",
+   "endDate": "2027-03-21",
+   "datePrecision": "day",
+   "country": "GB",
+   "countries": [
+    "GB"
+   ],
+   "countryName": "United Kingdom",
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
+    "picklebook:oGRdGjL21jdx4j5A",
+    "picklebook:PEvMBIDVEQiJerpn",
+    "picklebook:ZBZApSmA7S6BkbHM",
+    "picklebook:qKCwVnH0Od4nxWUD"
+   ],
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [
+    {
+     "id": "picklebook",
+     "name": "PickleBook",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "tour:nvz-tour",
+   "kind": "tour",
+   "name": "NVZ Tour",
+   "organizer": null,
+   "url": null,
+   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-24-at-16.29.47-861bfce9b4cf.w800.webp",
+   "imageIsLogo": false,
+   "startDate": "2027-01-05",
+   "endDate": "2027-06-21",
+   "datePrecision": "day",
+   "country": "IT",
+   "countries": [
+    "IT"
+   ],
+   "countryName": "Italy",
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "raqt:927",
+    "pickleballfans:35489",
+    "pickleballfans:35491",
+    "pickleballfans:35493",
+    "pickleballfans:35495"
+   ],
+   "source": {
+    "id": "raqt",
+    "name": "RAQT"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "tour:swedish-pickleball-tour",
+   "kind": "tour",
+   "name": "Swedish Pickleball Tour",
+   "organizer": "Pickleballförbundet",
+   "url": null,
+   "image": "https://cdn.raqt.com/tournament/BORA%C3%8C%C2%8AS-OPEN%402x.w800.webp",
+   "imageIsLogo": false,
+   "startDate": "2027-01-15",
+   "endDate": "2027-03-07",
+   "datePrecision": "day",
+   "country": "SE",
+   "countries": [
+    "SE"
+   ],
+   "countryName": "Sweden",
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "raqt:749",
+    "raqt:730"
+   ],
+   "source": {
+    "id": "raqt",
+    "name": "RAQT"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
+    }
+   ]
+  },
+  {
+   "id": "tour:italian-pickleball-tour",
+   "kind": "tour",
+   "name": "Italian Pickleball Tour",
+   "organizer": null,
+   "url": null,
+   "image": "https://pickleball.global/media/social_game_photos/1783155280White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_57_.png",
+   "imageIsLogo": false,
+   "startDate": "2026-02-07",
+   "endDate": "2026-11-01",
+   "datePrecision": "day",
+   "country": "IT",
+   "countries": [
+    "IT"
+   ],
+   "countryName": "Italy",
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "pickleball-global:2284",
+    "pickleball-global:2301",
+    "pickleball-global:2386",
+    "pickleball-global:2490",
+    "pickleball-global:2494",
+    "pickleball-global:2515",
+    "pickleball-global:2534",
+    "pickleball-global:2544",
+    "pickleball-global:2496"
+   ],
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": []
+  },
+  {
+   "id": "tour:picklelove-tour",
+   "kind": "tour",
+   "name": "PickleLove Tour",
+   "organizer": "Lucia Ugge",
+   "url": null,
+   "image": "https://pickleball.global/media/social_game_photos/1770544775HEADER_MADRID_PRIZE_MONEY.png",
+   "imageIsLogo": false,
+   "startDate": "2026-03-21",
+   "endDate": "2026-10-24",
+   "datePrecision": "day",
+   "country": "IT",
+   "countries": [
+    "IT"
+   ],
+   "countryName": "Italy",
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "pickleball-global:2310",
+    "pickleball-global:2312",
+    "pickleball-global:2323",
+    "pickleball-global:2333",
+    "pickleball-global:2322",
+    "pickleball-global:2332",
+    "pickleball-global:2495"
+   ],
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": []
+  },
+  {
+   "id": "tour:wpc-series",
+   "kind": "tour",
+   "name": "WPC Series",
+   "organizer": null,
+   "url": null,
+   "image": "https://pickleball.global/media/social_game_photos/1761111448Unknown_1.jpeg",
+   "imageIsLogo": false,
+   "startDate": "2026-01-23",
+   "endDate": "2027-06-13",
+   "datePrecision": "day",
+   "country": null,
+   "countries": [
+    "CZ",
+    "ES",
+    "SE",
+    "IT",
+    "PL",
+    "TR"
+   ],
+   "countryName": null,
+   "formats": [
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "pickleball-global:2161",
+    "pickleball-global:2219",
+    "pickleball-global:2357",
+    "pickleball-global:2240",
+    "pickleball-global:2409",
+    "pickleball-global:2410",
+    "pickleball-global:2320",
+    "pickleball-global:2327",
+    "pickleball-global:2369"
+   ],
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": []
+  },
+  {
+   "id": "tour:roma-milano-open-tour",
+   "kind": "tour",
+   "name": "Roma Milano Open Tour",
+   "organizer": "Roberto Gramiccia",
+   "url": null,
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042883Roma_1T-768x543.png",
+   "imageIsLogo": false,
+   "startDate": "2027-05-28",
+   "endDate": "2027-06-07",
+   "datePrecision": "day",
+   "country": "IT",
+   "countries": [
+    "IT"
+   ],
+   "countryName": "Italy",
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "pickleballfans:35411",
+    "pickleballfans:35413"
+   ],
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleball-global",
+     "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/roma-milano-open-tour-2---round-2565/about"
+    }
+   ]
+  },
+  {
+   "id": "tour:grand-slam-singles",
+   "kind": "tour",
+   "name": "Grand Slam Singles",
+   "organizer": "RomaPickleball",
+   "url": null,
+   "image": "https://cdn.raqt.com/tournament/copertina-raqt-tappa3-roma-1000-a370755b9aaa.w800.webp",
+   "imageIsLogo": false,
+   "startDate": "2027-01-23",
+   "endDate": "2027-02-28",
+   "datePrecision": "day",
+   "country": "IT",
+   "countries": [
+    "IT"
+   ],
+   "countryName": "Italy",
+   "formats": [
+    "singles",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "raqt:898",
+    "raqt:899"
+   ],
+   "source": {
+    "id": "raqt",
+    "name": "RAQT"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
+    }
+   ]
+  },
+  {
+   "id": "tour:dpv-ranglistenturniere",
+   "kind": "tour",
+   "name": "DPV-Ranglistenturniere",
+   "organizer": "Deutscher Pickleball Verband",
+   "url": null,
+   "image": "https://www.pickleballdach.de/images/turniere/thepickle-neujahrsturnier-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-02",
+   "endDate": "2027-05-02",
+   "datePrecision": "day",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "countryName": "Germany",
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr",
+    "singles",
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "stops": [
+    "pickleball-dach:thepickle-neujahrsturnier-2027",
+    "pickleball-dach:nullnullzwei-winter-open-2027",
+    "pickleball-dach:2-rhein-neckar-open-2027"
+   ],
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": []
   }
  ]
 }
