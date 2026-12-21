@@ -33,4 +33,6 @@ closed tables `reg_events` and `reminders`, and schedules three jobs (UTC): read
 
 **Before switching it on:** Resend's test sender `onboarding@resend.dev` only delivers to the Resend
 account's own address. Verify a domain at resend.com → Domains (a few DNS records), then add a Vault
-secret `mail_from`, e.g. `EuroPickle <påmindelser@your-domain>`. Resend's free plan allows 100 mails a day.
+secret `mail_from`, e.g. `EuroPickle <paamind@your-domain>` (ASCII local part). Resend's free plan allows 100 mails a day.
+Only the `send`/`rsend` CNAMEs and the `resend._domainkey` TXT are needed; skip Resend's root MX if the domain
+already receives mail elsewhere. Live since 2026-12-21 with a verified EU-region domain.
