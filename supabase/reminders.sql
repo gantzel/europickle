@@ -265,15 +265,17 @@ returns integer language plpgsql security definer set search_path = ''
 as $$
 declare
   rec record;
+  ev public.reg_events;
   mails jsonb := '[]'::jsonb;
   ids_opens uuid[] := '{}';
   ids_closes uuid[] := '{}';
+  v_unsub text;
 begin
   delete from public.reminders r where r.confirmed_at is null and r.created_at < now() - interval '7 days';
   delete from public.reminders r where not exists (select 1 from public.reg_events e where e.id = r.event_id and e.end_date >= current_date);
 
   for rec in
-    select r, e,
+    select r.id, r.email, r.token, r.lang, r.event_id,
            (r.want_opens and r.opens_sent_at is null and (e.closes is null or e.closes > now())
              and case when e.opens is not null then e.opens <= now() else e.status = 'open' end) as due_opens,
            (r.want_closes and r.closes_sent_at is null and e.closes > now() and e.closes <= now() + interval '3 days') as due_closes
@@ -282,35 +284,38 @@ begin
      limit 400
   loop
     exit when jsonb_array_length(mails) >= 90; -- the rest go next hour (Resend batch and daily limits)
-    if (rec).due_opens then
-      mails := mails || jsonb_build_array(public.rem_message((rec.r).email,
-        case when (rec.r).lang = 'da' then 'Tilmeldingen er åben: ' else 'Registration is open: ' end || (rec.e).name,
-        case when (rec.r).lang = 'da' then concat_ws(E'\n',
-          'Tilmeldingen til ' || public.rem_clean((rec.e).name) || ' (' || public.rem_dates(rec.e, 'da') || ') er åben.', '',
-          'Tilmeld dig her:', (rec.e).url,
-          case when (rec.e).closes is not null then E'\nTilmeldingsfrist: ' || public.rem_when((rec.e).closes, (rec.e).closes_has_time, 'da') end,
-          '', '—', 'Sendt fra EuroPickle, fordi du bad om det. Afmeld alle påmindelser:', 'https://gantzel.github.io/europickle/paamind.html#u=' || (rec.r).token)
+    continue when not (rec.due_opens or rec.due_closes);
+    select * into ev from public.reg_events where id = rec.event_id;
+    v_unsub := 'https://gantzel.github.io/europickle/paamind.html#u=' || rec.token;
+    if rec.due_opens then
+      mails := mails || jsonb_build_array(public.rem_message(rec.email,
+        case when rec.lang = 'da' then 'Tilmeldingen er åben: ' else 'Registration is open: ' end || ev.name,
+        case when rec.lang = 'da' then concat_ws(E'\n',
+          'Tilmeldingen til ' || public.rem_clean(ev.name) || ' (' || public.rem_dates(ev, 'da') || ') er åben.', '',
+          'Tilmeld dig her:', ev.url,
+          case when ev.closes is not null then E'\nTilmeldingsfrist: ' || public.rem_when(ev.closes, ev.closes_has_time, 'da') end,
+          '', '—', 'Sendt fra EuroPickle, fordi du bad om det. Afmeld alle påmindelser:', v_unsub)
         else concat_ws(E'\n',
-          'Registration for ' || public.rem_clean((rec.e).name) || ' (' || public.rem_dates(rec.e, 'en') || ') is open.', '',
-          'Sign up here:', (rec.e).url,
-          case when (rec.e).closes is not null then E'\nRegistration deadline: ' || public.rem_when((rec.e).closes, (rec.e).closes_has_time, 'en') end,
-          '', '—', 'Sent by EuroPickle because you asked. Unsubscribe from all reminders:', 'https://gantzel.github.io/europickle/paamind.html#u=' || (rec.r).token)
-        end, (rec.r).token));
-      ids_opens := ids_opens || (rec.r).id;
+          'Registration for ' || public.rem_clean(ev.name) || ' (' || public.rem_dates(ev, 'en') || ') is open.', '',
+          'Sign up here:', ev.url,
+          case when ev.closes is not null then E'\nRegistration deadline: ' || public.rem_when(ev.closes, ev.closes_has_time, 'en') end,
+          '', '—', 'Sent by EuroPickle because you asked. Unsubscribe from all reminders:', v_unsub)
+        end, rec.token));
+      ids_opens := ids_opens || rec.id;
     end if;
-    if (rec).due_closes then
-      mails := mails || jsonb_build_array(public.rem_message((rec.r).email,
-        case when (rec.r).lang = 'da' then 'Tilmeldingsfristen nærmer sig: ' else 'Registration closes soon: ' end || (rec.e).name,
-        case when (rec.r).lang = 'da' then concat_ws(E'\n',
-          'Tilmeldingen til ' || public.rem_clean((rec.e).name) || ' (' || public.rem_dates(rec.e, 'da') || ') lukker ' || public.rem_when((rec.e).closes, (rec.e).closes_has_time, 'da') || '.', '',
-          'Tilmeld dig her:', (rec.e).url,
-          '', '—', 'Sendt fra EuroPickle, fordi du bad om det. Afmeld alle påmindelser:', 'https://gantzel.github.io/europickle/paamind.html#u=' || (rec.r).token)
+    if rec.due_closes then
+      mails := mails || jsonb_build_array(public.rem_message(rec.email,
+        case when rec.lang = 'da' then 'Tilmeldingsfristen nærmer sig: ' else 'Registration closes soon: ' end || ev.name,
+        case when rec.lang = 'da' then concat_ws(E'\n',
+          'Tilmeldingen til ' || public.rem_clean(ev.name) || ' (' || public.rem_dates(ev, 'da') || ') lukker ' || public.rem_when(ev.closes, ev.closes_has_time, 'da') || '.', '',
+          'Tilmeld dig her:', ev.url,
+          '', '—', 'Sendt fra EuroPickle, fordi du bad om det. Afmeld alle påmindelser:', v_unsub)
         else concat_ws(E'\n',
-          'Registration for ' || public.rem_clean((rec.e).name) || ' (' || public.rem_dates(rec.e, 'en') || ') closes ' || public.rem_when((rec.e).closes, (rec.e).closes_has_time, 'en') || '.', '',
-          'Sign up here:', (rec.e).url,
-          '', '—', 'Sent by EuroPickle because you asked. Unsubscribe from all reminders:', 'https://gantzel.github.io/europickle/paamind.html#u=' || (rec.r).token)
-        end, (rec.r).token));
-      ids_closes := ids_closes || (rec.r).id;
+          'Registration for ' || public.rem_clean(ev.name) || ' (' || public.rem_dates(ev, 'en') || ') closes ' || public.rem_when(ev.closes, ev.closes_has_time, 'en') || '.', '',
+          'Sign up here:', ev.url,
+          '', '—', 'Sent by EuroPickle because you asked. Unsubscribe from all reminders:', v_unsub)
+        end, rec.token));
+      ids_closes := ids_closes || rec.id;
     end if;
   end loop;
 
