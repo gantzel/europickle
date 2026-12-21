@@ -985,9 +985,8 @@ function render() {
     b.setAttribute('aria-selected', String(b.dataset.kind === state.kind));
   });
   $('#clinic-cta').hidden = !(clinicsEnabled && state.kind === 'clinic');
-  const open = upcoming.filter((t) => regState(t) === 'open').length;
   const countries = new Set(upcoming.flatMap((t) => (t.countries?.length ? t.countries : [t.country])).filter(Boolean)).size;
-  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr({ league: 'statLeagues', tour: 'statTours', clinic: 'statClinics' }[state.kind] || 'statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
+  $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr({ league: 'statLeagues', tour: 'statTours', clinic: 'statClinics' }[state.kind] || 'statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span>`;
 
   for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-fmt', 'fmt']]) $(id).classList.toggle('is-set', !!state[key]);
   $('#f-reset').hidden = !(state.q || state.country || state.month || state.fmt || state.past);
