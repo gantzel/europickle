@@ -17,3 +17,20 @@ Når `config.js` er udfyldt og publiceret, kommer knappen frem på Clinics-siden
 - **Godkend eller afvis:** linket i mailen åbner en side med clinicen. Afvisning sletter alt om den. Det samme link kan senere bruges til at fjerne en godkendt clinic, så gem mailen.
 - **Ingen mail?** Clinicen er gemt alligevel. Se tabellen `clinics` i Supabase; `status` kan ændres til `approved` direkte der.
 - **Spam:** der er et skjult felt mod robotter og en grænse på 10 clinics i timen og 50 ventende ad gangen.
+
+## Registration reminders (`reminders.sql`)
+
+Readers can ask for an email when registration opens and/or 3 days before the deadline.
+Run `reminders.sql` once in the SQL Editor (after `setup.sql`). It enables `pg_cron`, creates the
+closed tables `reg_events` and `reminders`, and schedules three jobs (UTC): read the site's
+`data/registration.json` at 06:00 and 18:00, sync it at :05, and mail due reminders every hour at :20.
+
+- Double opt-in: the form only triggers a confirmation mail; nothing else is sent until the link is clicked.
+- Mails only contain facts from `registration.json` (written by the daily scrape), never form input.
+- Every mail has a one-click unsubscribe (`paamind.html#u=…`) that deletes all reminders for that address.
+  Reminders are deleted when the tournament is over; unconfirmed ones after 7 days.
+- The form stays hidden until `REMINDERS_LIVE = true` in `public/config.js` (`?remind=1` shows it for testing).
+
+**Before switching it on:** Resend's test sender `onboarding@resend.dev` only delivers to the Resend
+account's own address. Verify a domain at resend.com → Domains (a few DNS records), then add a Vault
+secret `mail_from`, e.g. `EuroPickle <påmindelser@your-domain>`. Resend's free plan allows 100 mails a day.
