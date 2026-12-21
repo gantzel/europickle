@@ -1,11 +1,6 @@
 {
-<<<<<<< Updated upstream
- "generatedAt": "2026-12-20T10:59:17.056Z",
- "count": 295,
-=======
- "generatedAt": "2026-12-21T10:32:42.155Z",
- "count": 312,
->>>>>>> Stashed changes
+ "generatedAt": "2026-12-21T10:34:25.299Z",
+ "count": 313,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -4863,7 +4858,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5770,7 +5764,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5820,7 +5813,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/ii-open-de-pickleball-nadal-2026/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5865,7 +5857,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/next-gen-pickleball-tour/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -5955,7 +5946,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/v-torneo-navidad/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6473,7 +6463,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/box-60-december/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -6895,7 +6884,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7105,7 +7093,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7327,7 +7314,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -7422,41 +7408,17 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
-<<<<<<< Updated upstream
-   "id": "pickleballfans:35550",
-   "kind": "tournament",
-   "name": "Soirée Kitchen Américano – TC Jacou",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/3972b9c9-8ab7-404e-9e87-c40644471874.png",
-=======
    "id": "pickleball-dach:munich-pickleball-club-winter-open-2027",
    "kind": "tournament",
    "name": "Munich Pickleball Club Winter Open 2027",
    "image": null,
->>>>>>> Stashed changes
    "imageIsLogo": false,
    "startDate": "2027-01-09",
    "endDate": "2027-01-10",
    "datePrecision": "day",
-<<<<<<< Updated upstream
-   "venue": "TC Jacou",
-   "address": "Chemin Bernard Monnier, Jacou",
-   "city": "Jacou",
-   "country": "FR",
-   "lat": 43.658761,
-   "lng": 3.919125,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "TC Jacou",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-=======
    "venue": "Turnhalle",
    "address": "Turnhalle, Riesstraße 42, 80992 München",
    "city": "München",
@@ -7475,23 +7437,10 @@
     "mixed",
     "dupr"
    ],
->>>>>>> Stashed changes
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
-<<<<<<< Updated upstream
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-americano-tc-jacou/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-=======
     "closes": "2027-01-01T23:59:00"
    },
    "note": null,
@@ -7502,7 +7451,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Germany"
->>>>>>> Stashed changes
+  },
+  {
+   "id": "pickleballfans:35550",
+   "kind": "tournament",
+   "name": "Soirée Kitchen Américano – TC Jacou",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/3972b9c9-8ab7-404e-9e87-c40644471874.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-10",
+   "datePrecision": "day",
+   "venue": "TC Jacou",
+   "address": "Chemin Bernard Monnier, Jacou",
+   "city": "Jacou",
+   "country": "FR",
+   "lat": 43.658761,
+   "lng": 3.919125,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TC Jacou",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-americano-tc-jacou/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "tournated:12230",
@@ -7641,7 +7627,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -7694,7 +7679,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -7918,7 +7902,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
-   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -8053,7 +8036,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8185,7 +8167,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -8237,7 +8218,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8623,7 +8603,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8670,11 +8649,9 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
-<<<<<<< Updated upstream
    "id": "pickleballfans:35556",
    "kind": "tournament",
    "name": "Tournoi de pickle de Janvier",
@@ -8697,7 +8674,22 @@
    "courts": null,
    "duprRated": null,
    "formats": [],
-=======
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-de-pickle-de-janvier/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "pickleball-dach:3-btv-olympia-neujahrsturnier-2027",
    "kind": "tournament",
    "name": "3. BTV Olympia Neujahrsturnier 2027",
@@ -8724,23 +8716,10 @@
     "mixed",
     "dupr"
    ],
->>>>>>> Stashed changes
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
-<<<<<<< Updated upstream
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-de-pickle-de-janvier/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-=======
     "closes": "2027-01-24T23:59:00"
    },
    "note": null,
@@ -8751,7 +8730,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Germany"
->>>>>>> Stashed changes
   },
   {
    "id": "pickleballfans:34836",
@@ -9153,7 +9131,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -9489,7 +9466,6 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9587,7 +9563,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
-   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -9798,7 +9773,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -10056,7 +10030,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -10219,7 +10192,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -10277,7 +10249,6 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10723,7 +10694,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -11656,7 +11626,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11750,7 +11719,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11803,7 +11771,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11850,7 +11817,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -12614,25 +12580,6 @@
    "countryName": "Denmark"
   },
   {
-<<<<<<< Updated upstream
-   "id": "pickleball-malta:1175",
-   "kind": "tournament",
-   "name": "MALTA PICKLEBALL SANCTIONED TOURNAMENT – SEPTEMBER 2027",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2027-09-24",
-   "endDate": "2027-09-26",
-   "datePrecision": "day",
-   "venue": "Pickleball HUB MT – Gharghur",
-   "address": "Triq Stiefnu Zerafa",
-   "city": "Gharghur",
-   "country": "MT",
-   "lat": 35.9219313,
-   "lng": 14.4515709,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "Steffi Pace Girard",
-=======
    "id": "pickleball-dach:4-nrw-open-2027",
    "kind": "tournament",
    "name": "4. NRW-Open 2027",
@@ -12650,36 +12597,19 @@
    "geoPrecision": null,
    "mapUrl": null,
    "organizer": "Westdeutscher Pickleball Verband e.V.",
->>>>>>> Stashed changes
    "tour": null,
    "level": null,
    "courts": null,
    "duprRated": null,
-<<<<<<< Updated upstream
-   "formats": [],
-=======
    "formats": [
     "singles",
     "doubles",
     "mixed"
    ],
->>>>>>> Stashed changes
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
-<<<<<<< Updated upstream
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball-malta.com/index.php/event/malta-pickleball-sanctioned-tournament-september-2027/",
-   "source": {
-    "id": "pickleball-malta",
-    "name": "Pickleball Malta"
-   },
-   "alsoListedOn": [],
-   "countryName": "Malta"
-=======
     "closes": "2027-09-04T23:59:00"
    },
    "note": null,
@@ -12690,7 +12620,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Germany"
->>>>>>> Stashed changes
+  },
+  {
+   "id": "pickleball-malta:1175",
+   "kind": "tournament",
+   "name": "MALTA PICKLEBALL SANCTIONED TOURNAMENT – SEPTEMBER 2027",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-09-24",
+   "endDate": "2027-09-26",
+   "datePrecision": "day",
+   "venue": "Pickleball HUB MT – Gharghur",
+   "address": "Triq Stiefnu Zerafa",
+   "city": "Gharghur",
+   "country": "MT",
+   "lat": 35.9219313,
+   "lng": 14.4515709,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Steffi Pace Girard",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-malta.com/index.php/event/malta-pickleball-sanctioned-tournament-september-2027/",
+   "source": {
+    "id": "pickleball-malta",
+    "name": "Pickleball Malta"
+   },
+   "alsoListedOn": [],
+   "countryName": "Malta"
   },
   {
    "id": "nordic-pb-league:NPL 2027 – The Grand Final",

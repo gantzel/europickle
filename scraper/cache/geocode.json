@@ -498,14 +498,13 @@
   "country": "DK",
   "type": "postcode"
  },
-<<<<<<< Updated upstream
  "częstochowa, poland|pl": {
   "lat": 50.8089997,
   "lng": 19.1244089,
   "city": null,
   "country": "PL",
   "type": "administrative"
-=======
+ },
  "vitis sportcenter, ifangstrasse 15, 8952 schlieren, switzerland|ch": null,
  "ifangstrasse 15, 8952 schlieren, switzerland|ch": {
   "lat": 47.4002917,
@@ -616,6 +615,5 @@
   "city": "Neumarkt in der Oberpfalz",
   "country": "DE",
   "type": "unclassified"
->>>>>>> Stashed changes
  }
 }
