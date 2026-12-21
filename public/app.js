@@ -495,7 +495,13 @@ function renderHome() {
   $('.hero__title [data-i18n="title2"]').textContent = tr('homeLine2');
   const n = (k) => (k === 'tour' ? tours : upcomingOf(k)).filter((t) => !c || mine(t)).length;
   $('#stats').innerHTML = `<span><b>${n('tournament')}</b>${tr('statUpcoming')}</span><span><b>${n('tour')}</b>${tr('homeTours0')}</span>${n('clinic') ? `<span><b>${n('clinic')}</b>${tr('homeClinics0')}</span>` : ''}`;
-  $('#here-label').textContent = c ? tr('homeNotHere', { c: name }) : tr('homePick');
+}
+
+/** The country picker in the footer: which country the home page is about. */
+function fillHere() {
+  const known = homeCountries();
+  const c = known.includes(state.home) ? state.home : '';
+  $('#here-label').textContent = c ? tr('homeNotHere', { c: cname({ country: c }) }) : tr('homePick');
   const sel = $('#here-country');
   const opts = known.map((k) => [k, cname({ country: k })]).sort((a, b) => a[1].localeCompare(b[1], LOCALE));
   sel.innerHTML = `<option value="">${esc(tr('homeAllEurope'))}</option>` + opts.map(([k, v]) => `<option value="${k}">${flag(k)} ${esc(v)}</option>`).join('');
@@ -960,7 +966,7 @@ function render() {
   const isHome = state.kind === 'home';
   $('#filters').hidden = isHome;
   $('#search').hidden = isHome;
-  $('#here').hidden = !isHome;
+  fillHere();
   if (isHome) {
     $$('.kinds button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.kind === 'home')));
     $('#clinic-cta').hidden = true;
@@ -1042,7 +1048,14 @@ function bind() {
     try {
       localStorage.setItem('homeCountry', state.home);
     } catch {}
+    if (state.kind !== 'home') {
+      state.kind = 'home';
+      state.country = state.month = state.q = '';
+      $('#q').value = '';
+      buildFilters();
+    }
     render();
+    scrollTo({ top: 0, behavior: 'smooth' });
   });
   $$('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
   $$('.kinds button').forEach((b) =>

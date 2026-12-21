@@ -41,9 +41,6 @@
       <p class="eyebrow" id="eyebrow" data-i18n="eyebrow">The European tournament calendar</p>
       <h1 class="hero__title"><span data-i18n="title1" class="hero__l1">Every pickleball tournament in Europe.</span><br /><span data-i18n="title2">One calendar.</span></h1>
       <div class="hero__stats" id="stats" aria-live="polite"></div>
-      <label class="here" id="here" hidden><span id="here-label"></span>
-        <select id="here-country" aria-label="Country" data-i18n-aria="aCountry"></select>
-      </label>
       <label class="search" id="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
         <input id="q" type="search" placeholder="Search tournaments, cities, tours, organisers…" data-i18n-ph="search" data-i18n-aria="searchAria" aria-label="Search" autocomplete="off" />
@@ -101,6 +98,9 @@
   <footer class="footer">
     <div class="wrap footer__inner">
       <p data-i18n="footer">Aggregated from public listings. Always confirm dates and entry details on the organiser's page before you travel.</p>
+      <label class="here" id="here"><span id="here-label"></span>
+        <select id="here-country" aria-label="Country" data-i18n-aria="aCountry"></select>
+      </label>
       <p><span id="updated"></span> · <button class="linkbtn footer__link" data-open="sources" type="button" data-i18n="dataSources">Data sources</button></p>
     </div>
   </footer>

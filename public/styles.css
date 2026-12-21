@@ -309,7 +309,7 @@ a { color: inherit; }
 /* ---------- footer ---------- */
 
 .footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
-.footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-top: 20px; padding-bottom: 32px; }
+.footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 24px; padding-top: 20px; padding-bottom: 32px; }
 .footer p { margin: 0; }
 .footer__link { color: inherit; font-size: inherit; text-decoration: underline; text-underline-offset: 2px; opacity: 0.85; }
 .footer__link:hover { opacity: 1; }
@@ -420,15 +420,14 @@ a { color: inherit; }
 .hrow__title { margin: 0; font: 800 24px/1.15 var(--display); letter-spacing: -0.02em; }
 .hrow__title span { margin-left: 6px; font: 600 14px/1 var(--body); color: var(--muted); letter-spacing: 0; }
 .hrow__all { flex: 0 0 auto; font-size: 14px; font-weight: 600; color: var(--ink-2); }
-.here { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 4px; color: rgb(255 255 255 / 72%); font-size: 14px; }
-.here[hidden], .search[hidden], .filters[hidden] { display: none; }
+.here { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; color: var(--muted); font-size: 13px; }
+.search[hidden], .filters[hidden] { display: none; }
 .here select {
-  height: 38px; padding: 0 40px 0 14px; border: 1px solid rgb(255 255 255 / 22%); border-radius: 999px; background-color: rgb(255 255 255 / 8%); color: #fff; font: 500 14px/1 inherit;
+  height: 34px; padding: 0 36px 0 12px; border: 1px solid var(--line); border-radius: 999px; background-color: #fff; color: var(--ink); font: 500 13px/1 inherit;
   appearance: none; cursor: pointer;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: right 16px center;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%230f1b2d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center;
 }
-.here select option { color: var(--ink); }
 
 /* ---------- add a clinic ---------- */
 .cta { display: flex; flex-direction: column; gap: 10px; margin: 0 0 24px; }
