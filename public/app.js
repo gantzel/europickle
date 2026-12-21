@@ -814,7 +814,7 @@ function fact(label, value) {
 function openTourDetail(t) {
   const stops = stopsOf(t);
   $('#detail-body').innerHTML = `
-    <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
+    <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}"${t.image && !t.imageIsLogo ? ` style="--bg:url('${esc(t.image)}')"` : ''}>${media(t)}</div>
     <div class="d__body">
       <div class="d__badges">${timingPill(t)}${formatChips(t)}</div>
       <h2 class="d__title" id="d-title">${esc(t.name)}</h2>
@@ -852,7 +852,7 @@ function openDetail(id) {
   const isRaqtLink = /raqt\.com/.test(t.url);
   const cta = t.submitted ? tr('goSignup') : regState(t) === 'open' ? tr('register') : tr('viewT');
   $('#detail-body').innerHTML = `
-    <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
+    <div class="d__hero ${t.imageIsLogo ? 'is-logo' : ''}"${t.image && !t.imageIsLogo ? ` style="--bg:url('${esc(t.image)}')"` : ''}>${media(t)}</div>
     <div class="d__body">
       <div class="d__badges">${timingPill(t)}${regPill(t)}${t.level ? `<span class="chip chip--level">${esc(t.level)}</span>` : ''}${formatChips(t)}</div>
       <h2 class="d__title" id="d-title">${esc(t.name)}</h2>

@@ -271,13 +271,15 @@ a { color: inherit; }
 
 /* In the detail sheet the close button sits over the picture and takes no room of its own. */
 #detail .sheet__close { display: block; float: none; margin: 12px 12px -50px auto; }
-.d__hero { position: relative; aspect-ratio: 16 / 9; background: #e9e7df; }
+.d__hero { position: relative; height: 240px; background: #e9e7df; overflow: hidden; isolation: isolate; }
 .d__hero .art { width: 100%; height: 100%; }
-/* Pictures keep their own proportions: full width, capped in height; any space left shows a quiet backdrop. */
-.d__hero:has(img) { aspect-ratio: auto; background: #1b2638; }
-.d__hero img { display: block; margin: 0 auto; width: 100%; height: auto; max-height: min(62vh, 560px); object-fit: contain; }
+/* Fixed height: the whole picture sits on a blurred, darkened copy of itself. */
+.d__hero:has(img) { background: #1b2638; }
+.d__hero::before { content: ''; position: absolute; inset: -30px; z-index: -1; background: var(--bg, none) center / cover; filter: blur(28px) saturate(1.3) brightness(0.55); }
+.d__hero img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .d__hero.is-logo { background: #fff; }
-.d__hero.is-logo img { max-height: 260px; padding: 24px; }
+.d__hero.is-logo img { padding: 28px; }
+@media (min-width: 760px) { .d__hero { height: 300px; } }
 .d__body { padding: 20px 22px 28px; }
 .d__badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .d__title { margin: 0 0 6px; font: 800 28px/1.08 var(--display); letter-spacing: -0.02em; }
