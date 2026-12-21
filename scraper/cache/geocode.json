@@ -498,11 +498,124 @@
   "country": "DK",
   "type": "postcode"
  },
+<<<<<<< Updated upstream
  "częstochowa, poland|pl": {
   "lat": 50.8089997,
   "lng": 19.1244089,
   "city": null,
   "country": "PL",
   "type": "administrative"
+=======
+ "vitis sportcenter, ifangstrasse 15, 8952 schlieren, switzerland|ch": null,
+ "ifangstrasse 15, 8952 schlieren, switzerland|ch": {
+  "lat": 47.4002917,
+  "lng": 8.4591162,
+  "city": "Schlieren",
+  "country": "CH",
+  "type": "leisure"
+ },
+ "thepickle, carl-zeiss-straße 4, 38518 gifhorn, germany|de": null,
+ "carl-zeiss-straße 4, 38518 gifhorn, germany|de": {
+  "lat": 52.5066978,
+  "lng": 10.5314234,
+  "city": "Gifhorn",
+  "country": "DE",
+  "type": "building"
+ },
+ "sc condor, berner heerweg 199, 22159 hamburg, germany|de": null,
+ "berner heerweg 199, 22159 hamburg, germany|de": {
+  "lat": 53.625207,
+  "lng": 10.1344378,
+  "city": "Hamburg",
+  "country": "DE",
+  "type": "secondary"
+ },
+ "pbc center – padel & pickleball, großbeerenstr. 2–10, 12107 berlin, germany|de": null,
+ "großbeerenstr. 2–10, 12107 berlin, germany|de": {
+  "lat": 52.4402348,
+  "lng": 13.379587,
+  "city": "Berlin",
+  "country": "DE",
+  "type": "leisure"
+ },
+ "turnhalle, riesstraße 42, 80992 münchen, germany|de": null,
+ "riesstraße 42, 80992 münchen, germany|de": {
+  "lat": 48.1808517,
+  "lng": 11.537194,
+  "city": "Munich",
+  "country": "DE",
+  "type": "leisure"
+ },
+ "pickleball hub messe zürich, wallisellenstrasse, 8050 zürich, switzerland|ch": null,
+ "wallisellenstrasse, 8050 zürich, switzerland|ch": {
+  "lat": 47.4106527,
+  "lng": 8.551662,
+  "city": "Zurich",
+  "country": "CH",
+  "type": "tertiary"
+ },
+ "nullnullzwei urban pickleball club, henkel-teroson-straße 30, 69123 heidelberg, germany|de": null,
+ "henkel-teroson-straße 30, 69123 heidelberg, germany|de": {
+  "lat": 49.4103571,
+  "lng": 8.643615,
+  "city": "Heidelberg",
+  "country": "DE",
+  "type": "building"
+ },
+ "top pickleball stuttgart, schönbergstraße 38, 73760 ostfildern, germany|de": null,
+ "schönbergstraße 38, 73760 ostfildern, germany|de": {
+  "lat": 48.7249068,
+  "lng": 9.2226469,
+  "city": "Kemnat",
+  "country": "DE",
+  "type": "leisure"
+ },
+ "maria-leo-grundschule sporthalle, berlin, germany|de": null,
+ "berlin, germany|de": {
+  "lat": 52.5173885,
+  "lng": 13.3951309,
+  "city": "Berlin",
+  "country": "DE",
+  "type": "city"
+ },
+ "falkenseer damm 30, 13585 berlin-spandau, germany|de": {
+  "lat": 52.5444712,
+  "lng": 13.1967125,
+  "city": "Berlin",
+  "country": "DE",
+  "type": "place"
+ },
+ "devenstraße 15, 45899 gelsenkirchen, germany|de": null,
+ "45899 gelsenkirchen, germany|de": {
+  "lat": 51.5376805,
+  "lng": 7.0323864,
+  "city": "Gelsenkirchen",
+  "country": "DE",
+  "type": "postcode"
+ },
+ "racket center hofheim, schlossstraße 70, 65719 hofheim am taunus, germany|de": null,
+ "schlossstraße 70, 65719 hofheim am taunus, germany|de": {
+  "lat": 50.077388,
+  "lng": 8.4195128,
+  "city": "Hofheim am Taunus",
+  "country": "DE",
+  "type": "leisure"
+ },
+ "piba sports, dreiangelweg 2a, 92318 neumarkt in der oberpfalz, germany|de": null,
+ "dreiangelweg 2a, 92318 neumarkt in der oberpfalz, germany|de": {
+  "lat": 49.2663465,
+  "lng": 11.4598389,
+  "city": "Neumarkt in der Oberpfalz",
+  "country": "DE",
+  "type": "unclassified"
+ },
+ "piba sports, dreiangelweg 2a, 92318 neumarkt, germany|de": null,
+ "dreiangelweg 2a, 92318 neumarkt, germany|de": {
+  "lat": 49.2663465,
+  "lng": 11.4598389,
+  "city": "Neumarkt in der Oberpfalz",
+  "country": "DE",
+  "type": "unclassified"
+>>>>>>> Stashed changes
  }
 }

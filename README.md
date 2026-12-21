@@ -46,6 +46,7 @@ Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them 
 | **Pickleball Malta** | Events Calendar REST API. Clinics, schools and festivals are filtered out. | ✅ 4 |
 | **Swiss Pickleball Association** | Events Calendar REST API. Swiss tournaments mostly come via Tournated. | ⚪ 0 upcoming |
 | **Pickleball Serbia** | Events Calendar REST API. | ⚪ 0 upcoming |
+| **PickleballDACH** | Curated list for Germany, Austria and Switzerland: schema.org JSON-LD on the page plus categories and deadline from each card. Descriptions are not copied. | ✅ 26 |
 | **Dansk Tennis Forbund** | List on a WordPress page. The linked tournamentsoftware pages are cookie-walled and not scraped; single events are added by hand in `tennis-dk.mjs` (`BY_HAND`). | ✅ 7 |
 | **Nordic Pickleball League** | Static HTML timeline. | ✅ 6 |
 | **European Pickleball Federation** | Events Calendar REST API. | ⚪ not updated since 2024 |

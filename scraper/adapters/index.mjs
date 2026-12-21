@@ -25,6 +25,7 @@ import pickleballfans from './pickleballfans.mjs';
 import theApp from './the-app.mjs';
 import pickleballGlobal from './pickleball-global.mjs';
 import pickleballTournaments from './pickleballtournaments.mjs';
+import pickleballDach from './pickleball-dach.mjs';
 import nordic from './nordic-pb-league.mjs';
 import tennisDk from './tennis-dk.mjs';
 import {
@@ -42,6 +43,7 @@ export default [
   theApp,
   pickleballGlobal,
   pickleballTournaments,
+  pickleballDach, // curated DACH list: after the platforms, so their own records win
   // national federations
   pickleballEngland,
   scotland,

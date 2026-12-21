@@ -1,6 +1,11 @@
 {
+<<<<<<< Updated upstream
  "generatedAt": "2026-12-20T10:59:17.056Z",
  "count": 295,
+=======
+ "generatedAt": "2026-12-21T10:32:42.155Z",
+ "count": 312,
+>>>>>>> Stashed changes
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -6512,7 +6517,13 @@
     "id": "tournated",
     "name": "Tournated"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://play.pickleballverband.ch/tournament/12134"
+    }
+   ],
    "countryName": "Switzerland"
   },
   {
@@ -6754,6 +6765,91 @@
    "countryName": "Czechia"
   },
   {
+   "id": "pickleball-dach:1-mycitypb-hamburg-neujahrs-cup-2027",
+   "kind": "tournament",
+   "name": "1. MyCityPB Hamburg Neujahrs Cup 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/MyCityPB%20Hamburg%20Neujahrs%20Cup%202027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "datePrecision": "day",
+   "venue": "SC Condor",
+   "address": "SC Condor, Berner Heerweg 199, 22159 Hamburg",
+   "city": "Hamburg",
+   "country": "DE",
+   "lat": 53.625207,
+   "lng": 10.1344378,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "MyCityPB Europe",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/ff07c0f9-1b28-46b9-bac6-832b5feddb43",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
+   "id": "pickleball-dach:new-year-s-dink-pbc-tournament",
+   "kind": "tournament",
+   "name": "New Year's Dink (PBC Tournament)",
+   "image": "https://www.pickleballdach.de/images/turniere/pbc-new-years-dink-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "datePrecision": "day",
+   "venue": "PBC Center – Padel & Pickleball",
+   "address": "PBC Center – Padel & Pickleball, Großbeerenstr. 2–10, 12107 Berlin",
+   "city": "Berlin",
+   "country": "DE",
+   "lat": 52.4402348,
+   "lng": 13.379587,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "PBC Center",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2026-12-28T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/81d16a7f-1868-4c2c-b7fb-15fc174e9d9b",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
    "id": "raqt:858",
    "kind": "tournament",
    "name": "The TL Pickleball 50+ Open",
@@ -6801,6 +6897,48 @@
    ],
    "stale": true,
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-dach:thepickle-neujahrsturnier-2027",
+   "kind": "tournament",
+   "name": "thePickle Neujahrsturnier 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/thepickle-neujahrsturnier-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "datePrecision": "day",
+   "venue": "thePickle",
+   "address": "thePickle, Carl-Zeiss-Straße 4, 38518 Gifhorn",
+   "city": "Gifhorn",
+   "country": "DE",
+   "lat": 52.5066978,
+   "lng": 10.5314234,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "thePickle",
+   "tour": "DPV-Ranglistenturnier",
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2026-12-22T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/f515746c-b179-4990-b7f6-b307cd16dba8",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "pickleballfans:35479",
@@ -7288,14 +7426,22 @@
    "countryName": "Italy"
   },
   {
+<<<<<<< Updated upstream
    "id": "pickleballfans:35550",
    "kind": "tournament",
    "name": "Soirée Kitchen Américano – TC Jacou",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/3972b9c9-8ab7-404e-9e87-c40644471874.png",
+=======
+   "id": "pickleball-dach:munich-pickleball-club-winter-open-2027",
+   "kind": "tournament",
+   "name": "Munich Pickleball Club Winter Open 2027",
+   "image": null,
+>>>>>>> Stashed changes
    "imageIsLogo": false,
    "startDate": "2027-01-09",
    "endDate": "2027-01-10",
    "datePrecision": "day",
+<<<<<<< Updated upstream
    "venue": "TC Jacou",
    "address": "Chemin Bernard Monnier, Jacou",
    "city": "Jacou",
@@ -7310,10 +7456,31 @@
    "courts": null,
    "duprRated": null,
    "formats": [],
+=======
+   "venue": "Turnhalle",
+   "address": "Turnhalle, Riesstraße 42, 80992 München",
+   "city": "München",
+   "country": "DE",
+   "lat": 48.1808517,
+   "lng": 11.537194,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Munich Pickleball Club e.V.",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+>>>>>>> Stashed changes
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
+<<<<<<< Updated upstream
     "closes": null
    },
    "note": null,
@@ -7324,6 +7491,18 @@
    },
    "alsoListedOn": [],
    "countryName": "France"
+=======
+    "closes": "2027-01-01T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/5f01e554-3ab7-465d-93cb-8895ee8c01f3",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+>>>>>>> Stashed changes
   },
   {
    "id": "tournated:12230",
@@ -7743,6 +7922,49 @@
    "countryName": "Portugal"
   },
   {
+   "id": "pickleball-dach:swica-zurich-pickleball-open-2027",
+   "kind": "tournament",
+   "name": "Swica Zurich Pickleball Open 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/swica-zurich-pickleball-open-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-16",
+   "endDate": "2027-01-17",
+   "datePrecision": "day",
+   "venue": "Pickleball Hub Messe Zürich",
+   "address": "Pickleball Hub Messe Zürich, Wallisellenstrasse, 8050 Zürich",
+   "city": "Zürich",
+   "country": "CH",
+   "lat": 47.4106527,
+   "lng": 8.551662,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Pickleball Hub & Pickleball Corner",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-01-13T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/685543ba-396c-4ff6-b941-be5940aa7f4e",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Switzerland"
+  },
+  {
    "id": "pickleball-england:2027-01-16:The Wrexham Challenge Cup",
    "kind": "tournament",
    "name": "The Wrexham Challenge Cup",
@@ -8019,6 +8241,48 @@
    "countryName": "Belgium"
   },
   {
+   "id": "pickleball-dach:nullnullzwei-winter-open-2027",
+   "kind": "tournament",
+   "name": "NullNullZwei Winter Open 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/nullnullzwei-winter-open-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-23",
+   "endDate": "2027-01-24",
+   "datePrecision": "day",
+   "venue": "NullNullZwei Urban Pickleball Club",
+   "address": "NullNullZwei Urban Pickleball Club, Henkel-Teroson-Straße 30, 69123 Heidelberg",
+   "city": "Heidelberg",
+   "country": "DE",
+   "lat": 49.4103571,
+   "lng": 8.643615,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "NullNullZwei Urban Pickleball Club",
+   "tour": "DPV-Ranglistenturnier",
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-01-19T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/7ed72f4f-a993-46ea-b917-7e81eded099d",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
    "id": "tournated:12330",
    "kind": "tournament",
    "name": "Prague Pickleball Open III. 2027",
@@ -8275,6 +8539,49 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleball-dach:top-pickleball-open-januar-edition",
+   "kind": "tournament",
+   "name": "Top Pickleball Open (Januar-Edition)",
+   "image": "https://www.pickleballdach.de/images/turniere/Top%20Pickleball%20Open%20Januar%202027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-29",
+   "endDate": "2027-01-31",
+   "datePrecision": "day",
+   "venue": "Top Pickleball Stuttgart",
+   "address": "Top Pickleball Stuttgart, Schönbergstraße 38, 73760 Ostfildern",
+   "city": "Ostfildern",
+   "country": "DE",
+   "lat": 48.7249068,
+   "lng": 9.2226469,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Top Pickleball Stuttgart",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/19378355-31d9-4d10-a0da-8e5f05627bfa",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
    "id": "raqt:930",
    "kind": "tournament",
    "name": "Pickleball Box League",
@@ -8367,6 +8674,7 @@
    "countryName": "Sweden"
   },
   {
+<<<<<<< Updated upstream
    "id": "pickleballfans:35556",
    "kind": "tournament",
    "name": "Tournoi de pickle de Janvier",
@@ -8389,10 +8697,39 @@
    "courts": null,
    "duprRated": null,
    "formats": [],
+=======
+   "id": "pickleball-dach:3-btv-olympia-neujahrsturnier-2027",
+   "kind": "tournament",
+   "name": "3. BTV Olympia Neujahrsturnier 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/btv-olympia-neujahrsturnier-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-31",
+   "endDate": "2027-01-31",
+   "datePrecision": "day",
+   "venue": "Maria-Leo-Grundschule Sporthalle",
+   "address": null,
+   "city": "Berlin",
+   "country": "DE",
+   "lat": 52.5173885,
+   "lng": 13.3951309,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "BTV Olympia Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+>>>>>>> Stashed changes
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
+<<<<<<< Updated upstream
     "closes": null
    },
    "note": null,
@@ -8403,6 +8740,18 @@
    },
    "alsoListedOn": [],
    "countryName": "France"
+=======
+    "closes": "2027-01-24T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/en/tournament/07de06b7-f384-42b2-96f6-83d6bc6c985f",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+>>>>>>> Stashed changes
   },
   {
    "id": "pickleballfans:34836",
@@ -9327,11 +9676,11 @@
    "endDate": "2027-02-21",
    "datePrecision": "day",
    "venue": "VITIS SportCenter",
-   "address": null,
+   "address": "VITIS Sportcenter, Ifangstrasse 15, 8952 Schlieren",
    "city": "Zürich",
    "country": "CH",
-   "lat": 47.3744489,
-   "lng": 8.5410422,
+   "lat": 47.4002917,
+   "lng": 8.4591162,
    "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "Sport - Swiss Pickleball Association",
@@ -9358,8 +9707,54 @@
     "id": "tournated",
     "name": "Tournated"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://play.pickleballverband.ch/tournament/11698"
+    }
+   ],
    "countryName": "Switzerland"
+  },
+  {
+   "id": "pickleball-dach:1-berliner-frauen-pickleball-turnier",
+   "kind": "tournament",
+   "name": "1. Berliner Frauen-Pickleball-Turnier",
+   "image": "https://www.pickleballdach.de/images/turniere/berliner-frauen-pickleball-turnier-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-02-21",
+   "endDate": "2027-02-21",
+   "datePrecision": "day",
+   "venue": "Sporthalle der Peter-Härtling-Schule",
+   "address": "Falkenseer Damm 30, 13585 Berlin-Spandau",
+   "city": "Berlin",
+   "country": "DE",
+   "lat": 52.5444712,
+   "lng": 13.1967125,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "TSV Spandau 1860 (Pickleballverband Berlin-Brandenburg)",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "doubles"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-02-07T23:59:00"
+   },
+   "note": null,
+   "url": "https://register.pickleballfriday.de/",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "raqt:936",
@@ -10072,12 +10467,16 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
-    "closes": null
+    "closes": "2027-02-28T23:59:00"
    },
    "note": null,
    "url": "https://pickleballfans.eu/nl/tournaments/burgholzhausen-international-open-2027-frankfurt/",
@@ -10085,7 +10484,13 @@
     "id": "pickleballfans",
     "name": "PickleballFans"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://pickleball-tournament.de/de/tournament/086783cd-8d5c-444d-8a8f-55df6e16c9d4"
+    }
+   ],
    "countryName": "Germany"
   },
   {
@@ -10229,6 +10634,7 @@
    "duprRated": true,
    "formats": [
     "doubles",
+    "mixed",
     "dupr"
    ],
    "dupr": {
@@ -10250,6 +10656,11 @@
     {
      "id": "pickleball-global",
      "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/3rd-d--sseldorf-open-2440/about"
+    },
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
      "url": "https://pickleball.global/tour/3rd-d--sseldorf-open-2440/about"
     },
     {
@@ -10546,6 +10957,48 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleball-dach:8-deutsche-pickleball-meisterschaften-2027",
+   "kind": "tournament",
+   "name": "8. Deutsche Pickleball Meisterschaften 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/dpb-deutsche-meisterschaften-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-04-24",
+   "endDate": "2027-04-25",
+   "datePrecision": "day",
+   "venue": "Gesamtschule Horst",
+   "address": "Devenstraße 15, 45899 Gelsenkirchen",
+   "city": "Gelsenkirchen",
+   "country": "DE",
+   "lat": 51.5376805,
+   "lng": 7.0323864,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Deutscher Pickleball Bund (DPB)",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-04-22T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleballplatform.org/tournament-details.php?id=45",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball-festival-2027/",
    "kind": "tournament",
    "name": "Pickleball Festival 2027",
@@ -10624,7 +11077,13 @@
     "id": "tournated",
     "name": "Tournated"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://play.pickleballverband.ch/tournament/11720"
+    }
+   ],
    "countryName": "Switzerland"
   },
   {
@@ -10717,6 +11176,50 @@
     }
    ],
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleball-dach:2-rhein-neckar-open-2027",
+   "kind": "tournament",
+   "name": "2. Rhein-Neckar-Open 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/rhein-neckar-open-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-04-30",
+   "endDate": "2027-05-02",
+   "datePrecision": "day",
+   "venue": "NullNullZwei Urban Pickleball Club",
+   "address": "NullNullZwei Urban Pickleball Club, Henkel-Teroson-Straße 30, 69123 Heidelberg",
+   "city": "Heidelberg",
+   "country": "DE",
+   "lat": 49.4103571,
+   "lng": 8.643615,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "NullNullZwei Urban Pickleball Club & TV Waldhof",
+   "tour": "DPV-Ranglistenturnier",
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-04-26T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/9170b697-55f0-4c29-90b1-9290cb3bf4fa",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/edinburgh-open-2027/",
@@ -10959,7 +11462,13 @@
     "id": "tournated",
     "name": "Tournated"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://play.pickleballverband.ch/tournament/11722"
+    }
+   ],
    "countryName": "Switzerland"
   },
   {
@@ -11001,6 +11510,46 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-dach:spring-social-cup-2027-turnier-1-3",
+   "kind": "tournament",
+   "name": "Spring Social Cup 2027 (Turnier 1/3)",
+   "image": "https://www.pickleballdach.de/images/turniere/spring-social-cup-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-05-23",
+   "endDate": "2027-05-23",
+   "datePrecision": "day",
+   "venue": "Racket Center Hofheim",
+   "address": "Racket Center Hofheim, Schlossstraße 70, 65719 Hofheim am Taunus",
+   "city": "Hofheim",
+   "country": "DE",
+   "lat": 50.077388,
+   "lng": 8.4195128,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Rick & Kirby",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-05-21T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/0dc3e044-7ab7-443f-9c1a-31e77f290caf",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "pickleballfans:35411",
@@ -11528,6 +12077,48 @@
    "countryName": "Denmark"
   },
   {
+   "id": "pickleball-dach:altstadtfest-open-2027",
+   "kind": "tournament",
+   "name": "Altstadtfest Open 2027",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-06-12",
+   "endDate": "2027-06-13",
+   "datePrecision": "day",
+   "venue": "PiBa Sports",
+   "address": "PiBa Sports, Dreiangelweg 2A, 92318 Neumarkt in der Oberpfalz",
+   "city": "Neumarkt in der Oberpfalz",
+   "country": "DE",
+   "lat": 49.2663465,
+   "lng": 11.4598389,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "PIBA",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-05-30T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/d7994660-6f20-4157-b68f-cd81ab418343",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
    "id": "pickleballfans:35495",
    "kind": "tournament",
    "name": "NVZ Tour 2027 – Grand Finals – Trieste",
@@ -11587,18 +12178,68 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
-    "closes": null
+    "closes": "2027-06-12T23:59:00"
    },
    "note": null,
    "url": "https://pickleballfans.eu/nl/tournaments/nrw-landesmeisterschaften-2027/",
    "source": {
     "id": "pickleballfans",
     "name": "PickleballFans"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://pickleball-tournament.de/de/tournament/11781723-9ad2-4dc1-b63e-1ab86bdcb0be"
+    }
+   ],
+   "countryName": "Germany"
+  },
+  {
+   "id": "pickleball-dach:summer-social-cup-2027-turnier-2-3",
+   "kind": "tournament",
+   "name": "Summer Social Cup 2027 (Turnier 2/3)",
+   "image": "https://www.pickleballdach.de/images/turniere/summer-social-cup-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-20",
+   "endDate": "2027-06-20",
+   "datePrecision": "day",
+   "venue": "Racket Center Hofheim",
+   "address": "Racket Center Hofheim, Schlossstraße 70, 65719 Hofheim am Taunus",
+   "city": "Hofheim",
+   "country": "DE",
+   "lat": 50.077388,
+   "lng": 8.4195128,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Rick & Kirby",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-06-17T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/ca0c1f51-221a-4e9b-905d-68222d237a49",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
    },
    "alsoListedOn": [],
    "countryName": "Germany"
@@ -11644,7 +12285,13 @@
     "id": "tournated",
     "name": "Tournated"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://play.pickleballverband.ch/tournament/11723"
+    }
+   ],
    "countryName": "Switzerland"
   },
   {
@@ -11846,6 +12493,89 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleball-dach:neumarkter-volksfest-open-3-0",
+   "kind": "tournament",
+   "name": "Neumarkter Volksfest Open 3.0",
+   "image": "https://www.pickleballdach.de/images/turniere/neumarkter-volksfest-open-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-08-13",
+   "endDate": "2027-08-15",
+   "datePrecision": "day",
+   "venue": "PiBa Sports",
+   "address": "PiBa Sports, Dreiangelweg 2A, 92318 Neumarkt",
+   "city": "Neumarkt in der Oberpfalz",
+   "country": "DE",
+   "lat": 49.2663465,
+   "lng": 11.4598389,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "PIBA",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/a6b820eb-10c6-4142-bdce-066691e5a92a",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
+   "id": "pickleball-dach:final-social-cup-2027-turnier-3-3",
+   "kind": "tournament",
+   "name": "Final Social Cup 2027 (Turnier 3/3)",
+   "image": "https://www.pickleballdach.de/images/turniere/final-social-cup-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-08-29",
+   "endDate": "2027-08-29",
+   "datePrecision": "day",
+   "venue": "Racket Center Hofheim",
+   "address": "Racket Center Hofheim, Schlossstraße 70, 65719 Hofheim am Taunus",
+   "city": "Hofheim",
+   "country": "DE",
+   "lat": 50.077388,
+   "lng": 8.4195128,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Rick & Kirby",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-08-26T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/e943e4d7-8145-4972-8ca5-d26adee431fb",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+  },
+  {
    "id": "nordic-pb-league:NPL 2027 – Aarhus Open",
    "kind": "tournament",
    "name": "NPL 2027 – Aarhus Open",
@@ -11884,6 +12614,7 @@
    "countryName": "Denmark"
   },
   {
+<<<<<<< Updated upstream
    "id": "pickleball-malta:1175",
    "kind": "tournament",
    "name": "MALTA PICKLEBALL SANCTIONED TOURNAMENT – SEPTEMBER 2027",
@@ -11901,15 +12632,43 @@
    "geoPrecision": "address",
    "mapUrl": null,
    "organizer": "Steffi Pace Girard",
+=======
+   "id": "pickleball-dach:4-nrw-open-2027",
+   "kind": "tournament",
+   "name": "4. NRW-Open 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/nrw-open-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-09-11",
+   "endDate": "2027-09-12",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "DE",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Westdeutscher Pickleball Verband e.V.",
+>>>>>>> Stashed changes
    "tour": null,
    "level": null,
    "courts": null,
    "duprRated": null,
+<<<<<<< Updated upstream
    "formats": [],
+=======
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed"
+   ],
+>>>>>>> Stashed changes
    "dupr": null,
    "registration": {
     "status": null,
     "opens": null,
+<<<<<<< Updated upstream
     "closes": null
    },
    "note": null,
@@ -11920,6 +12679,18 @@
    },
    "alsoListedOn": [],
    "countryName": "Malta"
+=======
+    "closes": "2027-09-04T23:59:00"
+   },
+   "note": null,
+   "url": "https://pickleball-tournament.de/de/tournament/9d781297-8b1d-4b81-a69b-e96d25fd3bcc",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
+>>>>>>> Stashed changes
   },
   {
    "id": "nordic-pb-league:NPL 2027 – The Grand Final",
@@ -11996,6 +12767,48 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-dach:4-deutsche-pickleball-meisterschaft-2027",
+   "kind": "tournament",
+   "name": "4. Deutsche Pickleball Meisterschaft 2027",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-11-19",
+   "endDate": "2027-11-21",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "DE",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Deutscher Pickleball Verband (DPV)",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.pickleballdach.de/turniere#4-deutsche-pickleball-meisterschaft-2027",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "pickleballfans:35506",

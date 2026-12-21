@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
  "generatedAt": "2026-12-20T10:59:17.148Z",
+=======
+ "generatedAt": "2026-12-21T10:32:42.158Z",
+>>>>>>> Stashed changes
  "sources": [
   {
    "id": "raqt",
@@ -132,6 +136,21 @@
     "Europe search: 0 upcoming, 23 including this season's past events"
    ],
    "durationMs": 2185
+  },
+  {
+   "id": "pickleball-dach",
+   "name": "PickleballDACH",
+   "homepage": "https://www.pickleballdach.de/turniere",
+   "method": "schema.org SportsEvent JSON-LD on the public tournament page, plus categories and deadline from each tournament card.",
+   "checkedAt": "2026-12-21T10:32:41.429Z",
+   "status": "ok",
+   "count": 26,
+   "limitation": null,
+   "lastSuccessAt": "2026-12-21T10:32:41.429Z",
+   "log": [
+    "26 events, 26 cards"
+   ],
+   "durationMs": 691
   },
   {
    "id": "pickleball-england",

@@ -9,8 +9,8 @@ export const FORMAT_TAGS = ['singles', 'doubles', 'mixed', 'senior', 'junior', '
 
 // Multilingual keywords (EN, ES, IT, FR, DE, NL, Nordic, PT, CZ/SK, LT).
 const RX = {
-  singles: /\b(singles?|singolar[ei]|individual(es)?|simples?|einzel|enkel(spel)?|singel|singiel|dvouhra|dvojhra|vienet\w*)\b|\bIND\s+(MASC|FEM)/i,
-  doubles: /\b(doubles?|dobles|doppi[oa]?|doppel|dubbel(spel)?|double|duplas?|debel\w*|čtyřhra|štvorhra|dvejet\w*)\b/i,
+  singles: /\b(singles?|singolar[ei]|individual(es)?|simples?|einzel|(?:herren|damen|frauen)einzel|enkel(spel)?|singel|singiel|dvouhra|dvojhra|vienet\w*)\b|\bIND\s+(MASC|FEM)/i,
+  doubles: /\b(doubles?|dobles|doppi[oa]?|doppel|(?:herren|damen|frauen)doppel|dubbel(spel)?|double|duplas?|debel\w*|čtyřhra|štvorhra|dvejet\w*)\b/i,
   mixed: /\b(mixed|mixto|misto|mixte|mix|mixt|gemischt|blandet|mixad|mikst\w*|mišr\w*)\b/i,
   senior: /(\b|\+)(50|55|60|65|70)\s?\+|\+\s?(50|55|60|65|70)\b|\b(seniors?|senior[ei]s?|veterans?|vétérans?|over\s?(50|55|60|65))\b/i,
   junior: /\b(juniors?|junior[ei]s?|youth|jeugd|juvenil|giovanil[ei]|jugend|kids|u ?(1[0-9]|21))\b/i,
