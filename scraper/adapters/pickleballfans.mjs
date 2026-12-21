@@ -61,6 +61,7 @@ export default {
         name,
         kind: isClinic ? 'clinic' : undefined,
         url: e.url,
+        regUrl: e.inschrijf_extern && /^https?:/.test(e.inschrijf_url || '') ? e.inschrijf_url : null, // the organiser's own page
         image: posters.get(e.slug) || null,
         startDate: start,
         endDate: end >= start ? end : start,

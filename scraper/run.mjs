@@ -13,6 +13,7 @@ import { createGeocoder } from './lib/geocode.mjs';
 import { EUROPE, clean } from './lib/util.mjs';
 import { deriveFormats, mergeFormats } from './lib/formats.mjs';
 import { buildTours } from './lib/tours.mjs';
+import { enrichFormatsFromPages } from './lib/detail-formats.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'public', 'data');
@@ -77,6 +78,7 @@ function normalise(draft, adapter) {
     },
     note: draft.note || null,
     url: draft.url,
+    regUrl: draft.regUrl || null, // the organiser's own registration page, when the listing links one
     source: { id: adapter.id, name: adapter.name },
     alsoListedOn: [],
   };
@@ -230,6 +232,10 @@ for (const adapter of adapters) {
   }
 }
 
+// Formats for events whose listing names none: read the organiser's own page.
+console.log('\n▶ Formats from event pages');
+await enrichFormatsFromPages(merged, { cachePath: join(ROOT, 'scraper', 'cache', 'event-formats.json'), today: new Date().toISOString().slice(0, 10), log: console.log });
+
 // Geocode anything without coordinates.
 console.log('\n▶ Geocoding');
 for (const t of merged) {
@@ -246,6 +252,7 @@ await geocoder.save();
 
 for (const t of merged) {
   delete t.countryHint;
+  delete t.regUrl;
   t.countryName = t.country ? EUROPE[t.country] ?? t.country : null;
 }
 merged.sort((a, b) => a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));

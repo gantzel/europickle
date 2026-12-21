@@ -307,8 +307,8 @@ function humanSpan(days) {
   return L.inMonths(Math.round(days / 30.4));
 }
 
-/** Leagues run for a season: a wide card with a season progress bar instead of a date badge. */
-function leagueCard(t, opts = {}) {
+/** How far a league or tour season has come: label, status and a progress bar. */
+function seasonBar(t) {
   const start = parseDay(t.startDate).getTime();
   const stop = parseDay(end(t)).getTime();
   const now = parseDay(TODAY).getTime();
@@ -318,6 +318,15 @@ function leagueCard(t, opts = {}) {
     : now > stop ? tr('seasonOver')
     : stop === now ? tr('endsToday')
     : tr('endsIn', { x: humanSpan(Math.round((stop - now) / DAY)) });
+  return `<div class="season" aria-label="${esc(tr('season'))}: ${esc(dateRange(t))}">
+        <div class="season__row"><span>${esc(tr('season'))}</span><b>${esc(status)}</b></div>
+        <div class="season__bar"><i style="width:${pct.toFixed(1)}%"></i></div>
+        <div class="season__row season__dates"><span>${esc(fmt(t.startDate, { day: 'numeric', month: 'short', year: 'numeric' }))}</span><span>${esc(fmt(end(t), { day: 'numeric', month: 'short', year: 'numeric' }))}</span></div>
+      </div>`;
+}
+
+/** Leagues run for a season: a wide card with a season progress bar instead of a date badge. */
+function leagueCard(t, opts = {}) {
   const loc = opts.loc ?? esc([place(t), cname(t)].filter(Boolean).join(' · '));
   const named = t.organizer || (t.tour !== t.organizer ? t.tour : null);
   const who = named && named !== t.name ? named : null; // a tour run by a body of the same name
@@ -331,11 +340,7 @@ function leagueCard(t, opts = {}) {
       ${who ? `<p class="lcard__who">${esc(who)}</p>` : ''}
       ${loc ? `<p class="lcard__loc">${opts.loc ? loc : `${flag(t.country) || '📍'} ${loc}`}</p>` : ''}
       ${opts.extra || ''}
-      <div class="season" aria-label="${esc(tr('season'))}: ${esc(dateRange(t))}">
-        <div class="season__row"><span>${esc(tr('season'))}</span><b>${esc(status)}</b></div>
-        <div class="season__bar"><i style="width:${pct.toFixed(1)}%"></i></div>
-        <div class="season__row season__dates"><span>${esc(fmt(t.startDate, { day: 'numeric', month: 'short', year: 'numeric' }))}</span><span>${esc(fmt(end(t), { day: 'numeric', month: 'short', year: 'numeric' }))}</span></div>
-      </div>
+      ${seasonBar(t)}
       <div class="lcard__foot">
         ${fmts.map((l) => `<span class="chip chip--fmt">${esc(l)}</span>`).join('')}
         <span class="card__src">${esc(viaLabel(t))}</span>
@@ -825,6 +830,7 @@ function openTourDetail(t) {
       <div class="d__badges">${timingPill(t)}${formatChips(t)}</div>
       <h2 class="d__title" id="d-title">${esc(t.name)}</h2>
       <p class="d__when">${esc(dateRange(t))} · ${esc(STR[LANG].nStops(stops.length))}</p>
+      ${seasonBar(t)}
       <dl class="d__facts">
         ${fact(tr(t.countries.length > 1 ? 'dCountries' : 'dCountry'), countryLine(t))}
         ${fact(tr('dOrganizer'), esc(t.organizer))}
