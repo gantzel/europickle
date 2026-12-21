@@ -32,7 +32,7 @@ Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them 
 | Source | Method | Status |
 |---|---|---|
 | **RAQT** raqt.com | Public listing (`/en?page=N`) and detail pages embed tournament JSON in the server-rendered query cache. The `/bff/` API is robots-disallowed and not used. | ✅ 29 ¹ |
-| **RTA Pickleball Tour** | WordPress REST API for the list and images, plus the rendered cards for dates and venue. Crawl-delay 10 s honoured. | ✅ 3 |
+| **RTA Pickleball Tour** | WordPress REST API for the list and images, plus the rendered cards for dates and venue. Finished Pro and Amateur Tour stops of the current season are read once from their own pages and kept in `scraper/cache/rta-past.json`, so the Tours tab shows the whole series. Crawl-delay 10 s honoured. | ✅ 24 |
 | **Tournated** tournated.com | Server-rendered listing `/tournaments?sport=6&country=XX`, one request per European country (URLs from its own sitemap). Covers federations in Latvia, Lithuania, Estonia, Poland, Ukraine, Czechia, Finland and Switzerland. | ✅ 19 |
 | **PickleBook** picklebook.org | Public GeoJSON behind the Event locator map, with coordinates and registration stage. Competitions only; training sessions are skipped. | ✅ 12 |
 | **PickleballFans** pickleballfans.eu | Public list page: the event JSON it embeds (`#pbfv2-events-data`) with venue coordinates, organiser and status. Clinics, camps and trips are skipped, and non-European city or address text is dropped. `/wp-json/` is robots-disallowed and not used. Main source for France's K25/K100 circuit. | ✅ 90 (62 unique) |
