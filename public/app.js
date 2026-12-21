@@ -30,7 +30,7 @@ const state = {
 const STR = {
   en: {
     pageTitle: 'EuroPickle — every pickleball tournament in Europe',
-    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.', title1Tour: 'Every pickleball tour in Europe.', statTours: 'upcoming tours', tabTours: 'Tours', nStops: (n) => `${n} stop${n === 1 ? '' : 's'}`, nextStop: 'Next stop', lastStop: 'Last stop', dStops: 'Stops', dCountries: 'Countries', viewTour: 'Go to the tour', dPartOf: 'Tour', remindMe: 'Remind me', remindLead: 'We’ll email you — nothing else, and only after you confirm.', remindOpens: 'When registration opens', remindCloses: '3 days before the deadline', remindEmail: 'Your email', remindSend: 'Send confirmation', remindFine: 'Used only for this reminder, and deleted when the tournament is over. Every email has a one-click unsubscribe.', remindDone: 'Check your inbox', remindDoneText: 'Click the link in the email to switch the reminder on.', remindBadEmail: 'That email address doesn’t look right.', remindBusy: 'Too many requests right now. Please try again later.', remindFail: 'That didn’t work. Please try again.', remindPick: 'Choose at least one reminder.', addCal: 'Add to calendar', calGoogle: 'Google Calendar', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'All stops (.ics)', calOpens: 'Registration opens', calCloses: 'Registration deadline',
+    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.', title1Tour: 'Every pickleball tour in Europe.', statTours: 'upcoming tours', tabTours: 'Tours', nStops: (n) => `${n} stop${n === 1 ? '' : 's'}`, nextStop: 'Next stop', railPrev: 'Earlier stops', railNext: 'More stops', lastStop: 'Last stop', dStops: 'Stops', dCountries: 'Countries', viewTour: 'Go to the tour', dPartOf: 'Tour', remindMe: 'Remind me', remindLead: 'We’ll email you — nothing else, and only after you confirm.', remindOpens: 'When registration opens', remindCloses: '3 days before the deadline', remindEmail: 'Your email', remindSend: 'Send confirmation', remindFine: 'Used only for this reminder, and deleted when the tournament is over. Every email has a one-click unsubscribe.', remindDone: 'Check your inbox', remindDoneText: 'Click the link in the email to switch the reminder on.', remindBadEmail: 'That email address doesn’t look right.', remindBusy: 'Too many requests right now. Please try again later.', remindFail: 'That didn’t work. Please try again.', remindPick: 'Choose at least one reminder.', addCal: 'Add to calendar', calGoogle: 'Google Calendar', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'All stops (.ics)', calOpens: 'Registration opens', calCloses: 'Registration deadline',
     statLeagues: 'upcoming leagues', season: 'Season', startsIn: 'Starts in {x}', endsIn: 'Ends in {x}', endsToday: 'Ends today', seasonOver: 'Season finished', inDays: (n) => `${n} day${n === 1 ? '' : 's'}`, inWeeks: (n) => `${n} weeks`, inMonths: (n) => `${n} month${n === 1 ? '' : 's'}`, statClinics: 'upcoming clinics', title2: 'One calendar.',
     search: 'Search tournaments, cities, tours, organisers…', searchAria: 'Search',
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
@@ -64,7 +64,7 @@ const STR = {
   },
   da: {
     pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
-    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.', title1Tour: 'Alle pickleball-tours i Europa.', statTours: 'kommende tours', tabTours: 'Tours', nStops: (n) => `${n} stop`, nextStop: 'Næste stop', lastStop: 'Sidste stop', dStops: 'Stop', dCountries: 'Lande', viewTour: 'Gå til touren', dPartOf: 'Tour', remindMe: 'Påmind mig', remindLead: 'Vi sender dig en mail – kun det, og først når du har bekræftet.', remindOpens: 'Når tilmeldingen åbner', remindCloses: '3 dage før tilmeldingsfristen', remindEmail: 'Din e-mail', remindSend: 'Send bekræftelse', remindFine: 'Bruges kun til denne påmindelse og slettes, når turneringen er slut. Alle mails har et link, så du kan afmelde med ét klik.', remindDone: 'Tjek din indbakke', remindDoneText: 'Klik på linket i mailen for at slå påmindelsen til.', remindBadEmail: 'Den e-mailadresse ser ikke rigtig ud.', remindBusy: 'Der er for mange forespørgsler lige nu. Prøv igen senere.', remindFail: 'Det lykkedes ikke. Prøv igen.', remindPick: 'Vælg mindst én påmindelse.', addCal: 'Tilføj til kalender', calGoogle: 'Google Kalender', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'Alle stop (.ics)', calOpens: 'Tilmelding åbner', calCloses: 'Tilmeldingsfrist',
+    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.', title1Tour: 'Alle pickleball-tours i Europa.', statTours: 'kommende tours', tabTours: 'Tours', nStops: (n) => `${n} stop`, nextStop: 'Næste stop', railPrev: 'Tidligere stop', railNext: 'Flere stop', lastStop: 'Sidste stop', dStops: 'Stop', dCountries: 'Lande', viewTour: 'Gå til touren', dPartOf: 'Tour', remindMe: 'Påmind mig', remindLead: 'Vi sender dig en mail – kun det, og først når du har bekræftet.', remindOpens: 'Når tilmeldingen åbner', remindCloses: '3 dage før tilmeldingsfristen', remindEmail: 'Din e-mail', remindSend: 'Send bekræftelse', remindFine: 'Bruges kun til denne påmindelse og slettes, når turneringen er slut. Alle mails har et link, så du kan afmelde med ét klik.', remindDone: 'Tjek din indbakke', remindDoneText: 'Klik på linket i mailen for at slå påmindelsen til.', remindBadEmail: 'Den e-mailadresse ser ikke rigtig ud.', remindBusy: 'Der er for mange forespørgsler lige nu. Prøv igen senere.', remindFail: 'Det lykkedes ikke. Prøv igen.', remindPick: 'Vælg mindst én påmindelse.', addCal: 'Tilføj til kalender', calGoogle: 'Google Kalender', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'Alle stop (.ics)', calOpens: 'Tilmelding åbner', calCloses: 'Tilmeldingsfrist',
     statLeagues: 'kommende ligaer', season: 'Sæson', startsIn: 'Starter om {x}', endsIn: 'Slutter om {x}', endsToday: 'Slutter i dag', seasonOver: 'Sæsonen er slut', inDays: (n) => `${n} ${n === 1 ? 'dag' : 'dage'}`, inWeeks: (n) => `${n} uger`, inMonths: (n) => `${n} ${n === 1 ? 'måned' : 'måneder'}`, statClinics: 'kommende clinics', title2: 'Én kalender.',
     search: 'Søg i turneringer, byer, tours, arrangører…', searchAria: 'Søg',
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
@@ -363,9 +363,45 @@ function tourCard(t) {
   return leagueCard(t, { whole: true, loc: countryLine(t), extra: `<p class="lcard__stops">${esc(STR[LANG].nStops(stops.length))}</p>${nextLine}` });
 }
 
+/** Tours pinned to the top of the Tours page, in this order. */
+const TOUR_FIRST = ['tour:dtf-pickleball-tour', 'tour:nordic-pickleball-league', 'tour:ppa-tour-europe'];
+
+/** Stops in carousel order: the coming ones by date (the next first), then the finished ones, also by date. */
+function railStops(t) {
+  const byDate = (a, b) => a.startDate.localeCompare(b.startDate);
+  const stops = stopsOf(t);
+  return [...stops.filter((x) => timing(x) !== 'past').sort(byDate), ...stops.filter((x) => timing(x) === 'past').sort(byDate)];
+}
+
+/** A tour as one row: the tour itself on the left, its stops in a sideways carousel on the right. */
+function tourRow(t) {
+  const stops = railStops(t);
+  const next = stops.find((x) => timing(x) !== 'past');
+  const flags = (t.countries?.length ? t.countries : [t.country]).filter(Boolean).map(flag).join(' ');
+  return `<section class="trow" aria-label="${esc(t.name)}">
+    <button class="trow__info" type="button" data-id="${esc(t.id)}">
+      <h3 class="trow__title">${esc(t.name)}</h3>
+      <p class="trow__meta">${esc(STR[LANG].nStops(stops.length))}${flags ? `<span class="trow__flags">${flags}</span>` : ''}</p>
+    </button>
+    <div class="rail">
+      <button class="rail__btn rail__btn--prev" type="button" data-rail="-1" aria-label="${esc(tr('railPrev'))}" hidden>‹</button>
+      <div class="rail__track">${stops.map((x) => card(x, { next: x === next, compact: true })).join('')}</div>
+      <button class="rail__btn rail__btn--next" type="button" data-rail="1" aria-label="${esc(tr('railNext'))}" hidden>›</button>
+    </div>
+  </section>`;
+}
+
+/** Show a rail's arrows only when there is more to scroll that way. */
+function syncRail(rail) {
+  const tr_ = rail.querySelector('.rail__track');
+  const max = tr_.scrollWidth - tr_.clientWidth;
+  rail.querySelector('.rail__btn--prev').hidden = tr_.scrollLeft < 4;
+  rail.querySelector('.rail__btn--next').hidden = tr_.scrollLeft > max - 4;
+}
+
 // ---------- list view ----------
 
-function card(t) {
+function card(t, o = {}) {
   const d = parseDay(t.startDate);
   const dateBadge =
     t.datePrecision === 'month'
@@ -373,11 +409,11 @@ function card(t) {
       : `<b>${d.getDate()}</b><small>${d.toLocaleDateString(LOCALE, { month: 'short' })}</small>`;
   const loc = place(t);
   return `
-  <button class="card ${timing(t) === 'past' ? 'is-past' : ''}" data-id="${esc(t.id)}" type="button">
+  <button class="card ${timing(t) === 'past' ? 'is-past' : ''}${o.compact ? ' card--compact' : ''}" data-id="${esc(t.id)}" type="button">
     <div class="card__media ${t.imageIsLogo ? 'is-logo' : ''}">
       ${media(t)}
       ${kindOf(t) === 'league' ? '' : `<div class="card__date">${dateBadge}</div>`}
-      <div class="card__badges">${timingPill(t)}</div>
+      <div class="card__badges">${o.next ? `<span class="pill pill--next">${tr('nextStop')}</span>` : ''}${timingPill(t)}</div>
     </div>
     <div class="card__body">
       <h3 class="card__title">${esc(t.name)}</h3>
@@ -385,13 +421,13 @@ function card(t) {
         <span>📅 <em>${esc(dateRange(t))}</em></span>
         ${loc || t.countryName ? `<span>${flag(t.country) || '📍'} <em>${esc([loc, cname(t)].filter(Boolean).join(' · '))}</em></span>` : ''}
       </div>
-      <div class="card__foot">
+      ${o.compact ? '' : `<div class="card__foot">
         ${regPill(t)}
         ${t.level ? `<span class="chip chip--level">${esc(t.level)}</span>` : ''}
         ${t.formats?.length ? `<span class="chip chip--fmt">${esc([...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean).join(' · '))}</span>` : ''}
         ${t.tour && t.tour !== t.organizer ? `<span class="chip">${esc(t.tour)}</span>` : ''}
         <span class="card__src">${esc(viaLabel(t))}</span>
-      </div>
+      </div>`}
     </div>
   </button>`;
 }
@@ -409,7 +445,16 @@ function renderList(items) {
   if (!items.length) return (el.innerHTML = emptyState());
   // Leagues run for months: one flat grid, no month headings.
   if (state.kind === 'league') return (el.innerHTML = `<div class="lgrid">${items.map((t) => leagueCard(t)).join('')}</div>`);
-  if (state.kind === 'tour') return (el.innerHTML = `<div class="lgrid">${items.map(tourCard).join('')}</div>`);
+  if (state.kind === 'tour') {
+    const rank = (t) => { const i = TOUR_FIRST.indexOf(t.id); return i < 0 ? TOUR_FIRST.length : i; };
+    const rows = [...items].sort((a, b) => rank(a) - rank(b)); // stable: the rest keep their order
+    el.innerHTML = `<div class="trows">${rows.map(tourRow).join('')}</div>`;
+    el.querySelectorAll('.rail').forEach((r) => {
+      syncRail(r);
+      r.querySelector('.rail__track').addEventListener('scroll', () => syncRail(r), { passive: true });
+    });
+    return;
+  }
   const groups = new Map();
   for (const t of items) {
     const k = monthKey(t.startDate);
@@ -894,6 +939,11 @@ function bind() {
     if (open) {
       renderSources();
       return openSheet(open.dataset.open);
+    }
+    const rb = t.closest('[data-rail]');
+    if (rb) {
+      const track = rb.parentElement.querySelector('.rail__track');
+      return track.scrollBy({ left: Number(rb.dataset.rail) * track.clientWidth * 0.85, behavior: 'smooth' });
     }
     if (t.closest('[data-action="reset"]')) return reset();
     if (t.closest('[data-action="add-clinic"]')) {

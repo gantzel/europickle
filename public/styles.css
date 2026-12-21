@@ -375,6 +375,43 @@ a { color: inherit; }
   .lcard__media { aspect-ratio: auto; height: 100%; }
 }
 
+/* ---------- tour rows: tour info + a sideways carousel of its stops ---------- */
+.trows { display: flex; flex-direction: column; gap: 32px; }
+.trow { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.trow__info {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 0; border: 0; background: none;
+  color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+}
+.trow__title { margin: 0; font: 800 26px/1.1 var(--display); letter-spacing: -0.02em; }
+.trow__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0; font-size: 14px; font-weight: 600; color: var(--muted); }
+.trow__flags { font-size: 18px; letter-spacing: 2px; }
+.trow__info:hover .trow__title { text-decoration: underline; text-decoration-color: var(--ink); text-underline-offset: 4px; }
+.rail { position: relative; min-width: 0; }
+.rail__track {
+  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 2px;
+  padding: 2px 2px 14px; scrollbar-width: none; overscroll-behavior-x: contain;
+}
+.rail__track::-webkit-scrollbar { display: none; }
+.rail__track > .card { flex: 0 0 min(78vw, 272px); scroll-snap-align: start; }
+.rail__track > .card.is-past { opacity: 0.5; filter: grayscale(1); }
+.rail__track > .card.is-past:hover { opacity: 0.8; }
+.pill--next { color: var(--ink); background: var(--ball); }
+.card--compact .card__body { gap: 6px; padding: 12px 14px 14px; }
+.card--compact .card__title { font-size: 16px; min-height: calc(2 * 1.22em); }
+.rail__btn {
+  position: absolute; top: calc(50% - 7px); z-index: 2; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%;
+  border: 1px solid var(--line); background: #fff; color: var(--ink); font: 400 28px/1 var(--display); cursor: pointer;
+  box-shadow: 0 6px 18px rgb(15 27 45 / 18%); display: none; place-items: center; padding: 0 0 3px;
+}
+.rail__btn--prev { left: -14px; }
+.rail__btn--next { right: -14px; }
+.rail__btn[hidden] { display: none !important; }
+@media (hover: hover) and (min-width: 760px) { .rail__btn { display: grid; } }
+@media (min-width: 760px) {
+  .trow { grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: start; }
+  .trow__info { padding-top: 12px; }
+}
+
 /* ---------- add a clinic ---------- */
 .cta { display: flex; flex-direction: column; gap: 10px; margin: 0 0 24px; }
 .cta[hidden] { display: none; }
