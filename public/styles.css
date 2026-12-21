@@ -262,7 +262,7 @@ a { color: inherit; }
 .sheet__panel:focus { outline: none; }
 .sheet__close { position: sticky; float: right; top: 12px; margin: 12px 12px 0 0; z-index: 2; width: 38px; height: 38px; border-radius: 50%; border: 0; background: rgb(255 255 255 / 92%); box-shadow: 0 2px 8px rgb(0 0 0 / 18%); font-size: 24px; line-height: 1; cursor: pointer; }
 @media (min-width: 760px) {
-  .sheet__panel { left: auto; top: 0; width: 480px; max-height: none; border-radius: 0; animation: slide 0.28s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .sheet__panel { left: auto; top: 0; width: min(600px, 100vw); max-height: none; border-radius: 0; animation: slide 0.28s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .sheet__panel--wide { width: 640px; }
 }
 @keyframes fade { from { opacity: 0; } }
@@ -411,6 +411,22 @@ a { color: inherit; }
   .trow { grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: start; }
   .trow__info { padding-top: 12px; }
 }
+
+/* ---------- home ---------- */
+.home { display: flex; flex-direction: column; gap: 36px; }
+.hrow__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
+.hrow__title { margin: 0; font: 800 24px/1.15 var(--display); letter-spacing: -0.02em; }
+.hrow__title span { margin-left: 6px; font: 600 14px/1 var(--body); color: var(--muted); letter-spacing: 0; }
+.hrow__all { flex: 0 0 auto; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.here { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 4px; color: rgb(255 255 255 / 72%); font-size: 14px; }
+.here[hidden], .search[hidden], .filters[hidden] { display: none; }
+.here select {
+  height: 38px; padding: 0 40px 0 14px; border: 1px solid rgb(255 255 255 / 22%); border-radius: 999px; background-color: rgb(255 255 255 / 8%); color: #fff; font: 500 14px/1 inherit;
+  appearance: none; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 16px center;
+}
+.here select option { color: var(--ink); }
 
 /* ---------- add a clinic ---------- */
 .cta { display: flex; flex-direction: column; gap: 10px; margin: 0 0 24px; }

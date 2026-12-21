@@ -15,7 +15,8 @@ const state = {
   all: [],
   sources: null,
   view: 'list',
-  kind: 'tournament',
+  kind: 'home',
+  home: '', // the visitor's country on the home page ('' = all of Europe)
   q: '',
   country: '',
   month: '',
@@ -36,7 +37,7 @@ const STR = {
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
     anyFormat: 'Any format', grpFormat: 'Format', optSingles: 'Singles', optDoubles: 'Doubles', optMixed: 'Mixed doubles', optSenior: 'Senior (50+)', optJunior: 'Junior',
     grpDupr: 'DUPR level', optDupr: 'DUPR-rated', optDuprLo: 'DUPR up to 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
-    allSources: 'All sources', tabTournaments: 'Tournaments', tabLeagues: 'Leagues', tabClinics: 'Clinics', aKind: 'Event type',
+    allSources: 'All sources', tabHome: 'Home', tabTournaments: 'Tournaments', homeEyebrow: 'Your pickleball', homeIn: 'Pickleball in {c}.', homeLine2: 'What’s on near you.', homeEurope: 'Pickleball in Europe.', homeNotHere: 'Not in {c}? Change country', homePick: 'Pick your country', homeAllEurope: 'All of Europe', homeT: 'Tournaments in {c}', homeTours: 'Tours in {c}', homeClinics: 'Clinics in {c}', homeOther: 'More tournaments in Europe', homeTE: 'Upcoming tournaments', homeToursE: 'Tours', homeClinicsE: 'Clinics', seeAll: 'See all', homeTours0: 'tours', homeClinics0: 'clinics', tabLeagues: 'Leagues', tabClinics: 'Clinics', aKind: 'Event type',
     nLeagues: (n) => `${n} league${n > 1 ? 's' : ''}`, nClinics: (n) => `${n} clinic${n > 1 ? 's' : ''}`, showPast: 'Show past', reset: 'Reset', list: 'List', calendar: 'Calendar', map: 'Map',
     aCountry: 'Country', aMonth: 'Month', aReg: 'Registration', aFmt: 'Format and level', aSource: 'Source', aView: 'View', aMap: 'Map of tournaments', close: 'Close',
     footer: "Aggregated from public listings. Always confirm dates and entry details on the organiser's page before you travel.", dataSources: 'Data sources', lastUpdated: 'Last updated {d}',
@@ -70,7 +71,7 @@ const STR = {
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
     anyFormat: 'Alle formater', grpFormat: 'Format', optSingles: 'Single', optDoubles: 'Double', optMixed: 'Mixed double', optSenior: 'Senior (50+)', optJunior: 'Junior',
     grpDupr: 'DUPR-niveau', optDupr: 'DUPR-ratet', optDuprLo: 'DUPR op til 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
-    allSources: 'Alle kilder', tabTournaments: 'Turneringer', tabLeagues: 'Ligaer', tabClinics: 'Clinics', aKind: 'Type',
+    allSources: 'Alle kilder', tabHome: 'Forside', tabTournaments: 'Turneringer', homeEyebrow: 'Din pickleball', homeIn: 'Pickleball i {c}.', homeLine2: 'Det sker nær dig.', homeEurope: 'Pickleball i Europa.', homeNotHere: 'Ikke i {c}? Skift land', homePick: 'Vælg dit land', homeAllEurope: 'Hele Europa', homeT: 'Turneringer i {c}', homeTours: 'Tours i {c}', homeClinics: 'Clinics i {c}', homeOther: 'Flere turneringer i Europa', homeTE: 'Kommende turneringer', homeToursE: 'Tours', homeClinicsE: 'Clinics', seeAll: 'Se alle', homeTours0: 'tours', homeClinics0: 'clinics', tabLeagues: 'Ligaer', tabClinics: 'Clinics', aKind: 'Type',
     nLeagues: (n) => `${n} ${n > 1 ? 'ligaer' : 'liga'}`, nClinics: (n) => `${n} ${n > 1 ? 'clinics' : 'clinic'}`, showPast: 'Vis afsluttede', reset: 'Nulstil', list: 'Liste', calendar: 'Kalender', map: 'Kort',
     aCountry: 'Land', aMonth: 'Måned', aReg: 'Tilmelding', aFmt: 'Format og niveau', aSource: 'Kilde', aView: 'Visning', aMap: 'Kort over turneringer', close: 'Luk',
     footer: 'Samlet fra offentlige opslag. Tjek altid datoer og tilmelding på arrangørens side, før du rejser.', dataSources: 'Datakilder', lastUpdated: 'Sidst opdateret {d}',
@@ -391,12 +392,114 @@ function tourRow(t) {
   </section>`;
 }
 
+/** Keep a rail's arrows right when it scrolls or changes size (window resize, view shown, cards loaded). */
+const railSizes = typeof ResizeObserver === 'function' ? new ResizeObserver((es) => es.forEach((e) => syncRail(e.target.parentElement))) : null;
+function watchRail(r) {
+  const track = r.querySelector('.rail__track');
+  syncRail(r);
+  track.addEventListener('scroll', () => syncRail(r), { passive: true });
+  railSizes?.observe(track);
+}
+
 /** Show a rail's arrows only when there is more to scroll that way. */
 function syncRail(rail) {
   const tr_ = rail.querySelector('.rail__track');
   const max = tr_.scrollWidth - tr_.clientWidth;
+  if (!tr_.clientWidth) return; // not laid out yet; the observer calls again
   rail.querySelector('.rail__btn--prev').hidden = tr_.scrollLeft < 4;
   rail.querySelector('.rail__btn--next').hidden = tr_.scrollLeft > max - 4;
+}
+
+// ---------- home: rails for the visitor's own country ----------
+
+/** Time zone → country. Read in the browser only; nothing is sent anywhere. */
+const TZ_COUNTRY = {
+  Copenhagen: 'DK', Stockholm: 'SE', Oslo: 'NO', Helsinki: 'FI', Berlin: 'DE', Busingen: 'DE', Paris: 'FR', Madrid: 'ES', Canary: 'ES', Ceuta: 'ES',
+  Lisbon: 'PT', Madeira: 'PT', Azores: 'PT', Rome: 'IT', London: 'GB', Dublin: 'IE', Amsterdam: 'NL', Brussels: 'BE', Zurich: 'CH', Vienna: 'AT',
+  Prague: 'CZ', Warsaw: 'PL', Ljubljana: 'SI', Zagreb: 'HR', Budapest: 'HU', Bratislava: 'SK', Athens: 'GR', Istanbul: 'TR', Malta: 'MT',
+  Luxembourg: 'LU', Vilnius: 'LT', Riga: 'LV', Tallinn: 'EE', Bucharest: 'RO', Sofia: 'BG', Belgrade: 'RS', Reykjavik: 'IS', Monaco: 'MC',
+  Andorra: 'AD', Gibraltar: 'GI', Kyiv: 'UA', Kiev: 'UA', Nicosia: 'CY', Sarajevo: 'BA', Podgorica: 'ME', Skopje: 'MK', Tirane: 'AL', Vaduz: 'LI',
+};
+const LANG_COUNTRY = { da: 'DK', sv: 'SE', nb: 'NO', nn: 'NO', no: 'NO', fi: 'FI', de: 'DE', fr: 'FR', es: 'ES', it: 'IT', nl: 'NL', pl: 'PL', pt: 'PT', cs: 'CZ', sl: 'SI', hu: 'HU', el: 'GR', tr: 'TR', lt: 'LT' };
+
+function guessCountry() {
+  const q = new URLSearchParams(location.search).get('home');
+  if (q !== null) return /^[A-Z]{2}$/.test(q) ? q : '';
+  try {
+    const saved = localStorage.getItem('homeCountry');
+    if (saved !== null) return saved;
+  } catch {}
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    const c = TZ_COUNTRY[tz.split('/').pop()];
+    if (/^(Europe|Atlantic)\//.test(tz) && c) return c;
+  } catch {}
+  for (const l of navigator.languages || [navigator.language || '']) {
+    const [lang, region] = l.split('-');
+    if (region && /^[A-Z]{2}$/.test(region) && region !== 'US') return region;
+    if (LANG_COUNTRY[lang?.toLowerCase()]) return LANG_COUNTRY[lang.toLowerCase()];
+  }
+  return '';
+}
+
+const upcomingOf = (kind) => state.all.filter((t) => kindOf(t) === kind && timing(t) !== 'past');
+const tourLive = (t) => stopsOf(t).some((x) => timing(x) !== 'past');
+/** Countries with anything coming up, for the picker. */
+const homeCountries = () =>
+  [...new Set(state.all.filter((t) => timing(t) !== 'past' && kindOf(t) !== 'league').flatMap((t) => (t.countries?.length ? t.countries : [t.country])).filter(Boolean))];
+
+function homeRail(title, items, kind, country) {
+  if (!items.length) return '';
+  return `<section class="hrow">
+    <div class="hrow__head">
+      <h2 class="hrow__title">${esc(title)} <span>${items.length}</span></h2>
+      <button class="linkbtn hrow__all" type="button" data-see="${esc(kind)}" data-see-country="${esc(country || '')}">${esc(tr('seeAll'))} →</button>
+    </div>
+    <div class="rail">
+      <button class="rail__btn rail__btn--prev" type="button" data-rail="-1" aria-label="${esc(tr('railPrev'))}" hidden>‹</button>
+      <div class="rail__track">${items.slice(0, 24).map((x) => card(x, { compact: true })).join('')}</div>
+      <button class="rail__btn rail__btn--next" type="button" data-rail="1" aria-label="${esc(tr('railNext'))}" hidden>›</button>
+    </div>
+  </section>`;
+}
+
+function renderHome() {
+  const el = $('#view-list');
+  const known = homeCountries();
+  const c = known.includes(state.home) ? state.home : '';
+  const name = c ? cname({ country: c }) : '';
+  const byDate = (a, b) => a.startDate.localeCompare(b.startDate);
+  const tours = upcomingOf('tour').filter(tourLive);
+  const rank = (t) => { const i = TOUR_FIRST.indexOf(t.id); return i < 0 ? TOUR_FIRST.length : i; };
+  const ts = upcomingOf('tournament').sort(byDate);
+  const clinics = upcomingOf('clinic').sort(byDate);
+  const mine = (t) => inCountry(t, c);
+  const rails = c
+    ? [
+        homeRail(tr('homeT', { c: name }), ts.filter(mine), 'tournament', c),
+        homeRail(tr('homeTours', { c: name }), tours.filter(mine).sort((a, b) => rank(a) - rank(b)), 'tour', c),
+        homeRail(tr('homeClinics', { c: name }), clinics.filter(mine), 'clinic', c),
+        homeRail(tr('homeOther'), ts.filter((t) => !mine(t)), 'tournament', ''),
+      ]
+    : [
+        homeRail(tr('homeTE'), ts, 'tournament', ''),
+        homeRail(tr('homeToursE'), tours.sort((a, b) => rank(a) - rank(b)), 'tour', ''),
+        homeRail(tr('homeClinicsE'), clinics, 'clinic', ''),
+      ];
+  el.innerHTML = `<div class="home">${rails.join('')}</div>`;
+  el.querySelectorAll('.rail').forEach(watchRail);
+
+  // Hero: flag and greeting, plus the country picker.
+  $('#eyebrow').textContent = tr('homeEyebrow');
+  $('.hero__l1').textContent = c ? `${flag(c)} ${tr('homeIn', { c: name })}` : tr('homeEurope');
+  $('.hero__title [data-i18n="title2"]').textContent = tr('homeLine2');
+  const n = (k) => (k === 'tour' ? tours : upcomingOf(k)).filter((t) => !c || mine(t)).length;
+  $('#stats').innerHTML = `<span><b>${n('tournament')}</b>${tr('statUpcoming')}</span><span><b>${n('tour')}</b>${tr('homeTours0')}</span>${n('clinic') ? `<span><b>${n('clinic')}</b>${tr('homeClinics0')}</span>` : ''}`;
+  $('#here-label').textContent = c ? tr('homeNotHere', { c: name }) : tr('homePick');
+  const sel = $('#here-country');
+  const opts = known.map((k) => [k, cname({ country: k })]).sort((a, b) => a[1].localeCompare(b[1], LOCALE));
+  sel.innerHTML = `<option value="">${esc(tr('homeAllEurope'))}</option>` + opts.map(([k, v]) => `<option value="${k}">${flag(k)} ${esc(v)}</option>`).join('');
+  sel.value = c;
 }
 
 // ---------- list view ----------
@@ -449,10 +552,7 @@ function renderList(items) {
     const rank = (t) => { const i = TOUR_FIRST.indexOf(t.id); return i < 0 ? TOUR_FIRST.length : i; };
     const rows = [...items].sort((a, b) => rank(a) - rank(b)); // stable: the rest keep their order
     el.innerHTML = `<div class="trows">${rows.map(tourRow).join('')}</div>`;
-    el.querySelectorAll('.rail').forEach((r) => {
-      syncRail(r);
-      r.querySelector('.rail__track').addEventListener('scroll', () => syncRail(r), { passive: true });
-    });
+    el.querySelectorAll('.rail').forEach(watchRail);
     return;
   }
   const groups = new Map();
@@ -842,7 +942,7 @@ function syncUrl() {
   for (const k of ['q', 'country', 'month', 'fmt']) if (state[k]) p.set(k, state[k]);
   if (state.past) p.set('past', '1');
   if (state.view !== 'list') p.set('view', state.view);
-  if (state.kind !== 'tournament') p.set('kind', state.kind);
+  if (state.kind !== 'home') p.set('kind', state.kind);
   if (new URLSearchParams(location.search).has('lang')) p.set('lang', LANG);
   const qs = p.toString();
   history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
@@ -853,10 +953,24 @@ function readUrl() {
   for (const k of ['q', 'country', 'month', 'fmt']) state[k] = p.get(k) || '';
   state.past = p.get('past') === '1';
   state.view = ['list', 'calendar', 'map'].includes(p.get('view')) ? p.get('view') : 'list';
-  state.kind = ['tour', 'clinic'].includes(p.get('kind')) ? p.get('kind') : 'tournament';
+  state.kind = ['tournament', 'tour', 'clinic'].includes(p.get('kind')) ? p.get('kind') : 'home';
 }
 
 function render() {
+  const isHome = state.kind === 'home';
+  $('#filters').hidden = isHome;
+  $('#search').hidden = isHome;
+  $('#here').hidden = !isHome;
+  if (isHome) {
+    $$('.kinds button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.kind === 'home')));
+    $('#clinic-cta').hidden = true;
+    $('#view-list').hidden = false;
+    $('#view-calendar').hidden = $('#view-map').hidden = true;
+    renderHome();
+    return syncUrl();
+  }
+  $('#eyebrow').textContent = tr('eyebrow');
+  $('.hero__title [data-i18n="title2"]').textContent = tr('title2');
   const items = filtered();
   const upcomingAll = state.all.filter((t) => timing(t) !== 'past');
   const upcoming = upcomingAll.filter((t) => kindOf(t) === state.kind);
@@ -872,6 +986,15 @@ function render() {
   for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-fmt', 'fmt']]) $(id).classList.toggle('is-set', !!state[key]);
   $('#f-reset').hidden = !(state.q || state.country || state.month || state.fmt || state.past);
 
+  $('.brand').addEventListener('click', (e) => {
+    e.preventDefault();
+    if (state.kind === 'home') return;
+    state.kind = 'home';
+    state.country = state.month = state.q = '';
+    $('#q').value = '';
+    buildFilters();
+    render();
+  });
   $$('.seg button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.view === state.view)));
   $('#view-list').hidden = state.view !== 'list';
   $('#view-calendar').hidden = state.view !== 'calendar';
@@ -914,6 +1037,13 @@ function bind() {
     render();
   });
   $('#f-reset').addEventListener('click', reset);
+  $('#here-country').addEventListener('change', (e) => {
+    state.home = e.target.value;
+    try {
+      localStorage.setItem('homeCountry', state.home);
+    } catch {}
+    render();
+  });
   $$('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
   $$('.kinds button').forEach((b) =>
     b.addEventListener('click', () => {
@@ -944,6 +1074,18 @@ function bind() {
     if (rb) {
       const track = rb.parentElement.querySelector('.rail__track');
       return track.scrollBy({ left: Number(rb.dataset.rail) * track.clientWidth * 0.85, behavior: 'smooth' });
+    }
+    const see = t.closest('[data-see]');
+    if (see) {
+      state.kind = see.dataset.see;
+      state.month = '';
+      state.calMonth = null;
+      state.view = 'list';
+      buildFilters();
+      state.country = see.dataset.seeCountry;
+      buildFilters();
+      render();
+      return scrollTo({ top: 0, behavior: 'smooth' });
     }
     if (t.closest('[data-action="reset"]')) return reset();
     if (t.closest('[data-action="add-clinic"]')) {
@@ -987,6 +1129,7 @@ function bind() {
 async function init() {
   applyStatic();
   readUrl();
+  state.home = guessCountry();
   $('#q').value = state.q;
   $('#f-fmt').value = state.fmt;
   $('#f-past').checked = state.past;
