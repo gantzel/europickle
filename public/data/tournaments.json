@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:05:43.971Z",
+ "generatedAt": "2026-12-21T20:48:46.279Z",
  "count": 332,
  "tournaments": [
   {
@@ -5827,6 +5827,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6786,7 +6787,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -6800,6 +6803,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -6862,7 +6866,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "closed",
@@ -6882,6 +6888,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/box-60-december/"
     }
    ],
+   "stale": true,
+   "formatsFrom": "page",
    "countryName": "Sweden"
   },
   {
@@ -6956,7 +6964,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -6970,6 +6983,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -6994,7 +7008,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7008,6 +7025,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7114,7 +7132,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7128,6 +7148,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7152,7 +7173,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7166,6 +7190,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7190,7 +7215,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7204,6 +7235,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7379,6 +7411,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7446,7 +7479,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7460,6 +7496,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7484,7 +7521,11 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7498,6 +7539,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7589,6 +7631,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -7665,7 +7708,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7679,6 +7728,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7703,7 +7753,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7717,6 +7773,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -7812,6 +7869,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -7906,6 +7964,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7972,7 +8031,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -7986,6 +8047,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -8163,6 +8225,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -8216,6 +8279,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -8334,7 +8398,11 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -8348,6 +8416,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -8372,7 +8441,11 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -8386,6 +8459,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -8439,6 +8513,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
+   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -8573,6 +8648,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8597,7 +8673,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -8611,6 +8690,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -8704,6 +8784,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -8756,6 +8837,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -9002,7 +9084,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9016,6 +9103,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -9040,7 +9128,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9054,6 +9148,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -9168,7 +9263,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -9188,6 +9285,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
+   "stale": true,
+   "formatsFrom": "page",
    "countryName": "Belgium"
   },
   {
@@ -9234,6 +9333,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9258,7 +9358,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9272,6 +9375,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -9338,7 +9442,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9352,6 +9462,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -9460,7 +9571,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9474,6 +9587,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -9498,7 +9612,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -9512,6 +9628,7 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
   {
@@ -9536,7 +9653,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9550,6 +9673,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -9614,7 +9738,11 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9628,6 +9756,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -9717,6 +9846,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -9741,7 +9871,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "mixed"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -9755,6 +9887,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Belgium"
   },
   {
@@ -9779,7 +9912,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -9799,6 +9937,7 @@
      "url": "https://www.picklebook.org/a/pbi/events/ULzjHbbLw6KbJvcS/book"
     }
    ],
+   "formatsFrom": "page",
    "countryName": "Ireland"
   },
   {
@@ -9981,7 +10120,14 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -9995,6 +10141,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -10049,6 +10196,7 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:nordic-pickleball-league"
   },
@@ -10147,6 +10295,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
+   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -10171,7 +10320,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -10185,6 +10340,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -10209,7 +10365,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -10223,6 +10382,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -10338,7 +10498,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "senior",
+    "junior"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -10358,6 +10521,8 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
+   "stale": true,
+   "formatsFrom": "page",
    "countryName": "Sweden"
   },
   {
@@ -10382,7 +10547,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -10396,6 +10563,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Spain"
   },
   {
@@ -10661,6 +10829,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -10686,7 +10855,11 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -10700,6 +10873,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -10724,7 +10898,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -10738,6 +10918,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -10762,7 +10943,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -10776,6 +10963,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -10825,6 +11013,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -10883,6 +11072,7 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10955,7 +11145,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -10969,6 +11164,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -11120,7 +11316,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -11134,6 +11332,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": null
   },
   {
@@ -11199,7 +11398,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -11213,6 +11418,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -11329,6 +11535,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -11398,7 +11605,14 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -11412,6 +11626,7 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -11437,7 +11652,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -11451,6 +11671,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -11515,7 +11736,11 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -11529,6 +11754,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "France"
   },
   {
@@ -11553,7 +11779,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -11567,6 +11798,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Malta"
   },
   {
@@ -11591,7 +11823,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -11605,6 +11842,7 @@
     "name": "PickleBook"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
   {
@@ -11941,7 +12179,11 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed",
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -11961,6 +12203,7 @@
      "url": "https://pickleball-malta.com/index.php/event/edinburgh-open-2027/"
     }
    ],
+   "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
   {
@@ -12109,7 +12352,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -12123,6 +12372,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -12374,7 +12624,14 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -12388,6 +12645,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Spain"
   },
   {
@@ -12441,6 +12699,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-seniors/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -12494,6 +12753,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -12546,6 +12806,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -12592,6 +12853,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -12884,7 +13146,13 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
    "dupr": null,
    "registration": {
     "status": "open",
@@ -12898,6 +13166,7 @@
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -13105,7 +13374,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -13119,6 +13390,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": null
   },
   {
@@ -13182,7 +13454,9 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -13196,6 +13470,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": null
   },
   {
@@ -13424,7 +13699,12 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -13438,6 +13718,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "Malta"
   },
   {
@@ -13501,7 +13782,10 @@
    "level": null,
    "courts": null,
    "duprRated": null,
-   "formats": [],
+   "formats": [
+    "doubles",
+    "mixed"
+   ],
    "dupr": null,
    "registration": {
     "status": null,
@@ -13515,6 +13799,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
   {
@@ -13926,7 +14211,12 @@
    ],
    "countryName": "United Kingdom",
    "formats": [
-    "dupr"
+    "dupr",
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior"
    ],
    "dupr": null,
    "registration": {

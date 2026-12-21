@@ -1,48 +1,47 @@
 {
- "generatedAt": "2026-12-21T16:05:43.975Z",
+ "generatedAt": "2026-12-21T20:48:46.285Z",
  "sources": [
   {
    "id": "raqt",
    "name": "RAQT",
    "homepage": "https://raqt.com/en",
    "method": "Server-rendered listing + detail pages (embedded JSON). /bff/ API is robots-disallowed, so not used.",
-   "checkedAt": "2026-12-21T13:11:27.972Z",
-   "status": "ok",
+   "checkedAt": "2026-12-21T20:44:24.707Z",
+   "status": "blocked",
    "count": 26,
-   "limitation": null,
+   "error": "HTTP 403 for https://raqt.com/en",
+   "limitation": "The site's firewall refuses our self-identifying crawler (HTTP 403). We don't disguise the scraper as a browser — this source needs the owner's permission or API access.",
    "lastSuccessAt": "2026-12-21T13:11:27.972Z",
    "log": [
-    "page 1: 12 tournaments",
-    "page 2: 12 tournaments",
-    "page 3: 2 tournaments"
+    "FAILED: HTTP 403 for https://raqt.com/en"
    ],
-   "durationMs": 43524
+   "durationMs": 238
   },
   {
    "id": "rta",
    "name": "RTA Pickleball Tour",
    "homepage": "https://rtapickleballtour.com/",
    "method": "WordPress REST API (post list + images) + rendered event cards for dates/venue. Crawl-delay 10s honoured.",
-   "checkedAt": "2026-12-21T15:38:16.612Z",
+   "checkedAt": "2026-12-21T20:44:24.945Z",
    "status": "ok",
    "count": 24,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T15:38:16.612Z",
+   "lastSuccessAt": "2026-12-21T20:44:24.945Z",
    "log": [
     "44 tournament posts, 3 not marked past, 21 finished tour stops this season"
    ],
-   "durationMs": 10345
+   "durationMs": 13552
   },
   {
    "id": "tournated",
    "name": "Tournated",
    "homepage": "https://tournated.com/tournaments?sport=6",
    "method": "Server-rendered listing per European country (sport=6, pickleball): JSON from the Next.js flight payload. No private API used.",
-   "checkedAt": "2026-12-21T13:12:25.826Z",
+   "checkedAt": "2026-12-21T20:44:38.497Z",
    "status": "ok",
    "count": 13,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:12:25.826Z",
+   "lastSuccessAt": "2026-12-21T20:44:38.497Z",
    "log": [
     "CH: 6 of 6",
     "CZ: 3 of 3",
@@ -51,63 +50,63 @@
     "PL: 1 of 1",
     "13 detail pages read for formats & DUPR"
    ],
-   "durationMs": 107748
+   "durationMs": 105406
   },
   {
    "id": "picklebook",
    "name": "PickleBook",
    "homepage": "https://www.picklebook.org/a/pb/eventlocator",
    "method": "Public GeoJSON behind the Event locator map (path read from /a/pb/eventlocator/map each run). Competitions only.",
-   "checkedAt": "2026-12-21T13:14:13.574Z",
+   "checkedAt": "2026-12-21T20:46:23.903Z",
    "status": "ok",
    "count": 11,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:14:13.574Z",
+   "lastSuccessAt": "2026-12-21T20:46:23.903Z",
    "log": [
     "23 events in feed, 11 competitions, 12 training/social skipped"
    ],
-   "durationMs": 2785
+   "durationMs": 3126
   },
   {
    "id": "pickleballfans",
    "name": "PickleballFans",
    "homepage": "https://pickleballfans.eu/nl/tournaments/",
    "method": "Public list page: the event JSON it embeds (#pbfv2-events-data), plus poster images from the cards. The /wp-json/ API is robots-disallowed and not used.",
-   "checkedAt": "2026-12-21T13:14:16.359Z",
+   "checkedAt": "2026-12-21T20:46:27.029Z",
    "status": "ok",
    "count": 86,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:14:16.359Z",
+   "lastSuccessAt": "2026-12-21T20:46:27.029Z",
    "log": [
     "89 events listed, 86 competitions, 3 trips/social play skipped, 76 posters"
    ],
-   "durationMs": 1375
+   "durationMs": 1297
   },
   {
    "id": "the-app",
    "name": "The APP (Pickleball Global)",
    "homepage": "https://www.theapp.global/tour",
    "method": "The APP's public tour schedule on theapp.global (Webflow cards). European events are picked by the card's own Europe/* time zone. pickleball.global's own tournaments come from the separate Pickleball Global source.",
-   "checkedAt": "2026-12-21T13:14:17.734Z",
+   "checkedAt": "2026-12-21T20:46:28.326Z",
    "status": "ok",
    "count": 1,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:14:17.734Z",
+   "lastSuccessAt": "2026-12-21T20:46:28.326Z",
    "log": [
     "121 events on the schedule, 1 in Europe"
    ],
-   "durationMs": 132
+   "durationMs": 200
   },
   {
    "id": "pickleball-global",
    "name": "Pickleball Global",
    "homepage": "https://pickleball.global/tournaments",
    "method": "Collected with permission from Pickleball Global (granted to EuroPickle's owner, Dec 2026). Its robots.txt only admits Googlebot, so the robots check is skipped for this source only. Data: the JSON list endpoint behind the public /tournaments page, region Europe, this year and next.",
-   "checkedAt": "2026-12-21T13:14:17.866Z",
+   "checkedAt": "2026-12-21T20:46:28.526Z",
    "status": "ok",
    "count": 113,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:14:17.866Z",
+   "lastSuccessAt": "2026-12-21T20:46:28.526Z",
    "log": [
     "2026 page 1: 48 (total 113)",
     "2026 page 2: 48 (total 113)",
@@ -115,81 +114,78 @@
     "2027 page 1: 11 (total 11)",
     "113 European events listed, 113 kept, 11 with divisions read"
    ],
-   "durationMs": 46604
+   "durationMs": 50183
   },
   {
    "id": "pickleballtournaments",
    "name": "PickleballTournaments.com",
    "homepage": "https://pickleballtournaments.com/search?location_type=region&place_keyword=Europe&place_id=ChIJhdqtz4aI7UYRefD8s-aZ73I",
    "method": "Collected with permission from PickleballTournaments.com (go-ahead given to EuroPickle's owner, Dec 2026). Uses the site's own Europe region search (the getTournaments action behind /search) plus the public tournament pages for upcoming events.",
-   "checkedAt": "2026-12-21T13:15:04.470Z",
+   "checkedAt": "2026-12-21T20:47:18.709Z",
    "status": "ok",
    "count": 23,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:04.470Z",
+   "lastSuccessAt": "2026-12-21T20:47:18.709Z",
    "log": [
     "Europe search: 0 upcoming, 23 including this season's past events"
    ],
-   "durationMs": 2204
+   "durationMs": 2073
   },
   {
    "id": "ppa-tour",
    "name": "PPA Tour",
    "homepage": "https://ppatoureurope.com/",
    "method": "Event objects in the public ppatour.com/events page data, European stops only. PPA Spain's five announced, dated stops are added by hand until they are listed.",
-   "checkedAt": "2026-12-21T16:05:32.691Z",
+   "checkedAt": "2026-12-21T20:47:20.782Z",
    "status": "ok",
    "count": 8,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T16:05:32.691Z",
+   "lastSuccessAt": "2026-12-21T20:47:20.782Z",
    "log": [
     "190 events, 3 in Europe"
    ],
-   "durationMs": 390
+   "durationMs": 355
   },
   {
    "id": "pickleball-dach",
    "name": "PickleballDACH",
    "homepage": "https://www.pickleballdach.de/turniere",
    "method": "schema.org SportsEvent JSON-LD on the public tournament page, plus categories and deadline from each tournament card.",
-   "checkedAt": "2026-12-21T13:15:06.989Z",
+   "checkedAt": "2026-12-21T20:47:21.137Z",
    "status": "ok",
    "count": 26,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:06.989Z",
+   "lastSuccessAt": "2026-12-21T20:47:21.137Z",
    "log": [
     "26 events, 26 cards"
    ],
-   "durationMs": 1471
+   "durationMs": 1274
   },
   {
    "id": "pickleball-england",
    "name": "Pickleball England",
    "homepage": "https://www.pickleballengland.org/tournaments/",
    "method": "HTML table parsing (TablePress) of the Tournament & Event Calendar page.",
-   "checkedAt": "2026-12-21T13:15:08.460Z",
-   "status": "error",
+   "checkedAt": "2026-12-21T20:47:22.411Z",
+   "status": "ok",
    "count": 16,
-   "error": "returned 0 tournaments (had 16 last run) — page probably blocked or changed; keeping last good data",
    "limitation": null,
-   "lastSuccessAt": "2026-12-20T10:58:22.624Z",
+   "lastSuccessAt": "2026-12-21T20:47:22.411Z",
    "log": [
-    "0 tables",
-    "no tables in response (12039 bytes, title \"One moment, please...\")",
-    "FAILED: returned 0 tournaments (had 16 last run) — page probably blocked or changed; keeping last good data"
+    "3 tables"
    ],
-   "durationMs": 1402
+   "durationMs": 1607
   },
   {
    "id": "england-league",
    "name": "England Pickleball League",
    "homepage": "https://www.pickleballengland.org/england-pickleball-league/",
    "method": "League links on Pickleball England's EPL page; season dates from the match days each league's PickleBook page states.",
-   "checkedAt": "2026-12-21T14:49:04.207Z",
+   "checkedAt": "2026-12-21T20:47:24.018Z",
    "status": "ok",
    "count": 6,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T14:49:04.207Z",
+   "lastSuccessAt": "2026-12-21T20:47:24.018Z",
    "log": [
     "15 leagues linked",
     "North West Pickleball League 2026/27: no season dates stated, skipped",
@@ -202,92 +198,97 @@
     "South East Pickleball League (SEPL) 2026/27: no season dates stated, skipped",
     "Kent and East Sussex PL (KESPL) 2026/27: no season dates stated, skipped"
    ],
-   "durationMs": 21749
+   "durationMs": 22351
   },
   {
    "id": "pickleball-scotland",
    "name": "Pickleball Scotland",
    "homepage": "https://www.pickleballscotland.org/regional-club-events",
    "method": "Public sitemap of event posts + each post page (Start/Finish/Venue fields). The WordPress API is robots-disallowed and not used.",
-   "checkedAt": "2026-12-21T13:15:09.862Z",
-   "status": "error",
+   "checkedAt": "2026-12-21T20:47:46.369Z",
+   "status": "ok",
    "count": 14,
-   "error": "returned 0 tournaments (had 14 last run) — page probably blocked or changed; keeping last good data",
    "limitation": null,
-   "lastSuccessAt": "2026-12-20T10:58:24.660Z",
+   "lastSuccessAt": "2026-12-21T20:47:46.369Z",
    "log": [
-    "0 event posts in sitemap, 0 updated in the last ~13 months",
-    "FAILED: returned 0 tournaments (had 14 last run) — page probably blocked or changed; keeping last good data"
+    "16 event posts in sitemap, 15 updated in the last ~13 months",
+    "no stated date in \"ELPC 2nd Open Mixed Doubles\" — skipped"
    ],
-   "durationMs": 1058
+   "durationMs": 25353
   },
   {
    "id": "dpv",
    "name": "Deutscher Pickleball Verband",
    "homepage": "https://deutscher-pickleball-verband.de/events/",
    "method": "Official REST API (The Events Calendar: /wp-json/tribe/events/v1/events).",
-   "checkedAt": "2026-12-21T13:15:10.920Z",
+   "checkedAt": "2026-12-21T20:48:11.722Z",
    "status": "ok",
    "count": 1,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:10.920Z",
+   "lastSuccessAt": "2026-12-21T20:48:11.722Z",
    "log": [
     "page 1: 1 events (total 1)"
    ],
-   "durationMs": 3093
+   "durationMs": 6934
   },
   {
    "id": "pickleball-ireland",
    "name": "Pickleball Ireland",
    "homepage": "https://www.pickleballireland.ie/events/",
    "method": "Official REST API (The Events Calendar: /wp-json/tribe/events/v1/events).",
-   "checkedAt": "2026-12-21T13:15:14.013Z",
+   "checkedAt": "2026-12-21T20:48:18.656Z",
    "status": "ok",
    "count": 1,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:14.013Z",
+   "lastSuccessAt": "2026-12-21T20:48:18.656Z",
    "log": [
     "page 1: 1 events (total 1)"
    ],
-   "durationMs": 1606
+   "durationMs": 1352
   },
   {
    "id": "pickleball-malta",
    "name": "Pickleball Malta",
    "homepage": "https://pickleball-malta.com/index.php/events/",
    "method": "Official REST API (The Events Calendar: /wp-json/tribe/events/v1/events). Clinics, schools and festivals are filtered out.",
-   "checkedAt": "2026-12-21T13:15:15.619Z",
-   "status": "error",
+   "checkedAt": "2026-12-21T20:48:20.008Z",
+   "status": "ok",
    "count": 9,
-   "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
    "limitation": null,
-   "lastSuccessAt": "2026-12-20T10:59:06.136Z",
+   "lastSuccessAt": "2026-12-21T20:48:20.008Z",
    "log": [
-    "FAILED: Unexpected token '<', \"<html><hea\"... is not valid JSON"
+    "page 1: 16 events (total 16)",
+    "skipped non-competition \"PICKLEBALL HUB EASTER SOCIAL – MARCH 2027\"",
+    "skipped non-competition \"STEFFI’S PICKLEBALL SCHOOL – COSTA DEL SOL – APRIL 2027\"",
+    "skipped non-competition \"MALTA PICKLEBALL AT THE VEGAN FEST – MAY 2027\"",
+    "skipped non-competition \"PICKLEBALL HUB CHARITY SOCIAL – MAY 2027\"",
+    "skipped non-competition \"STEFFI’S PICKLEBALL SCHOOL – ATHENS RIVIERA – JUNE 2027\"",
+    "skipped non-competition \"PICKLEBALL HUB SUMMER SOCIAL – JULY 2027\"",
+    "skipped non-competition \"PICKLEBALL HUB – CHRISTMAS SOCIAL – DECEMBER 2027\""
    ],
-   "durationMs": 10193
+   "durationMs": 1675
   },
   {
    "id": "swiss-pickleball",
    "name": "Swiss Pickleball Association",
    "homepage": "https://pickleballverband.ch/",
    "method": "Official REST API (The Events Calendar: /wp-json/tribe/events/v1/events). Most Swiss tournaments are published on Tournated, which is collected separately.",
-   "checkedAt": "2026-12-21T13:15:25.812Z",
+   "checkedAt": "2026-12-21T20:48:21.683Z",
    "status": "empty",
    "count": 0,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:25.812Z",
+   "lastSuccessAt": "2026-12-21T20:48:21.683Z",
    "log": [
     "page 1: 0 events (total 0)"
    ],
-   "durationMs": 2416
+   "durationMs": 1886
   },
   {
    "id": "pickleball-serbia",
    "name": "Pickleball Serbia",
    "homepage": "https://pickleballserbia.org/events-page/",
    "method": "Official REST API (The Events Calendar: /wp-json/tribe/events/v1/events).",
-   "checkedAt": "2026-12-21T13:15:28.228Z",
+   "checkedAt": "2026-12-21T20:48:23.569Z",
    "status": "error",
    "count": 0,
    "error": "fetch failed",
@@ -296,103 +297,102 @@
    "log": [
     "FAILED: fetch failed"
    ],
-   "durationMs": 9205
+   "durationMs": 9340
   },
   {
    "id": "tennis-dk",
    "name": "Dansk Tennis Forbund – Pickleball Tour",
    "homepage": "https://tennis.dk/pickleball-tour/",
    "method": "HTML parsing of the tour list (WordPress page). Linked tournamentsoftware pages are behind a cookie wall and not scraped; single events are added by hand on request.",
-   "checkedAt": "2026-12-21T13:15:37.433Z",
+   "checkedAt": "2026-12-21T20:48:32.909Z",
    "status": "ok",
    "count": 7,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:37.433Z",
+   "lastSuccessAt": "2026-12-21T20:48:32.909Z",
    "log": [
     "6 events across 1 season list(s)"
    ],
-   "durationMs": 1441
+   "durationMs": 452
   },
   {
    "id": "nordic-pb-league",
    "name": "Nordic Pickleball League",
    "homepage": "https://www.nordicpbleague.com/#tour",
    "method": "Static HTML parsing of the tour timeline section.",
-   "checkedAt": "2026-12-21T13:15:38.874Z",
+   "checkedAt": "2026-12-21T20:48:33.361Z",
    "status": "ok",
    "count": 6,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:38.874Z",
+   "lastSuccessAt": "2026-12-21T20:48:33.361Z",
    "log": [
     "7 tour cards"
    ],
-   "durationMs": 916
+   "durationMs": 604
   },
   {
    "id": "epf",
    "name": "European Pickleball Federation",
    "homepage": "https://europeanpickleballfederation.org/tournaments/",
    "method": "Official REST API (The Events Calendar: /wp-json/tribe/events/v1/events). The calendar has not been updated since 2024.",
-   "checkedAt": "2026-12-21T13:15:39.790Z",
-   "status": "error",
+   "checkedAt": "2026-12-21T20:48:33.965Z",
+   "status": "empty",
    "count": 0,
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
    "limitation": null,
-   "lastSuccessAt": "2026-12-20T10:59:14.765Z",
+   "lastSuccessAt": "2026-12-21T20:48:33.965Z",
    "log": [
-    "FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    "page 1: 0 events (total 0)"
    ],
-   "durationMs": 10570
+   "durationMs": 1658
   },
   {
    "id": "pickleball-austria",
    "name": "Pickleball Austria",
    "homepage": "https://www.playpickleball.at/upcoming-events/",
    "method": "None yet — investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.360Z",
+   "checkedAt": "2026-12-21T20:48:35.623Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Uses The Events Calendar, but its REST API is disabled and the iCal feed returns no events; the list is rendered client-side. Needs a browser-based adapter or a feed from the federation.",
-   "lastSuccessAt": "2026-12-21T13:15:50.360Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.623Z",
    "log": [],
-   "durationMs": 1
+   "durationMs": 2
   },
   {
    "id": "pickleball-france",
    "name": "Pickleball France",
    "homepage": "https://www.pickleballfrance.org/page/2656197-les-tournois",
    "method": "None. Investigated twice on 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.361Z",
+   "checkedAt": "2026-12-21T20:48:35.625Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Single-page JavaScript app on the \"What The Web\" builder: every URL, even sitemap.xml, returns the same empty 6 KB shell, and the tournaments are fetched in the browser from the builder's undocumented internal API (api.whattheweb.org), which we do not reverse-engineer. Re-checked 17 Dec 2026. French tournaments (FFT K25/K100/K250 circuit) are covered through PickleballFans.",
-   "lastSuccessAt": "2026-12-21T13:15:50.361Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.625Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 1
   },
   {
    "id": "pickleball-sweden",
    "name": "Svenska Pickleballförbundet",
    "homepage": "https://www.pickleballsweden.org/t%C3%A4vlingskalendern",
    "method": "None — covered via RAQT.",
-   "checkedAt": "2026-12-21T13:15:50.361Z",
+   "checkedAt": "2026-12-21T20:48:35.626Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Wix page whose calendar is rendered client-side. The Swedish Pickleball Tour itself is published on RAQT, which is collected.",
-   "lastSuccessAt": "2026-12-21T13:15:50.361Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.626Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 2
   },
   {
    "id": "slovak-pickleball",
    "name": "Slovak Pickleball",
    "homepage": "https://www.slovakpickleball.com/kalend%C3%A1r",
    "method": "None yet — investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.361Z",
+   "checkedAt": "2026-12-21T20:48:35.628Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Wix page whose calendar is rendered client-side; the HTML contains no dated events.",
-   "lastSuccessAt": "2026-12-21T13:15:50.361Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.628Z",
    "log": [],
    "durationMs": 1
   },
@@ -401,11 +401,11 @@
    "name": "Georgian Pickleball Federation",
    "homepage": "https://www.georgianpickleballfederation.org/upcoming-events",
    "method": "None yet — investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.362Z",
+   "checkedAt": "2026-12-21T20:48:35.629Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Small static Squarespace page with no upcoming events at the time of checking (last listed: Tbilisi Open, June 2026). Not worth a parser until it lists more.",
-   "lastSuccessAt": "2026-12-21T13:15:50.362Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.629Z",
    "log": [],
    "durationMs": 0
   },
@@ -414,37 +414,37 @@
    "name": "Pickleball Holland / KNLTB",
    "homepage": "https://www.nlpickleball.nl/evenementen",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.362Z",
+   "checkedAt": "2026-12-21T20:48:35.629Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Pickleball Holland's \"Alle toernooien\" page only links elsewhere. The KNLTB calendar loads from /api/, which robots.txt disallows, and entries live on mijnknltb.toernooi.nl (tournamentsoftware, cookie-walled). Dutch tournaments are covered through PickleballFans and PickleBook.",
-   "lastSuccessAt": "2026-12-21T13:15:50.362Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.629Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 1
   },
   {
    "id": "pickleball-belgium",
    "name": "Pickleball Belgium",
    "homepage": "https://www.pickleballbelgium.be/toernooien/",
    "method": "None needed. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.362Z",
+   "checkedAt": "2026-12-21T20:48:35.630Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "The federation has no calendar of its own; it links to Pickleball Global and PickleballFans. PickleballFans is collected.",
-   "lastSuccessAt": "2026-12-21T13:15:50.362Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.630Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 1
   },
   {
    "id": "pickleball-norge",
    "name": "Pickleball Norge",
    "homepage": "https://www.pickleballnorge.com/",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.362Z",
+   "checkedAt": "2026-12-21T20:48:35.631Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Squarespace site with no tournament calendar (news and places to play only). Norwegian events come through the Nordic Pickleball League and RAQT.",
-   "lastSuccessAt": "2026-12-21T13:15:50.362Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.631Z",
    "log": [],
    "durationMs": 0
   },
@@ -453,11 +453,11 @@
    "name": "Pickleball Suomi",
    "homepage": "https://pbsuomi.fi/",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.362Z",
+   "checkedAt": "2026-12-21T20:48:35.631Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "The domain pbsuomi.fi now serves casino affiliate content, not the federation. Finnish tournaments are covered through Tournated.",
-   "lastSuccessAt": "2026-12-21T13:15:50.362Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.631Z",
    "log": [],
    "durationMs": 1
   },
@@ -466,24 +466,24 @@
    "name": "AP Pickle (Portugal)",
    "homepage": "https://appickle.org",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.363Z",
+   "checkedAt": "2026-12-21T20:48:35.632Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "appickle.org redirects to an unrelated gambling site, so the federation site is gone or hijacked. No Portuguese source found yet.",
-   "lastSuccessAt": "2026-12-21T13:15:50.363Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.632Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 1
   },
   {
    "id": "fitp-pickleball",
    "name": "FITP Pickleball (Italy)",
    "homepage": "https://www.fitp.it/pickleball/",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.363Z",
+   "checkedAt": "2026-12-21T20:48:35.633Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "The pickleball section answers 403 to our crawler. Italian tournaments are covered through RAQT and PickleballFans.",
-   "lastSuccessAt": "2026-12-21T13:15:50.363Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.633Z",
    "log": [],
    "durationMs": 0
   },
@@ -492,11 +492,11 @@
    "name": "Pickleball Croatia",
    "homepage": "https://pickleballcroatia.com/",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.364Z",
+   "checkedAt": "2026-12-21T20:48:35.634Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Blog-style site (coaching articles) with no tournament calendar.",
-   "lastSuccessAt": "2026-12-21T13:15:50.364Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.634Z",
    "log": [],
    "durationMs": 0
   },
@@ -505,24 +505,24 @@
    "name": "Pickleball Hungary",
    "homepage": "https://pickleball.hu/versenykiirasok/",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.364Z",
+   "checkedAt": "2026-12-21T20:48:35.634Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Only 2024 competition PDFs on the public site. The competition portal (portal.pickleball.hu) requires sign-in and is fully robots-disallowed.",
-   "lastSuccessAt": "2026-12-21T13:15:50.364Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.634Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 1
   },
   {
    "id": "czech-pickleball",
    "name": "Czech Pickleball Association",
    "homepage": "https://piklebal.cz/category/akce/",
    "method": "None needed. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.364Z",
+   "checkedAt": "2026-12-21T20:48:35.635Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Events are announced as news posts. The association publishes its tournaments on Tournated, which is collected.",
-   "lastSuccessAt": "2026-12-21T13:15:50.364Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.635Z",
    "log": [],
    "durationMs": 0
   },
@@ -531,11 +531,11 @@
    "name": "Pickleball Wales",
    "homepage": "https://www.pickleballwales.org/",
    "method": "None needed. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.364Z",
+   "checkedAt": "2026-12-21T20:48:35.635Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "No calendar on the site; Welsh events are listed on PickleBook, which is collected.",
-   "lastSuccessAt": "2026-12-21T13:15:50.364Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.635Z",
    "log": [],
    "durationMs": 1
   },
@@ -544,26 +544,26 @@
    "name": "Pickleball Türkiye",
    "homepage": "https://pickleballturkiye.com/etkinlikler-ve-turnuvalar/",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.365Z",
+   "checkedAt": "2026-12-21T20:48:35.636Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "The \"Etkinlikler ve Turnuvalar\" page only lists news reports about past events, with no upcoming calendar.",
-   "lastSuccessAt": "2026-12-21T13:15:50.365Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.636Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 1
   },
   {
    "id": "danske-pickleballers",
    "name": "Danske Pickleballers (Copenhagen)",
    "homepage": "https://danskepickleballers.dk/events/",
    "method": "None. Investigated 17 Dec 2026.",
-   "checkedAt": "2026-12-21T13:15:50.365Z",
+   "checkedAt": "2026-12-21T20:48:35.637Z",
    "status": "unsupported",
    "count": 0,
    "limitation": "Club site with a weekly training/play schedule only. Its \"Find upcoming tournaments\" button goes to Holdsport, where activities are only visible after logging in, so they cannot be collected. Danish tournaments are covered through DTF, RAQT and the Nordic Pickleball League.",
-   "lastSuccessAt": "2026-12-21T13:15:50.365Z",
+   "lastSuccessAt": "2026-12-21T20:48:35.637Z",
    "log": [],
-   "durationMs": 0
+   "durationMs": 1
   }
  ],
  "candidates": []
