@@ -48,7 +48,7 @@ const STR = {
     noMatch: 'No tournaments match', tryOther: 'Try another country or month, or include past events.', clear: 'Clear filters',
     nTournaments: (n) => `${n} tournament${n > 1 ? 's' : ''}`, more: '+{n} more', prevMonth: 'Previous month with tournaments', nextMonth: 'Next month with tournaments',
     noDated: 'No tournaments with confirmed dates this month.', tbcMonth: 'This month, dates to be confirmed', locTbc: 'Location TBC',
-    mapFail: 'The map library could not load (offline?).', onMap: '{n} on the map', noLoc: '{n} without a published location', details: 'Details', legendT: 'Tournament', legendOpen: 'Registration open',
+    mapFail: 'The map library could not load (offline?).', onMap: '{n} on the map', noLoc: '{n} without a published location', details: 'Details',
     dCountry: 'Country', dLocation: 'Location', dTour: 'Tour', dOrganizer: 'Organizer', dOpens: 'Registration opens', dDeadline: 'Registration deadline', dSource: 'Source',
     register: 'Register', viewT: 'View tournament', onRaqt: ' on RAQT', alsoListed: 'Also listed on', stale: 'This source could not be refreshed on the last update; details may be out of date.',
     sLead: 'Each source has its own adapter. We prefer official APIs, respect robots.txt and rate limits, and never invent missing details — empty fields are simply hidden. Updated {d}.',
@@ -82,7 +82,7 @@ const STR = {
     noMatch: 'Ingen turneringer passer', tryOther: 'Prøv et andet land eller en anden måned, eller vis afsluttede turneringer.', clear: 'Ryd filtre',
     nTournaments: (n) => `${n} ${n > 1 ? 'turneringer' : 'turnering'}`, more: '+{n} flere', prevMonth: 'Forrige måned med turneringer', nextMonth: 'Næste måned med turneringer',
     noDated: 'Ingen turneringer med bekræftede datoer denne måned.', tbcMonth: 'Denne måned, datoer følger', locTbc: 'Sted følger',
-    mapFail: 'Kortet kunne ikke indlæses (offline?).', onMap: '{n} på kortet', noLoc: '{n} uden offentliggjort sted', details: 'Detaljer', legendT: 'Turnering', legendOpen: 'Tilmelding åben',
+    mapFail: 'Kortet kunne ikke indlæses (offline?).', onMap: '{n} på kortet', noLoc: '{n} uden offentliggjort sted', details: 'Detaljer',
     dCountry: 'Land', dLocation: 'Sted', dTour: 'Tour', dOrganizer: 'Arrangør', dOpens: 'Tilmelding åbner', dDeadline: 'Tilmeldingsfrist', dSource: 'Kilde',
     register: 'Tilmeld dig', viewT: 'Se turneringen', onRaqt: ' på RAQT', alsoListed: 'Også opslået på', stale: 'Kilden kunne ikke opdateres ved sidste opdatering, så oplysningerne kan være forældede.',
     sLead: 'Hver kilde har sin egen adapter. Vi foretrækker officielle API’er, respekterer robots.txt og rate limits og opfinder aldrig manglende oplysninger — tomme felter skjules. Opdateret {d}.',
@@ -512,9 +512,9 @@ function renderCalendar(items) {
 const TILE_URL = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}';
 const TILE_ATTR = 'Tiles &copy; Esri — Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
 
-let map, layer, legendEl;
+let map, layer;
 function pinIcon(t) {
-  return L.divIcon({ className: '', html: `<div class="pin ${regState(t) === 'open' ? 'is-open' : ''}"></div>`, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
+  return L.divIcon({ className: '', html: `<div class="pin"></div>`, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
 }
 
 function renderMap(items) {
@@ -527,15 +527,7 @@ function renderMap(items) {
     map = L.map('map', { scrollWheelZoom: true, zoomControl: true, zoomSnap: 0.25, zoomDelta: 0.5 }).setView([50.5, 10], 4);
     L.tileLayer(TILE_URL, { maxZoom: 16, attribution: TILE_ATTR }).addTo(map);
     layer = L.layerGroup().addTo(map);
-    const legend = L.control({ position: 'topright' });
-    legend.onAdd = () => {
-      legendEl = L.DomUtil.create('div', 'legend');
-      L.DomEvent.disableClickPropagation(legendEl);
-      return legendEl;
-    };
-    legend.addTo(map);
   }
-  legendEl.innerHTML = `<span><i class="legend__pin"></i>${esc(tr('legendT'))}</span><span><i class="legend__pin is-open"></i>${esc(tr('legendOpen'))}</span>`;
   layer.clearLayers();
   const located = items.filter((t) => t.lat != null);
   const unlocated = items.filter((t) => t.lat == null);
