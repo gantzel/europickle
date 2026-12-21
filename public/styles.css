@@ -259,9 +259,15 @@ a { color: inherit; }
 @keyframes up { from { transform: translateY(40px); opacity: 0; } }
 @keyframes slide { from { transform: translateX(40px); opacity: 0; } }
 
-.d__hero { position: relative; aspect-ratio: 16 / 9; background: #e9e7df; margin-top: -50px; }
-.d__hero img { width: 100%; height: 100%; object-fit: cover; }
-.d__hero.is-logo img { object-fit: contain; padding: 24px; background: #fff; }
+/* In the detail sheet the close button sits over the picture and takes no room of its own. */
+#detail .sheet__close { display: block; float: none; margin: 12px 12px -50px auto; }
+.d__hero { position: relative; aspect-ratio: 16 / 9; background: #e9e7df; }
+.d__hero .art { width: 100%; height: 100%; }
+/* Pictures keep their own proportions: full width, capped in height; any space left shows a quiet backdrop. */
+.d__hero:has(img) { aspect-ratio: auto; background: #1b2638; }
+.d__hero img { display: block; margin: 0 auto; width: 100%; height: auto; max-height: min(62vh, 560px); object-fit: contain; }
+.d__hero.is-logo { background: #fff; }
+.d__hero.is-logo img { max-height: 260px; padding: 24px; }
 .d__body { padding: 20px 22px 28px; }
 .d__badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .d__title { margin: 0 0 6px; font: 800 28px/1.08 var(--display); letter-spacing: -0.02em; }
