@@ -14,6 +14,7 @@ import { EUROPE, clean } from './lib/util.mjs';
 import { deriveFormats, mergeFormats } from './lib/formats.mjs';
 import { buildTours } from './lib/tours.mjs';
 import { enrichFormatsFromPages } from './lib/detail-formats.mjs';
+import { addTourColors } from './lib/image-color.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'public', 'data');
@@ -257,6 +258,7 @@ for (const t of merged) {
 }
 merged.sort((a, b) => a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));
 const tours = await buildTours(merged, (c) => EUROPE[c] ?? c);
+await addTourColors(tours, { cachePath: join(ROOT, 'scraper', 'cache', 'tour-colors.json'), log: console.log });
 console.log(`\n▶ Tours: ${tours.map((t) => `${t.name} (${t.stops.length})`).join(', ')}`);
 
 await mkdir(OUT_DIR, { recursive: true });

@@ -583,6 +583,16 @@ function renderList(items) {
 
 // ---------- calendar view ----------
 
+/** On the Tours page, a stop's entry takes its tour's colour (from the tour's graphic); light colours get dark text. */
+function evColor(t) {
+  const tour = kindOf(t) === 'tour' ? t : state.kind === 'tour' && t.tourId ? byId(t.tourId) : null;
+  const c = tour?.color;
+  if (!/^#[0-9a-f]{6}$/i.test(c || '')) return '';
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+  const light = 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.3;
+  return ` style="background:${c};color:${light ? 'var(--ink)' : '#fff'}"`;
+}
+
 function renderCalendar(items) {
   const el = $('#view-calendar');
   const dated = items.filter((t) => t.datePrecision === 'day');
@@ -617,7 +627,7 @@ function renderCalendar(items) {
         ${shown
           .map((t) => {
             const cont = t.startDate !== day && !isMon;
-            return `<button class="cal__ev ${cont ? 'is-cont' : ''} ${regState(t) === 'open' ? 'is-open' : ''}" data-id="${esc(t.id)}" title="${esc(t.name)}">${cont ? '↳ ' : ''}${esc(t.name)}</button>`;
+            return `<button class="cal__ev ${cont ? 'is-cont' : ''} ${regState(t) === 'open' ? 'is-open' : ''}"${evColor(t)} data-id="${esc(t.id)}" title="${esc(t.name)}">${cont ? '↳ ' : ''}${esc(t.name)}</button>`;
           })
           .join('')}
         ${evs.length > 3 ? `<span class="cal__more">${tr('more', { n: evs.length - 3 })}</span>` : ''}

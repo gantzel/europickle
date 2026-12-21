@@ -94,7 +94,7 @@ export async function robotsAllows(url) {
 }
 
 /**
- * fetch wrapper. Options: { as: 'text'|'json', headers, retries, ignoreRobots, method, body }
+ * fetch wrapper. Options: { as: 'text'|'json'|'buffer', headers, retries, ignoreRobots, method, body }
  * `ignoreRobots` exists ONLY for (a) third-party services we use by their own
  * published policy (e.g. the Nominatim geocoder) and (b) sources whose owner has
  * given the hub's owner explicit permission. Such an adapter must say so in its
@@ -125,7 +125,7 @@ export async function get(url, { as = 'text', headers = {}, retries = 2, ignoreR
         err.status = res.status;
         throw err;
       }
-      return as === 'json' ? await res.json() : await res.text();
+      return as === 'json' ? await res.json() : as === 'buffer' ? Buffer.from(await res.arrayBuffer()) : await res.text();
     } catch (err) {
       lastErr = err;
       if (err.status && err.status < 500) break; // 4xx: don't retry
