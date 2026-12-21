@@ -7,8 +7,9 @@
 // two-letter state; European ones the country name. robots.txt allows /events/.
 // Registration runs on PickleballTournaments.com, so these usually merge with that source.
 //
-// PPA Spain was announced as seven stops, but only the dates of the first and the last
-// were given. The last one is added by hand below until PPA lists it itself.
+// PPA Spain was announced as seven stops. ppatour.com gives dates only for the first and
+// last; PPA's news site pickleball.com also dates four more (cities still TBA). Those five
+// are added by hand below and each drops out once PPA lists a stop on the same dates.
 
 import { get } from '../lib/http.mjs';
 import { countryCode, isEuropean } from '../lib/util.mjs';
@@ -16,7 +17,63 @@ import { countryCode, isEuropean } from '../lib/util.mjs';
 const PAGE = 'https://www.ppatour.com/events/';
 const ANNOUNCEMENT = 'https://www.ppatour.com/ppa-tour-announces-ppa-spain-international-expansion/';
 
+const PPA_NEWS = 'https://pickleball.com/news/professional-pickleball-association-announces-ppa-spain';
+const DIVISIONS = [{ name: 'Singles' }, { name: 'Doubles' }, { name: 'Mixed doubles' }, { name: '50+' }, { name: 'Junior' }];
+
 const BY_HAND = [
+  {
+    sourceId: 'ppa-spain-125-2027-01-27',
+    name: 'PPA Spain 125',
+    url: PPA_NEWS,
+    startDate: '2027-01-27',
+    endDate: '2027-01-31',
+    country: 'ES',
+    organizer: 'PPA Tour Europe',
+    tour: 'PPA Tour Europe',
+    level: 'PPA125',
+    note: 'City, venue and registration to be announced',
+    classes: DIVISIONS,
+  },
+  {
+    sourceId: 'ppa-spain-250-2027-02-24',
+    name: 'PPA Spain 250',
+    url: PPA_NEWS,
+    startDate: '2027-02-24',
+    endDate: '2027-02-28',
+    country: 'ES',
+    organizer: 'PPA Tour Europe',
+    tour: 'PPA Tour Europe',
+    level: 'PPA250',
+    note: 'City, venue and registration to be announced',
+    classes: DIVISIONS,
+  },
+  {
+    sourceId: 'ppa-spain-500-2027-03-17',
+    name: 'PPA Spain 500',
+    url: PPA_NEWS,
+    startDate: '2027-03-17',
+    endDate: '2027-03-21',
+    country: 'ES',
+    organizer: 'PPA Tour Europe',
+    tour: 'PPA Tour Europe',
+    level: 'PPA500',
+    note: 'City, venue and registration to be announced',
+    classes: DIVISIONS,
+  },
+  {
+    sourceId: 'ppa-spain-250-2027-04-21',
+    name: 'PPA Spain 250',
+    url: PPA_NEWS,
+    startDate: '2027-04-21',
+    endDate: '2027-04-25',
+    country: 'ES',
+    organizer: 'PPA Tour Europe',
+    tour: 'PPA Tour Europe',
+    level: 'PPA250',
+    note: 'City, venue and registration to be announced',
+    classes: DIVISIONS,
+  },
+
   {
     sourceId: 'ppa-spain-500-barcelona-2027',
     name: 'PPA Spain 500 Barcelona',
@@ -29,7 +86,7 @@ const BY_HAND = [
     tour: 'PPA Tour Europe',
     level: 'PPA500',
     note: 'Venue and registration to be announced',
-    classes: [{ name: 'Singles' }, { name: 'Doubles' }, { name: 'Mixed doubles' }, { name: '50+' }, { name: 'Junior' }],
+    classes: DIVISIONS,
   },
 ];
 
@@ -56,7 +113,7 @@ export default {
   id: 'ppa-tour',
   name: 'PPA Tour',
   homepage: 'https://ppatoureurope.com/',
-  method: "Event objects in the public ppatour.com/events page data, European stops only. PPA Spain's announced final stop is added by hand until it is listed.",
+  method: "Event objects in the public ppatour.com/events page data, European stops only. PPA Spain's five announced, dated stops are added by hand until they are listed.",
 
   async fetch({ log }) {
     const all = events(await get(PAGE));
@@ -83,7 +140,7 @@ export default {
     }
     log(`${all.length} events, ${out.length} in Europe`);
     // Drop the hand-made entry as soon as PPA lists a Barcelona stop on the same dates.
-    const listed = (t) => out.some((e) => e.startDate === t.startDate && e.city === t.city);
+    const listed = (t) => out.some((e) => e.startDate === t.startDate && e.country === t.country);
     return { tournaments: [...out, ...BY_HAND.filter((t) => !listed(t))] };
   },
 };

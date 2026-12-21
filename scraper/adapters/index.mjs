@@ -18,6 +18,7 @@ import raqt from './raqt.mjs';
 import rta from './rta.mjs';
 import tournated from './tournated.mjs';
 import picklebook from './picklebook.mjs';
+import englandLeague from './england-league.mjs';
 import pickleballEngland from './pickleball-england.mjs';
 import scotland from './pickleball-scotland.mjs';
 import { epf, ireland, malta, switzerland, serbia, germany } from './tribe-events.mjs';
@@ -48,6 +49,7 @@ export default [
   pickleballDach, // curated DACH list: after the platforms, so their own records win
   // national federations
   pickleballEngland,
+  englandLeague,
   scotland,
   germany,
   ireland,

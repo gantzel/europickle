@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T13:15:50.467Z",
+ "generatedAt": "2026-12-21T14:49:26.009Z",
  "sources": [
   {
    "id": "raqt",
@@ -136,16 +136,16 @@
    "id": "ppa-tour",
    "name": "PPA Tour",
    "homepage": "https://ppatoureurope.com/",
-   "method": "Event objects in the public ppatour.com/events page data, European stops only. PPA Spain's announced final stop is added by hand until it is listed.",
-   "checkedAt": "2026-12-21T13:15:06.674Z",
+   "method": "Event objects in the public ppatour.com/events page data, European stops only. PPA Spain's five announced, dated stops are added by hand until they are listed.",
+   "checkedAt": "2026-12-21T14:49:03.855Z",
    "status": "ok",
-   "count": 4,
+   "count": 8,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:15:06.674Z",
+   "lastSuccessAt": "2026-12-21T14:49:03.855Z",
    "log": [
     "190 events, 3 in Europe"
    ],
-   "durationMs": 315
+   "durationMs": 351
   },
   {
    "id": "pickleball-dach",
@@ -179,6 +179,30 @@
     "FAILED: returned 0 tournaments (had 16 last run) — page probably blocked or changed; keeping last good data"
    ],
    "durationMs": 1402
+  },
+  {
+   "id": "england-league",
+   "name": "England Pickleball League",
+   "homepage": "https://www.pickleballengland.org/england-pickleball-league/",
+   "method": "League links on Pickleball England's EPL page; season dates from the match days each league's PickleBook page states.",
+   "checkedAt": "2026-12-21T14:49:04.207Z",
+   "status": "ok",
+   "count": 6,
+   "limitation": null,
+   "lastSuccessAt": "2026-12-21T14:49:04.207Z",
+   "log": [
+    "15 leagues linked",
+    "North West Pickleball League 2026/27: no season dates stated, skipped",
+    "Viking PL 2026/27: no season dates stated, skipped",
+    "White Rose PL 2026/27: no season dates stated, skipped",
+    "South Yorkshire PL 2026/27: no season dates stated, skipped",
+    "Derbyshire PL (DPL) 2026/27: no season dates stated, skipped",
+    "Lincolnshire and Surrounding Borders PL (LSBPL): no season dates stated, skipped",
+    "East Anglian PL (EAPL) 2026/27: no season dates stated, skipped",
+    "South East Pickleball League (SEPL) 2026/27: no season dates stated, skipped",
+    "Kent and East Sussex PL (KESPL) 2026/27: no season dates stated, skipped"
+   ],
+   "durationMs": 21749
   },
   {
    "id": "pickleball-scotland",

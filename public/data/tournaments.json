@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T13:15:50.465Z",
- "count": 301,
+ "generatedAt": "2026-12-21T14:49:26.006Z",
+ "count": 311,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -38,7 +38,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1119,7 +1118,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1433,7 +1431,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1630,7 +1627,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2133,7 +2129,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2604,7 +2599,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -3934,7 +3928,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4054,6 +4047,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Germany"
+  },
+  {
+   "id": "england-league:Ne3hOAyryPt6nSNH",
+   "kind": "league",
+   "name": "WMPL 2026/27",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-09-12",
+   "endDate": "2027-07-03",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "GB",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball England",
+   "tour": "England Pickleball League",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbe/leagues/Ne3hOAyryPt6nSNH",
+   "source": {
+    "id": "england-league",
+    "name": "England Pickleball League"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
   },
   {
    "id": "pickleball-global:2418",
@@ -4208,6 +4239,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
+  },
+  {
+   "id": "england-league:WtZp8gI7GyuA6xFN",
+   "kind": "league",
+   "name": "South East - North PL (SENPL) 2026/27",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-09-20",
+   "endDate": "2027-05-16",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "GB",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball England",
+   "tour": "England Pickleball League",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbe/leagues/WtZp8gI7GyuA6xFN",
+   "source": {
+    "id": "england-league",
+    "name": "England Pickleball League"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
   },
   {
    "id": "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
@@ -4403,7 +4472,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4640,7 +4708,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4758,6 +4825,44 @@
    "countryName": "Italy"
   },
   {
+   "id": "england-league:1xSAwEVA2r8WRjXy",
+   "kind": "league",
+   "name": "SWPL East 2026/27",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-10-18",
+   "endDate": "2027-07-10",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "GB",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball England",
+   "tour": "England Pickleball League",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbe/leagues/1xSAwEVA2r8WRjXy",
+   "source": {
+    "id": "england-league",
+    "name": "England Pickleball League"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
+  },
+  {
    "id": "pickleball-global:2495",
    "kind": "tournament",
    "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT - STOURBRIDGE",
@@ -4796,6 +4901,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Italy"
+  },
+  {
+   "id": "england-league:txh7cA1OmmuQMqXn",
+   "kind": "league",
+   "name": "Essex Team PL (ETPL) 2026/27",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-10-25",
+   "endDate": "2027-05-23",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "GB",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball England",
+   "tour": "England Pickleball League",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbe/leagues/txh7cA1OmmuQMqXn",
+   "source": {
+    "id": "england-league",
+    "name": "England Pickleball League"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
   },
   {
    "id": "raqt:832",
@@ -5150,6 +5293,44 @@
    "countryName": "Italy"
   },
   {
+   "id": "england-league:VoThpofyLKNaz7Rl",
+   "kind": "league",
+   "name": "SWPL West 2026/27",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2026-11-22",
+   "endDate": "2027-05-16",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "GB",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball England",
+   "tour": "England Pickleball League",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbe/leagues/VoThpofyLKNaz7Rl",
+   "source": {
+    "id": "england-league",
+    "name": "England Pickleball League"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
+  },
+  {
    "id": "pickleball-global:2528",
    "kind": "tournament",
    "name": "WPC GERMANY - HANNOVER OPEN",
@@ -5301,7 +5482,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -6728,7 +6908,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7044,6 +7223,44 @@
    "countryName": "Czechia"
   },
   {
+   "id": "england-league:bYOjYoVKl1kUCRcA",
+   "kind": "league",
+   "name": "East Midlands - West PL (EMWPL) 2026/27",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-10",
+   "endDate": "2027-05-16",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "GB",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball England",
+   "tour": "England Pickleball League",
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbe/leagues/bYOjYoVKl1kUCRcA",
+   "source": {
+    "id": "england-league",
+    "name": "England Pickleball League"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
+  },
+  {
    "id": "raqt:749",
    "kind": "tournament",
    "name": "Pickleball Borås SvPF Elit",
@@ -7182,7 +7399,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7237,7 +7453,6 @@
      "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7450,7 +7665,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7582,7 +7796,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7823,7 +8036,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7863,6 +8075,50 @@
    },
    "alsoListedOn": [],
    "countryName": "France"
+  },
+  {
+   "id": "ppa-tour:ppa-spain-125-2027-01-27",
+   "kind": "tournament",
+   "name": "PPA Spain 125",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-27",
+   "endDate": "2027-01-31",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "ES",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA125",
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": "City, venue and registration to be announced",
+   "url": "https://pickleball.com/news/professional-pickleball-association-announces-ppa-spain",
+   "source": {
+    "id": "ppa-tour",
+    "name": "PPA Tour"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleballfans:35060",
@@ -7984,7 +8240,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8549,7 +8804,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8723,7 +8977,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8980,7 +9233,6 @@
      "url": "https://www.picklebook.org/c/ev2vkc586/advevents/MuKIPJ2EKSmjSrAZ/page/home"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9283,6 +9535,50 @@
    "countryName": "Spain"
   },
   {
+   "id": "ppa-tour:ppa-spain-250-2027-02-24",
+   "kind": "tournament",
+   "name": "PPA Spain 250",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-02-24",
+   "endDate": "2027-02-28",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "ES",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA250",
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": "City, venue and registration to be announced",
+   "url": "https://pickleball.com/news/professional-pickleball-association-announces-ppa-spain",
+   "source": {
+    "id": "ppa-tour",
+    "name": "PPA Tour"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "picklebook:tCodnjMl7ce3dimF",
    "kind": "tournament",
    "name": "Dutch Open 2027",
@@ -9408,7 +9704,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9449,7 +9744,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": null
   },
   {
@@ -9720,7 +10014,6 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -9886,7 +10179,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9973,7 +10265,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": null
   },
   {
@@ -10015,7 +10306,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -10170,6 +10460,50 @@
     }
    ],
    "countryName": "Italy"
+  },
+  {
+   "id": "ppa-tour:ppa-spain-500-2027-03-17",
+   "kind": "tournament",
+   "name": "PPA Spain 500",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-03-17",
+   "endDate": "2027-03-21",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "ES",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA500",
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": "City, venue and registration to be announced",
+   "url": "https://pickleball.com/news/professional-pickleball-association-announces-ppa-spain",
+   "source": {
+    "id": "ppa-tour",
+    "name": "PPA Tour"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "picklebook:qKCwVnH0Od4nxWUD",
@@ -10361,7 +10695,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -10401,6 +10734,50 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "ppa-tour:ppa-spain-250-2027-04-21",
+   "kind": "tournament",
+   "name": "PPA Spain 250",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-04-21",
+   "endDate": "2027-04-25",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "ES",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA250",
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": "City, venue and registration to be announced",
+   "url": "https://pickleball.com/news/professional-pickleball-association-announces-ppa-spain",
+   "source": {
+    "id": "ppa-tour",
+    "name": "PPA Tour"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleball-dach:8-deutsche-pickleball-meisterschaften-2027",
@@ -10480,7 +10857,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10710,7 +11086,6 @@
      "url": "https://pickleball-malta.com/index.php/event/edinburgh-open-2027/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10833,7 +11208,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10912,7 +11286,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11003,7 +11376,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11525,7 +11897,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -11864,7 +12235,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": null
   },
   {
@@ -11941,7 +12311,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": null
   },
   {
@@ -11982,7 +12351,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -12184,7 +12552,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -12261,7 +12628,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
