@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Reminder — EuroPickle</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar"><div class="wrap topbar__inner"><a class="brand" href="./"><img class="brand__ball" src="logo.svg" alt="" width="30" height="30" /><span class="brand__name">Euro<b>Pickle</b></span></a></div></header>
+  <main class="wrap review" id="page" aria-live="polite"><p>…</p></main>
+
+  <script type="module">
+    // The links in reminder emails: #c=<token> confirms a reminder, #u=<token> unsubscribes.
+    import { rpc, clinicsEnabled } from './clinics.js';
+
+    const root = document.getElementById('page');
+    const [, action, token] = location.hash.match(/^#([cu])=([0-9a-f-]{36})$/i) || [];
+    const stored = (() => { try { return localStorage.getItem('lang'); } catch { return null; } })();
+    let lang = stored || (/^da\b/i.test(navigator.language) ? 'da' : 'en');
+
+    const T = {
+      en: {
+        confirmed: 'Your reminder is on', confirmedText: (n, w) => `We’ll email you about ${n} ${w}.`, opens: 'when registration opens', closes: '3 days before the registration deadline', and: ' and ',
+        notFound: 'This link no longer works', notFoundText: 'The reminder has been removed, or the tournament is over.',
+        unsubTitle: 'Unsubscribe from reminders?', unsubText: 'This deletes every EuroPickle reminder for your email address.', unsubBtn: 'Unsubscribe',
+        unsubbed: 'You’re unsubscribed', unsubbedText: 'We have deleted your email address and won’t send you anything more.',
+        bad: 'This link doesn’t work', badText: 'Use the link from the email.', fail: 'Something went wrong', failText: 'Reload the page and try again.', back: 'Back to EuroPickle', see: 'See the tournament',
+      },
+      da: {
+        confirmed: 'Din påmindelse er slået til', confirmedText: (n, w) => `Vi sender dig en mail om ${n} ${w}.`, opens: 'når tilmeldingen åbner', closes: '3 dage før tilmeldingsfristen', and: ' og ',
+        notFound: 'Linket virker ikke længere', notFoundText: 'Påmindelsen er slettet, eller turneringen er slut.',
+        unsubTitle: 'Afmeld påmindelser?', unsubText: 'Det sletter alle EuroPickle-påmindelser for din e-mailadresse.', unsubBtn: 'Afmeld',
+        unsubbed: 'Du er afmeldt', unsubbedText: 'Vi har slettet din e-mailadresse og sender dig ikke mere.',
+        bad: 'Linket virker ikke', badText: 'Brug linket fra mailen.', fail: 'Noget gik galt', failText: 'Genindlæs siden, og prøv igen.', back: 'Tilbage til EuroPickle', see: 'Se turneringen',
+      },
+    };
+    const t = (k) => T[lang][k];
+    const el = (tag, props = {}, ...kids) => {
+      const n = Object.assign(document.createElement(tag), props);
+      n.append(...kids);
+      return n;
+    };
+    const backLink = () => el('a', { className: 'btn btn--ghost', href: './', textContent: t('back') });
+    function show(title, text, ...actions) {
+      document.documentElement.lang = lang;
+      root.replaceChildren(el('h1', { textContent: title }), el('p', { textContent: text }), el('div', { className: 'd__actions' }, ...actions, backLink()));
+    }
+
+    if (!clinicsEnabled || !token) show(t('bad'), t('badText'));
+    else if (action.toLowerCase() === 'c') {
+      rpc('confirm_reminder', { p_token: token })
+        .then((r) => {
+          if (!r) return show(t('notFound'), t('notFoundText'));
+          lang = r.lang === 'da' ? 'da' : 'en';
+          const what = [r.opens && t('opens'), r.closes && t('closes')].filter(Boolean).join(t('and'));
+          const see = /^https?:\/\//i.test(r.url) ? [el('a', { className: 'btn', href: r.url, target: '_blank', rel: 'noopener noreferrer', textContent: t('see') + ' ↗' })] : [];
+          show(t('confirmed'), T[lang].confirmedText(r.name, what), ...see);
+        })
+        .catch(() => show(t('fail'), t('failText')));
+    } else {
+      const btn = el('button', { className: 'btn', type: 'button', textContent: t('unsubBtn') });
+      btn.onclick = () => {
+        btn.disabled = true;
+        rpc('unsubscribe_reminder', { p_token: token })
+          .then(() => show(t('unsubbed'), t('unsubbedText')))
+          .catch(() => show(t('fail'), t('failText')));
+      };
+      show(t('unsubTitle'), t('unsubText'), btn);
+    }
+  </script>
+</body>
+</html>

@@ -429,3 +429,19 @@ a { color: inherit; }
 .cal__menu { position: absolute; z-index: 5; left: 0; bottom: calc(100% + 8px); min-width: 230px; display: grid; padding: 6px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow-lg); }
 .cal__menu a, .cal__menu button { display: block; width: 100%; padding: 10px 12px; border: 0; border-radius: 8px; background: none; text-align: left; font: inherit; font-size: 14px; font-weight: 500; color: var(--ink); text-decoration: none; cursor: pointer; }
 .cal__menu a:hover, .cal__menu button:hover { background: #f4f2eb; }
+
+/* ---------- registration reminders ---------- */
+.remind { margin-top: 18px; padding: 16px; border-radius: 14px; background: #f6f5f0; }
+.remind .d__sub { margin-top: 0; }
+.remind__lead { margin: 0 0 12px; font-size: 14px; color: var(--ink-2); }
+.remind__opt { display: flex; align-items: center; gap: 10px; padding: 6px 0; font-size: 14px; font-weight: 500; cursor: pointer; }
+.remind__opt input { width: 18px; height: 18px; accent-color: var(--ink); }
+.remind__opt small { color: var(--muted); font-weight: 400; }
+.remind__row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.remind__row input { flex: 1 1 200px; min-width: 0; min-height: 44px; padding: 10px 12px; border: 1px solid #8b95a6; border-radius: var(--radius-sm); background: #fff; font: 400 16px/1.4 var(--body); }
+.remind__row input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.remind__msg { margin: 8px 0 0; font-size: 13px; }
+.remind__msg:empty { display: none; }
+.remind__msg.is-error { color: #b42318; }
+.remind__fine { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
+.remind .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }

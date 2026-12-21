@@ -261,7 +261,7 @@ const asTime = (v, endOfDay) => (!v ? null : /T\d{2}:\d{2}/.test(v) ? new Date(v
 const today = new Date().toISOString().slice(0, 10);
 const remindable = merged
   .filter((t) => t.kind === 'tournament' && t.datePrecision === 'day' && (t.endDate || t.startDate) >= today)
-  .map((t) => ({ id: t.id, name: t.name, url: t.url, start: t.startDate, end: t.endDate || t.startDate, opens: asTime(t.registration?.opens), closes: asTime(t.registration?.closes, true), status: t.registration?.status || null }))
+  .map((t) => ({ id: t.id, name: t.name, url: t.url, start: t.startDate, end: t.endDate || t.startDate, opens: asTime(t.registration?.opens), closes: asTime(t.registration?.closes, true), closesHasTime: /T\d{2}:\d{2}/.test(t.registration?.closes || ''), status: t.registration?.status || null }))
   .filter((e) => e.opens || e.closes || e.status);
 await writeFile(join(OUT_DIR, 'registration.json'), JSON.stringify({ generatedAt: new Date().toISOString(), events: remindable }));
 await writeFile(S_PATH, JSON.stringify({ generatedAt: new Date().toISOString(), sources: sourceReports, candidates: CANDIDATE_SOURCES }, null, 1));

@@ -1,6 +1,7 @@
 // EuroPickle frontend — vanilla JS, reads data/tournaments.json + data/sources.json.
 
-import { clinicsEnabled, loadClinics, renderClinicForm } from './clinics.js';
+import { clinicsEnabled, loadClinics, renderClinicForm, rpc } from './clinics.js';
+import { REMINDERS_LIVE } from './config.js';
 import { canCalendar, downloadIcs, googleUrl } from './calendar.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -30,7 +31,7 @@ const state = {
 const STR = {
   en: {
     pageTitle: 'EuroPickle — every pickleball tournament in Europe',
-    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.', title1Tour: 'Every pickleball tour in Europe.', statTours: 'upcoming tours', tabTours: 'Tours', nStops: (n) => `${n} stop${n === 1 ? '' : 's'}`, nextStop: 'Next stop', lastStop: 'Last stop', dStops: 'Stops', dCountries: 'Countries', viewTour: 'Go to the tour', dPartOf: 'Tour', addCal: 'Add to calendar', calGoogle: 'Google Calendar', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'All stops (.ics)', calOpens: 'Registration opens', calCloses: 'Registration deadline',
+    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.', title1Tour: 'Every pickleball tour in Europe.', statTours: 'upcoming tours', tabTours: 'Tours', nStops: (n) => `${n} stop${n === 1 ? '' : 's'}`, nextStop: 'Next stop', lastStop: 'Last stop', dStops: 'Stops', dCountries: 'Countries', viewTour: 'Go to the tour', dPartOf: 'Tour', remindMe: 'Remind me', remindLead: 'We’ll email you — nothing else, and only after you confirm.', remindOpens: 'When registration opens', remindCloses: '3 days before the deadline', remindEmail: 'Your email', remindSend: 'Send confirmation', remindFine: 'Used only for this reminder, and deleted when the tournament is over. Every email has a one-click unsubscribe.', remindDone: 'Check your inbox', remindDoneText: 'Click the link in the email to switch the reminder on.', remindBadEmail: 'That email address doesn’t look right.', remindBusy: 'Too many requests right now. Please try again later.', remindFail: 'That didn’t work. Please try again.', remindPick: 'Choose at least one reminder.', addCal: 'Add to calendar', calGoogle: 'Google Calendar', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'All stops (.ics)', calOpens: 'Registration opens', calCloses: 'Registration deadline',
     statLeagues: 'upcoming leagues', season: 'Season', startsIn: 'Starts in {x}', endsIn: 'Ends in {x}', endsToday: 'Ends today', seasonOver: 'Season finished', inDays: (n) => `${n} day${n === 1 ? '' : 's'}`, inWeeks: (n) => `${n} weeks`, inMonths: (n) => `${n} month${n === 1 ? '' : 's'}`, statClinics: 'upcoming clinics', title2: 'One calendar.',
     search: 'Search tournaments, cities, tours, organisers…', searchAria: 'Search',
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
@@ -64,7 +65,7 @@ const STR = {
   },
   da: {
     pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
-    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.', title1Tour: 'Alle pickleball-tours i Europa.', statTours: 'kommende tours', tabTours: 'Tours', nStops: (n) => `${n} stop`, nextStop: 'Næste stop', lastStop: 'Sidste stop', dStops: 'Stop', dCountries: 'Lande', viewTour: 'Gå til touren', dPartOf: 'Tour', addCal: 'Tilføj til kalender', calGoogle: 'Google Kalender', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'Alle stop (.ics)', calOpens: 'Tilmelding åbner', calCloses: 'Tilmeldingsfrist',
+    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.', title1Tour: 'Alle pickleball-tours i Europa.', statTours: 'kommende tours', tabTours: 'Tours', nStops: (n) => `${n} stop`, nextStop: 'Næste stop', lastStop: 'Sidste stop', dStops: 'Stop', dCountries: 'Lande', viewTour: 'Gå til touren', dPartOf: 'Tour', remindMe: 'Påmind mig', remindLead: 'Vi sender dig en mail – kun det, og først når du har bekræftet.', remindOpens: 'Når tilmeldingen åbner', remindCloses: '3 dage før tilmeldingsfristen', remindEmail: 'Din e-mail', remindSend: 'Send bekræftelse', remindFine: 'Bruges kun til denne påmindelse og slettes, når turneringen er slut. Alle mails har et link, så du kan afmelde med ét klik.', remindDone: 'Tjek din indbakke', remindDoneText: 'Klik på linket i mailen for at slå påmindelsen til.', remindBadEmail: 'Den e-mailadresse ser ikke rigtig ud.', remindBusy: 'Der er for mange forespørgsler lige nu. Prøv igen senere.', remindFail: 'Det lykkedes ikke. Prøv igen.', remindPick: 'Vælg mindst én påmindelse.', addCal: 'Tilføj til kalender', calGoogle: 'Google Kalender', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'Alle stop (.ics)', calOpens: 'Tilmelding åbner', calCloses: 'Tilmeldingsfrist',
     statLeagues: 'kommende ligaer', season: 'Sæson', startsIn: 'Starter om {x}', endsIn: 'Slutter om {x}', endsToday: 'Slutter i dag', seasonOver: 'Sæsonen er slut', inDays: (n) => `${n} ${n === 1 ? 'dag' : 'dage'}`, inWeeks: (n) => `${n} uger`, inMonths: (n) => `${n} ${n === 1 ? 'måned' : 'måneder'}`, statClinics: 'kommende clinics', title2: 'Én kalender.',
     search: 'Søg i turneringer, byer, tours, arrangører…', searchAria: 'Søg',
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
@@ -603,6 +604,58 @@ function closeSheets() {
   if (location.hash.startsWith('#t=')) history.replaceState(null, '', location.pathname + location.search);
 }
 
+// ---------- registration reminders ----------
+
+const remindersOn = clinicsEnabled && (REMINDERS_LIVE || new URLSearchParams(location.search).get('remind') === '1');
+const future = (s) => !!s && new Date(s).getTime() > Date.now();
+/** Which reminders make sense now; the database checks the same rules again. */
+function remindOptions(t) {
+  if (!remindersOn || kindOf(t) !== 'tournament' || t.submitted || t.datePrecision !== 'day' || timing(t) === 'past') return null;
+  const r = t.registration || {};
+  const opens = future(r.opens) || (!r.opens && r.status === 'upcoming');
+  const closes = future(r.closes);
+  return opens || closes ? { opens, closes, r } : null;
+}
+
+function remindForm(t) {
+  const o = remindOptions(t);
+  if (!o) return '';
+  const when = (s) => (s ? ` <small>(${esc(fmtDateTime(s))})</small>` : '');
+  return `<form class="remind" data-remind="${esc(t.id)}" hidden novalidate>
+    <h3 class="d__sub">🔔 ${tr('remindMe')}</h3>
+    <p class="remind__lead">${tr('remindLead')}</p>
+    ${o.opens ? `<label class="remind__opt"><input type="checkbox" name="opens" checked /> ${tr('remindOpens')}${when(o.r.opens)}</label>` : ''}
+    ${o.closes ? `<label class="remind__opt"><input type="checkbox" name="closes" ${o.opens ? '' : 'checked'} /> ${tr('remindCloses')}${when(o.r.closes)}</label>` : ''}
+    <div class="remind__row">
+      <input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="${esc(tr('remindEmail'))}" aria-label="${esc(tr('remindEmail'))}" />
+      <button type="submit" class="btn">${tr('remindSend')}</button>
+    </div>
+    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <p class="remind__msg" role="status"></p>
+    <p class="remind__fine">${tr('remindFine')}</p>
+  </form>`;
+}
+
+async function submitRemind(form) {
+  const msg = $('.remind__msg', form);
+  const f = new FormData(form);
+  const email = String(f.get('email') || '').trim();
+  const opens = !!f.get('opens'), closes = !!f.get('closes');
+  msg.className = 'remind__msg is-error';
+  if (!opens && !closes) return (msg.textContent = tr('remindPick'));
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return (msg.textContent = tr('remindBadEmail'));
+  const btn = $('[type=submit]', form);
+  btn.disabled = true;
+  msg.textContent = '';
+  try {
+    await rpc('subscribe_reminder', { p_email: email, p_event_id: form.dataset.remind, p_opens: opens, p_closes: closes, p_lang: LANG, p_website: String(f.get('website') || '') });
+    form.replaceChildren(Object.assign(document.createElement('h3'), { className: 'd__sub', textContent: '✉️ ' + tr('remindDone') }), Object.assign(document.createElement('p'), { className: 'remind__lead', textContent: tr('remindDoneText') }));
+  } catch (e) {
+    msg.textContent = tr(/bad_email/.test(e.message) ? 'remindBadEmail' : /busy/.test(e.message) ? 'remindBusy' : 'remindFail');
+    btn.disabled = false;
+  }
+}
+
 /** The "Add to calendar" menu: Google for one event, .ics for one event or every coming stop of a tour. */
 function calMenu(t) {
   const isTour = kindOf(t) === 'tour';
@@ -679,8 +732,10 @@ function openDetail(id) {
       ${t.description ? `<p class="d__desc">${esc(t.description)}</p>` : ''}
       <div class="d__actions">
         <a class="btn ${regState(t) === 'open' ? 'btn--ball' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener">${cta}${isRaqtLink ? tr('onRaqt') : ''} ↗</a>
+        ${remindOptions(t) ? `<button type="button" class="btn btn--ghost" data-remind-open>🔔 ${tr('remindMe')}</button>` : ''}
         ${calMenu(t)}
       </div>
+      ${remindForm(t)}
       ${t.note ? `<p class="d__note">ℹ︎ ${esc(t.note)}</p>` : ''}
       ${t.alsoListedOn.length ? `<p class="d__also">${tr('alsoListed')} ${t.alsoListedOn.map((a) => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>`).join(', ')}.</p>` : ''}
       ${t.stale ? `<p class="d__note">⚠︎ ${tr('stale')}</p>` : ''}
@@ -859,6 +914,12 @@ function bind() {
       state.calMonth = cal.dataset.cal;
       return render();
     }
+    if (t.closest('[data-remind-open]')) {
+      const form = $('#detail .remind');
+      form.hidden = !form.hidden;
+      if (!form.hidden) $('[name=email]', form).focus();
+      return;
+    }
     const ics = t.closest('[data-ics]');
     if (ics) {
       const x = byId(ics.dataset.ics);
@@ -870,6 +931,12 @@ function bind() {
     if (stop) return openDetail(stop.dataset.stop);
     const item = t.closest('[data-id]');
     if (item && !t.closest('#detail')) openDetail(item.dataset.id);
+  });
+  document.addEventListener('submit', (e) => {
+    const form = e.target.closest('.remind');
+    if (!form) return;
+    e.preventDefault();
+    submitRemind(form);
   });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && $$('.sheet').some((s) => !s.hidden)) closeSheets();
