@@ -323,7 +323,7 @@ function leagueCard(t, opts = {}) {
   const fmts = [...formatLabels(t).filter((l) => l !== 'DUPR' || !t.dupr), duprRange(t)].filter(Boolean);
   return `
   <button class="lcard ${timing(t) === 'past' ? 'is-past' : ''}" data-id="${esc(t.id)}" type="button">
-    <div class="lcard__media ${t.imageIsLogo ? 'is-logo' : ''}">${media(t)}</div>
+    <div class="lcard__media ${t.imageIsLogo ? 'is-logo' : opts.whole && t.image ? 'is-whole' : ''}"${opts.whole && t.image && !t.imageIsLogo ? ` style="--bg:url('${esc(t.image)}')"` : ''}>${media(t)}</div>
     <div class="lcard__body">
       <div class="lcard__top">${timingPill(t)}${regPill(t)}</div>
       <h3 class="lcard__title">${esc(t.name)}</h3>
@@ -360,7 +360,7 @@ function tourCard(t) {
   const nextLine = next
     ? `<p class="lcard__next"><span>${esc(tr('nextStop'))}</span> ${esc(next.name)} · ${esc(fmt(next.startDate, { day: 'numeric', month: 'short' }))}${next.city ? ` · ${esc(next.city)}` : ''}</p>`
     : '';
-  return leagueCard(t, { loc: countryLine(t), extra: `<p class="lcard__stops">${esc(STR[LANG].nStops(stops.length))}</p>${nextLine}` });
+  return leagueCard(t, { whole: true, loc: countryLine(t), extra: `<p class="lcard__stops">${esc(STR[LANG].nStops(stops.length))}</p>${nextLine}` });
 }
 
 // ---------- list view ----------

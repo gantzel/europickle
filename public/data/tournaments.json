@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:57:14.995Z",
+ "generatedAt": "2026-12-21T15:03:14.037Z",
  "count": 311,
  "tournaments": [
   {
@@ -12800,8 +12800,8 @@
    "name": "PPA Tour Europe",
    "organizer": "PPA Tour Europe",
    "url": "https://ppatoureurope.com/",
-   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/2ff88a9d-000d-4ecf-a87c-01b4100c0210/9a2ca136-b5c6-4bbf-ac8c-dbddd0abcef8_1773893079_Logo.png",
-   "imageIsLogo": true,
+   "image": "https://ppatoureurope.com/europe/opengraph-image-fqarza?be46ec900ce906b3",
+   "imageIsLogo": false,
    "startDate": "2026-07-22",
    "endDate": "2027-05-09",
    "datePrecision": "day",

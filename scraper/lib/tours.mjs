@@ -5,9 +5,12 @@
 // hand-checked list. A tournament belongs to a tour when its own tour field or its name
 // says so. Nothing else is inferred, and a tour needs at least two stops to be shown.
 
+import { get } from './http.mjs';
+import { decodeEntities } from './util.mjs';
+
 const TOURS = [
   {
-    id: 'ppa-tour-europe', name: 'PPA Tour Europe', organizer: 'PPA Tour Europe', url: 'https://ppatoureurope.com/',
+    id: 'ppa-tour-europe', name: 'PPA Tour Europe', organizer: 'PPA Tour Europe', url: 'https://ppatoureurope.com/', siteImage: true,
     match: (t) => t.tour === 'PPA Tour Europe' || /^PPA (tour europe|spain|italy)\b/i.test(t.name),
   },
   {
@@ -69,7 +72,7 @@ const TOURS = [
  * Tag each matching tournament with its tourId and return one record per tour:
  * kind 'tour', spanning its first to last stop, with the stop ids in date order.
  */
-export function buildTours(tournaments, countryName) {
+export async function buildTours(tournaments, countryName) {
   const out = [];
   for (const def of TOURS) {
     const stops = tournaments.filter((t) => t.kind === 'tournament' && !t.tourId && def.match(t));
@@ -78,7 +81,9 @@ export function buildTours(tournaments, countryName) {
     for (const s of stops) s.tourId = `tour:${def.id}`;
     const countries = [...new Set(stops.map((s) => s.country).filter(Boolean))];
     const sources = [...new Map(stops.flatMap((s) => [s.source, ...s.alsoListedOn]).map((s) => [s.id, s])).values()];
-    const pic = stops.find((s) => s.image && !s.imageIsLogo) || stops.find((s) => s.image);
+    // A stop's poster names that stop, so a tour prefers its own site's share image.
+    const own = def.siteImage ? await siteImage(def.url) : null;
+    const pic = own ? { image: own, imageIsLogo: false } : stops.find((s) => s.image && !s.imageIsLogo) || stops.find((s) => s.image);
     const formats = [...new Set(stops.flatMap((s) => s.formats || []))];
     out.push({
       id: `tour:${def.id}`,
@@ -103,6 +108,18 @@ export function buildTours(tournaments, countryName) {
     });
   }
   return out;
+}
+
+/** The og:image of a tour's own homepage (robots.txt respected), or null. */
+async function siteImage(url) {
+  try {
+    const html = await get(url);
+    const m = html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i);
+    return m ? new URL(decodeEntities(m[1]), url).href : null;
+  } catch (e) {
+    console.warn(`  tour image ${url}: ${e.message}`);
+    return null;
+  }
 }
 
 /** The value all stops share, else null (never pick one at random). */

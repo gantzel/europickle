@@ -410,3 +410,7 @@ a { color: inherit; }
 .stop__pills { grid-column: 2; grid-row: 1 / span 3; align-self: center; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
 .stop__pills:empty { display: none; }
 .linkish { border: 0; padding: 0; background: none; font: inherit; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+/* Tour pictures are banners or posters with text on them: show the whole picture over a blurred copy. */
+.lcard__media.is-whole { background: #14213a; }
+.lcard__media.is-whole::before { content: ''; position: absolute; inset: -24px; background: var(--bg) center / cover; filter: blur(22px) brightness(0.75); }
+.lcard__media.is-whole img { position: relative; object-fit: contain; }

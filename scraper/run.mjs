@@ -249,7 +249,7 @@ for (const t of merged) {
   t.countryName = t.country ? EUROPE[t.country] ?? t.country : null;
 }
 merged.sort((a, b) => a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));
-const tours = buildTours(merged, (c) => EUROPE[c] ?? c);
+const tours = await buildTours(merged, (c) => EUROPE[c] ?? c);
 console.log(`\n▶ Tours: ${tours.map((t) => `${t.name} (${t.stops.length})`).join(', ')}`);
 
 await mkdir(OUT_DIR, { recursive: true });
