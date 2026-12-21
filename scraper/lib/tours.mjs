@@ -14,6 +14,14 @@ const TOURS = [
     match: (t) => t.tour === 'PPA Tour Europe' || /^PPA (tour europe|spain|italy)\b/i.test(t.name),
   },
   {
+    id: 'rta-pro-tour', name: 'RTA Pro Tour', organizer: 'RTA Pickleball Tour', url: 'https://rtapickleballtour.com/', siteImage: true,
+    match: (t) => t.tour === 'RTA Pro Tour',
+  },
+  {
+    id: 'rta-amateur-tour', name: 'RTA Amateur Tour', organizer: 'RTA Pickleball Tour', url: 'https://rtapickleballtour.com/', siteImage: true,
+    match: (t) => t.tour === 'RTA Amateur Tour',
+  },
+  {
     id: 'nordic-pickleball-league', name: 'Nordic Pickleball League', organizer: 'Nordic Pickleball League', url: 'https://www.nordicpbleague.com/#tour',
     match: (t) => t.tour === 'Nordic Pickleball League' || /^NPL \d{4}\b/.test(t.name),
   },

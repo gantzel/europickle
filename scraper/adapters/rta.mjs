@@ -7,7 +7,13 @@
 // are read from the rendered "Upcoming Events" cards on the homepage, falling
 // back to the tournament's own page. robots.txt sets crawl-delay: 10 — the
 // HTTP client honours it.
+//
+// Finished Pro and Amateur Tour stops of the current season are kept too, so the
+// Tours tab shows the whole series. Their dates and venue come from each stop's
+// own page, read once and kept in scraper/cache/rta-past.json (a finished event
+// doesn't change), so the site is not asked again on later runs.
 
+import { readFile, writeFile } from 'node:fs/promises';
 import { get } from '../lib/http.mjs';
 import { clean, countryCode, htmlToLines, monthFromName, ymd } from '../lib/util.mjs';
 
@@ -25,6 +31,31 @@ const CATEGORY_LABELS = {
 };
 const LEVEL_SLUGS = ['apc', 'rta2000', 'rta1000', 'rta500'];
 const DATE_RE = /^([A-Z][a-z]+) (\d{1,2}), (\d{4})$/;
+const PAST_CACHE = new URL('../cache/rta-past.json', import.meta.url);
+const SERIES = ['pro-tour', 'amateur-tour'];
+const SEASON_DAYS = 480; // posts created this recently belong to the current or last season
+
+/** A finished stop's own page: "Month D, YYYY -" / "Month D, YYYY", then a "Venue Information" block. */
+function parsePastPage(lines) {
+  const i = lines.findIndex((l) => DATE_RE.test(l.replace(/\s*-$/, '')));
+  if (i < 0) return null;
+  const startDate = parseDate(lines[i].replace(/\s*-$/, ''));
+  const endDate = parseDate(lines[i + 1]) || startDate;
+  const v = lines.indexOf('Venue Information');
+  let venue = null, city = null, country = null;
+  if (v >= 0) {
+    venue = lines[v + 1] && !/courts?$/i.test(lines[v + 1]) ? lines[v + 1] : null;
+    for (let k = v + 1; k < Math.min(lines.length, v + 12); k++) {
+      const m = lines[k].match(/^,\s*(.+)$/);
+      if (m && countryCode(m[1])) {
+        country = countryCode(m[1]);
+        city = lines[k - 1] && !/[:]|courts?$/i.test(lines[k - 1]) ? lines[k - 1] : null;
+        break;
+      }
+    }
+  }
+  return startDate ? { startDate, endDate, venue, city, country, courts: null } : null;
+}
 
 function parseDate(line) {
   const m = line?.match(DATE_RE);
@@ -74,14 +105,28 @@ export default {
 
   async fetch({ log }) {
     const posts = await get(`${BASE}/wp-json/wp/v2/tournaments?per_page=100&_embed=wp:featuredmedia`, { as: 'json' });
-    const upcoming = posts.filter((p) => !p.class_list.includes('tournament-category-past-tournament'));
-    log(`${posts.length} tournament posts, ${upcoming.length} not marked past`);
-    if (!upcoming.length) return { tournaments: [] };
+    const isPast = (p) => p.class_list.includes('tournament-category-past-tournament');
+    const since = new Date(Date.now() - SEASON_DAYS * 86_400_000).toISOString();
+    const upcoming = posts.filter((p) => !isPast(p));
+    const past = posts.filter((p) => isPast(p) && p.date >= since && SERIES.some((c) => p.class_list.includes(`tournament-category-${c}`)));
+    log(`${posts.length} tournament posts, ${upcoming.length} not marked past, ${past.length} finished tour stops this season`);
+    let pastCache = {};
+    try {
+      pastCache = JSON.parse(await readFile(PAST_CACHE, 'utf8'));
+    } catch {}
 
-    const cards = cardsFromHtml(await get(`${BASE}/`));
+    const cards = upcoming.length ? cardsFromHtml(await get(`${BASE}/`)) : new Map();
     const out = [];
-    for (const p of upcoming) {
-      let info = cards.get(p.id);
+    for (const p of [...upcoming, ...past]) {
+      let info = isPast(p) ? pastCache[p.id] : cards.get(p.id);
+      if (!info && isPast(p)) {
+        try {
+          info = parsePastPage(htmlToLines(await get(p.link)));
+          if (info) pastCache[p.id] = info;
+        } catch (err) {
+          log(`detail ${p.link} failed: ${err.message}`);
+        }
+      }
       if (!info) {
         try {
           info = cardsFromHtml(await get(p.link)).get(p.id) ?? parseCardLines(htmlToLines(await get(p.link)));
@@ -113,6 +158,7 @@ export default {
         level: level ? CATEGORY_LABELS[level] : null,
       });
     }
+    await writeFile(PAST_CACHE, JSON.stringify(pastCache, null, 1) + '\n');
     return { tournaments: out };
   },
 };

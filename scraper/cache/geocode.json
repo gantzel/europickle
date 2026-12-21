@@ -622,5 +622,89 @@
   "city": "Barcelona",
   "country": "ES",
   "type": "city"
+ },
+ "hurlands pickleball + padel club, farnham, united kingdom|gb": {
+  "lat": 51.2232106,
+  "lng": -0.7723435,
+  "city": "Farnham",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "complex esportiu torribera, barcelona, spain|es": {
+  "lat": 41.4650455,
+  "lng": 2.2128837,
+  "city": "Santa Coloma de Gramenet",
+  "country": "ES",
+  "type": "leisure"
+ },
+ "tenisová hala panorama sport frýdlant nad ostravicí, frýdlant nad ostravicí, czechia|cz": null,
+ "frýdlant nad ostravicí, czechia|cz": {
+  "lat": 49.5930718,
+  "lng": 18.3596301,
+  "city": "Frýdlant nad Ostravicí",
+  "country": "CZ",
+  "type": "town"
+ },
+ "pickla parks, solna (stockholm), sweden|se": null,
+ "solna (stockholm), sweden|se": {
+  "lat": 59.3677615,
+  "lng": 18.0059672,
+  "city": "Solna",
+  "country": "SE",
+  "type": "office"
+ },
+ "algarve rocha brava, carvoeiro, portugal|pt": null,
+ "carvoeiro, portugal|pt": {
+  "lat": 41.6509991,
+  "lng": -8.6636379,
+  "city": "Carvoeiro",
+  "country": "PT",
+  "type": "village"
+ },
+ "hampshire court hotel and spa, chineham, united kingdom|gb": null,
+ "chineham, united kingdom|gb": {
+  "lat": 51.2938843,
+  "lng": -1.0581959,
+  "city": "Basingstoke",
+  "country": "GB",
+  "type": "suburb"
+ },
+ "racket arena rhein-erft, kerpen, germany|de": {
+  "lat": 50.872395,
+  "lng": 6.6770206,
+  "city": "Kerpen",
+  "country": "DE",
+  "type": "leisure"
+ },
+ "nullnullzwei, heidelberg, germany|de": {
+  "lat": 49.4103462,
+  "lng": 8.6436132,
+  "city": "Heidelberg",
+  "country": "DE",
+  "type": "leisure"
+ },
+ "club 002 split, split, croatia|hr": null,
+ "split, croatia|hr": {
+  "lat": 43.5116383,
+  "lng": 16.4399659,
+  "city": "Split",
+  "country": "HR",
+  "type": "city"
+ },
+ "1npick, lyon, france|fr": null,
+ "lyon, france|fr": {
+  "lat": 45.7578137,
+  "lng": 4.8320114,
+  "city": "Lyon",
+  "country": "FR",
+  "type": "city"
+ },
+ "racket revolution, wiener neustadt, austria|at": null,
+ "wiener neustadt, austria|at": {
+  "lat": 47.8131847,
+  "lng": 16.2441166,
+  "city": "Wiener Neustadt",
+  "country": "AT",
+  "type": "town"
  }
 }

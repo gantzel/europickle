@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:03:14.044Z",
+ "generatedAt": "2026-12-21T15:38:56.530Z",
  "sources": [
   {
    "id": "raqt",
@@ -23,15 +23,15 @@
    "name": "RTA Pickleball Tour",
    "homepage": "https://rtapickleballtour.com/",
    "method": "WordPress REST API (post list + images) + rendered event cards for dates/venue. Crawl-delay 10s honoured.",
-   "checkedAt": "2026-12-21T13:12:11.496Z",
+   "checkedAt": "2026-12-21T15:38:16.612Z",
    "status": "ok",
-   "count": 3,
+   "count": 24,
    "limitation": null,
-   "lastSuccessAt": "2026-12-21T13:12:11.496Z",
+   "lastSuccessAt": "2026-12-21T15:38:16.612Z",
    "log": [
-    "44 tournament posts, 3 not marked past"
+    "44 tournament posts, 3 not marked past, 21 finished tour stops this season"
    ],
-   "durationMs": 14330
+   "durationMs": 10345
   },
   {
    "id": "tournated",
