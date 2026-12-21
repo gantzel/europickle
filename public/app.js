@@ -1,6 +1,7 @@
 // EuroPickle frontend — vanilla JS, reads data/tournaments.json + data/sources.json.
 
 import { clinicsEnabled, loadClinics, renderClinicForm } from './clinics.js';
+import { canCalendar, downloadIcs, googleUrl } from './calendar.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -29,7 +30,7 @@ const state = {
 const STR = {
   en: {
     pageTitle: 'EuroPickle — every pickleball tournament in Europe',
-    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.', title1Tour: 'Every pickleball tour in Europe.', statTours: 'upcoming tours', tabTours: 'Tours', nStops: (n) => `${n} stop${n === 1 ? '' : 's'}`, nextStop: 'Next stop', lastStop: 'Last stop', dStops: 'Stops', dCountries: 'Countries', viewTour: 'Go to the tour', dPartOf: 'Tour',
+    skip: 'Skip to tournaments', eyebrow: 'The European tournament calendar', title1: 'Every pickleball tournament in Europe.', title1League: 'Every pickleball league in Europe.', title1Clinic: 'Every pickleball clinic in Europe.', title1Tour: 'Every pickleball tour in Europe.', statTours: 'upcoming tours', tabTours: 'Tours', nStops: (n) => `${n} stop${n === 1 ? '' : 's'}`, nextStop: 'Next stop', lastStop: 'Last stop', dStops: 'Stops', dCountries: 'Countries', viewTour: 'Go to the tour', dPartOf: 'Tour', addCal: 'Add to calendar', calGoogle: 'Google Calendar', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'All stops (.ics)', calOpens: 'Registration opens', calCloses: 'Registration deadline',
     statLeagues: 'upcoming leagues', season: 'Season', startsIn: 'Starts in {x}', endsIn: 'Ends in {x}', endsToday: 'Ends today', seasonOver: 'Season finished', inDays: (n) => `${n} day${n === 1 ? '' : 's'}`, inWeeks: (n) => `${n} weeks`, inMonths: (n) => `${n} month${n === 1 ? '' : 's'}`, statClinics: 'upcoming clinics', title2: 'One calendar.',
     search: 'Search tournaments, cities, tours, organisers…', searchAria: 'Search',
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
@@ -63,7 +64,7 @@ const STR = {
   },
   da: {
     pageTitle: 'EuroPickle — alle pickleballturneringer i Europa',
-    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.', title1Tour: 'Alle pickleball-tours i Europa.', statTours: 'kommende tours', tabTours: 'Tours', nStops: (n) => `${n} stop`, nextStop: 'Næste stop', lastStop: 'Sidste stop', dStops: 'Stop', dCountries: 'Lande', viewTour: 'Gå til touren', dPartOf: 'Tour',
+    skip: 'Gå til turneringer', eyebrow: 'Den europæiske turneringskalender', title1: 'Alle pickleballturneringer i Europa.', title1League: 'Alle pickleball-ligaer i Europa.', title1Clinic: 'Alle pickleball-clinics i Europa.', title1Tour: 'Alle pickleball-tours i Europa.', statTours: 'kommende tours', tabTours: 'Tours', nStops: (n) => `${n} stop`, nextStop: 'Næste stop', lastStop: 'Sidste stop', dStops: 'Stop', dCountries: 'Lande', viewTour: 'Gå til touren', dPartOf: 'Tour', addCal: 'Tilføj til kalender', calGoogle: 'Google Kalender', calIcs: 'Apple / Outlook (.ics)', calIcsTour: 'Alle stop (.ics)', calOpens: 'Tilmelding åbner', calCloses: 'Tilmeldingsfrist',
     statLeagues: 'kommende ligaer', season: 'Sæson', startsIn: 'Starter om {x}', endsIn: 'Slutter om {x}', endsToday: 'Slutter i dag', seasonOver: 'Sæsonen er slut', inDays: (n) => `${n} ${n === 1 ? 'dag' : 'dage'}`, inWeeks: (n) => `${n} uger`, inMonths: (n) => `${n} ${n === 1 ? 'måned' : 'måneder'}`, statClinics: 'kommende clinics', title2: 'Én kalender.',
     search: 'Søg i turneringer, byer, tours, arrangører…', searchAria: 'Søg',
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
@@ -602,6 +603,20 @@ function closeSheets() {
   if (location.hash.startsWith('#t=')) history.replaceState(null, '', location.pathname + location.search);
 }
 
+/** The "Add to calendar" menu: Google for one event, .ics for one event or every coming stop of a tour. */
+function calMenu(t) {
+  const isTour = kindOf(t) === 'tour';
+  const items = isTour ? stopsOf(t).filter(canCalendar) : canCalendar(t) ? [t] : [];
+  if (!items.length) return '';
+  return `<details class="cal">
+    <summary class="btn btn--ghost">📅 ${tr('addCal')}</summary>
+    <div class="cal__menu">
+      ${isTour ? '' : `<a href="${esc(googleUrl(t, STR[LANG]))}" target="_blank" rel="noopener">${tr('calGoogle')} ↗</a>`}
+      <button type="button" data-ics="${esc(t.id)}">${tr(isTour ? 'calIcsTour' : 'calIcs')}</button>
+    </div>
+  </details>`;
+}
+
 function fact(label, value) {
   return value ? `<div class="d__fact"><dt>${label}</dt><dd>${value}</dd></div>` : '';
 }
@@ -630,7 +645,7 @@ function openTourDetail(t) {
           </button></li>`
         )
         .join('')}</ol>
-      ${t.url ? `<div class="d__actions"><a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">${tr('viewTour')} ↗</a></div>` : ''}
+      <div class="d__actions">${t.url ? `<a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">${tr('viewTour')} ↗</a>` : ''}${calMenu(t)}</div>
     </div>`;
   openSheet('detail');
   history.replaceState(null, '', '#t=' + encodeURIComponent(t.id));
@@ -664,6 +679,7 @@ function openDetail(id) {
       ${t.description ? `<p class="d__desc">${esc(t.description)}</p>` : ''}
       <div class="d__actions">
         <a class="btn ${regState(t) === 'open' ? 'btn--ball' : ''}" href="${esc(t.url)}" target="_blank" rel="noopener">${cta}${isRaqtLink ? tr('onRaqt') : ''} ↗</a>
+        ${calMenu(t)}
       </div>
       ${t.note ? `<p class="d__note">ℹ︎ ${esc(t.note)}</p>` : ''}
       ${t.alsoListedOn.length ? `<p class="d__also">${tr('alsoListed')} ${t.alsoListedOn.map((a) => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>`).join(', ')}.</p>` : ''}
@@ -842,6 +858,13 @@ function bind() {
     if (cal && cal.dataset.cal) {
       state.calMonth = cal.dataset.cal;
       return render();
+    }
+    const ics = t.closest('[data-ics]');
+    if (ics) {
+      const x = byId(ics.dataset.ics);
+      if (x) downloadIcs(kindOf(x) === 'tour' ? stopsOf(x).filter(canCalendar) : [x], x.name, STR[LANG]);
+      ics.closest('details')?.removeAttribute('open');
+      return;
     }
     const stop = t.closest('[data-stop]');
     if (stop) return openDetail(stop.dataset.stop);
