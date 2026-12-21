@@ -46,6 +46,7 @@ Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them 
 | **Pickleball Malta** | Events Calendar REST API. Clinics, schools and festivals are filtered out. | ✅ 4 |
 | **Swiss Pickleball Association** | Events Calendar REST API. Swiss tournaments mostly come via Tournated. | ⚪ 0 upcoming |
 | **Pickleball Serbia** | Events Calendar REST API. | ⚪ 0 upcoming |
+| **PPA Tour** (incl. PPA Tour Europe) | Event objects in the public ppatour.com/events page data, European stops only. Registration is on PickleballTournaments.com, so stops usually merge with that source. PPA Spain's announced PPA500 Barcelona (May 2027) is added by hand until listed. | ✅ 4 (1 upcoming) |
 | **PickleballDACH** | Curated list for Germany, Austria and Switzerland: schema.org JSON-LD on the page plus categories and deadline from each card. Descriptions are not copied. | ✅ 26 |
 | **Dansk Tennis Forbund** | List on a WordPress page. The linked tournamentsoftware pages are cookie-walled and not scraped; single events are added by hand in `tennis-dk.mjs` (`BY_HAND`). | ✅ 7 |
 | **Nordic Pickleball League** | Static HTML timeline. | ✅ 6 |

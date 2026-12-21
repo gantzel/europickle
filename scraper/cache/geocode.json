@@ -615,5 +615,12 @@
   "city": "Neumarkt in der Oberpfalz",
   "country": "DE",
   "type": "unclassified"
+ },
+ "barcelona, spain|es": {
+  "lat": 41.3825802,
+  "lng": 2.177073,
+  "city": "Barcelona",
+  "country": "ES",
+  "type": "city"
  }
 }

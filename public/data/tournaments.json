@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T10:34:25.299Z",
- "count": 313,
+ "generatedAt": "2026-12-21T10:41:01.148Z",
+ "count": 314,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -3473,7 +3473,7 @@
    "startDate": "2026-07-22",
    "endDate": "2026-07-26",
    "datePrecision": "day",
-   "venue": null,
+   "venue": "Portoroz Sport Center",
    "address": null,
    "city": "Portorož, PI",
    "country": "SI",
@@ -3481,9 +3481,9 @@
    "lng": 13.59671,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA125",
    "courts": null,
    "duprRated": null,
    "formats": [],
@@ -3499,7 +3499,13 @@
     "id": "pickleballtournaments",
     "name": "PickleballTournaments.com"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "ppa-tour",
+     "name": "PPA Tour",
+     "url": "https://pickleballtournaments.com/tournaments/ppa-italy-p125-portoroz"
+    }
+   ],
    "countryName": "Slovenia"
   },
   {
@@ -4247,7 +4253,7 @@
    "startDate": "2026-09-23",
    "endDate": "2026-09-27",
    "datePrecision": "day",
-   "venue": null,
+   "venue": "Tennis Despí",
    "address": null,
    "city": "Sant Joan Despí",
    "country": "ES",
@@ -4255,9 +4261,9 @@
    "lng": 2.0670836,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA250",
    "courts": null,
    "duprRated": null,
    "formats": [],
@@ -4273,7 +4279,13 @@
     "id": "pickleballtournaments",
     "name": "PickleballTournaments.com"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "ppa-tour",
+     "name": "PPA Tour",
+     "url": "https://pickleballtournaments.com/tournaments/ppa-tour-europe-p250-barcelona"
+    }
+   ],
    "countryName": "Spain"
   },
   {
@@ -5059,7 +5071,7 @@
    "startDate": "2026-11-13",
    "endDate": "2026-11-15",
    "datePrecision": "day",
-   "venue": null,
+   "venue": "Lille, Villeneuve D'Ascq",
    "address": null,
    "city": "Villeneuve D'Ascq",
    "country": "FR",
@@ -5067,9 +5079,9 @@
    "lng": 3.128634,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA125",
    "courts": null,
    "duprRated": null,
    "formats": [],
@@ -5085,7 +5097,13 @@
     "id": "pickleballtournaments",
     "name": "PickleballTournaments.com"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "ppa-tour",
+     "name": "PPA Tour",
+     "url": "https://pickleballtournaments.com/tournaments/ppa-tour-europe-p125-lille"
+    }
+   ],
    "countryName": "France"
   },
   {
@@ -11272,6 +11290,50 @@
    },
    "alsoListedOn": [],
    "countryName": "Norway"
+  },
+  {
+   "id": "ppa-tour:ppa-spain-500-barcelona-2027",
+   "kind": "tournament",
+   "name": "PPA Spain 500 Barcelona",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-05-05",
+   "endDate": "2027-05-09",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": "Barcelona",
+   "country": "ES",
+   "lat": 41.3825802,
+   "lng": 2.177073,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "PPA Tour Europe",
+   "tour": "PPA Tour Europe",
+   "level": "PPA500",
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "junior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": "Venue and registration to be announced",
+   "url": "https://www.ppatour.com/ppa-tour-announces-ppa-spain-international-expansion/",
+   "source": {
+    "id": "ppa-tour",
+    "name": "PPA Tour"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
   },
   {
    "id": "pickleball-england:2027-05-08:The Wrexham Challenge Cup Heat Two",
