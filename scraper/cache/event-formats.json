@@ -685,5 +685,19 @@
    "mixed",
    "dupr"
   ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/k100-de-paques-du-lorient-pickleball-club/": {
+  "at": "2026-12-21T21:06:11.871Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/k100-de-printemps-du-lorient-pickleball-club-2027-03-vq32": {
+  "at": "2026-12-21T21:06:12.279Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ]
  }
 }
