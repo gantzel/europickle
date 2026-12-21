@@ -37,7 +37,7 @@ const STR = {
     allCountries: 'All countries', anyMonth: 'Any month', anyReg: 'Any registration', regOpen: 'Registration open', opensSoon: 'Opens soon', regClosed: 'Registration closed',
     anyFormat: 'Any format', grpFormat: 'Format', optSingles: 'Singles', optDoubles: 'Doubles', optMixed: 'Mixed doubles', optSenior: 'Senior (50+)', optJunior: 'Junior',
     grpDupr: 'DUPR level', optDupr: 'DUPR-rated', optDuprLo: 'DUPR up to 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
-    allSources: 'All sources', tabHome: 'Home', tabTournaments: 'Tournaments', homeEyebrow: 'Tournaments · Tours · Clinics', homeIn: 'Pickleball in {c}.', homeLine2: 'What’s on near you.', homeEurope: 'Pickleball in Europe.', homeNotHere: 'Not in {c}? Change country', homePick: 'Pick your country', homeAllEurope: 'All of Europe', homeT: 'Tournaments in {c}', homeTours: 'Tours in {c}', homeClinics: 'Clinics in {c}', homeOther: 'More tournaments in Europe', homeTE: 'Upcoming tournaments', homeToursE: 'Tours', homeClinicsE: 'Clinics', seeAll: 'See all', homeTours0: 'tours', homeClinics0: 'clinics', tabLeagues: 'Leagues', tabClinics: 'Clinics', aKind: 'Event type',
+    allSources: 'All sources', tabHome: 'Home', tabTournaments: 'Tournaments', homeEyebrow: 'Tournaments · Tours · Clinics', homeIn: 'Pickleball in {c}.', homeLine2: 'What’s on near you.', homeEurope: 'Pickleball in Europe.', homeNotHere: 'Not in {c}? Change country', homePick: 'Pick your country', homeAllEurope: 'All of Europe', homeT: 'Tournaments in {c}', homeTours: 'Tours in {c}', homeClinics: 'Clinics in {c}', homeOther: 'More tournaments in Europe', homeTE: 'Upcoming tournaments', homeToursE: 'Tours', homeClinicsE: 'Clinics', seeAll: 'See all', homeChamps: 'Championships', emTag: 'Euro', emTitle: 'European Championships', emText: 'National teams from all over Europe meet at the European Championships. The next team championships are in 2027.', dmTag: 'DM', dmTitle: 'Danish Championships', linkDmUgen: 'Sports at DM-ugen', linkTeam: 'The Danish national team', linkEpf: 'European Pickleball Federation', readMore: 'Read more', dmV4: 'Danish Tennis Federation', dmBody: 'The Danish Championships (DM) in pickleball were first played in 2024. Every year since, they have been part of DM-ugen, where the Danish sports confederation DIF gathers the championships of many sports in one city for one week.\n\nThe DM is run by the Danish Tennis Federation, which looks after pickleball within DIF. In 2026 it was played in Herning on 26–28 June, and it comes back in 2027, when DM-ugen is held in Aarhus.\n\nThe DM also matters for the national team: results there count when the federation picks players for the team heading to the European Championships in 2027.', emBody: 'The European Championships are run by the European Pickleball Federation (EPF), which brings together the national federations of Europe. It was founded in 2023 and now has 39 member countries.\n\nThe team championships are for national teams. They were first played in 2024, and in 2025 thirty countries met in Rome for three days of singles, doubles and mixed doubles, in both Open and 50+ divisions. Denmark took part. The next team championships are in 2027.\n\nAlongside them, the EPF holds an individual European Open. In 2026 it was played in Manavgat, Türkiye, in November, with juniors taking part too.', emF1: 'Team championships', emV1: '2024 · 2025 (Rome, 30 countries) · 2027', emF2: 'Individual', emV2: 'European Open, Manavgat, Türkiye, 3–8 Nov 2026', emV3: 'European Pickleball Federation', dmF1: 'First DM', dmV1: '2024', dmF2: 'DM 2026', dmV2: 'DM-ugen in Herning, 26–28 June', dmF3: 'DM 2027', dmV3: 'DM-ugen in Aarhus, 21–27 June', dmText: 'The Danish Championships have been part of DIF\'s DM-ugen every year since the first one in 2024.', homeTours0: 'tours', homeClinics0: 'clinics', tabLeagues: 'Leagues', tabClinics: 'Clinics', aKind: 'Event type',
     nLeagues: (n) => `${n} league${n > 1 ? 's' : ''}`, nClinics: (n) => `${n} clinic${n > 1 ? 's' : ''}`, showPast: 'Show past', reset: 'Reset', list: 'List', calendar: 'Calendar', map: 'Map',
     aCountry: 'Country', aMonth: 'Month', aReg: 'Registration', aFmt: 'Format and level', aSource: 'Source', aView: 'View', aMap: 'Map of tournaments', close: 'Close',
     footer: "Aggregated from public listings. Always confirm dates and entry details on the organiser's page before you travel.", dataSources: 'Data sources', lastUpdated: 'Last updated {d}',
@@ -71,7 +71,7 @@ const STR = {
     allCountries: 'Alle lande', anyMonth: 'Alle måneder', anyReg: 'Al tilmelding', regOpen: 'Tilmelding åben', opensSoon: 'Åbner snart', regClosed: 'Tilmelding lukket',
     anyFormat: 'Alle formater', grpFormat: 'Format', optSingles: 'Single', optDoubles: 'Double', optMixed: 'Mixed double', optSenior: 'Senior (50+)', optJunior: 'Junior',
     grpDupr: 'DUPR-niveau', optDupr: 'DUPR-ratet', optDuprLo: 'DUPR op til 3.5', optDuprMid: 'DUPR 3.5–4.5', optDuprHi: 'DUPR 4.5+',
-    allSources: 'Alle kilder', tabHome: 'Forside', tabTournaments: 'Turneringer', homeEyebrow: 'Turneringer · Tours · Clinics', homeIn: 'Pickleball i {c}.', homeLine2: 'Det sker nær dig.', homeEurope: 'Pickleball i Europa.', homeNotHere: 'Ikke i {c}? Skift land', homePick: 'Vælg dit land', homeAllEurope: 'Hele Europa', homeT: 'Turneringer i {c}', homeTours: 'Tours i {c}', homeClinics: 'Clinics i {c}', homeOther: 'Flere turneringer i Europa', homeTE: 'Kommende turneringer', homeToursE: 'Tours', homeClinicsE: 'Clinics', seeAll: 'Se alle', homeTours0: 'tours', homeClinics0: 'clinics', tabLeagues: 'Ligaer', tabClinics: 'Clinics', aKind: 'Type',
+    allSources: 'Alle kilder', tabHome: 'Forside', tabTournaments: 'Turneringer', homeEyebrow: 'Turneringer · Tours · Clinics', homeIn: 'Pickleball i {c}.', homeLine2: 'Det sker nær dig.', homeEurope: 'Pickleball i Europa.', homeNotHere: 'Ikke i {c}? Skift land', homePick: 'Vælg dit land', homeAllEurope: 'Hele Europa', homeT: 'Turneringer i {c}', homeTours: 'Tours i {c}', homeClinics: 'Clinics i {c}', homeOther: 'Flere turneringer i Europa', homeTE: 'Kommende turneringer', homeToursE: 'Tours', homeClinicsE: 'Clinics', seeAll: 'Se alle', homeChamps: 'Mesterskaber', emTag: 'EM', emTitle: 'EM i pickleball', emText: 'Landshold fra hele Europa mødes til EM. Næste hold-EM er i 2027.', dmTag: 'DM', dmTitle: 'DM i pickleball', linkDmUgen: 'Sportsgrene i DM-ugen', linkTeam: 'Landsholdet', linkEpf: 'European Pickleball Federation', readMore: 'Læs mere', dmV4: 'Dansk Tennis Forbund', dmBody: 'Danmarksmesterskabet i pickleball blev spillet første gang i 2024. Siden har det hvert år været en del af DM-ugen, hvor Danmarks Idrætsforbund samler mange sportsgrenes mesterskaber i én by på én uge.\n\nDM arrangeres af Dansk Tennis Forbund, som står for pickleball under DIF. I 2026 blev DM spillet i Herning 26.–28. juni, og det kommer igen i 2027, hvor DM-ugen holdes i Aarhus.\n\nDM betyder også noget for landsholdet: Resultaterne tæller med, når forbundet udtager spillere til holdet, der skal til EM i 2027.', emBody: 'EM i pickleball arrangeres af European Pickleball Federation (EPF), som samler de nationale forbund i Europa. Forbundet blev stiftet i 2023 og har i dag 39 medlemslande.\n\nHold-EM er for landshold. Det blev spillet første gang i 2024, og i 2025 mødtes 30 lande i Rom til tre dages kampe i single, double og mixed double, både i Open og for spillere over 50. Danmark var med. Næste hold-EM er i 2027.\n\nVed siden af holder EPF et individuelt mesterskab, European Open. I 2026 blev det spillet i Manavgat i Tyrkiet i november, og her var juniorerne også med.', emF1: 'Hold-EM', emV1: '2024 · 2025 (Rom, 30 lande) · 2027', emF2: 'Individuelt EM', emV2: 'European Open, Manavgat, Tyrkiet, 3.–8. nov. 2026', emV3: 'European Pickleball Federation', dmF1: 'Første DM', dmV1: '2024', dmF2: 'DM 2026', dmV2: 'DM-ugen i Herning, 26.–28. juni', dmF3: 'DM 2027', dmV3: 'DM-ugen i Aarhus, 21.–27. juni', dmText: 'DM i pickleball har været en del af DIF\'s DM-uge hvert år siden det første DM i 2024.', homeTours0: 'tours', homeClinics0: 'clinics', tabLeagues: 'Ligaer', tabClinics: 'Clinics', aKind: 'Type',
     nLeagues: (n) => `${n} ${n > 1 ? 'ligaer' : 'liga'}`, nClinics: (n) => `${n} ${n > 1 ? 'clinics' : 'clinic'}`, showPast: 'Vis afsluttede', reset: 'Nulstil', list: 'Liste', calendar: 'Kalender', map: 'Kort',
     aCountry: 'Land', aMonth: 'Måned', aReg: 'Tilmelding', aFmt: 'Format og niveau', aSource: 'Kilde', aView: 'Visning', aMap: 'Kort over turneringer', close: 'Luk',
     footer: 'Samlet fra offentlige opslag. Tjek altid datoer og tilmelding på arrangørens side, før du rejser.', dataSources: 'Datakilder', lastUpdated: 'Sidst opdateret {d}',
@@ -453,19 +453,62 @@ const tourLive = (t) => stopsOf(t).some((x) => timing(x) !== 'past');
 const homeCountries = () =>
   [...new Set(state.all.filter((t) => timing(t) !== 'past' && kindOf(t) !== 'league').flatMap((t) => (t.countries?.length ? t.countries : [t.country])).filter(Boolean))];
 
-function homeRail(title, items, kind, country) {
-  if (!items.length) return '';
+function homeRail(title, items, kind, country, extra = []) {
+  if (!items.length && !extra.length) return '';
   return `<section class="hrow">
     <div class="hrow__head">
-      <h2 class="hrow__title">${esc(title)} <span>${items.length}</span></h2>
-      <button class="linkbtn hrow__all" type="button" data-see="${esc(kind)}" data-see-country="${esc(country || '')}">${esc(tr('seeAll'))} →</button>
+      <h2 class="hrow__title">${esc(title)} <span>${items.length + extra.length}</span></h2>
+      ${kind ? `<button class="linkbtn hrow__all" type="button" data-see="${esc(kind)}" data-see-country="${esc(country || '')}">${esc(tr('seeAll'))} →</button>` : ''}
     </div>
     <div class="rail">
       <button class="rail__btn rail__btn--prev" type="button" data-rail="-1" aria-label="${esc(tr('railPrev'))}" hidden>‹</button>
-      <div class="rail__track">${items.slice(0, 24).map((x) => card(x, { compact: true })).join('')}</div>
+      <div class="rail__track">${extra.join('')}${items.slice(0, 24).map((x) => card(x, { compact: true })).join('')}</div>
       <button class="rail__btn rail__btn--next" type="button" data-rail="1" aria-label="${esc(tr('railNext'))}" hidden>›</button>
     </div>
   </section>`;
+}
+
+// Championships: the federations' own pages, plus national championships found in the data.
+// Only stated facts (from the federations' pages and the site owner). Each card opens a panel.
+const CHAMP_RX = /championships?|mesterskab|meisterschaft|championnat|campeonato|campionat|kampioenschap|mistrovstv|\b(DM|EM|NM|SM)\b/i;
+const LINK_EPF = 'https://europeanpickleballfederation.org/';
+const LINK_DMUGEN = 'https://www.dif.dk/dm-ugen/sportsgrene';
+const LINK_TEAM = 'https://tennis.dk/pickleball/landshold/';
+const CHAMP_INFO = [
+  {
+    id: 'em', tag: 'emTag', title: 'emTitle', text: 'emText',
+    body: 'emBody', facts: [['emF1', 'emV1'], ['emF2', 'emV2'], ['dOrganizer', 'emV3']],
+    links: [[LINK_EPF, 'linkEpf'], [LINK_TEAM, 'linkTeam']],
+  },
+  {
+    id: 'dm', tag: 'dmTag', title: 'dmTitle', text: 'dmText', country: 'DK',
+    body: 'dmBody', facts: [['dmF1', 'dmV1'], ['dmF2', 'dmV2'], ['dmF3', 'dmV3'], ['dOrganizer', 'dmV4']],
+    links: [[LINK_DMUGEN, 'linkDmUgen'], [LINK_TEAM, 'linkTeam']],
+  },
+];
+function champCard(x) {
+  return `<button class="card card--info" type="button" data-champ="${x.id}">
+    <span class="card--info__tag">${esc(tr(x.tag))}</span>
+    <h3 class="card__title">${esc(tr(x.title))}</h3>
+    <p class="card--info__text">${esc(tr(x.text))}</p>
+    <span class="card--info__link">${esc(tr('readMore'))} →</span>
+  </button>`;
+}
+function openChamp(id) {
+  const x = CHAMP_INFO.find((c) => c.id === id);
+  if (!x) return;
+  $('#detail-body').innerHTML = `
+    <div class="d__hero d__hero--champ"><span>${esc(tr(x.tag))}</span></div>
+    <div class="d__body">
+      <h2 class="d__title" id="d-title">${esc(tr(x.title))}</h2>
+      ${tr(x.body).split('\n\n').map((p) => `<p class="d__lead">${esc(p)}</p>`).join('')}
+      <dl class="d__facts">${x.facts.map(([k, v]) => fact(tr(k), esc(tr(v)))).join('')}</dl>
+      <div class="d__actions">${x.links
+        .map(([u, l], i) => `<a class="btn ${i ? 'btn--ghost' : ''}" href="${esc(u)}" target="_blank" rel="noopener">${esc(tr(l))} ↗</a>`)
+        .join('')}</div>
+    </div>`;
+  openSheet('detail');
+  history.replaceState(null, '', '#t=champ:' + id);
 }
 
 function renderHome() {
@@ -479,16 +522,22 @@ function renderHome() {
   const ts = upcomingOf('tournament').sort(byDate);
   const clinics = upcomingOf('clinic').sort(byDate);
   const mine = (t) => inCountry(t, c);
+  // In a country: only that country's own championships. All of Europe: all of them.
+  const champs = ts.filter((t) => CHAMP_RX.test(t.name) && (!c || mine(t))).sort(byDate);
+  const info = CHAMP_INFO.filter((x) => (!x.country || x.country === c) && (!x.until || x.until >= TODAY)).map(champCard);
+  const champRail = homeRail(tr('homeChamps'), champs, '', '', info);
   const rails = c
     ? [
         homeRail(tr('homeT', { c: name }), ts.filter(mine), 'tournament', c),
         homeRail(tr('homeTours', { c: name }), tours.filter(mine).sort((a, b) => rank(a) - rank(b)), 'tour', c),
+        champRail,
         homeRail(tr('homeClinics', { c: name }), clinics.filter(mine), 'clinic', c),
         homeRail(tr('homeOther'), ts.filter((t) => !mine(t)), 'tournament', ''),
       ]
     : [
         homeRail(tr('homeTE'), ts, 'tournament', ''),
         homeRail(tr('homeToursE'), tours.sort((a, b) => rank(a) - rank(b)), 'tour', ''),
+        champRail,
         homeRail(tr('homeClinicsE'), clinics, 'clinic', ''),
       ];
   el.innerHTML = `<div class="home">${rails.join('')}</div>`;
@@ -864,6 +913,7 @@ function openTourDetail(t) {
 }
 
 function openDetail(id) {
+  if (id.startsWith('champ:')) return openChamp(id.slice(6));
   const t = byId(id);
   if (!t) return;
   if (kindOf(t) === 'tour') return openTourDetail(t);
@@ -1140,6 +1190,8 @@ function bind() {
     }
     const stop = t.closest('[data-stop]');
     if (stop) return openDetail(stop.dataset.stop);
+    const champ = t.closest('[data-champ]');
+    if (champ) return openChamp(champ.dataset.champ);
     const item = t.closest('[data-id]');
     if (item && !t.closest('#detail')) openDetail(item.dataset.id);
   });
