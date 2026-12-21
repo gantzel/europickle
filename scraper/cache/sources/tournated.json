@@ -1,91 +1,5 @@
 [
  {
-  "id": "tournated:8525",
-  "kind": "tournament",
-  "name": "RTA European Finals - Arlberg Pickleball Championship 2026",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ab5b9411-5b12-404e-a75a-3172e5e289ff.png",
-  "imageIsLogo": false,
-  "startDate": "2026-12-18",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "Arlberg WellCom",
-  "address": "Hannes-Schneider-Weg 11, 6580 St. Anton am Arlberg, Austria",
-  "city": "St. Anton am Arlberg",
-  "country": "AT",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "RTA Pickleball Tour",
-  "tour": "RTA Pickleball Tour",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "singles",
-   "doubles",
-   "mixed",
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": "2026-10-11T19:00:00.000Z",
-   "closes": "2026-12-10T19:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/8525",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "tournated:9820",
-  "kind": "tournament",
-  "name": "Amateur Team Event - Arlberg Pickleball Championship 2026",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/cac98bdb-b9b8-4775-b97f-e84dfa04ebbe.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-18",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "Arlberg WellCom",
-  "address": "Hannes-Schneider-Weg 11, 6580 St. Anton am Arlberg, Austria",
-  "city": "St. Anton am Arlberg",
-  "country": "AT",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "RTA Pickleball Tour",
-  "tour": "RTA Pickleball Tour",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "dupr"
-  ],
-  "dupr": {
-   "min": null,
-   "max": 5.199
-  },
-  "registration": {
-   "status": null,
-   "opens": "2026-07-01T07:00:00.000Z",
-   "closes": "2026-12-10T18:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/9820",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "tournated:12134",
   "kind": "tournament",
   "name": "Grenchen XMAS Fun Tournament",
@@ -482,47 +396,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "tournated:12126",
-  "kind": "tournament",
-  "name": "Estonian Winter Cup 2026",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/7e18d84d-d7cc-4b17-ba3d-ceefd94bb282.jpg",
-  "imageIsLogo": false,
-  "startDate": "2026-12-18",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "VP Club",
-  "address": "Sõpruse tee 15",
-  "city": "Haabneeme",
-  "country": "EE",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Eesti Pickleball Liit",
-  "tour": "Tournated",
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "singles",
-   "doubles"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-12-01T12:12:00.000Z",
-   "closes": "2026-12-16T12:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/12126",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "tournated:12123",
   "kind": "tournament",
   "name": "Tampereen välipäivien pickleturnaus 27.12.2026",
@@ -604,48 +477,6 @@
   },
   "note": null,
   "url": "https://tournated.com/tournament/12230",
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "tournated:11217",
-  "kind": "league",
-  "name": "Pikl.lt komandinė rudens lyga",
-  "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/b2ff0b35-200c-41d3-a5a1-c6e9cac98d51-ChatGPT_Image_Jul_21__2026__12_32_38_PM_Ttgytf2Wh.png",
-  "imageIsLogo": false,
-  "startDate": "2026-09-20",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "PlayDate Social Club",
-  "address": null,
-  "city": "Vilnius",
-  "country": "LT",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Pickleball Lithuania",
-  "tour": "Pickleball Lithuania",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "singles",
-   "doubles",
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-07-21T08:29:00.000Z",
-   "closes": "2026-08-20T16:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/11217",
   "source": {
    "id": "tournated",
    "name": "Tournated"

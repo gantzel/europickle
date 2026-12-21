@@ -1,45 +1,5 @@
 [
  {
-  "id": "picklebook:pdoHJgdthy1XwkMQ",
-  "kind": "tournament",
-  "name": "SE Doubles League 20 Dec 2026",
-  "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/pM8t3mw6YC.png",
-  "imageIsLogo": true,
-  "startDate": "2026-12-20",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "Tunbridge Wells Sports Centre",
-  "address": "St John's Rd, Royal Tunbridge Wells, TN4 9TX",
-  "city": "Royal Tunbridge Wells",
-  "country": "GB",
-  "countryHint": null,
-  "lat": 51.1494659,
-  "lng": 0.2601425,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": "Pickleball England",
-  "tour": "League",
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "doubles"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://www.picklebook.org/a/pbe/events/pdoHJgdthy1XwkMQ",
-  "source": {
-   "id": "picklebook",
-   "name": "PickleBook"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "picklebook:oGRdGjL21jdx4j5A",
   "kind": "tournament",
   "name": "PickleB 2027 Series - Event 1 - Jan 8-10th",

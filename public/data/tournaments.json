@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T10:41:01.148Z",
- "count": 314,
+ "generatedAt": "2026-12-21T13:15:50.465Z",
+ "count": 301,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -38,6 +38,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1118,6 +1119,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1431,6 +1433,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1627,6 +1630,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2129,6 +2133,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2599,6 +2604,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -3928,6 +3934,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4203,48 +4210,6 @@
    "countryName": "Spain"
   },
   {
-   "id": "tournated:11217",
-   "kind": "league",
-   "name": "Pikl.lt komandinė rudens lyga",
-   "image": "https://ik.imagekit.io/zctk2vxxw/vertexo/b2ff0b35-200c-41d3-a5a1-c6e9cac98d51-ChatGPT_Image_Jul_21__2026__12_32_38_PM_Ttgytf2Wh.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-20",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "PlayDate Social Club",
-   "address": null,
-   "city": "Vilnius",
-   "country": "LT",
-   "lat": 54.6870458,
-   "lng": 25.2829111,
-   "geoPrecision": "city",
-   "mapUrl": null,
-   "organizer": "Pickleball Lithuania",
-   "tour": "Pickleball Lithuania",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "formats": [
-    "singles",
-    "doubles",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2026-07-21T08:29:00.000Z",
-    "closes": "2026-08-20T16:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/11217",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
-   "countryName": "Lithuania"
-  },
-  {
    "id": "pickleballtournaments:1655a7c9-904a-44c9-aa29-b279fca900e8",
    "kind": "tournament",
    "name": "PPA TOUR EUROPE - P250 BARCELONA",
@@ -4438,6 +4403,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4674,6 +4640,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5334,6 +5301,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5574,156 +5542,17 @@
    "endDate": "2026-12-20",
    "datePrecision": "day",
    "venue": "Arlberg WellCom",
-   "address": "Hannes-Schneider-Weg 11, 6580 St. Anton am Arlberg, Austria",
+   "address": null,
    "city": "St. Anton am Arlberg",
    "country": "AT",
    "lat": 47.1301212,
    "lng": 10.2651606,
-   "geoPrecision": "address",
+   "geoPrecision": "venue",
    "mapUrl": null,
    "organizer": "RTA Pickleball Tour",
    "tour": "RTA Fun Events",
    "level": null,
    "courts": 6,
-   "duprRated": true,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": {
-    "min": null,
-    "max": 5.199
-   },
-   "registration": {
-    "status": null,
-    "opens": "2026-07-01T07:00:00.000Z",
-    "closes": "2026-12-10T18:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://rtapickleballtour.com/tournaments/amateur-team-event-arlberg-pickleball-championship-2026/",
-   "source": {
-    "id": "rta",
-    "name": "RTA Pickleball Tour"
-   },
-   "alsoListedOn": [
-    {
-     "id": "tournated",
-     "name": "Tournated",
-     "url": "https://tournated.com/tournament/9820"
-    }
-   ],
-   "countryName": "Austria"
-  },
-  {
-   "id": "rta:2798",
-   "kind": "tournament",
-   "name": "Arlberg Pickleball Championship 2026",
-   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/ab5b9411-5b12-404e-a75a-3172e5e289ff.png",
-   "imageIsLogo": false,
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "Arlberg WellCom",
-   "address": "Hannes-Schneider-Weg 11, 6580 St. Anton am Arlberg, Austria",
-   "city": "St. Anton am Arlberg",
-   "country": "AT",
-   "lat": 47.1301212,
-   "lng": 10.2651606,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "RTA Pickleball Tour",
-   "tour": "RTA Pro Tour",
-   "level": "Arlberg Pickleball Championship",
-   "courts": 6,
-   "duprRated": true,
-   "formats": [
-    "singles",
-    "doubles",
-    "mixed",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-10-11T19:00:00.000Z",
-    "closes": "2026-12-10T19:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://rtapickleballtour.com/tournaments/arlberg-pickleball-championship-2026/",
-   "source": {
-    "id": "rta",
-    "name": "RTA Pickleball Tour"
-   },
-   "alsoListedOn": [
-    {
-     "id": "tournated",
-     "name": "Tournated",
-     "url": "https://tournated.com/tournament/8525"
-    }
-   ],
-   "countryName": "Austria"
-  },
-  {
-   "id": "tournated:12126",
-   "kind": "tournament",
-   "name": "Estonian Winter Cup 2026",
-   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/7e18d84d-d7cc-4b17-ba3d-ceefd94bb282.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "VP Club",
-   "address": "Sõpruse tee 15",
-   "city": "Haabneeme",
-   "country": "EE",
-   "lat": 59.5048612,
-   "lng": 24.8268575,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "Eesti Pickleball Liit",
-   "tour": "Tournated",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "doubles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2026-12-01T12:12:00.000Z",
-    "closes": "2026-12-16T12:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/12126",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
-   "countryName": "Estonia"
-  },
-  {
-   "id": "pickleballfans:34917",
-   "kind": "tournament",
-   "name": "K100 de Noël – Dink’it",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/byu9grp0gigkcnheomsr.png",
-   "imageIsLogo": false,
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Dink'it",
-   "address": "103 Route de St Malo, La Chapelle-des-Fougeretz",
-   "city": "La Chapelle-des-Fougeretz",
-   "country": "FR",
-   "lat": 48.190945,
-   "lng": -1.729816,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Dinkit Pickleball",
-   "tour": null,
-   "level": null,
-   "courts": null,
    "duprRated": null,
    "formats": [],
    "dupr": null,
@@ -5733,149 +5562,51 @@
     "closes": null
    },
    "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k100-de-noel-dinkit/",
+   "url": "https://rtapickleballtour.com/tournaments/amateur-team-event-arlberg-pickleball-championship-2026/",
    "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
+    "id": "rta",
+    "name": "RTA Pickleball Tour"
    },
    "alsoListedOn": [],
-   "countryName": "France"
+   "countryName": "Austria"
   },
   {
-   "id": "raqt:770",
+   "id": "rta:2798",
    "kind": "tournament",
-   "name": "Lafuente Open",
-   "image": "https://cdn.raqt.com/tournament/41dff9da-44fa-4787-98b4-bcfebf9f974e-5fe1f61f9bee.w800.webp",
+   "name": "Arlberg Pickleball Championship 2026",
+   "image": null,
    "imageIsLogo": false,
    "startDate": "2026-12-18",
    "endDate": "2026-12-20",
    "datePrecision": "day",
-   "venue": "Lafuente Pickleball HUB",
+   "venue": "Arlberg WellCom",
    "address": null,
-   "city": "Madrid",
-   "country": "ES",
-   "lat": 40.416782,
-   "lng": -3.703507,
-   "geoPrecision": "city",
+   "city": "St. Anton am Arlberg",
+   "country": "AT",
+   "lat": 47.1301212,
+   "lng": 10.2651606,
+   "geoPrecision": "venue",
    "mapUrl": null,
-   "organizer": "LaFuente Pickleball Hub",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "doubles",
-    "mixed",
-    "senior"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-29T12:00:00.000Z",
-    "closes": "2026-12-14T22:59:00.000Z"
-   },
-   "note": null,
-   "url": "https://raqt.com/en/tournament/770",
-   "source": {
-    "id": "raqt",
-    "name": "RAQT"
-   },
-   "alsoListedOn": [],
-   "countryName": "Spain"
-  },
-  {
-   "id": "raqt:911",
-   "kind": "tournament",
-   "name": "II Open de Pickleball Nadal 2026",
-   "image": "https://cdn.raqt.com/tournament/logo-2631dabbd26d.w800.webp",
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "II Open de Pickleball Nadal 2026",
-   "address": "Santiago de Compostela",
-   "city": "Santiago de Compostela",
-   "country": "ES",
-   "lat": 42.906458,
-   "lng": -8.519298,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Camiño Stellae",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "doubles",
-    "mixed",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-11-14T16:13:00.000Z",
-    "closes": "2026-12-13T22:59:00.000Z"
-   },
-   "note": null,
-   "url": "https://raqt.com/en/tournament/911",
-   "source": {
-    "id": "raqt",
-    "name": "RAQT"
-   },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/ii-open-de-pickleball-nadal-2026/"
-    }
-   ],
-   "countryName": "Spain"
-  },
-  {
-   "id": "raqt:904",
-   "kind": "tournament",
-   "name": "NEXT GEN PICKLEBALL TOUR",
-   "image": "https://cdn.raqt.com/tournament/0d285d2e-d685-4f47-b503-5da719a5911d-e4edac08e94a.w800.webp",
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "SPORTLAND Colle Val d'Elsa",
-   "address": "via liguria, 1 Colle Val d'Elsa (siena)",
-   "city": "Colle Val d'Elsa (siena)",
-   "country": "IT",
-   "lat": 43.422298,
-   "lng": 11.138697,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Colle",
-   "tour": null,
-   "level": null,
-   "courts": null,
+   "organizer": "RTA Pickleball Tour",
+   "tour": "RTA Pro Tour",
+   "level": "Arlberg Pickleball Championship",
+   "courts": 6,
    "duprRated": null,
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": "closed",
-    "opens": "2026-11-09T10:24:00.000Z",
-    "closes": "2026-12-17T10:24:00.000Z"
+    "status": null,
+    "opens": null,
+    "closes": null
    },
    "note": null,
-   "url": "https://raqt.com/en/tournament/904",
+   "url": "https://rtapickleballtour.com/tournaments/arlberg-pickleball-championship-2026/",
    "source": {
-    "id": "raqt",
-    "name": "RAQT"
+    "id": "rta",
+    "name": "RTA Pickleball Tour"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/next-gen-pickleball-tour/"
-    }
-   ],
-   "countryName": "Italy"
+   "alsoListedOn": [],
+   "countryName": "Austria"
   },
   {
    "id": "pickleballtournaments:396fc0a2-5f93-41bc-93f2-91594c5fb2a4",
@@ -5914,369 +5645,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
-  },
-  {
-   "id": "raqt:916",
-   "kind": "tournament",
-   "name": "V TORNEO NAVIDAD",
-   "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-17-at-22.00.52-865e49d676ff.w800.webp",
-   "imageIsLogo": false,
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "PABELLÓN POLIDEPORTIVO RUBÉN RUZAFA",
-   "address": "TORRE DE BENAGALBÓN - RINCÓN DE LA VICTORIA",
-   "city": "TORRE DE BENAGALBÓN - RINCÓN DE LA VICTORIA",
-   "country": "ES",
-   "lat": 36.717516,
-   "lng": -4.24804,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Club Pickleball Axarquía",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles",
-    "mixed",
-    "dupr"
-   ],
-   "dupr": {
-    "min": null,
-    "max": 3.999
-   },
-   "registration": {
-    "status": "closed",
-    "opens": "2026-11-18T20:00:00.000Z",
-    "closes": "2026-12-15T22:59:00.000Z"
-   },
-   "note": null,
-   "url": "https://raqt.com/en/tournament/916",
-   "source": {
-    "id": "raqt",
-    "name": "RAQT"
-   },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/v-torneo-navidad/"
-    }
-   ],
-   "countryName": "Spain"
-  },
-  {
-   "id": "pickleballfans:34936",
-   "kind": "tournament",
-   "name": "CD 68 K25 1ère Edition",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Centre de Tennis de Haute Alsace",
-   "address": "Rue Arthur Ashe, Brunstatt-Didenheim",
-   "city": "Brunstatt-Didenheim",
-   "country": "FR",
-   "lat": 47.72644,
-   "lng": 7.315063,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "CD 68 Pickleball",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/cd-68-k25-1ere-edition/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "pickleballfans:35016",
-   "kind": "tournament",
-   "name": "DINK & MERRY CHRISTMAS",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Marsala Pickleball Team",
-   "address": "Via Mazara, 105, Marsala, TP, Italia",
-   "city": "Marsala",
-   "country": "IT",
-   "lat": 37.783524,
-   "lng": 12.454304,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Gianluca Pace",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "open",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/dink-merry-christmas/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleballfans:35054",
-   "kind": "tournament",
-   "name": "K25 de Noël",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Tennis Club Airaines",
-   "address": "Avenue Jules Lévis, Airaines",
-   "city": "Airaines",
-   "country": "FR",
-   "lat": 49.96934,
-   "lng": 1.941713,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "TC Airaines",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k25-de-noel/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "pickleballfans:34942",
-   "kind": "tournament",
-   "name": "K25 DOUBLE MIXTE – TC AURAY",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Tennis Club d'Auray",
-   "address": "11 Avenue Yves Kerroux, Auray",
-   "city": "Auray",
-   "country": "FR",
-   "lat": 47.675478,
-   "lng": -2.989464,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tennis Club d'Auray",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles",
-    "mixed"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k25-double-mixte-tc-auray/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "pickleballfans:35053",
-   "kind": "tournament",
-   "name": "K25 Neufchâtel en Bray",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Gymnase Jacques Anquetil",
-   "address": "1 rue Léon Blum, Neufchâtel-en-Bray",
-   "city": "Neufchâtel-en-Bray",
-   "country": "FR",
-   "lat": 49.736577,
-   "lng": 1.440046,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tennis Club de Neufchâtel en Bray",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k25-neufchatel-en-bray/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "picklebook:pdoHJgdthy1XwkMQ",
-   "kind": "tournament",
-   "name": "SE Doubles League 20 Dec 2026",
-   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/pM8t3mw6YC.png",
-   "imageIsLogo": true,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-20",
-   "datePrecision": "day",
-   "venue": "Tunbridge Wells Sports Centre",
-   "address": "St John's Rd, Royal Tunbridge Wells, TN4 9TX",
-   "city": "Royal Tunbridge Wells",
-   "country": "GB",
-   "lat": 51.1494659,
-   "lng": 0.2601425,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball England",
-   "tour": "League",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://www.picklebook.org/a/pbe/events/pdoHJgdthy1XwkMQ",
-   "source": {
-    "id": "picklebook",
-    "name": "PickleBook"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleballfans:34376",
-   "kind": "tournament",
-   "name": "TC NEVERS K100",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Stade Jacky Terreau",
-   "address": "8 avenue patrick guillot 58000 nevers, Nevers",
-   "city": "Nevers",
-   "country": "FR",
-   "lat": 46.981207,
-   "lng": 3.123819,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "TC NEVERS",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/tc-nevers-k100/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "pickleballfans:34588",
-   "kind": "tournament",
-   "name": "Tournoi en simple DUPR",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/nlighkor4g5ypjfelo1f.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-20",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Gymnase Milliat",
-   "address": "21 Boulevard du Général Brosset, Lure",
-   "city": "Lure",
-   "country": "FR",
-   "lat": 47.686967,
-   "lng": 6.505862,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Les Raquettes Luronnes",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-en-simple-dupr/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
   },
   {
    "id": "pickleball-global:2554",
@@ -6464,7 +5832,7 @@
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": "closed",
     "opens": "2026-11-25T19:00:00.000Z",
     "closes": "2026-12-20T22:59:00.000Z"
    },
@@ -6572,6 +5940,44 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35565",
+   "kind": "tournament",
+   "name": "Round Robin tous niveaux amical – Dim 27 dèc – 14h30/16h30",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-6.png",
+   "imageIsLogo": false,
+   "startDate": "2026-12-27",
+   "endDate": "2026-12-28",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": "Nîmes",
+   "city": "Nîmes",
+   "country": "FR",
+   "lat": 43.837425,
+   "lng": 4.360069,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/round-robin-tous-niveaux-amical-dim-27-dec-14h30-16h30/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "tournated:12123",
    "kind": "tournament",
    "name": "Tampereen välipäivien pickleturnaus 27.12.2026",
@@ -6614,6 +6020,44 @@
    },
    "alsoListedOn": [],
    "countryName": "Finland"
+  },
+  {
+   "id": "pickleballfans:35567",
+   "kind": "tournament",
+   "name": "🎄 Americano spécial Noël chez inpick 🎅",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/ulq1kvnvgqc2bgq20jaw.png",
+   "imageIsLogo": false,
+   "startDate": "2026-12-29",
+   "endDate": "2026-12-30",
+   "datePrecision": "day",
+   "venue": "inpick - House of Pickleball",
+   "address": "Rue Jean Zay, Saint-Priest",
+   "city": "Saint-Priest",
+   "country": "FR",
+   "lat": 45.706622,
+   "lng": 4.911762,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "inpick - House of Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/%f0%9f%8e%84-americano-special-noel-chez-inpick-%f0%9f%8e%85/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleballfans:35548",
@@ -6885,7 +6329,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": "closed",
     "opens": "2026-10-12T11:00:00.000Z",
     "closes": "2026-12-20T23:59:00.000Z"
    },
@@ -7284,6 +6728,7 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7737,6 +7182,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7791,6 +7237,7 @@
      "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8003,6 +7450,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8134,6 +7582,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8374,6 +7823,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8534,6 +7984,7 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9098,6 +8549,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9271,6 +8723,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9457,12 +8910,9 @@
     "mixed",
     "dupr"
    ],
-   "dupr": {
-    "min": null,
-    "max": 4.499
-   },
+   "dupr": null,
    "registration": {
-    "status": "upcoming",
+    "status": "open",
     "opens": "2026-12-19T08:00:00.000Z",
     "closes": "2027-01-19T22:59:00.000Z"
    },
@@ -9530,6 +8980,7 @@
      "url": "https://www.picklebook.org/c/ev2vkc586/advevents/MuKIPJ2EKSmjSrAZ/page/home"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9774,7 +9225,7 @@
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": "upcoming",
+    "status": "open",
     "opens": "2026-12-19T08:00:00.000Z",
     "closes": "2027-02-19T22:59:00.000Z"
    },
@@ -9957,6 +9408,7 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9997,6 +9449,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": null
   },
   {
@@ -10267,6 +9720,7 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10432,6 +9886,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10518,6 +9973,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": null
   },
   {
@@ -10559,6 +10015,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -10904,6 +10361,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -11022,6 +10480,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11251,6 +10710,7 @@
      "url": "https://pickleball-malta.com/index.php/event/edinburgh-open-2027/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11373,6 +10833,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11451,6 +10912,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11541,6 +11003,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11638,6 +11101,44 @@
    "countryName": "Italy"
   },
   {
+   "id": "pickleballfans:33371",
+   "kind": "tournament",
+   "name": "REBALLUTION CUP 2027",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/att.ifbGC7HDnv5O7l2aOSLNsjBLjBbHCUub3bt8pjPrOkU-768x768.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-01",
+   "endDate": "2027-06-07",
+   "datePrecision": "day",
+   "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
+   "address": "Rota, Cádiz (Spain)",
+   "city": "Cádiz (Spain)",
+   "country": "ES",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "raqt:871",
    "kind": "tournament",
    "name": "REBALLUTION CUP 2027 (SENIORS)",
@@ -11685,49 +11186,9 @@
     {
      "id": "pickleballfans",
      "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
+     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-seniors/"
     }
    ],
-   "countryName": "Spain"
-  },
-  {
-   "id": "pickleballfans:34856",
-   "kind": "tournament",
-   "name": "REBALLUTION CUP 2027 (SENIORS)",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87-768x768.jpg",
-   "imageIsLogo": false,
-   "startDate": "2027-06-01",
-   "endDate": "2027-06-04",
-   "datePrecision": "day",
-   "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
-   "address": "Rota, Cádiz (Spain)",
-   "city": "Cádiz (Spain)",
-   "country": "ES",
-   "lat": 36.622864,
-   "lng": -6.35996,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "senior"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "open",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-seniors/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
    "countryName": "Spain"
   },
   {
@@ -12064,6 +11525,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -12402,6 +11864,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": null
   },
   {
@@ -12478,6 +11941,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": null
   },
   {
@@ -12518,6 +11982,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -12719,6 +12184,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -12795,6 +12261,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {

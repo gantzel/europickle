@@ -42,175 +42,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "raqt:770",
-  "kind": "tournament",
-  "name": "Lafuente Open",
-  "image": "https://cdn.raqt.com/tournament/41dff9da-44fa-4787-98b4-bcfebf9f974e-5fe1f61f9bee.w800.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-18",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "Lafuente Pickleball HUB",
-  "address": null,
-  "city": "Madrid",
-  "country": "ES",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "LaFuente Pickleball Hub",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "singles",
-   "doubles",
-   "mixed",
-   "senior"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": "2026-06-29T12:00:00.000Z",
-   "closes": "2026-12-14T22:59:00.000Z"
-  },
-  "note": null,
-  "url": "https://raqt.com/en/tournament/770",
-  "source": {
-   "id": "raqt",
-   "name": "RAQT"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "raqt:916",
-  "kind": "tournament",
-  "name": "V TORNEO NAVIDAD",
-  "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-17-at-22.00.52-865e49d676ff.w800.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-19",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "PABELLÓN POLIDEPORTIVO RUBÉN RUZAFA",
-  "address": null,
-  "city": "TORRE DE BENAGALBÓN - RINCÓN DE LA VICTORIA",
-  "country": "ES",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Club Pickleball Axarquía",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "doubles",
-   "mixed",
-   "dupr"
-  ],
-  "dupr": {
-   "min": null,
-   "max": 3.999
-  },
-  "registration": {
-   "status": "closed",
-   "opens": "2026-11-18T20:00:00.000Z",
-   "closes": "2026-12-15T22:59:00.000Z"
-  },
-  "note": null,
-  "url": "https://raqt.com/en/tournament/916",
-  "source": {
-   "id": "raqt",
-   "name": "RAQT"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "raqt:904",
-  "kind": "tournament",
-  "name": "NEXT GEN PICKLEBALL TOUR",
-  "image": "https://cdn.raqt.com/tournament/0d285d2e-d685-4f47-b503-5da719a5911d-e4edac08e94a.w800.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-19",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": "SPORTLAND Colle Val d'Elsa",
-  "address": "via liguria, 1 Colle Val d'Elsa (siena)",
-  "city": null,
-  "country": "IT",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Pickleball Colle",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": "2026-11-09T10:24:00.000Z",
-   "closes": "2026-12-17T10:24:00.000Z"
-  },
-  "note": null,
-  "url": "https://raqt.com/en/tournament/904",
-  "source": {
-   "id": "raqt",
-   "name": "RAQT"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "raqt:911",
-  "kind": "tournament",
-  "name": "II Open de Pickleball Nadal 2026",
-  "image": "https://cdn.raqt.com/tournament/logo-2631dabbd26d.w800.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-19",
-  "endDate": "2026-12-20",
-  "datePrecision": "day",
-  "venue": null,
-  "address": null,
-  "city": "Santiago de Compostela",
-  "country": "ES",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Pickleball Camiño Stellae",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "singles",
-   "doubles",
-   "mixed",
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": "2026-11-14T16:13:00.000Z",
-   "closes": "2026-12-13T22:59:00.000Z"
-  },
-  "note": null,
-  "url": "https://raqt.com/en/tournament/911",
-  "source": {
-   "id": "raqt",
-   "name": "RAQT"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "raqt:901",
   "kind": "tournament",
   "name": "BOX 60 December",
@@ -236,7 +67,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "open",
+   "status": "closed",
    "opens": "2026-11-25T19:00:00.000Z",
    "closes": "2026-12-20T22:59:00.000Z"
   },
@@ -278,7 +109,7 @@
   ],
   "dupr": null,
   "registration": {
-   "status": "open",
+   "status": "closed",
    "opens": "2026-10-12T11:00:00.000Z",
    "closes": "2026-12-20T23:59:00.000Z"
   },
@@ -846,12 +677,9 @@
    "mixed",
    "dupr"
   ],
-  "dupr": {
-   "min": null,
-   "max": 4.499
-  },
+  "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-19T08:00:00.000Z",
    "closes": "2027-01-19T22:59:00.000Z"
   },
@@ -934,7 +762,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-19T08:00:00.000Z",
    "closes": "2027-02-19T22:59:00.000Z"
   },
