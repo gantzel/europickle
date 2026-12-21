@@ -25,7 +25,7 @@
       <nav class="kinds" role="tablist" aria-label="Event type" data-i18n-aria="aKind">
         <button role="tab" type="button" data-kind="tournament" aria-selected="true"><span data-i18n="tabTournaments">Tournaments</span></button>
         <button role="tab" type="button" data-kind="tour" aria-selected="false"><span data-i18n="tabTours">Tours</span></button>
-        <button role="tab" type="button" data-kind="league" aria-selected="false"><span data-i18n="tabLeagues">Leagues</span></button>
+        <button role="tab" type="button" data-kind="league" aria-selected="false" hidden><span data-i18n="tabLeagues">Leagues</span></button>
         <button role="tab" type="button" data-kind="clinic" aria-selected="false"><span data-i18n="tabClinics">Clinics</span></button>
       </nav>
       <div class="lang" role="group" aria-label="Language / Sprog">
@@ -52,12 +52,6 @@
       <div class="filters__row">
         <select id="f-country" aria-label="Country" data-i18n-aria="aCountry"><option value="" data-i18n="allCountries">All countries</option></select>
         <select id="f-month" aria-label="Month" data-i18n-aria="aMonth"><option value="" data-i18n="anyMonth">Any month</option></select>
-        <select id="f-reg" aria-label="Registration" data-i18n-aria="aReg">
-          <option value="" data-i18n="anyReg">Any registration</option>
-          <option value="open" data-i18n="regOpen">Registration open</option>
-          <option value="upcoming" data-i18n="opensSoon">Opens soon</option>
-          <option value="closed" data-i18n="regClosed">Registration closed</option>
-        </select>
         <select id="f-fmt" aria-label="Format and level" data-i18n-aria="aFmt">
           <option value="" data-i18n="anyFormat">Any format</option>
           <optgroup label="Format" data-i18n-label="grpFormat">

@@ -19,7 +19,6 @@ const state = {
   q: '',
   country: '',
   month: '',
-  reg: '',
   fmt: '',
   past: false,
   calMonth: null, // 'YYYY-MM'
@@ -289,7 +288,6 @@ function filtered({ ignoreMonth = false } = {}) {
     if (!state.past && timing(t) === 'past') return false;
     if (state.country && !inCountry(t, state.country)) return false;
     if (!ignoreMonth && state.month && !(t.startDate.slice(0, 7) <= state.month && end(t).slice(0, 7) >= state.month)) return false;
-    if (state.reg && regState(t) !== state.reg) return false;
     if (state.fmt && !matchesFormat(t, state.fmt)) return false;
     if (q) {
       const hay = [t.name, t.city, t.venue, t.address, t.countryName, cname(t), t.tour, t.organizer, t.level, formatLabels(t).join(' '), t.source.name, ...(t.countries || []).map(countryLabel), ...stopsOf(t).flatMap((x) => [x.name, x.city])].join(' ').toLowerCase();
@@ -796,7 +794,7 @@ function buildFilters() {
 
 function syncUrl() {
   const p = new URLSearchParams();
-  for (const k of ['q', 'country', 'month', 'reg', 'fmt']) if (state[k]) p.set(k, state[k]);
+  for (const k of ['q', 'country', 'month', 'fmt']) if (state[k]) p.set(k, state[k]);
   if (state.past) p.set('past', '1');
   if (state.view !== 'list') p.set('view', state.view);
   if (state.kind !== 'tournament') p.set('kind', state.kind);
@@ -807,10 +805,10 @@ function syncUrl() {
 
 function readUrl() {
   const p = new URLSearchParams(location.search);
-  for (const k of ['q', 'country', 'month', 'reg', 'fmt']) state[k] = p.get(k) || '';
+  for (const k of ['q', 'country', 'month', 'fmt']) state[k] = p.get(k) || '';
   state.past = p.get('past') === '1';
   state.view = ['list', 'calendar', 'map'].includes(p.get('view')) ? p.get('view') : 'list';
-  state.kind = ['league', 'tour', 'clinic'].includes(p.get('kind')) ? p.get('kind') : 'tournament';
+  state.kind = ['tour', 'clinic'].includes(p.get('kind')) ? p.get('kind') : 'tournament';
 }
 
 function render() {
@@ -826,8 +824,8 @@ function render() {
   const countries = new Set(upcoming.flatMap((t) => (t.countries?.length ? t.countries : [t.country])).filter(Boolean)).size;
   $('#stats').innerHTML = `<span><b>${upcoming.length}</b>${tr({ league: 'statLeagues', tour: 'statTours', clinic: 'statClinics' }[state.kind] || 'statUpcoming')}</span><span><b>${countries}</b>${tr('statCountries')}</span><span><b>${open}</b>${tr('statOpen')}</span>`;
 
-  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt']]) $(id).classList.toggle('is-set', !!state[key]);
-  $('#f-reset').hidden = !(state.q || state.country || state.month || state.reg || state.fmt || state.past);
+  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-fmt', 'fmt']]) $(id).classList.toggle('is-set', !!state[key]);
+  $('#f-reset').hidden = !(state.q || state.country || state.month || state.fmt || state.past);
 
   $$('.seg button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.view === state.view)));
   $('#view-list').hidden = state.view !== 'list';
@@ -841,9 +839,8 @@ function render() {
 }
 
 function reset() {
-  Object.assign(state, { q: '', country: '', month: '', reg: '', fmt: '', past: false });
+  Object.assign(state, { q: '', country: '', month: '', fmt: '', past: false });
   $('#q').value = '';
-  $('#f-reg').value = '';
   $('#f-fmt').value = '';
   $('#f-past').checked = false;
   buildFilters();
@@ -859,7 +856,7 @@ function bind() {
       render();
     }, 120);
   });
-  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-reg', 'reg'], ['#f-fmt', 'fmt']]) {
+  for (const [id, key] of [['#f-country', 'country'], ['#f-month', 'month'], ['#f-fmt', 'fmt']]) {
     $(id).addEventListener('change', (e) => {
       state[key] = e.target.value;
       if (key === 'month' && e.target.value) state.calMonth = e.target.value;
@@ -941,7 +938,6 @@ async function init() {
   applyStatic();
   readUrl();
   $('#q').value = state.q;
-  $('#f-reg').value = state.reg;
   $('#f-fmt').value = state.fmt;
   $('#f-past').checked = state.past;
   bind();
