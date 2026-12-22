@@ -135,7 +135,7 @@
  {
   "id": "pickleball-global:2565",
   "kind": "tournament",
-  "name": "Roma Milano Open Tour 2° Round",
+  "name": "Roma Milano Open Tour 2° Round | €1,500 PRIZE MONEY",
   "image": "https://pickleball.global/media/social_game_photos/1797042950Milano_2T.png",
   "imageIsLogo": false,
   "startDate": "2027-06-04",
@@ -173,7 +173,7 @@
    "closes": "2027-06-02"
   },
   "note": null,
-  "url": "https://pickleball.global/tour/roma-milano-open-tour-2---round-2565/about",
+  "url": "https://pickleball.global/tour/roma-milano-open-tour-2---round------1-500-prize-money-2565/about",
   "regUrl": null,
   "source": {
    "id": "pickleball-global",
@@ -184,7 +184,7 @@
  {
   "id": "pickleball-global:2564",
   "kind": "tournament",
-  "name": "Roma Milano Open Tour 1° Round",
+  "name": "Roma Milano Open Tour 1° Round | €1,500 PRIZE MONEY",
   "image": "https://pickleball.global/media/social_game_photos/1797042883Roma_1T.png",
   "imageIsLogo": false,
   "startDate": "2027-05-28",
@@ -222,7 +222,7 @@
    "closes": "2027-05-26"
   },
   "note": null,
-  "url": "https://pickleball.global/tour/roma-milano-open-tour-1---round-2564/about",
+  "url": "https://pickleball.global/tour/roma-milano-open-tour-1---round------1-500-prize-money-2564/about",
   "regUrl": null,
   "source": {
    "id": "pickleball-global",
@@ -296,7 +296,7 @@
   "lng": 6.8672143,
   "geoPrecision": "source",
   "mapUrl": null,
-  "organizer": "Dieter Mundschenk",
+  "organizer": "Pickleball Global",
   "tour": null,
   "level": "Tier 1",
   "courts": null,
@@ -482,16 +482,9 @@
   "tour": null,
   "level": "Tier 2",
   "courts": null,
-  "duprRated": true,
-  "formats": [
-   "doubles",
-   "mixed",
-   "dupr"
-  ],
-  "dupr": {
-   "min": 4,
-   "max": 4
-  },
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
   "registration": {
    "status": "open",
    "opens": "2026-11-30",
