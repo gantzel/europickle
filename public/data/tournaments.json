@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T12:52:53.101Z",
- "count": 332,
+ "generatedAt": "2026-12-23T12:32:28.701Z",
+ "count": 339,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -6719,23 +6719,23 @@
    "countryName": "Italy"
   },
   {
-   "id": "pickleballfans:35071",
+   "id": "pickleballfans:35590",
    "kind": "tournament",
-   "name": "Americano tous niveaux 22 Décembre (19h-21h)",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-1.png",
+   "name": "Christmas DUPR Event",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-11.07.26-d5ba7ff23e38-768x768.jpg",
    "imageIsLogo": false,
-   "startDate": "2026-12-22",
-   "endDate": "2026-12-23",
+   "startDate": "2026-12-23",
+   "endDate": "2026-12-24",
    "datePrecision": "day",
-   "venue": "Pickleball Time",
-   "address": null,
-   "city": null,
-   "country": "FR",
-   "lat": null,
-   "lng": null,
-   "geoPrecision": null,
+   "venue": "Convent of Mercy Primary School, Sallins Road",
+   "address": "Naas, Kildare W91XC94",
+   "city": "Kildare W91XC94",
+   "country": "IE",
+   "lat": 53.221468,
+   "lng": -6.657409,
+   "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": "Pickleball Time",
+   "organizer": null,
    "tour": null,
    "level": null,
    "courts": null,
@@ -6745,19 +6745,18 @@
    ],
    "dupr": null,
    "registration": {
-    "status": null,
+    "status": "closed",
     "opens": null,
     "closes": null
    },
    "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/americano-tous-niveaux-22-decembre-19h-21h/",
+   "url": "https://pickleballfans.eu/nl/tournaments/christmas-dupr-event/",
    "source": {
     "id": "pickleballfans",
     "name": "PickleballFans"
    },
    "alsoListedOn": [],
-   "formatsFrom": "page",
-   "countryName": "France"
+   "countryName": "Ireland"
   },
   {
    "id": "pickleballfans:34188",
@@ -7024,6 +7023,46 @@
    },
    "alsoListedOn": [],
    "countryName": "Finland"
+  },
+  {
+   "id": "pickleballfans:35592",
+   "kind": "tournament",
+   "name": "Tournoi amical Simple Hommes – Lundi 28 décembre – 19h à 21h",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-7.png",
+   "imageIsLogo": false,
+   "startDate": "2026-12-28",
+   "endDate": "2026-12-29",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": "174 RUE DU PIED FERME, Nîmes",
+   "city": "Nîmes",
+   "country": "FR",
+   "lat": 43.805732,
+   "lng": 4.326933,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-amical-simple-hommes-lundi-28-decembre-19h-a-21h/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleballfans:35567",
@@ -8130,6 +8169,46 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35594",
+   "kind": "tournament",
+   "name": "K25 – Simple – 01/27 Dink’it",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/byu9grp0gigkcnheomsr-4.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-13",
+   "endDate": "2027-01-14",
+   "datePrecision": "day",
+   "venue": "Dink'it",
+   "address": "103 Route de Saint-Malo, La Chapelle-des-Fougeretz",
+   "city": "La Chapelle-des-Fougeretz",
+   "country": "FR",
+   "lat": 48.190945,
+   "lng": -1.729816,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Dinkit Pickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k25-simple-01-27-dinkit/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "raqt:749",
@@ -9374,6 +9453,47 @@
    "countryName": "Germany"
   },
   {
+   "id": "pickleballfans:35596",
+   "kind": "tournament",
+   "name": "Tournoi Pickle du TCLT",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-01-31",
+   "endDate": "2027-02-01",
+   "datePrecision": "day",
+   "venue": "Complexe sportif de La Turballe",
+   "address": "Rue Julien Jaunais, La Turballe",
+   "city": "La Turballe",
+   "country": "FR",
+   "lat": 47.351989,
+   "lng": -2.513126,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Tennis Club La Turballe",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "doubles"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-pickle-du-tclt/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "France"
+  },
+  {
    "id": "pickleballfans:34836",
    "kind": "tournament",
    "name": "K100 PICKLEBALL TIME 5 /6 /7 Février",
@@ -9583,6 +9703,44 @@
    "alsoListedOn": [],
    "formatsFrom": "page",
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35597",
+   "kind": "tournament",
+   "name": "Soirée Kitchen Février – TC Jacou",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/3972b9c9-8ab7-404e-9e87-c40644471874-1.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-06",
+   "endDate": "2027-02-07",
+   "datePrecision": "day",
+   "venue": "TC Jacou",
+   "address": "Chemin Bernard Monnier, Jacou",
+   "city": "Jacou",
+   "country": "FR",
+   "lat": 43.658761,
+   "lng": 3.919125,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TC Jacou",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-fevrier-tc-jacou/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleballfans:35443",
@@ -11121,6 +11279,44 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35599",
+   "kind": "tournament",
+   "name": "Soirée kitchen Mars – TC Jacou",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/3972b9c9-8ab7-404e-9e87-c40644471874-2.png",
+   "imageIsLogo": false,
+   "startDate": "2027-03-06",
+   "endDate": "2027-03-07",
+   "datePrecision": "day",
+   "venue": "TC Jacou",
+   "address": "Chemin Bernard Monnier, Jacou",
+   "city": "Jacou",
+   "country": "FR",
+   "lat": 43.658761,
+   "lng": 3.919125,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TC Jacou",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-mars-tc-jacou/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "pickleballfans:35041",
    "kind": "tournament",
    "name": "Tournoi interne (St Eloy, Montaigut, Neuf Eglise et St Gervais)",
@@ -11668,6 +11864,50 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleball-england:2027-03-20:Herts Festival",
+   "kind": "tournament",
+   "name": "Herts Festival",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
+   "imageIsLogo": true,
+   "startDate": "2027-03-20",
+   "endDate": "2027-03-20",
+   "datePrecision": "day",
+   "venue": "Hertfordshire Sports Village",
+   "address": "Hertfordshire Sports Village, Mosquito Way, Hatfield, Hertfordshire AL10 9EU",
+   "city": "Hatfield",
+   "country": "GB",
+   "lat": 51.7606117,
+   "lng": -0.2502566,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.pickleballengland.org/tournaments/",
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "United Kingdom"
+  },
+  {
    "id": "pickleballfans:35584",
    "kind": "tournament",
    "name": "K100 de Pâques du Lorient Pickleball Club",
@@ -11829,7 +12069,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": "upcoming",
     "opens": null,
     "closes": null
    },
@@ -11842,6 +12082,50 @@
    "alsoListedOn": [],
    "formatsFrom": "page",
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35601",
+   "kind": "tournament",
+   "name": "SvPF Elit – Vetlanda Open",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/LogaSvPFElit_nobg-768x768.png",
+   "imageIsLogo": false,
+   "startDate": "2027-04-09",
+   "endDate": "2027-04-12",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": "SE",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "upcoming",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/svpf-elit-vetlanda-open/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "Sweden"
   },
   {
    "id": "ppa-tour:ppa-spain-250-2027-04-21",
@@ -12601,52 +12885,6 @@
    "tourId": "tour:roma-milano-open-tour"
   },
   {
-   "id": "pickleballfans:33371",
-   "kind": "tournament",
-   "name": "REBALLUTION CUP 2027",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/09/att.ifbGC7HDnv5O7l2aOSLNsjBLjBbHCUub3bt8pjPrOkU-768x768.jpg",
-   "imageIsLogo": false,
-   "startDate": "2027-06-01",
-   "endDate": "2027-06-07",
-   "datePrecision": "day",
-   "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
-   "address": "Rota, Cádiz (Spain)",
-   "city": "Cádiz (Spain)",
-   "country": "ES",
-   "lat": 36.622864,
-   "lng": -6.35996,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "doubles",
-    "mixed",
-    "senior",
-    "junior",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "open",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
-   "countryName": "Spain"
-  },
-  {
    "id": "raqt:871",
    "kind": "tournament",
    "name": "REBALLUTION CUP 2027 (SENIORS)",
@@ -12694,10 +12932,50 @@
     {
      "id": "pickleballfans",
      "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-seniors/"
+     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
     }
    ],
    "stale": true,
+   "countryName": "Spain"
+  },
+  {
+   "id": "pickleballfans:34856",
+   "kind": "tournament",
+   "name": "REBALLUTION CUP 2027 (SENIORS)",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/bdfb5cd5-3f57-439a-85b3-8fd6b220aba5-9b6127ce8e87-768x768.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-01",
+   "endDate": "2027-06-04",
+   "datePrecision": "day",
+   "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
+   "address": "Rota, Cádiz (Spain)",
+   "city": "Cádiz (Spain)",
+   "country": "ES",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-seniors/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
    "countryName": "Spain"
   },
   {

@@ -699,5 +699,54 @@
    "senior",
    "dupr"
   ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/tournoi-pickle-du-tclt/": {
+  "at": "2026-12-23T12:32:08.774Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/tournoi-pickle-du-tclt-2027-01-ox4x": {
+  "at": "2026-12-23T12:32:09.264Z",
+  "formats": [
+   "doubles"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-fevrier-tc-jacou/": {
+  "at": "2026-12-23T12:32:11.342Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/soiree-kitchen-fevrier-tc-jacou-2027-02-ctpd": {
+  "at": "2026-12-23T12:32:11.556Z",
+  "formats": []
+ },
+ "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-mars-tc-jacou/": {
+  "at": "2026-12-23T12:32:13.891Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/circuit-kitchen-mars-tc-jacou-2027-03-9sr3": {
+  "at": "2026-12-23T12:32:14.172Z",
+  "formats": []
+ },
+ "https://pickleballfans.eu/nl/tournaments/svpf-elit-vetlanda-open/": {
+  "at": "2026-12-23T12:32:16.680Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "senior",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/808": {
+  "at": "2026-12-23T12:32:16.775Z",
+  "formats": [],
+  "error": "HTTP 403 for https://raqt.com/tournament/808"
+ },
+ "https://www.pickleballengland.org/tournaments/": {
+  "at": "2026-12-23T12:32:17.756Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "senior",
+   "dupr"
+  ]
  }
 }

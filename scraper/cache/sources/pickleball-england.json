@@ -535,6 +535,45 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleball-england:2027-03-20:Herts Festival",
+  "kind": "tournament",
+  "name": "Herts Festival",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Herts-Logo-Pic-155x300.jpg",
+  "imageIsLogo": true,
+  "startDate": "2027-03-20",
+  "endDate": "2027-03-20",
+  "datePrecision": "day",
+  "venue": "Hertfordshire Sports Village",
+  "address": "Hertfordshire Sports Village, Mosquito Way, Hatfield, Hertfordshire AL10 9EU",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.pickleballengland.org/tournaments/",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleball-england:2027-05-08:The Wrexham Challenge Cup Heat Two",
   "kind": "tournament",
   "name": "The Wrexham Challenge Cup Heat Two",
