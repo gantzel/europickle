@@ -706,5 +706,12 @@
   "city": "Wiener Neustadt",
   "country": "AT",
   "type": "town"
+ },
+ "players lounge, werksweg, 57413 finnentrop, germany|de": {
+  "lat": 51.1671327,
+  "lng": 7.968162,
+  "city": "Finnentrop",
+  "country": "DE",
+  "type": "leisure"
  }
 }

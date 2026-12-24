@@ -748,5 +748,111 @@
    "senior",
    "dupr"
   ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/pickleball-americano/": {
+  "at": "2026-12-24T12:40:29.766Z",
+  "formats": []
+ },
+ "https://pickleballfans.eu/nl/tournaments/americano-tous-niveaux-5-janvier-19h-21h/": {
+  "at": "2026-12-24T12:40:31.612Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/americano-tous-niveaux-5-janvier-19h-21h": {
+  "at": "2026-12-24T12:40:32.085Z",
+  "formats": [
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/torneo-aniversario-almanzor-febrero/": {
+  "at": "2026-12-24T12:40:34.566Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/942": {
+  "at": "2026-12-24T12:40:34.659Z",
+  "formats": [],
+  "error": "HTTP 403 for https://raqt.com/tournament/942"
+ },
+ "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-2/": {
+  "at": "2026-12-24T12:40:36.417Z",
+  "formats": [
+   "doubles",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/946": {
+  "at": "2026-12-24T12:40:36.430Z",
+  "formats": [],
+  "error": "HTTP 403 for https://raqt.com/tournament/946"
+ },
+ "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-13-3/": {
+  "at": "2026-12-24T12:40:38.402Z",
+  "formats": [
+   "doubles",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/947": {
+  "at": "2026-12-24T12:40:38.461Z",
+  "formats": [],
+  "error": "HTTP 403 for https://raqt.com/tournament/947"
+ },
+ "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-3/": {
+  "at": "2026-12-24T12:40:40.360Z",
+  "formats": [
+   "doubles",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/948": {
+  "at": "2026-12-24T12:40:40.372Z",
+  "formats": [],
+  "error": "HTTP 403 for https://raqt.com/tournament/948"
+ },
+ "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-avril-tc-jacou/": {
+  "at": "2026-12-24T12:40:43.798Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/soiree-kitchen-avril-tc-jacou-2027-04-3o24": {
+  "at": "2026-12-24T12:40:44.129Z",
+  "formats": [
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/i-torneo-almanzor-mayo/": {
+  "at": "2026-12-24T12:40:46.220Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/949": {
+  "at": "2026-12-24T12:40:46.314Z",
+  "formats": [],
+  "error": "HTTP 403 for https://raqt.com/tournament/949"
+ },
+ "https://pickleballfans.eu/nl/tournaments/4th-lisboa-open/": {
+  "at": "2026-12-24T12:40:48.582Z",
+  "formats": [
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/941": {
+  "at": "2026-12-24T12:40:48.597Z",
+  "formats": [],
+  "error": "HTTP 403 for https://raqt.com/tournament/941"
+ },
+ "https://www.picklebook.org/a/pbe/events/B0x6zRScXMmyyTE4": {
+  "at": "2026-12-24T12:40:49.247Z",
+  "formats": []
  }
 }
