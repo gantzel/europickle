@@ -1601,7 +1601,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": null,
    "closes": null
   },
@@ -3033,6 +3033,45 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleballfans:35643",
+  "kind": "tournament",
+  "name": "K250 TC LA GRANDE-MOTTE (34) – Terrains intérieurs en résine GreenSet",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/rc5htxox2kgbaynnwcgz.png",
+  "imageIsLogo": false,
+  "startDate": "2027-03-12",
+  "endDate": "2027-03-15",
+  "datePrecision": "day",
+  "venue": "TENNIS CLUB LA GRANDE-MOTTE",
+  "address": "TENNIS CLUB LA GRANDE-MOTTE - La Plaine des Jeux - Route du Grau du Roi, La Grande-Motte",
+  "city": "La Grande-Motte",
+  "country": "FR",
+  "countryHint": null,
+  "lat": 43.560053,
+  "lng": 4.099244,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "TC LA GRANDE-MOTTE",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/k250-tc-la-grande-motte-34-terrains-interieurs-en-resine-greenset/",
+  "regUrl": "https://pickledeck.com/tournaments/k250-tc-la-grande-motte-34-2027-03-5l70",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballfans:32513",
   "kind": "tournament",
   "name": "3rd Düsseldorf Open",
@@ -3604,7 +3643,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": null,
    "closes": null
   },
@@ -3769,47 +3808,6 @@
   "note": null,
   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/",
   "regUrl": "https://raqt.com/tournament/873",
-  "source": {
-   "id": "pickleballfans",
-   "name": "PickleballFans"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "pickleballfans:34862",
-  "kind": "tournament",
-  "name": "REBALLUTION CUP 2027 (JUNIORS)",
-  "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/4da72f33-4ef1-4528-8c33-c600dca6ca38-377e885e11a0-768x768.jpg",
-  "imageIsLogo": false,
-  "startDate": "2027-06-04",
-  "endDate": "2027-06-07",
-  "datePrecision": "day",
-  "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
-  "address": "Rota, Cádiz (Spain)",
-  "city": "Cádiz (Spain)",
-  "country": "ES",
-  "countryHint": null,
-  "lat": 36.622864,
-  "lng": -6.35996,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": null,
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "junior"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": "open",
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/",
-  "regUrl": "https://raqt.com/tournament/870",
   "source": {
    "id": "pickleballfans",
    "name": "PickleballFans"

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T12:41:00.604Z",
- "count": 348,
+ "generatedAt": "2026-12-25T12:26:40.124Z",
+ "count": 349,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -11690,6 +11690,51 @@
    "countryName": null
   },
   {
+   "id": "pickleballfans:35643",
+   "kind": "tournament",
+   "name": "K250 TC LA GRANDE-MOTTE (34) – Terrains intérieurs en résine GreenSet",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/rc5htxox2kgbaynnwcgz.png",
+   "imageIsLogo": false,
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-15",
+   "datePrecision": "day",
+   "venue": "TENNIS CLUB LA GRANDE-MOTTE",
+   "address": "TENNIS CLUB LA GRANDE-MOTTE - La Plaine des Jeux - Route du Grau du Roi, La Grande-Motte",
+   "city": "La Grande-Motte",
+   "country": "FR",
+   "lat": 43.560053,
+   "lng": 4.099244,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TC LA GRANDE-MOTTE",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k250-tc-la-grande-motte-34-terrains-interieurs-en-resine-greenset/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "France"
+  },
+  {
    "id": "pickleball-malta:1118",
    "kind": "tournament",
    "name": "NATIONAL SINGLES & DOUBLES TOURNAMENT – MARCH 2027",
@@ -13282,7 +13327,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "upcoming",
+    "status": "open",
     "opens": null,
     "closes": null
    },
@@ -13508,11 +13553,11 @@
    "datePrecision": "day",
    "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
    "address": "Rota, Cádiz (Spain)",
-   "city": "Cádiz (Spain)",
+   "city": "Rota",
    "country": "ES",
-   "lat": 36.622864,
-   "lng": -6.35996,
-   "geoPrecision": "source",
+   "lat": 36.6228636,
+   "lng": -6.3599595,
+   "geoPrecision": "address",
    "mapUrl": null,
    "organizer": "Reballution",
    "tour": "Reballution Cup 2026",
@@ -13534,13 +13579,7 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/"
-    }
-   ],
+   "alsoListedOn": [],
    "stale": true,
    "countryName": "Spain"
   },

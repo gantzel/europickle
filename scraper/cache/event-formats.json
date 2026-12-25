@@ -854,5 +854,19 @@
  "https://www.picklebook.org/a/pbe/events/B0x6zRScXMmyyTE4": {
   "at": "2026-12-24T12:40:49.247Z",
   "formats": []
+ },
+ "https://pickleballfans.eu/nl/tournaments/k250-tc-la-grande-motte-34-terrains-interieurs-en-resine-greenset/": {
+  "at": "2026-12-25T12:26:28.695Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/k250-tc-la-grande-motte-34-2027-03-5l70": {
+  "at": "2026-12-25T12:26:29.111Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ]
  }
 }
