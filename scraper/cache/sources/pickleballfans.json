@@ -591,6 +591,45 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleballfans:35655",
+  "kind": "tournament",
+  "name": "Tournoi des résolutions",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-01-03",
+  "endDate": "2027-01-04",
+  "datePrecision": "day",
+  "venue": "Gymnase du college de Oisemont",
+  "address": "9 Rue Jean Jaurès, Oisemont",
+  "city": "Oisemont",
+  "country": "FR",
+  "countryHint": null,
+  "lat": 49.956848,
+  "lng": 1.771882,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "TC Airaines",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/tournoi-des-resolutions/",
+  "regUrl": "https://pickledeck.com/tournaments/tournoi-des-resolutions-2027-01-ndk5",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballfans:34950",
   "kind": "tournament",
   "name": "NVZ Tour 2027 1ª Tappa Milano",
@@ -2430,7 +2469,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": null,
    "closes": null
   },
@@ -3175,7 +3214,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": null,
    "closes": null
   },
@@ -3253,7 +3292,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": null,
    "closes": null
   },
@@ -3769,45 +3808,6 @@
   "note": null,
   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/",
   "regUrl": "https://raqt.com/tournament/872",
-  "source": {
-   "id": "pickleballfans",
-   "name": "PickleballFans"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "pickleballfans:34860",
-  "kind": "tournament",
-  "name": "REBALLUTION CUP 2027 (PRO: 16+, 40+)",
-  "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/ae3cb7d1-a470-4fd8-8a98-0ecb592fc7e4-f500691d2430-768x768.jpg",
-  "imageIsLogo": false,
-  "startDate": "2027-06-03",
-  "endDate": "2027-06-07",
-  "datePrecision": "day",
-  "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
-  "address": "Rota, Cádiz (Spain)",
-  "city": "Cádiz (Spain)",
-  "country": "ES",
-  "countryHint": null,
-  "lat": 36.622864,
-  "lng": -6.35996,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": null,
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": "open",
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/",
-  "regUrl": "https://raqt.com/tournament/873",
   "source": {
    "id": "pickleballfans",
    "name": "PickleballFans"

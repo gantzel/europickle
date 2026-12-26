@@ -713,5 +713,12 @@
   "city": "Finnentrop",
   "country": "DE",
   "type": "leisure"
+ },
+ "viršuliškių skg. 28, 05131 vilnius, lithuania|lt": {
+  "lat": 54.7022865,
+  "lng": 25.2124658,
+  "city": "Vilnius",
+  "country": "LT",
+  "type": "building"
  }
 }

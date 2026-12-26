@@ -393,7 +393,7 @@
   "registration": {
    "status": null,
    "opens": "2026-01-11T23:00:00.000Z",
-   "closes": "2027-01-15T22:59:00.000Z"
+   "closes": "2026-12-15T23:00:00.000Z"
   },
   "note": null,
   "url": "https://tournated.com/tournament/12330",
@@ -487,6 +487,96 @@
   },
   "note": null,
   "url": "https://tournated.com/tournament/12230",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "tournated:12420",
+  "kind": "tournament",
+  "name": "Pikl.lt Winter Cup",
+  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/c0c2b415-c401-4b9f-8e50-9dfe76b320cb.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-01-16",
+  "endDate": "2027-01-16",
+  "datePrecision": "day",
+  "venue": "PlayDate Social Club",
+  "address": "Viršuliškių Skg. 28, 05131 Vilnius, Lithuania",
+  "city": "Vilnius",
+  "country": "LT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Lithuania",
+  "tour": "Pickleball Lithuania",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 4
+  },
+  "registration": {
+   "status": null,
+   "opens": "2026-12-25T19:51:00.000Z",
+   "closes": "2027-01-14T12:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12420",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "tournated:12421",
+  "kind": "tournament",
+  "name": "Pikl.lt Komandinis klubų turnyras",
+  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/8fa8fa69-ba5b-48b8-8296-deb5d48f0a0e.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-01-17",
+  "endDate": "2027-01-17",
+  "datePrecision": "day",
+  "venue": "PlayDate Social Club",
+  "address": "Viršuliškių Skg. 28, 05131 Vilnius, Lithuania",
+  "city": "Vilnius",
+  "country": "LT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Lithuania",
+  "tour": "Pickleball Lithuania",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.7
+  },
+  "registration": {
+   "status": null,
+   "opens": "2026-12-25T21:28:00.000Z",
+   "closes": "2027-01-15T12:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12421",
   "regUrl": null,
   "source": {
    "id": "tournated",
