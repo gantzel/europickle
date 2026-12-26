@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T11:50:44.843Z",
- "count": 352,
+ "generatedAt": "2026-12-26T16:20:30.423Z",
+ "count": 353,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -5827,7 +5827,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6800,7 +6799,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/box-60-december/"
     }
    ],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Sweden"
   },
@@ -7401,7 +7399,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7704,7 +7701,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
-   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -7942,7 +7938,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8037,7 +8032,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -8378,7 +8372,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -8432,7 +8425,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -8711,7 +8703,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
-   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -8846,7 +8837,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -9025,7 +9015,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -9078,7 +9067,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -9566,7 +9554,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Belgium"
   },
@@ -9614,7 +9601,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -10250,7 +10236,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -10600,7 +10585,6 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
-   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:nordic-pickleball-league"
   },
@@ -10699,7 +10683,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
-   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -10967,7 +10950,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Sweden"
   },
@@ -11275,7 +11257,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -11459,7 +11440,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -11518,7 +11498,6 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -12106,7 +12085,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -13158,6 +13136,50 @@
    "tourId": "tour:nvz-tour"
   },
   {
+   "id": "pickleball-paris:paris-open-2027",
+   "kind": "tournament",
+   "name": "Skechers Pickleball Paris Open 2027",
+   "image": "https://pickleball-paris.com/cdn/shop/files/PickleballParis_sansfond.png?width=600",
+   "imageIsLogo": true,
+   "startDate": "2027-05-21",
+   "endDate": "2027-05-25",
+   "datePrecision": "day",
+   "venue": "Centre Sportif Arthur Ashe",
+   "address": "156 rue de la Nouvelle-France, 93100 Montreuil",
+   "city": "Montreuil",
+   "country": "FR",
+   "lat": 48.8616953,
+   "lng": 2.4651422,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Pickleball Paris",
+   "tour": null,
+   "level": "K250",
+   "courts": 30,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-paris.com/pages/skechers-pickleball-paris-open-2027",
+   "source": {
+    "id": "pickleball-paris",
+    "name": "Pickleball Paris"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "pickleball-england:2027-05-22:North East Pickleball UK Spring Tournament",
    "kind": "tournament",
    "name": "North East Pickleball UK Spring Tournament",
@@ -13522,7 +13544,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13616,7 +13637,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13663,7 +13683,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13704,7 +13723,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {

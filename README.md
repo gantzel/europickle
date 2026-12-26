@@ -50,6 +50,7 @@ Status as of 17 Dec 2026: 161 unique tournaments from 20 countries, 145 of them 
 | **England Pickleball League** | Regional league links on Pickleball England's EPL page; season dates from the match days each league's PickleBook page states. Leagues that state no dates are skipped. | ✅ 6 leagues |
 | **PPA Tour** (incl. PPA Tour Europe) | Event objects in the public ppatour.com/events page data, European stops only. Registration is on PickleballTournaments.com, so stops usually merge with that source. PPA Spain's five announced, dated stops (Jan–May 2027) are added by hand until listed. | ✅ 8 (5 upcoming) |
 | **PickleballDACH** | Curated list for Germany, Austria and Switzerland: schema.org JSON-LD on the page plus categories and deadline from each card. Descriptions are not copied. | ✅ 26 |
+| **Pickleball Paris** pickleball-paris.com | The organiser's own page for the Skechers Pickleball Paris Open (dates, venue, events, level). Descriptions are not copied. Registration runs on TournoiPickleball.fr; the page does not state its status, so none is shown. | ✅ 1 |
 | **Dansk Tennis Forbund** | List on a WordPress page. The linked tournamentsoftware pages are cookie-walled and not scraped; single events are added by hand in `tennis-dk.mjs` (`BY_HAND`). | ✅ 7 |
 | **Nordic Pickleball League** | Static HTML timeline. | ✅ 6 |
 | **European Pickleball Federation** | Events Calendar REST API. | ⚪ not updated since 2024 |

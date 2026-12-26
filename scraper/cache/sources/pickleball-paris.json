@@ -1,0 +1,47 @@
+[
+ {
+  "id": "pickleball-paris:paris-open-2027",
+  "kind": "tournament",
+  "name": "Skechers Pickleball Paris Open 2027",
+  "image": "https://pickleball-paris.com/cdn/shop/files/PickleballParis_sansfond.png?width=600",
+  "imageIsLogo": true,
+  "startDate": "2027-05-21",
+  "endDate": "2027-05-25",
+  "datePrecision": "day",
+  "venue": "Centre Sportif Arthur Ashe",
+  "address": "156 rue de la Nouvelle-France, 93100 Montreuil",
+  "city": "Montreuil",
+  "country": "FR",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Paris",
+  "tour": null,
+  "level": "K250",
+  "courts": 30,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball-paris.com/pages/skechers-pickleball-paris-open-2027",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-paris",
+   "name": "Pickleball Paris"
+  },
+  "alsoListedOn": []
+ }
+]

@@ -720,5 +720,12 @@
   "city": "Vilnius",
   "country": "LT",
   "type": "building"
+ },
+ "156 rue de la nouvelle-france, 93100 montreuil|fr": {
+  "lat": 48.8616953,
+  "lng": 2.4651422,
+  "city": "Montreuil",
+  "country": "FR",
+  "type": "leisure"
  }
 }

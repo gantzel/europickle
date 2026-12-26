@@ -28,6 +28,7 @@ import pickleballGlobal from './pickleball-global.mjs';
 import pickleballTournaments from './pickleballtournaments.mjs';
 import ppaTour from './ppa-tour.mjs';
 import pickleballDach from './pickleball-dach.mjs';
+import pickleballParis from './pickleball-paris.mjs';
 import nordic from './nordic-pb-league.mjs';
 import tennisDk from './tennis-dk.mjs';
 import {
@@ -47,6 +48,7 @@ export default [
   pickleballTournaments,
   ppaTour, // registers on PickleballTournaments.com, which comes first and wins
   pickleballDach, // curated DACH list: after the platforms, so their own records win
+  pickleballParis, // one organiser's own event page
   // national federations
   pickleballEngland,
   englandLeague,

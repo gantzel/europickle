@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:50:44.845Z",
+ "generatedAt": "2026-12-26T16:20:30.431Z",
  "sources": [
   {
    "id": "raqt",
@@ -160,6 +160,21 @@
     "26 events, 26 cards"
    ],
    "durationMs": 1469
+  },
+  {
+   "id": "pickleball-paris",
+   "name": "Pickleball Paris",
+   "homepage": "https://pickleball-paris.com/",
+   "method": "The organiser's own page for the Skechers Pickleball Paris Open",
+   "checkedAt": "2026-12-26T16:20:17.254Z",
+   "status": "ok",
+   "count": 1,
+   "limitation": null,
+   "lastSuccessAt": "2026-12-26T16:20:17.254Z",
+   "log": [
+    "1 edition(s)"
+   ],
+   "durationMs": 1839
   },
   {
    "id": "pickleball-england",
