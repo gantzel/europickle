@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T16:20:30.423Z",
- "count": 353,
+ "generatedAt": "2026-12-27T11:58:04.434Z",
+ "count": 354,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -5341,7 +5341,7 @@
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": null,
+    "status": "closed",
     "opens": null,
     "closes": null
    },
@@ -5827,6 +5827,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6718,44 +6719,6 @@
    "countryName": "Italy"
   },
   {
-   "id": "pickleballfans:34188",
-   "kind": "tournament",
-   "name": "JINGLE BALLS",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/5011-2-768x768.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-26",
-   "endDate": "2026-12-27",
-   "datePrecision": "day",
-   "venue": "De Mixx",
-   "address": "Asbroek 1H, 2230 Herselt, België",
-   "city": "Herselt",
-   "country": "BE",
-   "lat": 51.059765,
-   "lng": 4.880645,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleballfans",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/christmas-party-jingle-balls/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "Belgium"
-  },
-  {
    "id": "raqt:901",
    "kind": "tournament",
    "name": "BOX 60 December",
@@ -6799,6 +6762,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/box-60-december/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Sweden"
   },
@@ -7399,6 +7363,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7660,7 +7625,7 @@
    "endDate": "2027-01-06",
    "datePrecision": "day",
    "venue": "GETFIT - Via Pinerolo 76 - MILANO",
-   "address": "Via Pinerolo 76, 20151 Milano",
+   "address": "Via Pinerolo, 76",
    "city": "Milano",
    "country": "IT",
    "lat": 45.482747,
@@ -7671,7 +7636,7 @@
    "tour": "NVZ Tour 2027",
    "level": null,
    "courts": null,
-   "duprRated": null,
+   "duprRated": true,
    "formats": [
     "singles",
     "doubles",
@@ -7696,11 +7661,17 @@
    },
    "alsoListedOn": [
     {
+     "id": "tournated",
+     "name": "Tournated",
+     "url": "https://tournated.com/tournament/12428"
+    },
+    {
      "id": "pickleballfans",
      "name": "PickleballFans",
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -7938,6 +7909,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8032,6 +8004,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -8372,6 +8345,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -8425,6 +8399,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -8703,6 +8678,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
+   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -8837,6 +8813,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8950,7 +8927,7 @@
    ],
    "dupr": {
     "min": null,
-    "max": 3.7
+    "max": 4
    },
    "registration": {
     "status": null,
@@ -9015,6 +8992,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -9067,6 +9045,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -9554,6 +9533,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Belgium"
   },
@@ -9601,6 +9581,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -10236,6 +10217,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -10585,6 +10567,7 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:nordic-pickleball-league"
   },
@@ -10683,6 +10666,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
+   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -10950,6 +10934,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Sweden"
   },
@@ -11257,6 +11242,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -11347,6 +11333,51 @@
    "alsoListedOn": [],
    "formatsFrom": "page",
    "countryName": "France"
+  },
+  {
+   "id": "tournated:12424",
+   "kind": "tournament",
+   "name": "NVZ Tour 2027 - Svizzera",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-03-05",
+   "endDate": "2027-03-07",
+   "datePrecision": "day",
+   "venue": "Tenniscenter Grüze",
+   "address": "Im Hölderli 9",
+   "city": "Winterthur",
+   "country": "CH",
+   "lat": 47.4925519,
+   "lng": 8.7607837,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Pickleball Italy ASD",
+   "tour": "Pickleball Italy ASD",
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": "2026-12-26T13:50:00.000Z",
+    "closes": "2027-03-03T16:00:00.000Z"
+   },
+   "note": null,
+   "url": "https://tournated.com/tournament/12424",
+   "source": {
+    "id": "tournated",
+    "name": "Tournated"
+   },
+   "alsoListedOn": [],
+   "countryName": "Switzerland",
+   "tourId": "tour:nvz-tour"
   },
   {
    "id": "pickleballfans:35489",
@@ -11440,6 +11471,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -11498,6 +11530,7 @@
      "url": "https://raqt.com/en/tournament/917"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11885,27 +11918,27 @@
    "countryName": "Malta"
   },
   {
-   "id": "pickleballfans:35491",
+   "id": "tournated:12425",
    "kind": "tournament",
-   "name": "NVZ Tour 2027 – Stage 3 – Martina Franca",
+   "name": "NVZ Tour 2027 - Martina Franca",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-2.jpg",
    "imageIsLogo": false,
    "startDate": "2027-03-12",
-   "endDate": "2027-03-15",
+   "endDate": "2027-03-14",
    "datePrecision": "day",
-   "venue": "Pickleball Italy Asd",
-   "address": "Partinico, PA, Italia",
-   "city": "Partinico",
+   "venue": "SCIUK LAB ASD · Shu Club",
+   "address": "Via Pergolo, 46",
+   "city": "Martina Franca",
    "country": "IT",
    "lat": 38.043896,
    "lng": 13.119821,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": "Deborah Graci",
-   "tour": null,
+   "organizer": "Pickleball Italy ASD",
+   "tour": "Pickleball Italy ASD",
    "level": null,
    "courts": null,
-   "duprRated": null,
+   "duprRated": true,
    "formats": [
     "singles",
     "doubles",
@@ -11916,17 +11949,22 @@
    "dupr": null,
    "registration": {
     "status": "open",
-    "opens": null,
-    "closes": null
+    "opens": "2026-12-26T13:50:00.000Z",
+    "closes": "2027-03-10T16:00:00.000Z"
    },
    "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-3-martina-franca/",
+   "url": "https://tournated.com/tournament/12425",
    "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
+    "id": "tournated",
+    "name": "Tournated"
    },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-3-martina-franca/"
+    }
+   ],
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -12085,6 +12123,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -13090,27 +13129,27 @@
    "countryName": "United Kingdom"
   },
   {
-   "id": "pickleballfans:35493",
+   "id": "tournated:12426",
    "kind": "tournament",
-   "name": "NVZ Tour 2027 – Stage 4 – Casalborsetti",
+   "name": "NVZ Tour 2027 - Casalborsetti",
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-3.jpg",
    "imageIsLogo": false,
    "startDate": "2027-05-21",
-   "endDate": "2027-05-24",
+   "endDate": "2027-05-23",
    "datePrecision": "day",
-   "venue": "Pickleball Italy Asd",
-   "address": "Partinico, PA, Italia",
-   "city": "Partinico",
+   "venue": "Casal B Sport · Centro Sportivo Zangaglia",
+   "address": "Via Giovanni Spallazzi, 1",
+   "city": "Casalborsetti",
    "country": "IT",
    "lat": 38.043896,
    "lng": 13.119821,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": "Deborah Graci",
-   "tour": null,
+   "organizer": "Pickleball Italy ASD",
+   "tour": "Pickleball Italy ASD",
    "level": null,
    "courts": null,
-   "duprRated": null,
+   "duprRated": true,
    "formats": [
     "singles",
     "doubles",
@@ -13121,17 +13160,22 @@
    "dupr": null,
    "registration": {
     "status": "open",
-    "opens": null,
-    "closes": null
+    "opens": "2026-12-26T13:50:00.000Z",
+    "closes": "2027-05-19T14:00:00.000Z"
    },
    "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-4-casalborsetti/",
+   "url": "https://tournated.com/tournament/12426",
    "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
+    "id": "tournated",
+    "name": "Tournated"
    },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-4-casalborsetti/"
+    }
+   ],
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -13544,6 +13588,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13637,6 +13682,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13650,11 +13696,11 @@
    "datePrecision": "day",
    "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
    "address": "Rota, Cádiz (Spain)",
-   "city": "Rota",
+   "city": "Cádiz (Spain)",
    "country": "ES",
-   "lat": 36.6228636,
-   "lng": -6.3599595,
-   "geoPrecision": "address",
+   "lat": 36.622864,
+   "lng": -6.35996,
+   "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Reballution",
    "tour": "Reballution Cup 2026",
@@ -13682,7 +13728,14 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/"
+    }
+   ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13723,6 +13776,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13980,6 +14034,50 @@
    },
    "alsoListedOn": [],
    "countryName": "Germany"
+  },
+  {
+   "id": "tournated:12427",
+   "kind": "tournament",
+   "name": "NVZ Masters 2027 - Trieste",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-06-17",
+   "endDate": "2027-06-20",
+   "datePrecision": "day",
+   "venue": "Pickleball Arena Trieste",
+   "address": "Via Carsia, 9",
+   "city": "Opicina",
+   "country": "IT",
+   "lat": 45.6867459,
+   "lng": 13.7840298,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Pickleball Italy ASD",
+   "tour": "Pickleball Italy ASD",
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": "2026-12-26T13:50:00.000Z",
+    "closes": "2027-06-15T14:00:00.000Z"
+   },
+   "note": null,
+   "url": "https://tournated.com/tournament/12427",
+   "source": {
+    "id": "tournated",
+    "name": "Tournated"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
   },
   {
    "id": "pickleball-dach:2-nrw-landesmeisterschaften-2027",
@@ -15057,13 +15155,14 @@
    "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-11-24-at-16.29.47-861bfce9b4cf.w800.webp",
    "imageIsLogo": false,
    "startDate": "2027-01-05",
-   "endDate": "2027-05-24",
+   "endDate": "2027-05-23",
    "datePrecision": "day",
-   "country": "IT",
+   "country": null,
    "countries": [
-    "IT"
+    "IT",
+    "CH"
    ],
-   "countryName": "Italy",
+   "countryName": null,
    "formats": [
     "singles",
     "doubles",
@@ -15079,9 +15178,10 @@
    },
    "stops": [
     "raqt:927",
+    "tournated:12424",
     "pickleballfans:35489",
-    "pickleballfans:35491",
-    "pickleballfans:35493"
+    "tournated:12425",
+    "tournated:12426"
    ],
    "source": {
     "id": "raqt",
@@ -15089,9 +15189,14 @@
    },
    "alsoListedOn": [
     {
+     "id": "tournated",
+     "name": "Tournated",
+     "url": null
+    },
+    {
      "id": "pickleballfans",
      "name": "PickleballFans",
-     "url": null
+     "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-4-casalborsetti/"
     }
    ],
    "color": "#103b71"

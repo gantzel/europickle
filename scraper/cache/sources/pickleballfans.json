@@ -41,45 +41,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "pickleballfans:34188",
-  "kind": "tournament",
-  "name": "JINGLE BALLS",
-  "image": "https://pickleballfans.eu/wp-content/uploads/2026/10/5011-2-768x768.jpg",
-  "imageIsLogo": false,
-  "startDate": "2026-12-26",
-  "endDate": "2026-12-27",
-  "datePrecision": "day",
-  "venue": "De Mixx",
-  "address": "Asbroek 1H, 2230 Herselt, België",
-  "city": "Herselt",
-  "country": "BE",
-  "countryHint": null,
-  "lat": 51.059765,
-  "lng": 4.880645,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": "Pickleballfans",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleballfans.eu/nl/tournaments/christmas-party-jingle-balls/",
-  "regUrl": null,
-  "source": {
-   "id": "pickleballfans",
-   "name": "PickleballFans"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "pickleballfans:34592",
   "kind": "tournament",
   "name": "BOX 60 December",
@@ -3808,6 +3769,45 @@
   "note": null,
   "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-amateur/",
   "regUrl": "https://raqt.com/tournament/872",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleballfans:34860",
+  "kind": "tournament",
+  "name": "REBALLUTION CUP 2027 (PRO: 16+, 40+)",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/11/ae3cb7d1-a470-4fd8-8a98-0ecb592fc7e4-f500691d2430-768x768.jpg",
+  "imageIsLogo": false,
+  "startDate": "2027-06-03",
+  "endDate": "2027-06-07",
+  "datePrecision": "day",
+  "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
+  "address": "Rota, Cádiz (Spain)",
+  "city": "Cádiz (Spain)",
+  "country": "ES",
+  "countryHint": null,
+  "lat": 36.622864,
+  "lng": -6.35996,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-pro-16-40/",
+  "regUrl": "https://raqt.com/tournament/873",
   "source": {
    "id": "pickleballfans",
    "name": "PickleballFans"

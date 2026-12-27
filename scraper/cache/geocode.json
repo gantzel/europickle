@@ -727,5 +727,19 @@
   "city": "Montreuil",
   "country": "FR",
   "type": "leisure"
+ },
+ "im hölderli 9, switzerland|ch": {
+  "lat": 47.4925519,
+  "lng": 8.7607837,
+  "city": "Winterthur",
+  "country": "CH",
+  "type": "leisure"
+ },
+ "via carsia, 9, italy|it": {
+  "lat": 45.6867459,
+  "lng": 13.7840298,
+  "city": "Opicina / Opčine",
+  "country": "IT",
+  "type": "place"
  }
 }

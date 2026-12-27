@@ -90,6 +90,51 @@
   "alsoListedOn": []
  },
  {
+  "id": "tournated:12424",
+  "kind": "tournament",
+  "name": "NVZ Tour 2027 - Svizzera",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-03-05",
+  "endDate": "2027-03-07",
+  "datePrecision": "day",
+  "venue": "Tenniscenter Grüze",
+  "address": "Im Hölderli 9",
+  "city": "Winterthur",
+  "country": "CH",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Italy ASD",
+  "tour": "Pickleball Italy ASD",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-12-26T13:50:00.000Z",
+   "closes": "2027-03-03T16:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12424",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "tournated:11720",
   "kind": "tournament",
   "name": "SPT 2027 - 2nd Stage - Tennis & Squash Grüze, Winterthur",
@@ -495,6 +540,186 @@
   "alsoListedOn": []
  },
  {
+  "id": "tournated:12428",
+  "kind": "tournament",
+  "name": "NVZ Tour 2027 - Milano",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-01-05",
+  "endDate": "2027-01-06",
+  "datePrecision": "day",
+  "venue": "GetFIT",
+  "address": "Via Pinerolo, 76",
+  "city": "Milano",
+  "country": "IT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Italy ASD",
+  "tour": "Pickleball Italy ASD",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-07-16T05:20:00.000Z",
+   "closes": "2027-01-03T16:00:59.999Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12428",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "tournated:12425",
+  "kind": "tournament",
+  "name": "NVZ Tour 2027 - Martina Franca",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-03-12",
+  "endDate": "2027-03-14",
+  "datePrecision": "day",
+  "venue": "SCIUK LAB ASD · Shu Club",
+  "address": "Via Pergolo, 46",
+  "city": "Martina Franca",
+  "country": "IT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Italy ASD",
+  "tour": "Pickleball Italy ASD",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-12-26T13:50:00.000Z",
+   "closes": "2027-03-10T16:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12425",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "tournated:12426",
+  "kind": "tournament",
+  "name": "NVZ Tour 2027 - Casalborsetti",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-05-21",
+  "endDate": "2027-05-23",
+  "datePrecision": "day",
+  "venue": "Casal B Sport · Centro Sportivo Zangaglia",
+  "address": "Via Giovanni Spallazzi, 1",
+  "city": "Casalborsetti",
+  "country": "IT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Italy ASD",
+  "tour": "Pickleball Italy ASD",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-12-26T13:50:00.000Z",
+   "closes": "2027-05-19T14:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12426",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "tournated:12427",
+  "kind": "tournament",
+  "name": "NVZ Masters 2027 - Trieste",
+  "image": null,
+  "imageIsLogo": false,
+  "startDate": "2027-06-17",
+  "endDate": "2027-06-20",
+  "datePrecision": "day",
+  "venue": "Pickleball Arena Trieste",
+  "address": "Via Carsia, 9",
+  "city": "Opicina",
+  "country": "IT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Italy ASD",
+  "tour": "Pickleball Italy ASD",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": "2026-12-26T13:50:00.000Z",
+   "closes": "2027-06-15T14:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12427",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "tournated:12420",
   "kind": "tournament",
   "name": "Pikl.lt Winter Cup",
@@ -568,7 +793,7 @@
   ],
   "dupr": {
    "min": null,
-   "max": 3.7
+   "max": 4
   },
   "registration": {
    "status": null,
