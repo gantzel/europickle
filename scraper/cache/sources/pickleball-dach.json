@@ -1,49 +1,5 @@
 [
  {
-  "id": "pickleball-dach:grenchen-xmas-fun-tournament",
-  "kind": "tournament",
-  "name": "Grenchen XMAS Fun Tournament",
-  "image": "https://www.pickleballdach.de/images/turniere/grenchen-xmas-fun-tournament-2026.jpg",
-  "imageIsLogo": false,
-  "startDate": "2026-12-27",
-  "endDate": "2026-12-27",
-  "datePrecision": "day",
-  "venue": "Tennishalle Grenchen",
-  "address": "Flughafenstrasse 38, 2540 Grenchen",
-  "city": "Grenchen",
-  "country": "CH",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Pickleball Club Grenchen",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [
-   "singles",
-   "doubles",
-   "mixed",
-   "junior"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": null,
-   "closes": "2026-12-23T23:59:00"
-  },
-  "note": null,
-  "url": "https://play.pickleballverband.ch/tournament/12134",
-  "regUrl": null,
-  "source": {
-   "id": "pickleball-dach",
-   "name": "PickleballDACH"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "pickleball-dach:thepickle-neujahrsturnier-2027",
   "kind": "tournament",
   "name": "thePickle Neujahrsturnier 2027",

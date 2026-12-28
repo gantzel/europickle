@@ -879,5 +879,26 @@
    "singles",
    "doubles"
   ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/k100-pickle-arena-bordeaux/": {
+  "at": "2026-12-28T14:36:13.369Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/k100-pickle-arena-bordeaux-2027-01-k9th": {
+  "at": "2026-12-28T14:36:13.683Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed"
+  ]
+ },
+ "https://pickleball-malta.com/index.php/event/stockholm-pickleball-open-march-2027/": {
+  "at": "2026-12-28T14:36:14.064Z",
+  "formats": [
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ]
  }
 }

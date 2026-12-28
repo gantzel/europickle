@@ -1,50 +1,5 @@
 [
  {
-  "id": "tournated:12134",
-  "kind": "tournament",
-  "name": "Grenchen XMAS Fun Tournament",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/7c1576e0-f45e-4cca-ad0a-f6b01ebc9568.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-27",
-  "endDate": "2026-12-27",
-  "datePrecision": "day",
-  "venue": "Pickleball Club Grenchen / Tennishalle Grenchen AG",
-  "address": "Flughafenstrasse 38",
-  "city": "Grenchen",
-  "country": "CH",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Pickleball Club Grenchen",
-  "tour": "Swiss Pickleball Association",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "singles",
-   "doubles",
-   "mixed",
-   "junior",
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-12-04T08:17:00.000Z",
-   "closes": "2026-12-23T13:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/12134",
-  "regUrl": null,
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "tournated:11698",
   "kind": "tournament",
   "name": "SPT 2027 - 1st Stage - Vitis Schlieren, Zürich",
@@ -442,51 +397,6 @@
   },
   "note": null,
   "url": "https://tournated.com/tournament/12330",
-  "regUrl": null,
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "tournated:12123",
-  "kind": "tournament",
-  "name": "Tampereen välipäivien pickleturnaus 27.12.2026",
-  "image": null,
-  "imageIsLogo": false,
-  "startDate": "2026-12-27",
-  "endDate": "2026-12-27",
-  "datePrecision": "day",
-  "venue": "Kauppi Sports Center",
-  "address": "Kuntokatu 12",
-  "city": "Tampere",
-  "country": "FI",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Pickleball Tampere ry",
-  "tour": "Tournated",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "doubles",
-   "dupr"
-  ],
-  "dupr": {
-   "min": null,
-   "max": 4
-  },
-  "registration": {
-   "status": null,
-   "opens": "2026-12-03T22:00:00.000Z",
-   "closes": "2026-12-13T20:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/12123",
   "regUrl": null,
   "source": {
    "id": "tournated",
