@@ -741,5 +741,13 @@
   "city": "Opicina / Opčine",
   "country": "IT",
   "type": "place"
+ },
+ "dieter-renz-halle, hans-böckler-straße 60, 46236 bottrop, germany|de": null,
+ "hans-böckler-straße 60, 46236 bottrop, germany|de": {
+  "lat": 51.5263303,
+  "lng": 6.9164456,
+  "city": "Bottrop",
+  "country": "DE",
+  "type": "building"
  }
 }

@@ -405,6 +405,53 @@
   "alsoListedOn": []
  },
  {
+  "id": "tournated:12433",
+  "kind": "tournament",
+  "name": "Žižkov Tower Cup",
+  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/18f4950c-6f87-4e1e-9986-38f4b1e8a5b6.png",
+  "imageIsLogo": false,
+  "startDate": "2027-02-13",
+  "endDate": "2027-02-14",
+  "datePrecision": "day",
+  "venue": "Plechovka Dubeč",
+  "address": "Kalašova 196",
+  "city": "Praha-Dubeč",
+  "country": "CZ",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Tournated",
+  "tour": "Tournated",
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.79
+  },
+  "registration": {
+   "status": null,
+   "opens": "2026-12-27T23:00:00.000Z",
+   "closes": "2027-02-06T23:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://tournated.com/tournament/12433",
+  "regUrl": null,
+  "source": {
+   "id": "tournated",
+   "name": "Tournated"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "tournated:12230",
   "kind": "tournament",
   "name": "Uudenvuoden picklenelurit - Eura Sportcenter",

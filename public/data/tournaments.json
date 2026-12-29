@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28T14:36:24.680Z",
- "count": 353,
+ "generatedAt": "2026-12-29T13:47:27.514Z",
+ "count": 357,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -6758,46 +6758,6 @@
    "countryName": "Sweden"
   },
   {
-   "id": "pickleballfans:35592",
-   "kind": "tournament",
-   "name": "Tournoi amical Simple Hommes – Lundi 28 décembre – 19h à 21h",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-7.png",
-   "imageIsLogo": false,
-   "startDate": "2026-12-28",
-   "endDate": "2026-12-29",
-   "datePrecision": "day",
-   "venue": "Pickleball Time",
-   "address": "174 RUE DU PIED FERME, Nîmes",
-   "city": "Nîmes",
-   "country": "FR",
-   "lat": 43.805732,
-   "lng": 4.326933,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Time",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-amical-simple-hommes-lundi-28-decembre-19h-a-21h/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
    "id": "pickleballfans:35567",
    "kind": "tournament",
    "name": "🎄 Americano spécial Noël chez inpick 🎅",
@@ -6944,7 +6904,6 @@
     "singles",
     "doubles",
     "mixed",
-    "senior",
     "dupr"
    ],
    "dupr": null,
@@ -7037,7 +6996,7 @@
    "registration": {
     "status": null,
     "opens": null,
-    "closes": null
+    "closes": "2026-12-27T23:59:00"
    },
    "note": null,
    "url": "https://pickleball-tournament.de/de/tournament/ff07c0f9-1b28-46b9-bac6-832b5feddb43",
@@ -7195,7 +7154,7 @@
    "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "thePickle",
-   "tour": "DPV-Ranglistenturnier",
+   "tour": null,
    "level": null,
    "courts": null,
    "duprRated": true,
@@ -7208,7 +7167,7 @@
    "registration": {
     "status": null,
     "opens": null,
-    "closes": "2026-12-22T23:59:00"
+    "closes": "2026-12-26T23:59:00"
    },
    "note": null,
    "url": "https://pickleball-tournament.de/de/tournament/f515746c-b179-4990-b7f6-b307cd16dba8",
@@ -7217,8 +7176,7 @@
     "name": "PickleballDACH"
    },
    "alsoListedOn": [],
-   "countryName": "Germany",
-   "tourId": "tour:dpv-ranglistenturniere"
+   "countryName": "Germany"
   },
   {
    "id": "pickleballfans:35479",
@@ -7304,6 +7262,48 @@
    "alsoListedOn": [],
    "formatsFrom": "page",
    "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35660",
+   "kind": "tournament",
+   "name": "I COPA EL PRIMERO DEL AÑO",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/Cartel-cuadrado-1x-b4d45587b40f-768x768.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-04",
+   "datePrecision": "day",
+   "venue": "Club de Tenis Raxó",
+   "address": "Camiño Monte Baldío, 36992 Poio",
+   "city": "Poio",
+   "country": "ES",
+   "lat": 42.409656,
+   "lng": -8.751577,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "doubles",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "closed",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/i-copa-el-primero-del-ano/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "Spain"
   },
   {
    "id": "pickleballfans:34873",
@@ -7862,7 +7862,7 @@
    "id": "pickleball-dach:munich-pickleball-club-winter-open-2027",
    "kind": "tournament",
    "name": "Munich Pickleball Club Winter Open 2027",
-   "image": null,
+   "image": "https://www.pickleballdach.de/images/turniere/munich-winter-open-2027.jpg",
    "imageIsLogo": false,
    "startDate": "2027-01-09",
    "endDate": "2027-01-10",
@@ -8795,6 +8795,44 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleballfans:35662",
+   "kind": "clinic",
+   "name": "Clinic Con Martin Suarez -Sansenxo II",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/Clinic-Martin-aad99183b140-768x768.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-23",
+   "endDate": "2027-01-24",
+   "datePrecision": "day",
+   "venue": "Colegio Nantes de Sanxenxo (Pabellón)",
+   "address": "PO-9203, 36969 Sanxenxo",
+   "city": "Sanxenxo",
+   "country": "ES",
+   "lat": 42.420019,
+   "lng": -8.809374,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/clinic-con-martin-suarez-sansenxo-ii/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "Spain"
+  },
+  {
    "id": "raqt:898",
    "kind": "tournament",
    "name": "GRAND SLAM SINGLES 1000 - ROMA",
@@ -8917,7 +8955,7 @@
    "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "NullNullZwei Urban Pickleball Club",
-   "tour": "DPV-Ranglistenturnier",
+   "tour": null,
    "level": null,
    "courts": null,
    "duprRated": true,
@@ -8939,8 +8977,48 @@
     "name": "PickleballDACH"
    },
    "alsoListedOn": [],
-   "countryName": "Germany",
-   "tourId": "tour:dpv-ranglistenturniere"
+   "countryName": "Germany"
+  },
+  {
+   "id": "pickleball-dach:osterfeld-junior-open-2027",
+   "kind": "tournament",
+   "name": "Osterfeld Junior Open 2027",
+   "image": "https://www.pickleballdach.de/images/turniere/osterfeld-junior-open-2027.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-23",
+   "endDate": "2027-01-23",
+   "datePrecision": "day",
+   "venue": "Dieter-Renz-Halle",
+   "address": "Dieter-Renz-Halle, Hans-Böckler-Straße 60, 46236 Bottrop",
+   "city": "Bottrop",
+   "country": "DE",
+   "lat": 51.5263303,
+   "lng": 6.9164456,
+   "geoPrecision": "city",
+   "mapUrl": null,
+   "organizer": "Turnerbund Osterfeld",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "doubles",
+    "junior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": "2027-01-06T23:59:00"
+   },
+   "note": null,
+   "url": "https://www.pickleballdach.de/turniere#osterfeld-junior-open-2027",
+   "source": {
+    "id": "pickleball-dach",
+    "name": "PickleballDACH"
+   },
+   "alsoListedOn": [],
+   "countryName": "Germany"
   },
   {
    "id": "tournated:12330",
@@ -9332,7 +9410,7 @@
    "registration": {
     "status": null,
     "opens": null,
-    "closes": null
+    "closes": "2027-01-25T23:59:00"
    },
    "note": null,
    "url": "https://pickleball-tournament.de/de/tournament/19378355-31d9-4d10-a0da-8e5f05627bfa",
@@ -10244,6 +10322,52 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "tournated:12433",
+   "kind": "tournament",
+   "name": "Žižkov Tower Cup",
+   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/18f4950c-6f87-4e1e-9986-38f4b1e8a5b6.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-13",
+   "endDate": "2027-02-14",
+   "datePrecision": "day",
+   "venue": "Plechovka Dubeč",
+   "address": "Kalašova 196",
+   "city": "Praha-Dubeč",
+   "country": "CZ",
+   "lat": 50.0635158,
+   "lng": 14.5894915,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": "Tournated",
+   "tour": "Tournated",
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": {
+    "min": null,
+    "max": 3.79
+   },
+   "registration": {
+    "status": null,
+    "opens": "2026-12-27T23:00:00.000Z",
+    "closes": "2027-02-06T23:00:00.000Z"
+   },
+   "note": null,
+   "url": "https://tournated.com/tournament/12433",
+   "source": {
+    "id": "tournated",
+    "name": "Tournated"
+   },
+   "alsoListedOn": [],
+   "countryName": "Czechia"
   },
   {
    "id": "picklebook:0MoLmKE1D750Nw7M",
@@ -11294,7 +11418,7 @@
    "tour": null,
    "level": null,
    "courts": null,
-   "duprRated": null,
+   "duprRated": true,
    "formats": [
     "singles",
     "doubles",
@@ -11306,7 +11430,7 @@
    "registration": {
     "status": "open",
     "opens": null,
-    "closes": null
+    "closes": "2027-03-03T23:59:00"
    },
    "note": null,
    "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-2-winterthur-switzerland/",
@@ -11314,8 +11438,13 @@
     "id": "pickleballfans",
     "name": "PickleballFans"
    },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
+   "alsoListedOn": [
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://pickolive.com/t/nvz-tour-2027-svizzera"
+    }
+   ],
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -11640,6 +11769,47 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35665",
+   "kind": "tournament",
+   "name": "TOURNOI NIVEAU 2 TPPWB PICKLEBALL PHILIPPEVILLE",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1000048280-768x891.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-03-06",
+   "endDate": "2027-03-07",
+   "datePrecision": "day",
+   "venue": "TOURNOI NIVEAU 2 TPPWB PICKLEBALL PHILIPPEVILLE",
+   "address": "Rue de la Gendarmerie 5600 Philippeville",
+   "city": "Philippeville",
+   "country": "BE",
+   "lat": 50.197727,
+   "lng": 4.565805,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "TPPWB",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-niveau-2-tppwb-pickleball-philippeville/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "Belgium"
+  },
+  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/east-lothian-pickleball-clubs-open-mixed-doubles-tournament/",
    "kind": "tournament",
    "name": "East Lothian Pickleball Club’s Open Mixed Doubles Tournament",
@@ -11751,7 +11921,11 @@
    "courts": null,
    "duprRated": null,
    "formats": [
-    "senior"
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
    ],
    "dupr": null,
    "registration": {
@@ -11924,7 +12098,6 @@
      "url": "https://pickleball.global/tour/3rd-d--sseldorf-open-2440/about"
     }
    ],
-   "stale": true,
    "countryName": "Germany"
   },
   {
@@ -12908,7 +13081,7 @@
    "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "NullNullZwei Urban Pickleball Club & TV Waldhof",
-   "tour": "DPV-Ranglistenturnier",
+   "tour": null,
    "level": null,
    "courts": null,
    "duprRated": true,
@@ -12932,8 +13105,7 @@
     "name": "PickleballDACH"
    },
    "alsoListedOn": [],
-   "countryName": "Germany",
-   "tourId": "tour:dpv-ranglistenturniere"
+   "countryName": "Germany"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/edinburgh-open-2027/",
@@ -12960,7 +13132,8 @@
    "formats": [
     "doubles",
     "mixed",
-    "senior"
+    "senior",
+    "dupr"
    ],
    "dupr": null,
    "registration": {
@@ -13729,11 +13902,11 @@
    "datePrecision": "day",
    "venue": "POLIDEPORTIVO ANTONIO BARRIENTOS CHISPA",
    "address": "Rota, Cádiz (Spain)",
-   "city": "Cádiz (Spain)",
+   "city": "Rota",
    "country": "ES",
-   "lat": 36.622864,
-   "lng": -6.35996,
-   "geoPrecision": "source",
+   "lat": 36.6228636,
+   "lng": -6.3599595,
+   "geoPrecision": "address",
    "mapUrl": null,
    "organizer": "Reballution",
    "tour": "Reballution Cup 2026",
@@ -13755,31 +13928,25 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/reballution-cup-2027-juniors/"
-    }
-   ],
+   "alsoListedOn": [],
    "stale": true,
    "countryName": "Spain"
   },
   {
-   "id": "pickleballfans:35413",
+   "id": "pickleball-global:2565",
    "kind": "tournament",
-   "name": "Roma Milano Open Tour 2° Round",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042950Milano_2T-768x543.png",
+   "name": "Roma Milano Open Tour 2° Round | €1,500 PRIZE MONEY",
+   "image": "https://pickleball.global/media/social_game_photos/1797042950Milano_2T.png",
    "imageIsLogo": false,
    "startDate": "2027-06-04",
-   "endDate": "2027-06-07",
+   "endDate": "2027-06-06",
    "datePrecision": "day",
-   "venue": "159 Pickleball",
+   "venue": "Via Mario Albino Bonicalza",
    "address": "Via Mario Albino Bonicalza, 159, 21012 Cassano Magnago, VA, Italia",
-   "city": "Cassano Magnago",
+   "city": null,
    "country": "IT",
-   "lat": 45.674506,
-   "lng": 8.830258,
+   "lat": 45.6498211,
+   "lng": 8.8492551,
    "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Roberto Gramiccia",
@@ -13805,18 +13972,12 @@
     "closes": "2027-06-02"
    },
    "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/roma-milano-open-tour-2-round/",
+   "url": "https://pickleball.global/tour/roma-milano-open-tour-2---round------1-500-prize-money-2565/about",
    "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleball-global",
-     "name": "Pickleball Global",
-     "url": "https://pickleball.global/tour/roma-milano-open-tour-2---round------1-500-prize-money-2565/about"
-    }
-   ],
+   "alsoListedOn": [],
    "countryName": "Italy",
    "tourId": "tour:roma-milano-open-tour"
   },
@@ -14309,7 +14470,11 @@
    "courts": null,
    "duprRated": null,
    "formats": [
-    "senior"
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
    ],
    "dupr": null,
    "registration": {
@@ -14679,7 +14844,7 @@
    "lng": null,
    "geoPrecision": null,
    "mapUrl": null,
-   "organizer": "Deutscher Pickleball Verband (DPV)",
+   "organizer": "Deutscher Pickleball Verband (DPiV)",
    "tour": null,
    "level": null,
    "courts": null,
@@ -15154,6 +15319,11 @@
      "id": "pickleballfans",
      "name": "PickleballFans",
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-4-casalborsetti/"
+    },
+    {
+     "id": "pickleball-dach",
+     "name": "PickleballDACH",
+     "url": "https://pickolive.com/t/nvz-tour-2027-svizzera"
     }
    ],
    "color": "#103b71"
@@ -15344,7 +15514,7 @@
    "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042883Roma_1T-768x543.png",
    "imageIsLogo": false,
    "startDate": "2027-05-28",
-   "endDate": "2027-06-07",
+   "endDate": "2027-06-06",
    "datePrecision": "day",
    "country": "IT",
    "countries": [
@@ -15367,7 +15537,7 @@
    },
    "stops": [
     "pickleballfans:35411",
-    "pickleballfans:35413"
+    "pickleball-global:2565"
    ],
    "source": {
     "id": "pickleballfans",
@@ -15377,7 +15547,7 @@
     {
      "id": "pickleball-global",
      "name": "Pickleball Global",
-     "url": "https://pickleball.global/tour/roma-milano-open-tour-2---round------1-500-prize-money-2565/about"
+     "url": null
     }
    ],
    "color": "#987050"
@@ -15425,47 +15595,6 @@
     }
    ],
    "color": "#c1993b"
-  },
-  {
-   "id": "tour:dpv-ranglistenturniere",
-   "kind": "tour",
-   "name": "DPV-Ranglistenturniere",
-   "organizer": "Deutscher Pickleball Verband",
-   "url": null,
-   "image": "https://www.pickleballdach.de/images/turniere/thepickle-neujahrsturnier-2027.jpg",
-   "imageIsLogo": false,
-   "startDate": "2027-01-02",
-   "endDate": "2027-05-02",
-   "datePrecision": "day",
-   "country": "DE",
-   "countries": [
-    "DE"
-   ],
-   "countryName": "Germany",
-   "formats": [
-    "doubles",
-    "mixed",
-    "dupr",
-    "singles",
-    "senior"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "stops": [
-    "pickleball-dach:thepickle-neujahrsturnier-2027",
-    "pickleball-dach:nullnullzwei-winter-open-2027",
-    "pickleball-dach:2-rhein-neckar-open-2027"
-   ],
-   "source": {
-    "id": "pickleball-dach",
-    "name": "PickleballDACH"
-   },
-   "alsoListedOn": [],
-   "color": "#a77833"
   }
  ]
 }

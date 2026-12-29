@@ -18,7 +18,7 @@
   "geoPrecision": null,
   "mapUrl": null,
   "organizer": "thePickle",
-  "tour": "DPV-Ranglistenturnier",
+  "tour": null,
   "level": null,
   "courts": null,
   "duprRated": true,
@@ -31,7 +31,7 @@
   "registration": {
    "status": null,
    "opens": null,
-   "closes": "2026-12-22T23:59:00"
+   "closes": "2026-12-26T23:59:00"
   },
   "note": null,
   "url": "https://pickleball-tournament.de/de/tournament/f515746c-b179-4990-b7f6-b307cd16dba8",
@@ -75,7 +75,7 @@
   "registration": {
    "status": null,
    "opens": null,
-   "closes": null
+   "closes": "2026-12-27T23:59:00"
   },
   "note": null,
   "url": "https://pickleball-tournament.de/de/tournament/ff07c0f9-1b28-46b9-bac6-832b5feddb43",
@@ -133,7 +133,7 @@
   "id": "pickleball-dach:munich-pickleball-club-winter-open-2027",
   "kind": "tournament",
   "name": "Munich Pickleball Club Winter Open 2027",
-  "image": null,
+  "image": "https://www.pickleballdach.de/images/turniere/munich-winter-open-2027.jpg",
   "imageIsLogo": false,
   "startDate": "2027-01-09",
   "endDate": "2027-01-10",
@@ -217,6 +217,48 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleball-dach:osterfeld-junior-open-2027",
+  "kind": "tournament",
+  "name": "Osterfeld Junior Open 2027",
+  "image": "https://www.pickleballdach.de/images/turniere/osterfeld-junior-open-2027.jpg",
+  "imageIsLogo": false,
+  "startDate": "2027-01-23",
+  "endDate": "2027-01-23",
+  "datePrecision": "day",
+  "venue": "Dieter-Renz-Halle",
+  "address": "Dieter-Renz-Halle, Hans-Böckler-Straße 60, 46236 Bottrop",
+  "city": "Bottrop",
+  "country": "DE",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Turnerbund Osterfeld",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "doubles",
+   "junior"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": "2027-01-06T23:59:00"
+  },
+  "note": null,
+  "url": "https://www.pickleballdach.de/turniere#osterfeld-junior-open-2027",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-dach",
+   "name": "PickleballDACH"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleball-dach:nullnullzwei-winter-open-2027",
   "kind": "tournament",
   "name": "NullNullZwei Winter Open 2027",
@@ -235,7 +277,7 @@
   "geoPrecision": null,
   "mapUrl": null,
   "organizer": "NullNullZwei Urban Pickleball Club",
-  "tour": "DPV-Ranglistenturnier",
+  "tour": null,
   "level": null,
   "courts": null,
   "duprRated": true,
@@ -292,7 +334,7 @@
   "registration": {
    "status": null,
    "opens": null,
-   "closes": null
+   "closes": "2027-01-25T23:59:00"
   },
   "note": null,
   "url": "https://pickleball-tournament.de/de/tournament/19378355-31d9-4d10-a0da-8e5f05627bfa",
@@ -424,6 +466,51 @@
   },
   "note": null,
   "url": "https://register.pickleballfriday.de/",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-dach",
+   "name": "PickleballDACH"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-dach:nvz-pickleball-tour-2027-winterthur",
+  "kind": "tournament",
+  "name": "NVZ Pickleball Tour 2027 – Winterthur",
+  "image": "https://www.pickleballdach.de/images/turniere/nvz-tour-winterthur-2027.jpg",
+  "imageIsLogo": false,
+  "startDate": "2027-03-05",
+  "endDate": "2027-03-07",
+  "datePrecision": "day",
+  "venue": "Tennis & Squash Grüze",
+  "address": "Tennis & Squash Grüze, Im Hölderli 9, 8405 Winterthur",
+  "city": "Winterthur",
+  "country": "CH",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Italy ASD",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": "2027-03-03T23:59:00"
+  },
+  "note": null,
+  "url": "https://pickolive.com/t/nvz-tour-2027-svizzera",
   "regUrl": null,
   "source": {
    "id": "pickleball-dach",
@@ -622,7 +709,7 @@
   "geoPrecision": null,
   "mapUrl": null,
   "organizer": "NullNullZwei Urban Pickleball Club & TV Waldhof",
-  "tour": "DPV-Ranglistenturnier",
+  "tour": null,
   "level": null,
   "courts": null,
   "duprRated": true,
@@ -1050,7 +1137,7 @@
   "lng": null,
   "geoPrecision": null,
   "mapUrl": null,
-  "organizer": "Deutscher Pickleball Verband (DPV)",
+  "organizer": "Deutscher Pickleball Verband (DPiV)",
   "tour": null,
   "level": null,
   "courts": null,
