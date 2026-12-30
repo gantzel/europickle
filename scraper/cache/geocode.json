@@ -749,5 +749,21 @@
   "city": "Bottrop",
   "country": "DE",
   "type": "building"
- }
+ },
+ "roxos, santiago compostela, spain|es": {
+  "lat": 42.8761625,
+  "lng": -8.6105574,
+  "city": "Santiago de Compostela",
+  "country": "ES",
+  "type": "hamlet"
+ },
+ "almanzor pickleball, arganda del rey - madrid, spain|es": null,
+ "arganda del rey - madrid, spain|es": {
+  "lat": 40.3007913,
+  "lng": -3.4381627,
+  "city": "Arganda del Rey",
+  "country": "ES",
+  "type": "town"
+ },
+ "almanzor pickleball, madrid, spain|es": null
 }

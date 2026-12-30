@@ -43,45 +43,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "raqt:901",
-  "kind": "tournament",
-  "name": "BOX 60 December",
-  "image": "https://cdn.raqt.com/tournament/Box-60-Dec-eddf9d2a0cdd.w800.webp",
-  "imageIsLogo": false,
-  "startDate": "2026-12-27",
-  "endDate": "2026-12-27",
-  "datePrecision": "day",
-  "venue": "Elfsborgs Racketcenter",
-  "address": null,
-  "city": null,
-  "country": "SE",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": "https://maps.app.goo.gl/p18KD7zPzAE5ao6u5",
-  "organizer": "Pickleball Borås BK",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": "closed",
-   "opens": "2026-11-25T19:00:00.000Z",
-   "closes": "2026-12-20T22:59:00.000Z"
-  },
-  "note": null,
-  "url": "https://raqt.com/en/tournament/901",
-  "regUrl": null,
-  "source": {
-   "id": "raqt",
-   "name": "RAQT"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "raqt:858",
   "kind": "tournament",
   "name": "The TL Pickleball 50+ Open",
@@ -117,6 +78,48 @@
   },
   "note": null,
   "url": "https://raqt.com/en/tournament/858",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:940",
+  "kind": "tournament",
+  "name": "I COPA EL PRIMERO DEL AÑO",
+  "image": "https://cdn.raqt.com/tournament/Cartel-cuadrado-1x-b4d45587b40f.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-01-03",
+  "endDate": "2027-01-03",
+  "datePrecision": "day",
+  "venue": "Club de Tenis Raxó",
+  "address": null,
+  "city": "Raxó (Poio)",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Club Raxó Tenis & Pickleball",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "doubles",
+   "mixed"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": "closed",
+   "opens": "2026-12-20T09:00:00.000Z",
+   "closes": "2026-12-28T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/940",
   "regUrl": null,
   "source": {
    "id": "raqt",
@@ -432,7 +435,7 @@
    "max": 3.999
   },
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-28T00:00:00.000Z",
    "closes": "2027-01-10T23:59:00.000Z"
   },
@@ -449,7 +452,7 @@
   "id": "raqt:884",
   "kind": "tournament",
   "name": "Harelbeke Pickleball Rats Tournooi",
-  "image": "https://cdn.raqt.com/tournament/Capture-366dd2487969.w800.webp",
+  "image": "https://cdn.raqt.com/tournament/662270b4-6d44-4163-971e-ee3cc357bb15-cc3a5ac38f6f.w800.webp",
   "imageIsLogo": false,
   "startDate": "2027-01-23",
   "endDate": "2027-01-23",
@@ -484,6 +487,45 @@
   },
   "note": null,
   "url": "https://raqt.com/en/tournament/884",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:957",
+  "kind": "clinic",
+  "name": "Clinic Con Martin Suarez -Sansenxo II",
+  "image": "https://cdn.raqt.com/tournament/Clinic-Martin-aad99183b140.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-01-23",
+  "endDate": "2027-01-23",
+  "datePrecision": "day",
+  "venue": "Colegio Nantes de Sanxenxo (Pabellón)",
+  "address": null,
+  "city": "Sanxenxo",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "MS Academy",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-28T09:00:00.000Z",
+   "closes": "2027-01-18T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/957",
   "regUrl": null,
   "source": {
    "id": "raqt",
@@ -530,6 +572,45 @@
   },
   "note": null,
   "url": "https://raqt.com/en/tournament/898",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:958",
+  "kind": "clinic",
+  "name": "Clinic Con Martin Suarez - Santiago",
+  "image": "https://cdn.raqt.com/tournament/Cl-nic-de-Pickleball-Cami-o-Stellae-d97cc6e279f9.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-01-24",
+  "endDate": "2027-01-27",
+  "datePrecision": "day",
+  "venue": "Roxos",
+  "address": null,
+  "city": "Santiago Compostela",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Camiño Stellae",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-28T09:00:00.000Z",
+   "closes": "2027-01-20T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/958",
   "regUrl": null,
   "source": {
    "id": "raqt",
@@ -604,12 +685,99 @@
   ],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
-   "opens": "2026-12-31T22:59:00.000Z",
+   "status": "open",
+   "opens": "2026-12-24T11:00:00.000Z",
    "closes": "2027-01-27T21:40:00.000Z"
   },
   "note": null,
   "url": "https://raqt.com/en/tournament/938",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:954",
+  "kind": "tournament",
+  "name": "Torneo Aniversario Almanzor por Equipos",
+  "image": "https://cdn.raqt.com/tournament/equipos-301163b3b2f5.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-02-04",
+  "endDate": "2027-02-04",
+  "datePrecision": "day",
+  "venue": "Almanzor Pickleball",
+  "address": null,
+  "city": "Arganda del Rey - Madrid",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Almanzor Pickleball",
+  "tour": "Almanzor Tour 2027",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-23T19:00:00.000Z",
+   "closes": "2027-01-31T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/954",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:942",
+  "kind": "tournament",
+  "name": "Torneo Aniversario Almanzor - Febrero",
+  "image": "https://cdn.raqt.com/tournament/aniversario-1bf82b6661a2.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-02-04",
+  "endDate": "2027-02-07",
+  "datePrecision": "day",
+  "venue": "Almanzor Pickleball",
+  "address": null,
+  "city": "Madrid",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Almanzor Pickleball",
+  "tour": "Almanzor Tour 2027",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-23T19:00:00.000Z",
+   "closes": "2027-02-01T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/942",
   "regUrl": null,
   "source": {
    "id": "raqt",
@@ -754,6 +922,51 @@
   "alsoListedOn": []
  },
  {
+  "id": "raqt:946",
+  "kind": "tournament",
+  "name": "Pickle Power Pickleball Tour 20/2",
+  "image": "https://cdn.raqt.com/tournament/Feb20-d963477fe49b.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-02-20",
+  "endDate": "2027-02-20",
+  "datePrecision": "day",
+  "venue": "Sporthal De Klodde Zele",
+  "address": null,
+  "city": "Zele",
+  "country": "BE",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickle Power",
+  "tour": "Pickleball Tour",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 2,
+   "max": 4.499
+  },
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-25T23:00:00.000Z",
+   "closes": "2027-02-12T23:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/946",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "raqt:936",
   "kind": "clinic",
   "name": "NPL Clinics - Pickleball Paule",
@@ -841,8 +1054,8 @@
  {
   "id": "raqt:730",
   "kind": "tournament",
-  "name": "Pickla Stockholm Open SvPF NIVÅ",
-  "image": "https://cdn.raqt.com/tournament/36170097-62ce-418a-ac54-597250759efc.w800.webp",
+  "name": "Stockholm Pickleball Open SvPF NIVÅ",
+  "image": "https://cdn.raqt.com/tournament/Niva--STOCKHOLM-OPEN-4d37cd1c5bf5.w800.webp",
   "imageIsLogo": false,
   "startDate": "2027-03-05",
   "endDate": "2027-03-07",
@@ -970,6 +1183,236 @@
   },
   "note": null,
   "url": "https://raqt.com/en/tournament/906",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:947",
+  "kind": "tournament",
+  "name": "Pickle Power Pickleball Tour 13/3",
+  "image": "https://cdn.raqt.com/tournament/Maa13-456c92d86445.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-03-13",
+  "endDate": "2027-03-13",
+  "datePrecision": "day",
+  "venue": "Sporthal De Klodde Zele",
+  "address": null,
+  "city": "Zele",
+  "country": "BE",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickle Power",
+  "tour": "Pickleball Tour",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 3,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-25T23:00:00.000Z",
+   "closes": "2027-03-05T23:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/947",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:948",
+  "kind": "tournament",
+  "name": "Pickle Power Pickleball Tour 20/3",
+  "image": "https://cdn.raqt.com/tournament/Maa20-d2e526431b97.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-03-20",
+  "endDate": "2027-03-20",
+  "datePrecision": "day",
+  "venue": "Sporthal De Klodde Zele",
+  "address": null,
+  "city": "Zele",
+  "country": "BE",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickle Power",
+  "tour": "Pickleball Tour",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 2,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-25T23:00:00.000Z",
+   "closes": "2027-03-12T23:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/948",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:808",
+  "kind": "tournament",
+  "name": "SvPF Elit - Vetlanda Open",
+  "image": "https://cdn.raqt.com/tournament/LogaSvPFElit_nobg.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-04-09",
+  "endDate": "2027-04-11",
+  "datePrecision": "day",
+  "venue": null,
+  "address": null,
+  "city": null,
+  "country": "SE",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleballförbundet",
+  "tour": "Swedish Pickleball Tour",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": "upcoming",
+   "opens": "2027-02-28T18:00:00.000Z",
+   "closes": "2027-03-27T19:00:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/808",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:949",
+  "kind": "tournament",
+  "name": "I Torneo Almanzor Mayo",
+  "image": "https://cdn.raqt.com/tournament/mayo-alma-45e2c9885622.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-05-23",
+  "endDate": "2027-05-23",
+  "datePrecision": "day",
+  "venue": "Almanzor Pickleball",
+  "address": null,
+  "city": "Madrid",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Almanzor Pickleball",
+  "tour": "Almanzor Tour 2027",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "upcoming",
+   "opens": "2027-02-21T09:00:00.000Z",
+   "closes": "2027-05-17T21:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/949",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:941",
+  "kind": "tournament",
+  "name": "4th Lisboa Open",
+  "image": "https://cdn.raqt.com/tournament/WhatsApp-Image-2026-12-17-at-16.49.36-e42f5336c398.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-05-29",
+  "endDate": "2027-05-30",
+  "datePrecision": "day",
+  "venue": "Lisboa Racket Centre",
+  "address": null,
+  "city": "LISBOA",
+  "country": "PT",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Clube Pickleball Lisboa",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "open",
+   "opens": "2026-12-25T12:00:00.000Z",
+   "closes": "2027-05-24T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/941",
   "regUrl": null,
   "source": {
    "id": "raqt",
@@ -1154,6 +1597,198 @@
   },
   "note": null,
   "url": "https://raqt.com/en/tournament/870",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:950",
+  "kind": "tournament",
+  "name": "II Torneo Almanzor Julio",
+  "image": "https://cdn.raqt.com/tournament/julio-alma-d300ca5b9bfd.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-07-16",
+  "endDate": "2027-07-18",
+  "datePrecision": "day",
+  "venue": "Almanzor Pickleball",
+  "address": null,
+  "city": "Madrid",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Almanzor Pickleball",
+  "tour": "Almanzor Tour 2027",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "upcoming",
+   "opens": "2027-05-16T10:00:00.000Z",
+   "closes": "2027-07-11T21:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/950",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:951",
+  "kind": "tournament",
+  "name": "III Torneo Almanzor Septiembre",
+  "image": "https://cdn.raqt.com/tournament/sep-alma-24a86eb2573b.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-09-03",
+  "endDate": "2027-09-05",
+  "datePrecision": "day",
+  "venue": "Almanzor Pickleball",
+  "address": null,
+  "city": "Madrid",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Almanzor Pickleball",
+  "tour": "Almanzor Tour 2027",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "upcoming",
+   "opens": "2027-07-03T10:00:00.000Z",
+   "closes": "2027-08-29T21:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/951",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:952",
+  "kind": "tournament",
+  "name": "IV Torneo Almanzor Noviembre",
+  "image": "https://cdn.raqt.com/tournament/novalma-c18e8138daad.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-11-26",
+  "endDate": "2027-11-28",
+  "datePrecision": "day",
+  "venue": "Almanzor Pickleball",
+  "address": null,
+  "city": "Madrid",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Almanzor Pickleball",
+  "tour": "Almanzor Tour 2027",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "upcoming",
+   "opens": "2027-09-26T10:00:00.000Z",
+   "closes": "2027-11-21T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/952",
+  "regUrl": null,
+  "source": {
+   "id": "raqt",
+   "name": "RAQT"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "raqt:953",
+  "kind": "tournament",
+  "name": "MASTER FINAL Almanzor",
+  "image": "https://cdn.raqt.com/tournament/master-dd8400b3d985.w800.webp",
+  "imageIsLogo": false,
+  "startDate": "2027-12-17",
+  "endDate": "2027-12-19",
+  "datePrecision": "day",
+  "venue": "Almanzor Pickleball",
+  "address": null,
+  "city": "Madrid",
+  "country": "ES",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Almanzor Pickleball",
+  "tour": "Almanzor Tour 2027",
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ],
+  "dupr": {
+   "min": null,
+   "max": 3.999
+  },
+  "registration": {
+   "status": "upcoming",
+   "opens": "2027-12-12T09:00:00.000Z",
+   "closes": "2027-12-12T22:59:00.000Z"
+  },
+  "note": null,
+  "url": "https://raqt.com/en/tournament/953",
   "regUrl": null,
   "source": {
    "id": "raqt",
