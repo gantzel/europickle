@@ -270,49 +270,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "tournated:12321",
-  "kind": "tournament",
-  "name": "Winter Camp Tournament",
-  "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/252527ad-a639-4ac1-a4c7-020b4c53f8a9.png",
-  "imageIsLogo": false,
-  "startDate": "2026-12-30",
-  "endDate": "2026-12-30",
-  "datePrecision": "day",
-  "venue": "Panorama Sport",
-  "address": "Sportovní 1530",
-  "city": "Frýdlant nad Ostravicí",
-  "country": "CZ",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": "Tournated",
-  "tour": "Tournated",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "doubles",
-   "mixed",
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": "2026-12-10T12:11:00.000Z",
-   "closes": "2026-12-26T14:00:00.000Z"
-  },
-  "note": null,
-  "url": "https://tournated.com/tournament/12321",
-  "regUrl": null,
-  "source": {
-   "id": "tournated",
-   "name": "Tournated"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "tournated:12109",
   "kind": "tournament",
   "name": "Vítkov Cup",

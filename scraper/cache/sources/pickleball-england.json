@@ -41,47 +41,6 @@
   "alsoListedOn": []
  },
  {
-  "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
-  "kind": "tournament",
-  "name": "PickleB 2026 Series: Event Nine",
-  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
-  "imageIsLogo": true,
-  "startDate": "2026-12-04",
-  "endDate": "2026-12-06",
-  "datePrecision": "day",
-  "venue": "Hampshire Court Hotel",
-  "address": "Hampshire Court Hotel, Basingstoke, RG24 8FY",
-  "city": null,
-  "country": "GB",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": null,
-  "tour": "PickleB",
-  "level": null,
-  "courts": null,
-  "duprRated": true,
-  "formats": [
-   "dupr"
-  ],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleb.co.uk/",
-  "regUrl": null,
-  "source": {
-   "id": "pickleball-england",
-   "name": "Pickleball England"
-  },
-  "alsoListedOn": []
- },
- {
   "id": "pickleball-england:2027-01-08:PickleB 2027 Series: Event 1",
   "kind": "tournament",
   "name": "PickleB 2027 Series: Event 1",
@@ -443,7 +402,7 @@
    "closes": null
   },
   "note": null,
-  "url": "https://pickleballuktour.co.uk/event/cornwall-and-west-country-pickleball-uk-winter-tour-2/",
+  "url": "https://pickleballuktour.co.uk/event/somerset-pickleball-uk-winter-tour-event-2027/",
   "regUrl": null,
   "source": {
    "id": "pickleball-england",
@@ -535,6 +494,47 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleball-england:2027-03-14:Pickleball UK Tour Bucks Spring Tournament 2027",
+  "kind": "tournament",
+  "name": "Pickleball UK Tour Bucks Spring Tournament 2027",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+  "imageIsLogo": true,
+  "startDate": "2027-03-14",
+  "endDate": "2027-03-14",
+  "datePrecision": "day",
+  "venue": "Bucks Indoor Tennis Centre",
+  "address": "Bucks Indoor Tennis Centre, Holmer Lane, High Wycombe, Bucks, HP12 4QA",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballuktour.co.uk/event/pickleball-uk-tour-bucks-spring-tournament-2027/",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleball-england:2027-03-20:Herts Festival",
   "kind": "tournament",
   "name": "Herts Festival",
@@ -566,6 +566,129 @@
   },
   "note": null,
   "url": "https://www.picklebook.org/a/pbe/events/B0x6zRScXMmyyTE4",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-england:2027-04-03:North West Pickleball UK Spring Tour Event 2027",
+  "kind": "tournament",
+  "name": "North West Pickleball UK Spring Tour Event 2027",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+  "imageIsLogo": true,
+  "startDate": "2027-04-03",
+  "endDate": "2027-04-04",
+  "datePrecision": "day",
+  "venue": "Bolton Arena",
+  "address": "Bolton Arena, Arena Approach, Bolton, BL6 6LB",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballuktour.co.uk/event/north-west-pickleball-uk-spring-tour-event-2027/",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-england:2027-04-10:East Anglia Pickleball UK Spring Tour Event 2027",
+  "kind": "tournament",
+  "name": "East Anglia Pickleball UK Spring Tour Event 2027",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+  "imageIsLogo": true,
+  "startDate": "2027-04-10",
+  "endDate": "2027-04-11",
+  "datePrecision": "day",
+  "venue": "Ipswich Sports Club",
+  "address": "Ipswich Sports Club, Henley Road, Ipswich, IP1 4NJ",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballuktour.co.uk/event/east-anglia-pickleball-uk-spring-tour-event-2027/",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-england:2027-04-17:Exeter Team Slam",
+  "kind": "tournament",
+  "name": "Exeter Team Slam",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/Topspin.png",
+  "imageIsLogo": true,
+  "startDate": "2027-04-17",
+  "endDate": "2027-04-18",
+  "datePrecision": "day",
+  "venue": "University of Exeter Tennis Centre",
+  "address": "University of Exeter Tennis Centre, Streatham Campus, Exeter, Devon EX4 4QN",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://topspinpickleball.co.uk/etn/exeter-team-slam/",
   "regUrl": null,
   "source": {
    "id": "pickleball-england",
@@ -607,6 +730,88 @@
   },
   "note": null,
   "url": "https://www.picklebook.org/c/cijevc1270/advevents/858aVPsrhU3aQB0m/page/home",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-england:2027-05-09:East Midlands Pickleball UK Spring Tour Event 2027",
+  "kind": "tournament",
+  "name": "East Midlands Pickleball UK Spring Tour Event 2027",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+  "imageIsLogo": true,
+  "startDate": "2027-05-09",
+  "endDate": "2027-05-09",
+  "datePrecision": "day",
+  "venue": "Nottingham Tennis Centre",
+  "address": "Nottingham Tennis Centre, University Boulevard, Nottingham, NG7 2QH",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballuktour.co.uk/event/east-midlands-pickleball-uk-spring-tour-event/",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-england",
+   "name": "Pickleball England"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-england:2027-05-15:Herts and Home Counties Pickleball UK Spring Tour Event 2027",
+  "kind": "tournament",
+  "name": "Herts and Home Counties Pickleball UK Spring Tour Event 2027",
+  "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+  "imageIsLogo": true,
+  "startDate": "2027-05-15",
+  "endDate": "2027-05-16",
+  "datePrecision": "day",
+  "venue": "Gosling Sports Park",
+  "address": "Gosling Sports Park, Stanborough Road, Welwyn Garden City, Herts, AL8 6XE",
+  "city": null,
+  "country": "GB",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": " https://pickleballuktour.co.uk/event/herts-and-home-counties-pickleball-uk-spring-tour-event-2027/",
   "regUrl": null,
   "source": {
    "id": "pickleball-england",

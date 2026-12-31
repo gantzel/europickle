@@ -765,5 +765,65 @@
   "country": "ES",
   "type": "town"
  },
- "almanzor pickleball, madrid, spain|es": null
+ "almanzor pickleball, madrid, spain|es": null,
+ "lisboa racket centre, lisboa, portugal|pt": null,
+ "lisboa, portugal|pt": {
+  "lat": 38.7077507,
+  "lng": -9.1365919,
+  "city": "Lisbon",
+  "country": "PT",
+  "type": "city"
+ },
+ "via giovanni spallazzi, 1, italy|it": null,
+ "1, italy|it": {
+  "lat": 38.3534888,
+  "lng": 16.0136443,
+  "city": "Taurianova",
+  "country": "IT",
+  "type": "place"
+ },
+ "bucks indoor tennis centre, holmer lane, high wycombe, bucks, hp12 4qa, united kingdom|gb": null,
+ "hp12 4qa, united kingdom|gb": {
+  "lat": 51.6148089,
+  "lng": -0.782687,
+  "city": "High Wycombe",
+  "country": "GB",
+  "type": "postcode"
+ },
+ "bolton arena, arena approach, bolton, bl6 6lb, united kingdom|gb": {
+  "lat": 53.5794258,
+  "lng": -2.5393322,
+  "city": "Horwich",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "ipswich sports club, henley road, ipswich, ip1 4nj, united kingdom|gb": {
+  "lat": 52.0730906,
+  "lng": 1.1535446,
+  "city": "Ipswich",
+  "country": "GB",
+  "type": "leisure"
+ },
+ "university of exeter tennis centre, streatham campus, exeter, devon ex4 4qn, united kingdom|gb": null,
+ "ex4 4qn, united kingdom|gb": {
+  "lat": 50.7377482,
+  "lng": -3.5372481,
+  "city": "Exeter",
+  "country": "GB",
+  "type": "postcode"
+ },
+ "nottingham tennis centre, university boulevard, nottingham, ng7 2qh, united kingdom|gb": {
+  "lat": 52.9350376,
+  "lng": -1.1900114,
+  "city": "Nottingham",
+  "country": "GB",
+  "type": "club"
+ },
+ "gosling sports park, stanborough road, welwyn garden city, herts, al8 6xe, united kingdom|gb": {
+  "lat": 51.7922076,
+  "lng": -0.2115314,
+  "city": "Welwyn Garden City",
+  "country": "GB",
+  "type": "leisure"
+ }
 }

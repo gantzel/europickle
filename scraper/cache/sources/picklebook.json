@@ -550,5 +550,83 @@
    "name": "PickleBook"
   },
   "alsoListedOn": []
+ },
+ {
+  "id": "picklebook:6CEPHghWtUOQibBc",
+  "kind": "tournament",
+  "name": "GSM Spring Tournament 2027",
+  "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/7P3arfhhFi.png",
+  "imageIsLogo": true,
+  "startDate": "2027-05-14",
+  "endDate": "2027-05-16",
+  "datePrecision": "day",
+  "venue": "Home of GSM - John Charles Centre for Sports - Tennis Centre",
+  "address": "Middleton Grove, Belle Isle, LS11 5DJ",
+  "city": "Belle Isle",
+  "country": "GB",
+  "countryHint": null,
+  "lat": 53.763431,
+  "lng": -1.5417312,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Game Set Match Leeds",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "upcoming",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.picklebook.org/c/k8ol7/advevents/6CEPHghWtUOQibBc",
+  "regUrl": null,
+  "source": {
+   "id": "picklebook",
+   "name": "PickleBook"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "picklebook:lR6RgMFjYIxXEQlT",
+  "kind": "tournament",
+  "name": "LEEDS OPEN 2027",
+  "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/fdfrQV4jAG.png",
+  "imageIsLogo": true,
+  "startDate": "2027-10-08",
+  "endDate": "2027-10-10",
+  "datePrecision": "day",
+  "venue": "Home of GSM - John Charles Centre for Sports - Tennis Centre",
+  "address": "Middleton Grove, Belle Isle, LS11 5DJ",
+  "city": "Belle Isle",
+  "country": "GB",
+  "countryHint": null,
+  "lat": 53.763431,
+  "lng": -1.5417312,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Game Set Match Leeds",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "upcoming",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.picklebook.org/c/k8ol7/advevents/lR6RgMFjYIxXEQlT",
+  "regUrl": null,
+  "source": {
+   "id": "picklebook",
+   "name": "PickleBook"
+  },
+  "alsoListedOn": []
  }
 ]

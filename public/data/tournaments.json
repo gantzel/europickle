@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T13:02:19.620Z",
- "count": 365,
+ "generatedAt": "2026-12-31T13:20:07.275Z",
+ "count": 377,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -38,7 +38,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1200,7 +1199,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1515,7 +1513,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1714,7 +1711,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2377,7 +2373,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2967,7 +2962,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -3789,45 +3783,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2409",
-   "kind": "tournament",
-   "name": "WPC SERIES - ITALIAN OPEN",
-   "image": "https://pickleball.global/media/social_game_photos/1776862032WPC_SERIES_LOGO.png",
-   "imageIsLogo": false,
-   "startDate": "2026-07-01",
-   "endDate": "2026-07-05",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, Province of Cuneo, Italy",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6615344,
-   "lng": 8.0494414,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Sergio Ruiz Caro",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-04-26",
-    "closes": "2026-06-14"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series----italian-open-2409/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleball-global:2410",
@@ -4658,7 +4613,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4854,7 +4808,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5047,7 +5000,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5246,7 +5198,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5563,7 +5514,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5717,7 +5667,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5797,7 +5746,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5840,6 +5788,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6190,7 +6139,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -6307,48 +6255,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
-   "kind": "tournament",
-   "name": "PickleB 2026 Series: Event Nine",
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
-   "imageIsLogo": true,
-   "startDate": "2026-12-04",
-   "endDate": "2026-12-06",
-   "datePrecision": "day",
-   "venue": "Hampshire Court Hotel",
-   "address": "Hampshire Court Hotel, Basingstoke, RG24 8FY",
-   "city": "Basingstoke",
-   "country": "GB",
-   "lat": 51.2836879,
-   "lng": -1.0563884,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": "PickleB",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleb.co.uk/",
-   "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
-   },
-   "alsoListedOn": [],
-   "stale": true,
-   "countryName": "United Kingdom",
-   "tourId": "tour:pickleb-series"
   },
   {
    "id": "tennis-dk:2026:DTF Pickleball Master",
@@ -6733,48 +6639,6 @@
    "countryName": "Italy"
   },
   {
-   "id": "pickleballfans:35037",
-   "kind": "tournament",
-   "name": "K25 Mirecourt",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2026-12-30",
-   "endDate": "2026-12-31",
-   "datePrecision": "day",
-   "venue": "club de tennis de Mirecourt",
-   "address": "ruelle souham, Mirecourt",
-   "city": "Mirecourt",
-   "country": "FR",
-   "lat": 48.29499,
-   "lng": 6.135269,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tennis Club Mirecourt",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k25-mirecourt/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
-   "countryName": "France"
-  },
-  {
    "id": "pickleballfans:34943",
    "kind": "tournament",
    "name": "Tournoi Nouvel An 2027",
@@ -6817,48 +6681,6 @@
    "alsoListedOn": [],
    "formatsFrom": "page",
    "countryName": "France"
-  },
-  {
-   "id": "tournated:12321",
-   "kind": "tournament",
-   "name": "Winter Camp Tournament",
-   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/252527ad-a639-4ac1-a4c7-020b4c53f8a9.png",
-   "imageIsLogo": false,
-   "startDate": "2026-12-30",
-   "endDate": "2026-12-30",
-   "datePrecision": "day",
-   "venue": "Panorama Sport",
-   "address": "Sportovní 1530",
-   "city": "Frýdlant nad Ostravicí",
-   "country": "CZ",
-   "lat": 49.5804835,
-   "lng": 18.3642512,
-   "geoPrecision": "address",
-   "mapUrl": null,
-   "organizer": "Tournated",
-   "tour": "Tournated",
-   "level": null,
-   "courts": null,
-   "duprRated": true,
-   "formats": [
-    "doubles",
-    "mixed",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": "2026-12-10T12:11:00.000Z",
-    "closes": "2026-12-26T14:00:00.000Z"
-   },
-   "note": null,
-   "url": "https://tournated.com/tournament/12321",
-   "source": {
-    "id": "tournated",
-    "name": "Tournated"
-   },
-   "alsoListedOn": [],
-   "countryName": "Czechia"
   },
   {
    "id": "pickleball-dach:1-mycitypb-hamburg-neujahrs-cup-2027",
@@ -6970,7 +6792,7 @@
    "formats": [],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": "closed",
     "opens": null,
     "closes": null
    },
@@ -7029,6 +6851,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7203,6 +7026,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/i-copa-el-primero-del-ano/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -7382,6 +7206,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -7570,7 +7395,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -7620,6 +7444,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -7714,6 +7539,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7965,7 +7791,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8001,6 +7826,44 @@
    },
    "note": null,
    "url": "https://pickleballfans.eu/nl/tournaments/k25-du-soir-50-ans-messieurs-baraqueville-12/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35686",
+   "kind": "tournament",
+   "name": "Americano 100 % féminin mardi 12 janvier 10h/12h",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-14.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-12",
+   "endDate": "2027-01-13",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-100-feminin-mardi-12-janvier-10h-12h/",
    "source": {
     "id": "pickleballfans",
     "name": "PickleballFans"
@@ -8217,6 +8080,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -8270,6 +8134,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -8310,7 +8175,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8365,7 +8229,6 @@
      "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8550,6 +8413,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
+   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -8644,6 +8508,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8690,7 +8555,6 @@
      "url": "https://www.picklebook.org/c/cijevc1270/advevents/1XreqxPsd13sa50D/page/home"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8775,7 +8639,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8860,6 +8723,44 @@
    },
    "alsoListedOn": [],
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleballfans:35688",
+   "kind": "tournament",
+   "name": "Americano 100 % féminin mardi 19 janvier 10h/12h",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-15.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-19",
+   "endDate": "2027-01-20",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-100-feminin-mardi-19-janvier-10h-12h/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
   },
   {
    "id": "pickleballfans:35676",
@@ -8984,6 +8885,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/clinic-con-martin-suarez-sansenxo-ii/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -9035,6 +8937,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -9087,6 +8990,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -9266,7 +9170,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9305,6 +9208,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -9566,7 +9470,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -9697,6 +9600,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Belgium"
   },
@@ -9744,6 +9648,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9872,6 +9777,87 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35690",
+   "kind": "tournament",
+   "name": "Americano Confirmés du mardi 2 février 20h/22h DUPR > 3.0",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-16.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-02",
+   "endDate": "2027-02-03",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-confirmes-du-mardi-2-fevrier-20h-22h-dupr-3-0/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35692",
+   "kind": "tournament",
+   "name": "Americano Loisir & découverte 2 février 18h/20h",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-17.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-02",
+   "endDate": "2027-02-03",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-2-fevrier-18h-20h/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "France"
+  },
+  {
    "id": "raqt:942",
    "kind": "tournament",
    "name": "Torneo Aniversario Almanzor - Febrero",
@@ -9922,6 +9908,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/torneo-aniversario-almanzor-febrero/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -9962,6 +9949,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Spain"
   },
@@ -10260,6 +10248,87 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35694",
+   "kind": "tournament",
+   "name": "Americano Confirmés du mardi 9 février 20h/22h DUPR > 3.0",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-18.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-09",
+   "endDate": "2027-02-10",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-confirmes-du-mardi-9-fevrier-20h-22h-dupr-3-0/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
+   "id": "pickleballfans:35696",
+   "kind": "tournament",
+   "name": "Americano Loisir & découverte 9 février 18h/20h",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-19.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-09",
+   "endDate": "2027-02-10",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-9-fevrier-18h-20h/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "France"
+  },
+  {
    "id": "pickleballfans:35445",
    "kind": "tournament",
    "name": "K100 + 50 ans février – Dink’it Picklkeball",
@@ -10378,7 +10447,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10430,6 +10498,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -10555,13 +10624,12 @@
     "closes": null
    },
    "note": null,
-   "url": "https://pickleballuktour.co.uk/event/cornwall-and-west-country-pickleball-uk-winter-tour-2/",
+   "url": "https://pickleballuktour.co.uk/event/somerset-pickleball-uk-winter-tour-event-2027/",
    "source": {
     "id": "pickleball-england",
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10826,6 +10894,7 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:nordic-pickleball-league"
   },
@@ -10873,7 +10942,6 @@
      "url": "https://www.picklebook.org/c/ev2vkc586/advevents/MuKIPJ2EKSmjSrAZ/page/home"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10925,6 +10993,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
+   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -11062,6 +11131,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-2/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -11200,6 +11270,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Sweden"
   },
@@ -11415,7 +11486,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -11508,6 +11578,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -11843,6 +11914,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -12094,7 +12166,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -12395,6 +12466,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-13-3/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -12449,7 +12521,48 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
+  },
+  {
+   "id": "pickleball-england:2027-03-14:Pickleball UK Tour Bucks Spring Tournament 2027",
+   "kind": "tournament",
+   "name": "Pickleball UK Tour Bucks Spring Tournament 2027",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+   "imageIsLogo": true,
+   "startDate": "2027-03-14",
+   "endDate": "2027-03-14",
+   "datePrecision": "day",
+   "venue": "Bucks Indoor Tennis Centre",
+   "address": "Bucks Indoor Tennis Centre, Holmer Lane, High Wycombe, Bucks, HP12 4QA",
+   "city": "High Wycombe",
+   "country": "GB",
+   "lat": 51.6148089,
+   "lng": -0.782687,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballuktour.co.uk/event/pickleball-uk-tour-bucks-spring-tournament-2027/",
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
   },
   {
    "id": "ppa-tour:ppa-spain-500-2027-03-17",
@@ -12495,6 +12608,51 @@
    "alsoListedOn": [],
    "countryName": "Spain",
    "tourId": "tour:ppa-tour-europe"
+  },
+  {
+   "id": "pickleballfans:35698",
+   "kind": "tournament",
+   "name": "K100 PICKLEBALL TIME – 19 / 20 / 21 MARS",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-03-19",
+   "endDate": "2027-03-22",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": "Nîmes",
+   "city": "Nîmes",
+   "country": "FR",
+   "lat": 43.837425,
+   "lng": 4.360069,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/k100-pickleball-time-19-20-21-mars/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "France"
   },
   {
    "id": "picklebook:qKCwVnH0Od4nxWUD",
@@ -12663,7 +12821,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -12715,6 +12872,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-3/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -12891,6 +13049,46 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleball-england:2027-04-03:North West Pickleball UK Spring Tour Event 2027",
+   "kind": "tournament",
+   "name": "North West Pickleball UK Spring Tour Event 2027",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+   "imageIsLogo": true,
+   "startDate": "2027-04-03",
+   "endDate": "2027-04-04",
+   "datePrecision": "day",
+   "venue": "Bolton Arena",
+   "address": "Bolton Arena, Arena Approach, Bolton, BL6 6LB",
+   "city": "Horwich",
+   "country": "GB",
+   "lat": 53.5794258,
+   "lng": -2.5393322,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballuktour.co.uk/event/north-west-pickleball-uk-spring-tour-event-2027/",
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
+  },
+  {
    "id": "pickleballfans:35619",
    "kind": "tournament",
    "name": "Soirée Kitchen Avril -TC Jacou",
@@ -13022,34 +13220,34 @@
      "url": "https://pickleballfans.eu/nl/tournaments/svpf-elit-vetlanda-open/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
   {
-   "id": "pickleball-malta:1184",
+   "id": "pickleball-england:2027-04-10:East Anglia Pickleball UK Spring Tour Event 2027",
    "kind": "tournament",
-   "name": "NATIONAL SINGLES & GENDER DOUBES 50+ ROUND ROBIN TOURNAMENT – APRIL 2027",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2027-04-16",
-   "endDate": "2027-04-18",
+   "name": "East Anglia Pickleball UK Spring Tour Event 2027",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+   "imageIsLogo": true,
+   "startDate": "2027-04-10",
+   "endDate": "2027-04-11",
    "datePrecision": "day",
-   "venue": null,
-   "address": null,
-   "city": null,
-   "country": null,
-   "lat": null,
-   "lng": null,
-   "geoPrecision": null,
+   "venue": "Ipswich Sports Club",
+   "address": "Ipswich Sports Club, Henley Road, Ipswich, IP1 4NJ",
+   "city": "Ipswich",
+   "country": "GB",
+   "lat": 52.0730906,
+   "lng": 1.1535446,
+   "geoPrecision": "address",
    "mapUrl": null,
    "organizer": null,
    "tour": null,
    "level": null,
    "courts": null,
-   "duprRated": null,
+   "duprRated": true,
    "formats": [
-    "singles",
-    "senior"
+    "dupr"
    ],
    "dupr": null,
    "registration": {
@@ -13058,13 +13256,53 @@
     "closes": null
    },
    "note": null,
-   "url": "https://pickleball-malta.com/index.php/event/national-gender-doubes-round-robin-tournament-april-2027/",
+   "url": "https://pickleballuktour.co.uk/event/east-anglia-pickleball-uk-spring-tour-event-2027/",
    "source": {
-    "id": "pickleball-malta",
-    "name": "Pickleball Malta"
+    "id": "pickleball-england",
+    "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "countryName": null
+   "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-england:2027-04-17:Exeter Team Slam",
+   "kind": "tournament",
+   "name": "Exeter Team Slam",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/12/Topspin.png",
+   "imageIsLogo": true,
+   "startDate": "2027-04-17",
+   "endDate": "2027-04-18",
+   "datePrecision": "day",
+   "venue": "University of Exeter Tennis Centre",
+   "address": "University of Exeter Tennis Centre, Streatham Campus, Exeter, Devon EX4 4QN",
+   "city": "Exeter",
+   "country": "GB",
+   "lat": 50.7377482,
+   "lng": -3.5372481,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://topspinpickleball.co.uk/etn/exeter-team-slam/",
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
   },
   {
    "id": "ppa-tour:ppa-spain-250-2027-04-21",
@@ -13110,6 +13348,47 @@
    "alsoListedOn": [],
    "countryName": "Spain",
    "tourId": "tour:ppa-tour-europe"
+  },
+  {
+   "id": "pickleball-malta:1184",
+   "kind": "tournament",
+   "name": "NATIONAL SINGLES & GENDER DOUBES 50+ ROUND ROBIN TOURNAMENT – APRIL 2027",
+   "image": null,
+   "imageIsLogo": false,
+   "startDate": "2027-04-23",
+   "endDate": "2027-04-25",
+   "datePrecision": "day",
+   "venue": null,
+   "address": null,
+   "city": null,
+   "country": null,
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball-malta.com/index.php/event/national-gender-doubes-round-robin-tournament-april-2027/",
+   "source": {
+    "id": "pickleball-malta",
+    "name": "Pickleball Malta"
+   },
+   "alsoListedOn": [],
+   "countryName": null
   },
   {
    "id": "pickleball-dach:8-deutsche-pickleball-meisterschaften-2027",
@@ -13189,7 +13468,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13244,55 +13522,17 @@
    "tourId": "tour:swiss-pickleball-tour"
   },
   {
-   "id": "pickleballfans:35045",
-   "kind": "tournament",
-   "name": "1er tournoi de pickleball de l’ESP Mouscron",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1000043789-768x1004.jpg",
-   "imageIsLogo": false,
-   "startDate": "2027-04-25",
-   "endDate": "2027-04-26",
-   "datePrecision": "day",
-   "venue": "1er tournoi de pickleball de l’ESP Mouscron",
-   "address": "rue des Olympiades, 50, Mouscron",
-   "city": "Mouscron",
-   "country": "BE",
-   "lat": 50.729288,
-   "lng": 3.205444,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "ENEO SPORT PICKLEBALL MOUSCRON",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/1er-tournoi-de-pickleball-de-lesp-mouscron-2/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "countryName": "Belgium"
-  },
-  {
-   "id": "pickleballfans:35504",
+   "id": "pickleball-global:2571",
    "kind": "tournament",
    "name": "EPIC 2027 – International Pickleball Italy Open – Carrara | €5,000 PRIZE MONEY",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797498443EPIC_Carrara_campionato_internazionale_di_pickleball-768x432.png",
+   "image": "https://pickleball.global/media/social_game_photos/1797498443EPIC_Carrara_campionato_internazionale_di_pickleball.png",
    "imageIsLogo": false,
    "startDate": "2027-04-28",
-   "endDate": "2027-05-03",
+   "endDate": "2027-05-02",
    "datePrecision": "day",
    "venue": "CarraraFiere",
    "address": "CarraraFiere, Via Maestri del Marmo, Marina di Carrara, Province of Massa and Carrara, Italy",
-   "city": "Province of Massa and Carrara",
+   "city": null,
    "country": "IT",
    "lat": 44.0435489,
    "lng": 10.029271,
@@ -13320,18 +13560,12 @@
     "closes": "2027-04-26"
    },
    "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/epic-2027-international-pickleball-italy-open-carrara-e5000-prize-money/",
+   "url": "https://pickleball.global/tour/epic-2027-----international-pickleball-italy-open-----carrara------5-000-prize-money-2571/about",
    "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleball-global",
-     "name": "Pickleball Global",
-     "url": "https://pickleball.global/tour/epic-2027-----international-pickleball-italy-open-----carrara------5-000-prize-money-2571/about"
-    }
-   ],
+   "alsoListedOn": [],
    "countryName": "Italy"
   },
   {
@@ -13425,7 +13659,6 @@
      "url": "https://pickleball-malta.com/index.php/event/edinburgh-open-2027/"
     }
    ],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
@@ -13557,14 +13790,138 @@
      "url": "https://www.picklebook.org/c/cijevc1270/advevents/858aVPsrhU3aQB0m/page/home"
     }
    ],
-   "stale": true,
+   "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-england:2027-05-09:East Midlands Pickleball UK Spring Tour Event 2027",
+   "kind": "tournament",
+   "name": "East Midlands Pickleball UK Spring Tour Event 2027",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+   "imageIsLogo": true,
+   "startDate": "2027-05-09",
+   "endDate": "2027-05-09",
+   "datePrecision": "day",
+   "venue": "Nottingham Tennis Centre",
+   "address": "Nottingham Tennis Centre, University Boulevard, Nottingham, NG7 2QH",
+   "city": "Nottingham",
+   "country": "GB",
+   "lat": 52.9350376,
+   "lng": -1.1900114,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballuktour.co.uk/event/east-midlands-pickleball-uk-spring-tour-event/",
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
+  },
+  {
+   "id": "picklebook:6CEPHghWtUOQibBc",
+   "kind": "tournament",
+   "name": "GSM Spring Tournament 2027",
+   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/7P3arfhhFi.png",
+   "imageIsLogo": true,
+   "startDate": "2027-05-14",
+   "endDate": "2027-05-16",
+   "datePrecision": "day",
+   "venue": "Home of GSM - John Charles Centre for Sports - Tennis Centre",
+   "address": "Middleton Grove, Belle Isle, LS11 5DJ",
+   "city": "Belle Isle",
+   "country": "GB",
+   "lat": 53.763431,
+   "lng": -1.5417312,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Game Set Match Leeds",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "upcoming",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/c/k8ol7/advevents/6CEPHghWtUOQibBc",
+   "source": {
+    "id": "picklebook",
+    "name": "PickleBook"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-england:2027-05-15:Herts and Home Counties Pickleball UK Spring Tour Event 2027",
+   "kind": "tournament",
+   "name": "Herts and Home Counties Pickleball UK Spring Tour Event 2027",
+   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/07/Pickleball-UK-Tour-new-logo.png",
+   "imageIsLogo": true,
+   "startDate": "2027-05-15",
+   "endDate": "2027-05-16",
+   "datePrecision": "day",
+   "venue": "Gosling Sports Park",
+   "address": "Gosling Sports Park, Stanborough Road, Welwyn Garden City, Herts, AL8 6XE",
+   "city": "Welwyn Garden City",
+   "country": "GB",
+   "lat": 51.7922076,
+   "lng": -0.2115314,
+   "geoPrecision": "address",
+   "mapUrl": null,
+   "organizer": null,
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": " https://pickleballuktour.co.uk/event/herts-and-home-counties-pickleball-uk-spring-tour-event-2027/",
+   "source": {
+    "id": "pickleball-england",
+    "name": "Pickleball England"
+   },
+   "alsoListedOn": [],
    "countryName": "United Kingdom"
   },
   {
    "id": "tournated:12426",
    "kind": "tournament",
    "name": "NVZ Tour 2027 - Casalborsetti",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/333_249_tournament-3.jpg",
+   "image": null,
    "imageIsLogo": false,
    "startDate": "2027-05-21",
    "endDate": "2027-05-23",
@@ -13573,9 +13930,9 @@
    "address": "Via Giovanni Spallazzi, 1",
    "city": "Casalborsetti",
    "country": "IT",
-   "lat": 38.043896,
-   "lng": 13.119821,
-   "geoPrecision": "source",
+   "lat": 38.3534888,
+   "lng": 16.0136443,
+   "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "Pickleball Italy ASD",
    "tour": "Pickleball Italy ASD",
@@ -13591,7 +13948,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": null,
     "opens": "2026-12-26T13:50:00.000Z",
     "closes": "2027-05-19T14:00:00.000Z"
    },
@@ -13601,13 +13958,7 @@
     "id": "tournated",
     "name": "Tournated"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-4-casalborsetti/"
-    }
-   ],
+   "alsoListedOn": [],
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -13693,7 +14044,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13785,7 +14135,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13798,12 +14147,12 @@
    "endDate": "2027-05-23",
    "datePrecision": "day",
    "venue": "Almanzor Pickleball",
-   "address": "Madrid",
+   "address": null,
    "city": "Madrid",
    "country": "ES",
    "lat": 40.416782,
    "lng": -3.703507,
-   "geoPrecision": "source",
+   "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "Almanzor Pickleball",
    "tour": "Almanzor Tour 2027",
@@ -13832,13 +14181,8 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/i-torneo-almanzor-mayo/"
-    }
-   ],
+   "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -13882,20 +14226,20 @@
    "countryName": "Germany"
   },
   {
-   "id": "pickleballfans:35411",
+   "id": "pickleball-global:2564",
    "kind": "tournament",
-   "name": "Roma Milano Open Tour 1° Round",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042883Roma_1T-768x543.png",
+   "name": "Roma Milano Open Tour 1° Round | €1,500 PRIZE MONEY",
+   "image": "https://pickleball.global/media/social_game_photos/1797042883Roma_1T.png",
    "imageIsLogo": false,
    "startDate": "2027-05-28",
-   "endDate": "2027-05-31",
+   "endDate": "2027-05-30",
    "datePrecision": "day",
-   "venue": "New Country Club-Pickleballroma",
+   "venue": "Via dell'Acqua Acetosa",
    "address": "Via dell'Acqua Acetosa, 2, Frascati, RM, Italia",
-   "city": "Frascati",
+   "city": null,
    "country": "IT",
-   "lat": 41.821071,
-   "lng": 12.631632,
+   "lat": 41.8220275,
+   "lng": 12.6322512,
    "geoPrecision": "source",
    "mapUrl": null,
    "organizer": "Roberto Gramiccia",
@@ -13921,18 +14265,12 @@
     "closes": "2027-05-26"
    },
    "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/roma-milano-open-tour-1-round/",
+   "url": "https://pickleball.global/tour/roma-milano-open-tour-1---round------1-500-prize-money-2564/about",
    "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleball-global",
-     "name": "Pickleball Global",
-     "url": "https://pickleball.global/tour/roma-milano-open-tour-1---round------1-500-prize-money-2564/about"
-    }
-   ],
+   "alsoListedOn": [],
    "countryName": "Italy",
    "tourId": "tour:roma-milano-open-tour"
   },
@@ -13946,12 +14284,12 @@
    "endDate": "2027-05-30",
    "datePrecision": "day",
    "venue": "Lisboa Racket Centre",
-   "address": "Rua Alferes Malheiro, 1749-063 Lisboa",
+   "address": null,
    "city": "LISBOA",
    "country": "PT",
-   "lat": 38.758287,
-   "lng": -9.133944,
-   "geoPrecision": "source",
+   "lat": 38.7077507,
+   "lng": -9.1365919,
+   "geoPrecision": "city",
    "mapUrl": null,
    "organizer": "Clube Pickleball Lisboa",
    "tour": null,
@@ -13979,13 +14317,8 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/4th-lisboa-open/"
-    }
-   ],
+   "alsoListedOn": [],
+   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -14033,6 +14366,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14080,6 +14414,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14126,6 +14461,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14166,6 +14502,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14469,6 +14806,53 @@
    "countryName": "Italy"
   },
   {
+   "id": "pickleball-global:2578",
+   "kind": "tournament",
+   "name": "WPC ENGLAND 2027",
+   "image": "https://pickleball.global/media/social_game_photos/179871964618018.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-06-18",
+   "endDate": "2027-06-20",
+   "datePrecision": "day",
+   "venue": "Leeds",
+   "address": "Leeds, UK",
+   "city": null,
+   "country": "GB",
+   "lat": 53.8007554,
+   "lng": -1.5490774,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Michal Cicvak",
+   "tour": null,
+   "level": "Tier 3",
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": {
+    "min": 3,
+    "max": null
+   },
+   "registration": {
+    "status": "upcoming",
+    "opens": "2027-01-01",
+    "closes": "2027-06-06"
+   },
+   "note": null,
+   "url": "https://pickleball.global/tour/wpc-england-2027-2578/about",
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": [],
+   "countryName": "United Kingdom"
+  },
+  {
    "id": "pickleball-dach:2-nrw-landesmeisterschaften-2027",
    "kind": "tournament",
    "name": "2. NRW-Landesmeisterschaften 2027",
@@ -14645,6 +15029,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14819,7 +15204,6 @@
      "url": "https://pickleball-malta.com/index.php/event/the-english-open-august-2027/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -14989,6 +15373,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -15078,6 +15463,91 @@
    "countryName": "Malta"
   },
   {
+   "id": "picklebook:lR6RgMFjYIxXEQlT",
+   "kind": "tournament",
+   "name": "LEEDS OPEN 2027",
+   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/fdfrQV4jAG.png",
+   "imageIsLogo": true,
+   "startDate": "2027-10-08",
+   "endDate": "2027-10-10",
+   "datePrecision": "day",
+   "venue": "Home of GSM - John Charles Centre for Sports - Tennis Centre",
+   "address": "Middleton Grove, Belle Isle, LS11 5DJ",
+   "city": "Belle Isle",
+   "country": "GB",
+   "lat": 53.763431,
+   "lng": -1.5417312,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Game Set Match Leeds",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "upcoming",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/c/k8ol7/advevents/lR6RgMFjYIxXEQlT",
+   "source": {
+    "id": "picklebook",
+    "name": "PickleBook"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-global:2579",
+   "kind": "tournament",
+   "name": "EPIC 2027 - ROME OPEN CHAMPIONSHIP 2027",
+   "image": "https://pickleball.global/media/social_game_photos/1798623439450452.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-10-15",
+   "endDate": "2027-10-17",
+   "datePrecision": "day",
+   "venue": "Via Castore Durante",
+   "address": "Via Castore Durante, Roma, RM, Italia",
+   "city": null,
+   "country": "IT",
+   "lat": 41.8918623,
+   "lng": 12.5725138,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Marco Maurizi",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball.global/tour/epic-2027---rome-open-championship-2027-2579/about",
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": [],
+   "countryName": "Italy"
+  },
+  {
    "id": "nordic-pb-league:NPL 2027 – The Grand Final",
    "kind": "tournament",
    "name": "NPL 2027 – The Grand Final",
@@ -15155,7 +15625,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
@@ -15246,6 +15715,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -15340,6 +15810,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   }
  ],
@@ -15648,11 +16119,11 @@
    "id": "tour:pickleb-series",
    "kind": "tour",
    "name": "PickleB Series",
-   "organizer": null,
+   "organizer": "PickleB",
    "url": null,
-   "image": "https://www.pickleballengland.org/wp-content/uploads/2026/03/Pickleb-297x300.webp",
+   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/ngJNDzLHtJ.png",
    "imageIsLogo": true,
-   "startDate": "2026-12-04",
+   "startDate": "2027-01-08",
    "endDate": "2027-03-21",
    "datePrecision": "day",
    "country": "GB",
@@ -15675,24 +16146,23 @@
     "closes": null
    },
    "stops": [
-    "pickleball-england:2026-12-04:PickleB 2026 Series: Event Nine",
     "picklebook:oGRdGjL21jdx4j5A",
     "picklebook:PEvMBIDVEQiJerpn",
     "picklebook:ZBZApSmA7S6BkbHM",
     "picklebook:qKCwVnH0Od4nxWUD"
    ],
    "source": {
-    "id": "pickleball-england",
-    "name": "Pickleball England"
+    "id": "picklebook",
+    "name": "PickleBook"
    },
    "alsoListedOn": [
     {
-     "id": "picklebook",
-     "name": "PickleBook",
-     "url": null
+     "id": "pickleball-england",
+     "name": "Pickleball England",
+     "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "color": "#e9db08"
+   "color": null
   },
   {
    "id": "tour:nvz-tour",
@@ -15744,7 +16214,7 @@
     {
      "id": "pickleballfans",
      "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-4-casalborsetti/"
+     "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-stage-3-martina-franca/"
     },
     {
      "id": "pickleball-dach",
@@ -15919,7 +16389,6 @@
     "pickleball-global:2219",
     "pickleball-global:2357",
     "pickleball-global:2240",
-    "pickleball-global:2409",
     "pickleball-global:2410",
     "pickleball-global:2320",
     "pickleball-global:2327",
@@ -15938,7 +16407,7 @@
    "name": "Roma Milano Open Tour",
    "organizer": "Roberto Gramiccia",
    "url": null,
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/1797042883Roma_1T-768x543.png",
+   "image": "https://pickleball.global/media/social_game_photos/1797042883Roma_1T.png",
    "imageIsLogo": false,
    "startDate": "2027-05-28",
    "endDate": "2027-06-06",
@@ -15963,21 +16432,15 @@
     "closes": null
    },
    "stops": [
-    "pickleballfans:35411",
+    "pickleball-global:2564",
     "pickleball-global:2565"
    ],
    "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleball-global",
-     "name": "Pickleball Global",
-     "url": null
-    }
-   ],
-   "color": "#987050"
+   "alsoListedOn": [],
+   "color": null
   },
   {
    "id": "tour:grand-slam-singles",

@@ -757,15 +757,15 @@
   ]
  },
  "https://pickleballfans.eu/nl/tournaments/pickleball-americano/": {
-  "at": "2026-12-24T12:40:29.766Z",
+  "at": "2026-12-31T13:19:27.688Z",
   "formats": []
  },
  "https://pickleballfans.eu/nl/tournaments/americano-tous-niveaux-5-janvier-19h-21h/": {
-  "at": "2026-12-24T12:40:31.612Z",
+  "at": "2026-12-31T13:19:29.390Z",
   "formats": []
  },
  "https://pickledeck.com/tournaments/americano-tous-niveaux-5-janvier-19h-21h": {
-  "at": "2026-12-24T12:40:32.085Z",
+  "at": "2026-12-31T13:19:29.650Z",
   "formats": [
    "dupr"
   ]
@@ -821,11 +821,11 @@
   "error": "HTTP 403 for https://raqt.com/tournament/948"
  },
  "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-avril-tc-jacou/": {
-  "at": "2026-12-24T12:40:43.798Z",
+  "at": "2026-12-31T13:19:42.782Z",
   "formats": []
  },
  "https://pickledeck.com/tournaments/soiree-kitchen-avril-tc-jacou-2027-04-3o24": {
-  "at": "2026-12-24T12:40:44.129Z",
+  "at": "2026-12-31T13:19:43.024Z",
   "formats": [
    "dupr"
   ]
@@ -859,7 +859,7 @@
   "error": "HTTP 403 for https://raqt.com/tournament/941"
  },
  "https://www.picklebook.org/a/pbe/events/B0x6zRScXMmyyTE4": {
-  "at": "2026-12-24T12:40:49.247Z",
+  "at": "2026-12-31T13:19:43.583Z",
   "formats": []
  },
  "https://pickleballfans.eu/nl/tournaments/k250-tc-la-grande-motte-34-terrains-interieurs-en-resine-greenset/": {
@@ -970,6 +970,76 @@
  "https://pickledeck.com/tournaments/americano-loisir-decouverte-19-janvier-18h-20h-copie-2027-01-bly5": {
   "at": "2026-12-30T13:01:58.525Z",
   "formats": [
+   "dupr"
+  ]
+ },
+ "https://www.picklebook.org/c/k8ol7/advevents/6CEPHghWtUOQibBc": {
+  "at": "2026-12-31T13:19:24.746Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ]
+ },
+ "https://www.picklebook.org/c/k8ol7/advevents/lR6RgMFjYIxXEQlT": {
+  "at": "2026-12-31T13:19:25.830Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/americano-100-feminin-mardi-12-janvier-10h-12h/": {
+  "at": "2026-12-31T13:19:31.512Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/americano-100-feminin-mardi-12-janvier-10h-12h-2027-01-x4hi": {
+  "at": "2026-12-31T13:19:31.722Z",
+  "formats": []
+ },
+ "https://pickleballfans.eu/nl/tournaments/americano-100-feminin-mardi-19-janvier-10h-12h/": {
+  "at": "2026-12-31T13:19:33.334Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/americano-100-feminin-mardi-19-janvier-10h-12h-copie-2027-01-ywr3": {
+  "at": "2026-12-31T13:19:33.521Z",
+  "formats": []
+ },
+ "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-2-fevrier-18h-20h/": {
+  "at": "2026-12-31T13:19:36.432Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/americano-loisir-decouverte-2-fevrier-18h-20h-copie-2027-01-5tv5": {
+  "at": "2026-12-31T13:19:36.642Z",
+  "formats": [
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-9-fevrier-18h-20h/": {
+  "at": "2026-12-31T13:19:38.455Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/americano-loisir-decouverte-9-fevrier-18h-20h-copie-2027-02-krcf": {
+  "at": "2026-12-31T13:19:38.920Z",
+  "formats": [
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/k100-pickleball-time-19-20-21-mars/": {
+  "at": "2026-12-31T13:19:40.922Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/k100-pickleball-time-19-21-mars": {
+  "at": "2026-12-31T13:19:41.124Z",
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "senior",
    "dupr"
   ]
  }
