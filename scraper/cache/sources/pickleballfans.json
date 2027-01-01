@@ -355,6 +355,47 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleballfans:35701",
+  "kind": "tournament",
+  "name": "Tournoi amical Simple Hommes – Lundi 04 janvier- 19h00 à 21h00",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-20.png",
+  "imageIsLogo": false,
+  "startDate": "2027-01-04",
+  "endDate": "2027-01-05",
+  "datePrecision": "day",
+  "venue": "Pickleball Time",
+  "address": "174 RUE DU PIED FERME, Nîmes",
+  "city": "Nîmes",
+  "country": "FR",
+  "countryHint": null,
+  "lat": 43.805732,
+  "lng": 4.326933,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Pickleball Time",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "singles"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/tournoi-amical-simple-hommes-lundi-04-janvier-19h00-a-21h00/",
+  "regUrl": "https://pickledeck.com/tournaments/tournoi-amical-simple-hommes-lundi-28-decembre-19h-a-21h-2026-12",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballfans:34950",
   "kind": "tournament",
   "name": "NVZ Tour 2027 1ª Tappa Milano",
@@ -380,7 +421,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "open",
+   "status": "closed",
    "opens": null,
    "closes": null
   },
@@ -575,7 +616,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "open",
+   "status": "closed",
    "opens": null,
    "closes": null
   },
@@ -870,6 +911,45 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleballfans:35703",
+  "kind": "tournament",
+  "name": "Americano Loisir & découverte 12 janvier 19h30/21h30",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-21.png",
+  "imageIsLogo": false,
+  "startDate": "2027-01-12",
+  "endDate": "2027-01-13",
+  "datePrecision": "day",
+  "venue": "Pickleball Time",
+  "address": null,
+  "city": null,
+  "country": "FR",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Time",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-12-janvier-19h30-21h30/",
+  "regUrl": "https://pickledeck.com/tournaments/americano-loisir-decouverte-12-janvier-19h30-21h30-2027-01",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballfans:35594",
   "kind": "tournament",
   "name": "K25 – Simple – 01/27 Dink’it",
@@ -904,6 +984,45 @@
   "note": null,
   "url": "https://pickleballfans.eu/nl/tournaments/k25-simple-01-27-dinkit/",
   "regUrl": "https://pickledeck.com/tournaments/k25-simple-01-27-dink-it-2027-01-kftl",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleballfans:35705",
+  "kind": "tournament",
+  "name": "MONEYBALL 1000 – Compete for CA$H",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/MONEYBALL1000-copertina-1024x1024-e86a63ae4071-768x768.jpg",
+  "imageIsLogo": false,
+  "startDate": "2027-01-13",
+  "endDate": "2027-01-14",
+  "datePrecision": "day",
+  "venue": "Arena Roma Pickleball",
+  "address": "via Castore durante 88 Roma",
+  "city": "Roma",
+  "country": "IT",
+  "countryHint": null,
+  "lat": 41.892002,
+  "lng": 12.570612,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": null,
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/moneyball-1000-compete-for-cah-2/",
+  "regUrl": "https://raqt.com/tournament/955",
   "source": {
    "id": "pickleballfans",
    "name": "PickleballFans"
@@ -1379,6 +1498,47 @@
   "note": null,
   "url": "https://pickleballfans.eu/nl/tournaments/americano-100-feminin-mardi-19-janvier-10h-12h/",
   "regUrl": "https://pickledeck.com/tournaments/americano-100-feminin-mardi-19-janvier-10h-12h-copie-2027-01-ywr3",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleballfans:35707",
+  "kind": "tournament",
+  "name": "Americano Confirmés du vendredi 22 janvier 18h30/20h30 DUPR > 3.0",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-22.png",
+  "imageIsLogo": false,
+  "startDate": "2027-01-22",
+  "endDate": "2027-01-23",
+  "datePrecision": "day",
+  "venue": "Pickleball Time",
+  "address": null,
+  "city": null,
+  "country": "FR",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Time",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/americano-confirmes-du-vendredi-22-janvier-18h30-20h30-dupr-3-0/",
+  "regUrl": "https://pickledeck.com/tournaments/americano-confirmes-du-vendredi-22-janvier-18h30-20h30-dupr-3-0-2027-01",
   "source": {
    "id": "pickleballfans",
    "name": "PickleballFans"
@@ -2286,6 +2446,45 @@
   "note": null,
   "url": "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-9-fevrier-18h-20h/",
   "regUrl": "https://pickledeck.com/tournaments/americano-loisir-decouverte-9-fevrier-18h-20h-copie-2027-02-krcf",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleballfans:35709",
+  "kind": "tournament",
+  "name": "Americano Loisir & découverte 9 février 19h30/21h30",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-23.png",
+  "imageIsLogo": false,
+  "startDate": "2027-02-09",
+  "endDate": "2027-02-10",
+  "datePrecision": "day",
+  "venue": "Pickleball Time",
+  "address": null,
+  "city": null,
+  "country": "FR",
+  "countryHint": null,
+  "lat": null,
+  "lng": null,
+  "geoPrecision": null,
+  "mapUrl": null,
+  "organizer": "Pickleball Time",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-9-fevrier-19h30-21h30/",
+  "regUrl": "https://pickledeck.com/tournaments/americano-loisir-decouverte-9-fevrier-19h30-21h30",
   "source": {
    "id": "pickleballfans",
    "name": "PickleballFans"
@@ -3459,7 +3658,7 @@
   "formats": [],
   "dupr": null,
   "registration": {
-   "status": "upcoming",
+   "status": "open",
    "opens": null,
    "closes": null
   },
@@ -3661,162 +3860,6 @@
   "note": null,
   "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-3/",
   "regUrl": "https://raqt.com/tournament/948",
-  "source": {
-   "id": "pickleballfans",
-   "name": "PickleballFans"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "pickleballfans:34725",
-  "kind": "tournament",
-  "name": "K100 de printemps de Foulain",
-  "image": null,
-  "imageIsLogo": false,
-  "startDate": "2027-03-27",
-  "endDate": "2027-03-29",
-  "datePrecision": "day",
-  "venue": "Terrains du tournoi",
-  "address": "20 Rue de Moiron, Foulain",
-  "city": "Foulain",
-  "country": "FR",
-  "countryHint": null,
-  "lat": 48.039805,
-  "lng": 5.215609,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": "TAMIS FOULINOIS",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleballfans.eu/nl/tournaments/k100-de-printemps-de-foulain/",
-  "regUrl": "https://pickledeck.com/tournaments/k100-de-printemps-de-foulain-2027-03-xelf",
-  "source": {
-   "id": "pickleballfans",
-   "name": "PickleballFans"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "pickleballfans:35584",
-  "kind": "tournament",
-  "name": "K100 de Pâques du Lorient Pickleball Club",
-  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/zzu7qcvkxfunnraqabue.png",
-  "imageIsLogo": false,
-  "startDate": "2027-03-27",
-  "endDate": "2027-03-29",
-  "datePrecision": "day",
-  "venue": "Complexe de tennis du Lorient Tennis Club",
-  "address": "1 Rue Moïse Le Bihan, Lorient",
-  "city": "Lorient",
-  "country": "FR",
-  "countryHint": null,
-  "lat": 47.735378,
-  "lng": -3.381472,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": "Lorient Pickleball Club",
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleballfans.eu/nl/tournaments/k100-de-paques-du-lorient-pickleball-club/",
-  "regUrl": "https://pickledeck.com/tournaments/k100-de-printemps-du-lorient-pickleball-club-2027-03-vq32",
-  "source": {
-   "id": "pickleballfans",
-   "name": "PickleballFans"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "pickleballfans:35619",
-  "kind": "tournament",
-  "name": "Soirée Kitchen Avril -TC Jacou",
-  "image": null,
-  "imageIsLogo": false,
-  "startDate": "2027-04-03",
-  "endDate": "2027-04-04",
-  "datePrecision": "day",
-  "venue": "TC",
-  "address": "Avenue de Vendargues, 34830 Jacou",
-  "city": "Jacou",
-  "country": "FR",
-  "countryHint": null,
-  "lat": 43.658966,
-  "lng": 3.920779,
-  "geoPrecision": "source",
-  "mapUrl": null,
-  "organizer": null,
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": null,
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-avril-tc-jacou/",
-  "regUrl": "https://pickledeck.com/tournaments/soiree-kitchen-avril-tc-jacou-2027-04-3o24",
-  "source": {
-   "id": "pickleballfans",
-   "name": "PickleballFans"
-  },
-  "alsoListedOn": []
- },
- {
-  "id": "pickleballfans:35601",
-  "kind": "tournament",
-  "name": "SvPF Elit – Vetlanda Open",
-  "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/LogaSvPFElit_nobg-768x768.png",
-  "imageIsLogo": false,
-  "startDate": "2027-04-09",
-  "endDate": "2027-04-12",
-  "datePrecision": "day",
-  "venue": null,
-  "address": null,
-  "city": null,
-  "country": "SE",
-  "countryHint": null,
-  "lat": null,
-  "lng": null,
-  "geoPrecision": null,
-  "mapUrl": null,
-  "organizer": null,
-  "tour": null,
-  "level": null,
-  "courts": null,
-  "duprRated": null,
-  "formats": [],
-  "dupr": null,
-  "registration": {
-   "status": "upcoming",
-   "opens": null,
-   "closes": null
-  },
-  "note": null,
-  "url": "https://pickleballfans.eu/nl/tournaments/svpf-elit-vetlanda-open/",
-  "regUrl": "https://raqt.com/tournament/808",
   "source": {
    "id": "pickleballfans",
    "name": "PickleballFans"

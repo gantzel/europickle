@@ -863,11 +863,11 @@
   "formats": []
  },
  "https://pickleballfans.eu/nl/tournaments/k250-tc-la-grande-motte-34-terrains-interieurs-en-resine-greenset/": {
-  "at": "2026-12-25T12:26:28.695Z",
+  "at": "2027-01-01T13:52:08.586Z",
   "formats": []
  },
  "https://pickledeck.com/tournaments/k250-tc-la-grande-motte-34-2027-03-5l70": {
-  "at": "2026-12-25T12:26:29.111Z",
+  "at": "2027-01-01T13:52:08.835Z",
   "formats": [
    "singles",
    "doubles",
@@ -1040,6 +1040,45 @@
    "doubles",
    "mixed",
    "senior",
+   "dupr"
+  ]
+ },
+ "https://raqt.com/en/tournament/955": {
+  "at": "2027-01-01T13:51:57.908Z",
+  "formats": [
+   "dupr"
+  ]
+ },
+ "https://raqt.com/tournament/955": {
+  "at": "2027-01-01T13:51:59.434Z",
+  "formats": [
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/moneyball-1000-compete-for-cah-2/": {
+  "at": "2027-01-01T13:52:01.789Z",
+  "formats": [
+   "doubles",
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-12-janvier-19h30-21h30/": {
+  "at": "2027-01-01T13:52:03.920Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/americano-loisir-decouverte-12-janvier-19h30-21h30-2027-01": {
+  "at": "2027-01-01T13:52:04.287Z",
+  "formats": [
+   "dupr"
+  ]
+ },
+ "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-9-fevrier-19h30-21h30/": {
+  "at": "2027-01-01T13:52:06.184Z",
+  "formats": []
+ },
+ "https://pickledeck.com/tournaments/americano-loisir-decouverte-9-fevrier-19h30-21h30": {
+  "at": "2027-01-01T13:52:06.484Z",
+  "formats": [
    "dupr"
   ]
  }

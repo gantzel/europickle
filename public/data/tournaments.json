@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T13:20:07.275Z",
- "count": 377,
+ "generatedAt": "2027-01-01T13:52:22.156Z",
+ "count": 279,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -38,6 +38,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -345,317 +346,6 @@
    "countryName": "Spain"
   },
   {
-   "id": "pickleball-global:2243",
-   "kind": "tournament",
-   "name": "Epiphany Italy open",
-   "image": "https://pickleball.global/media/social_game_photos/1765419929Epiphany_Open_4_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-01-03",
-   "endDate": "2026-01-04",
-   "datePrecision": "day",
-   "venue": "Via Ferdinando Bettini",
-   "address": "Via Ferdinando Bettini, 5, Padova, PD, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.4399841,
-   "lng": 11.8946517,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Giuseppe Baro",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-17",
-    "closes": "2026-01-04"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/epiphany-italy-open-2243/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2281",
-   "kind": "tournament",
-   "name": "Torneo della Befana",
-   "image": "https://pickleball.global/media/social_game_photos/1766659371F6022BE8_741F_4CB2_8C84_6368D7EDCBA3.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-01-06",
-   "endDate": "2026-01-06",
-   "datePrecision": "day",
-   "venue": "Grand Tour Italia",
-   "address": "Grand Tour Italia, Via Paolo Canali, Bologna, BO, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.5173634,
-   "lng": 11.4084779,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Simone De Cicco",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-12-26",
-    "closes": "2026-01-05"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/torneo-della-befana-2281/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2289",
-   "kind": "tournament",
-   "name": "ROYAL RUMBLE XXIX",
-   "image": "https://pickleball.global/media/social_game_photos/1767580840ChatGPT_Image_5_gen_2026_15_20_17DD.png",
-   "imageIsLogo": false,
-   "startDate": "2026-01-14",
-   "endDate": "2026-01-14",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-15",
-    "closes": "2026-01-15"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/royal-rumble-xxix-2289/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2232",
-   "kind": "tournament",
-   "name": "2. Berliner Neujahrsturnier ( FULL )",
-   "image": "https://pickleball.global/media/social_game_photos/1762937850Designer.png",
-   "imageIsLogo": false,
-   "startDate": "2026-01-17",
-   "endDate": "2026-01-17",
-   "datePrecision": "day",
-   "venue": "Maria-Leo-Grundschule — 48. Grundschule in Berlin Pankow",
-   "address": "Maria-Leo-Grundschule — 48. Grundschule in Berlin Pankow, Conrad-Blenkle-Straße 20, 10407 Berlin, Germany",
-   "city": null,
-   "country": "DE",
-   "lat": 52.5292394,
-   "lng": 13.4491713,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Kruno Lider-Bertovic",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-27",
-    "closes": "2026-01-10"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/2--berliner-neujahrsturnier---full---2232/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2245",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #1 ROUND - ROME",
-   "image": "https://pickleball.global/media/social_game_photos/1768551309Grand_slam_pickelball_4_3_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-01-17",
-   "endDate": "2026-01-17",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-19",
-    "closes": "2026-01-09"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--1-round---rome-2245/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2253",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #2 ROUND - ALBA",
-   "image": "https://pickleball.global/media/social_game_photos/1768551325Grand_slam_pickelball_4_3_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-01-18",
-   "endDate": "2026-01-18",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6620713,
-   "lng": 8.0488235,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Arena Alba",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-27",
-    "closes": "2026-01-08"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--2-round---alba-2253/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2161",
-   "kind": "tournament",
-   "name": "WPC Series - Prague Czech Open",
-   "image": "https://pickleball.global/media/social_game_photos/1761111448Unknown_1.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-01-23",
-   "endDate": "2026-01-25",
-   "datePrecision": "day",
-   "venue": "TK Sparta Praha",
-   "address": "TK Sparta Praha, Za Císařským mlýnem, Prague 7-Bubeneč, Czechia",
-   "city": null,
-   "country": "CZ",
-   "lat": 50.1103663,
-   "lng": 14.4092463,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Czech Pickleball Association Czech Pickleball Association",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-01",
-    "closes": "2025-12-31"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series---prague-czech-open-2161/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Czechia",
-   "tourId": "tour:wpc-series"
-  },
-  {
-   "id": "pickleball-global:2304",
-   "kind": "tournament",
-   "name": "DUPR NEXT RUMBLE VI",
-   "image": "https://pickleball.global/media/social_game_photos/1768816055179481.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-01-28",
-   "endDate": "2026-01-28",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-28",
-    "closes": "2026-01-28"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-next-rumble-vi-2304/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
    "id": "rta:3310",
    "kind": "tournament",
    "name": "RTA Amateur – PBAA – Wr. Neustadt Open powered by DiNK!",
@@ -693,165 +383,6 @@
    "alsoListedOn": [],
    "countryName": "Austria",
    "tourId": "tour:rta-amateur-tour"
-  },
-  {
-   "id": "pickleball-global:2291",
-   "kind": "tournament",
-   "name": "Pickleball Bologna Dink Series DUPR",
-   "image": "https://pickleball.global/media/social_game_photos/1767874257746D1338_AFE5_4220_9DA1_182ED061B4FD.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-01",
-   "endDate": "2026-02-01",
-   "datePrecision": "day",
-   "venue": "Grand Tour Italia",
-   "address": "Grand Tour Italia, Via Paolo Canali, Bologna, BO, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.5173634,
-   "lng": 11.4084779,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Simone De Cicco",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-01",
-    "closes": "2026-02-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/pickleball-bologna-dink-series-dupr-2291/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2311",
-   "kind": "tournament",
-   "name": "DUPR ROYAL RUMBLE XXX",
-   "image": "https://pickleball.global/media/social_game_photos/1769305426ChatGPT_Image_25_gen_2026_14_41SSS_12.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-04",
-   "endDate": "2026-02-04",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-25",
-    "closes": "2026-02-03"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-royal-rumble-xxx-2311/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2284",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR -DUPR TOURNAMENT FIRST EVENT BERGAMO",
-   "image": "https://pickleball.global/media/social_game_photos/1783155280White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_57_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-07",
-   "endDate": "2026-02-07",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tour IPT",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-01",
-    "closes": "2026-01-31"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour--dupr-tournament--first-event-bergamo-2284/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
-  },
-  {
-   "id": "pickleball-global:2283",
-   "kind": "tournament",
-   "name": "BRESCIA LEONESSA D'ITALIA CHAMPIONSHIPS - 5th edition",
-   "image": "https://pickleball.global/media/social_game_photos/1770022989soldout.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-02-08",
-   "endDate": "2026-02-08",
-   "datePrecision": "day",
-   "venue": "Pickleball Leonessa",
-   "address": "Pickleball Leonessa, Via Carini, Botticino Sera, BS, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.539,
-   "lng": 10.3026203,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Andrea Casali",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-01",
-    "closes": "2026-02-05"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/brescia-leonessa-d--italia--championships---5th-edition-2283/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "rta:2617",
@@ -893,277 +424,6 @@
    "tourId": "tour:rta-pro-tour"
   },
   {
-   "id": "pickleball-global:2313",
-   "kind": "tournament",
-   "name": "DUPR TORNEO DI SAN VALENTINO",
-   "image": "https://pickleball.global/media/social_game_photos/1769852097187605.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-02-14",
-   "endDate": "2026-02-14",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-31",
-    "closes": "2026-02-12"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-torneo-di-san-valentino-2313/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2298",
-   "kind": "tournament",
-   "name": "Portugal Pickleball Algarve Challenge",
-   "image": "https://pickleball.global/media/social_game_photos/1768567314Algarve_challenge_copy.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-14",
-   "endDate": "2026-02-15",
-   "datePrecision": "day",
-   "venue": "Polidesportivo de Sesmarias",
-   "address": "Polidesportivo de Sesmarias, Carvoeiro, Portugal",
-   "city": null,
-   "country": "PT",
-   "lat": 37.1200335,
-   "lng": -8.4806453,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Jacquie Cozens",
-   "tour": null,
-   "level": "Tier 0",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-13",
-    "closes": "2026-02-02"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/portugal-pickleball-algarve-challenge-2298/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Portugal"
-  },
-  {
-   "id": "pickleball-global:2244",
-   "kind": "tournament",
-   "name": "VENICE OPEN",
-   "image": "https://pickleball.global/media/social_game_photos/176613321314_15_February_2026_Venice_Italy_DUPR_TIER_3.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-02-14",
-   "endDate": "2026-02-15",
-   "datePrecision": "day",
-   "venue": "Green Garden Resort",
-   "address": "Green Garden Resort, Via Asseggiano, Venezia, VE, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.4917328,
-   "lng": 12.1958876,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lorenzo Bragagni",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-20",
-    "closes": "2026-02-10"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/venice-open-2244/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2229",
-   "kind": "tournament",
-   "name": "Pickleball Buer Open",
-   "image": "https://pickleball.global/media/social_game_photos/1762650780Pickleball_Buer_Cup.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-21",
-   "endDate": "2026-02-22",
-   "datePrecision": "day",
-   "venue": "Mühlenstraße",
-   "address": "Mühlenstraße, Gelsenkirchen, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 51.5870525,
-   "lng": 7.0477472,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Fritz Kopkau",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-19",
-    "closes": "2026-01-08"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2229",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2329",
-   "kind": "tournament",
-   "name": "DUPR NEXT RUMBLE VII",
-   "image": "https://pickleball.global/media/social_game_photos/1770946145NEXT_RUMBLE_1_2_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-02-25",
-   "endDate": "2026-02-25",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-13",
-    "closes": "2026-02-24"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-next-rumble-vii-2329/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2331",
-   "kind": "tournament",
-   "name": "PCL EUROPE - MALAGA",
-   "image": "https://pickleball.global/media/social_game_photos/1771059542Screenshot_2026_02_14_at_4.58.39_PM.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-25",
-   "endDate": "2026-03-01",
-   "datePrecision": "day",
-   "venue": "Palacio de Deportes José María Martín Carpena",
-   "address": "Palacio de Deportes José María Martín Carpena, Calle Miguel de Mérida Nicolich, Málaga, Spain",
-   "city": null,
-   "country": "ES",
-   "lat": 36.6825427,
-   "lng": -4.4599657,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Global",
-   "tour": "TEAM COMPETITION",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-14",
-    "closes": "2026-02-14"
-   },
-   "note": null,
-   "url": "https://pickleball.global/compete/pcl-europe---malaga-2331/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-global:2219",
-   "kind": "tournament",
-   "name": "WPC SERIES - European Pickleball Open",
-   "image": "https://pickleball.global/media/social_game_photos/1762061175WPC_SERIES_LOGO.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-25",
-   "endDate": "2026-03-01",
-   "datePrecision": "day",
-   "venue": "Palacio de Deportes José María Martín Carpena",
-   "address": "Palacio de Deportes José María Martín Carpena, Calle Miguel de Mérida Nicolich, Málaga, Spain",
-   "city": null,
-   "country": "ES",
-   "lat": 36.6825427,
-   "lng": -4.4599657,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Sergio Ruiz Caro",
-   "tour": null,
-   "level": "Tier 4",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-08",
-    "closes": "2026-02-07"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series---european-pickleball-open-2219/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Spain",
-   "tourId": "tour:wpc-series"
-  },
-  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/glasgow-west-pickleball-festival/",
    "kind": "tournament",
    "name": "Glasgow West Pickleball Festival",
@@ -1199,283 +459,8 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2348",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #3 ROUND - ROME",
-   "image": "https://pickleball.global/media/social_game_photos/1772340743Grand_slam_pickelball_4_3_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-02-28",
-   "endDate": "2026-03-01",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-28",
-    "closes": "2026-03-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--3-round---rome-2348/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2345",
-   "kind": "tournament",
-   "name": "DUPR MIX & QUEENS - Torneo Misto",
-   "image": "https://pickleball.global/media/social_game_photos/1771928479203136.png",
-   "imageIsLogo": false,
-   "startDate": "2026-03-04",
-   "endDate": "2026-03-04",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "mixed",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-24",
-    "closes": "2026-03-03"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-mix---queens---torneo-misto-2345/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2314",
-   "kind": "tournament",
-   "name": "10 year pickleball anniversary",
-   "image": "https://pickleball.global/media/social_game_photos/1770025655Jubileum_toernooi_8_maart_met_logo.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-03-08",
-   "endDate": "2026-03-08",
-   "datePrecision": "day",
-   "venue": "Heerbaan 28",
-   "address": "Heerbaan 28, Posterholt, Nederland",
-   "city": null,
-   "country": "NL",
-   "lat": 51.1248565,
-   "lng": 6.0329752,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Jeroen Ramakers",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-09",
-    "closes": "2026-03-03"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/10-year-pickleball-anniversary-2314/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Netherlands"
-  },
-  {
-   "id": "pickleball-global:2166",
-   "kind": "tournament",
-   "name": "Burgholzhausen International Open 2026 - Frankfurt",
-   "image": "https://pickleball.global/media/social_game_photos/1757298828TV_Burgholzhausen_Pickleball_PBG.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-03-13",
-   "endDate": "2026-03-15",
-   "datePrecision": "day",
-   "venue": "TV Burgholzhausen 1893 e.V.",
-   "address": "TV Burgholzhausen 1893 e.V., Peter-Geibel-Straße, Friedrichsdorf, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 50.2593081,
-   "lng": 8.6692088,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "TVB Burgholzhausen",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-01",
-    "closes": "2026-03-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/burgholzhausen-international-open-2026---frankfurt-2166/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2209",
-   "kind": "tournament",
-   "name": "DUPR ROME OPEN CHAMPIONSHIP 6TH ED.",
-   "image": "https://pickleball.global/media/social_game_photos/17631177095320_Tavola_disegno_1.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-03-13",
-   "endDate": "2026-03-15",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-10-18",
-    "closes": "2026-03-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-rome-open-championship-6th-ed--2209/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2310",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT MADRID",
-   "image": "https://pickleball.global/media/social_game_photos/1770544775HEADER_MADRID_PRIZE_MONEY.png",
-   "imageIsLogo": false,
-   "startDate": "2026-03-21",
-   "endDate": "2026-03-21",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-24",
-    "closes": "2026-03-11"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/picklelove-tour---dupr-team-tournament-madrid-2310/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:picklelove-tour"
-  },
-  {
-   "id": "pickleball-global:2360",
-   "kind": "tournament",
-   "name": "PICKLELOVETOUR - EQUIPOS INSCRITOS PARA LA ETAPA DE MADRID",
-   "image": "https://pickleball.global/media/social_game_photos/1773226096coupon_per_mi_open_4_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-03-21",
-   "endDate": "2026-03-21",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": "TEAM COMPETITION",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-11",
-    "closes": "2026-03-13"
-   },
-   "note": null,
-   "url": "https://pickleball.global/compete/picklelovetour---equipos-inscritos-para-la-etapa-de-madrid-2360/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open-2/",
@@ -1513,87 +498,8 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2368",
-   "kind": "tournament",
-   "name": "DUPR NEXT RUMBLE VIII",
-   "image": "https://pickleball.global/media/social_game_photos/1773828665218547.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-03-25",
-   "endDate": "2026-03-25",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-18",
-    "closes": "2026-03-24"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-next-rumble-viii-2368/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2385",
-   "kind": "tournament",
-   "name": "LEGA ITALIANA PICKLEBALL DUPR - FINALI LAZIO",
-   "image": "https://pickleball.global/media/social_game_photos/1774411639A_New_Design_95_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-03-27",
-   "endDate": "2026-03-28",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": "TEAM COMPETITION",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-25",
-    "closes": "2026-03-28"
-   },
-   "note": null,
-   "url": "https://pickleball.global/compete/lega-italiana-pickleball-dupr---finali-lazio-2385/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "tennis-dk:2026:Randers Open",
@@ -1635,47 +541,6 @@
    "tourId": "tour:dtf-pickleball-tour"
   },
   {
-   "id": "pickleball-global:2301",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR - DUPR TOURNAMENT THIRD EVENT - BRESCIA",
-   "image": "https://pickleball.global/media/social_game_photos/1772960891WhatsApp_Image_2026_03_08_at_18.09.42.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-03-28",
-   "endDate": "2026-03-28",
-   "datePrecision": "day",
-   "venue": "Pickleball Leonessa",
-   "address": "Pickleball Leonessa, Via Carini, Botticino Sera, BS, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.539,
-   "lng": 10.3026203,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tour IPT",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-15",
-    "closes": "2026-03-28"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour----dupr-tournament--third-event---brescia-2301/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
-  },
-  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball4paws-charity-team-competition/",
    "kind": "tournament",
    "name": "Pickleball4Paws Charity Team Competition",
@@ -1711,6 +576,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1792,203 +658,6 @@
    "tourId": "tour:rta-amateur-tour"
   },
   {
-   "id": "pickleball-global:2357",
-   "kind": "tournament",
-   "name": "WPC Series SWEDEN OPEN 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1773564303Sweden_Open_1_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-04-05",
-   "endDate": "2026-04-07",
-   "datePrecision": "day",
-   "venue": "Svetsarvägen 22",
-   "address": "Svetsarvägen 22, 171 41 Solna, Sweden",
-   "city": null,
-   "country": "SE",
-   "lat": 59.3575843,
-   "lng": 17.9816158,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Paulina Samasova",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-15",
-    "closes": "2026-03-29"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series-sweden-open-2026-2357/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Sweden",
-   "tourId": "tour:wpc-series"
-  },
-  {
-   "id": "pickleball-global:2386",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR - DUPR TEAM TOURNAMENT - BOLOGNA",
-   "image": "https://pickleball.global/media/social_game_photos/17753660641000107158.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-04-11",
-   "endDate": "2026-04-11",
-   "datePrecision": "day",
-   "venue": "Via E. Zoni",
-   "address": "Via E. Zoni, 2, Bologna, BO, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.4999286,
-   "lng": 11.3082593,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tour IPT",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-28",
-    "closes": "2026-04-02"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour---dupr--team-tournament----bologna-2386/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
-  },
-  {
-   "id": "pickleball-global:2367",
-   "kind": "tournament",
-   "name": "Pickleball Bologna per ANT",
-   "image": "https://pickleball.global/media/social_game_photos/177365367147EDA3F4_42DD_4157_AF9A_E89F7E6972C2.png",
-   "imageIsLogo": false,
-   "startDate": "2026-04-11",
-   "endDate": "2026-04-11",
-   "datePrecision": "day",
-   "venue": "Grand Tour Italia",
-   "address": "Grand Tour Italia, Via Paolo Canali, Bologna, BO, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.5173634,
-   "lng": 11.4084779,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Simone De Cicco",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-04-11",
-    "closes": "2026-04-11"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/pickleball-bologna-per-ant-2367/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2312",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT LYON",
-   "image": "https://pickleball.global/media/social_game_photos/1770544333HEADER_LYON_PRIZE_MONEY.png",
-   "imageIsLogo": false,
-   "startDate": "2026-04-11",
-   "endDate": "2026-04-11",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-29",
-    "closes": "2026-04-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/picklelove-tour---dupr-team-tournament-lyon-2312/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:picklelove-tour"
-  },
-  {
-   "id": "pickleball-global:2366",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR - ÉQUIPES INSCRITES À L'ÉTAPE DE LYON 11 AVRIL 26",
-   "image": "https://pickleball.global/media/social_game_photos/1773491932coupon_per_mi_open_8_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-04-11",
-   "endDate": "2026-04-11",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": "TEAM COMPETITION",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-14",
-    "closes": "2026-04-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/compete/picklelove-tour-----quipes-inscrites----l---tape-de-lyon-11-avril-26-2366/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
    "id": "pickleballtournaments:4f7f18be-d9d9-4df9-8762-3aa4e753b26e",
    "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Vila Pickleball ~ Barcelona (MiLP)",
@@ -2025,199 +694,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-global:2316",
-   "kind": "tournament",
-   "name": "Berlin Open",
-   "image": "https://pickleball.global/media/social_game_photos/1770037172Bildschirmfoto_2026_02_02_um_13.58.15.png",
-   "imageIsLogo": false,
-   "startDate": "2026-04-17",
-   "endDate": "2026-04-19",
-   "datePrecision": "day",
-   "venue": "Großbeerenstraße 2-10",
-   "address": "Großbeerenstraße 2-10, Berlin, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 52.44007,
-   "lng": 13.3804805,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lorenz Ewaldsen",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2316",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2318",
-   "kind": "tournament",
-   "name": "4. Wild Horse Pickleball Open Dülmen 2026 (4. Münsterland Open)",
-   "image": "https://pickleball.global/media/social_game_photos/1770103980Pickleball_Horse_500mmx500mm.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-04-18",
-   "endDate": "2026-04-19",
-   "datePrecision": "day",
-   "venue": "R7JM+8FR Dülmen",
-   "address": "R7JM+8FR Dülmen, Germany",
-   "city": null,
-   "country": "DE",
-   "lat": 51.830355,
-   "lng": 7.2794134,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Ulrich Benkart",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/4--wild-horse-pickleball-open-d--lmen-2026--4--m--nsterland-open--2318/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2290",
-   "kind": "tournament",
-   "name": "WPC HUNGARY - Pannon Cup",
-   "image": "https://pickleball.global/media/social_game_photos/1767781748608922900_1234932412063899_7487241723945919220_n.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-04-24",
-   "endDate": "2026-04-26",
-   "datePrecision": "day",
-   "venue": "Győr",
-   "address": "Győr, Olimpia Sp Park, Radnóti Miklós utca, Magyarország",
-   "city": null,
-   "country": "HU",
-   "lat": 47.685779,
-   "lng": 17.61569,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Zoltán Bőhm",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-14",
-    "closes": "2026-04-18"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-hungary---pannon-cup-2290/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Hungary"
-  },
-  {
-   "id": "pickleball-global:2323",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR -DUPR TEAM TOURNAMENT - MALAGA",
-   "image": "https://pickleball.global/media/social_game_photos/1770543578coupon_per_mi_open_1_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-04-25",
-   "endDate": "2026-04-25",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-08",
-    "closes": "2026-04-15"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/picklelove-tour--dupr-team-tournament---malaga-2323/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:picklelove-tour"
-  },
-  {
-   "id": "pickleball-global:2362",
-   "kind": "tournament",
-   "name": "PICKLELOVETOUR - EQUIPOS INSCRITOS PARA MÁLAGA",
-   "image": "https://pickleball.global/media/social_game_photos/1773223634coupon_per_mi_open_3_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-04-25",
-   "endDate": "2026-04-25",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": "TEAM COMPETITION",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-11",
-    "closes": "2026-04-15"
-   },
-   "note": null,
-   "url": "https://pickleball.global/compete/picklelovetour---equipos-inscritos-para-m--laga-2362/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "rta:4067",
@@ -2298,46 +774,6 @@
    "tourId": "tour:rta-pro-tour"
   },
   {
-   "id": "pickleball-global:2330",
-   "kind": "tournament",
-   "name": "LANGHE SPRING DOUBLES OPEN",
-   "image": "https://pickleball.global/media/social_game_photos/1772516630PHOTO_2026_02_20_16_53_51.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-01",
-   "endDate": "2026-05-02",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6615344,
-   "lng": 8.0494414,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Arena Alba",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-20",
-    "closes": "2026-04-24"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/langhe-spring-doubles-open-2330/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/grampian-pickleball-festival/",
    "kind": "tournament",
    "name": "Grampian Pickleball Festival",
@@ -2373,165 +809,8 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2337",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #8 ROUND - ALBA",
-   "image": "https://pickleball.global/media/social_game_photos/1772513094PHOTO_2026_03_03_17_35_31.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-02",
-   "endDate": "2026-05-02",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6615344,
-   "lng": 8.0494414,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Arena Alba",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-23",
-    "closes": "2026-04-26"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--8-round---alba-2337/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2240",
-   "kind": "tournament",
-   "name": "WPC SERIES - ITALY 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1768818206A_New_Design_8_5_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-08",
-   "endDate": "2026-05-13",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, 88, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8921678,
-   "lng": 12.5706997,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-11-16",
-    "closes": "2026-04-30"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series---italy-2026-2240/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:wpc-series"
-  },
-  {
-   "id": "pickleball-global:2338",
-   "kind": "tournament",
-   "name": "Open Noord-Hollandse Kampioenschappen Pickleball",
-   "image": "https://pickleball.global/media/social_game_photos/1772421636logo.png",
-   "imageIsLogo": false,
-   "startDate": "2026-05-09",
-   "endDate": "2026-05-10",
-   "datePrecision": "day",
-   "venue": "Topsportcentrum De Koog",
-   "address": "Topsportcentrum De Koog, Wezelstraat, Koog aan de Zaan, Nederland",
-   "city": null,
-   "country": "NL",
-   "lat": 52.4672852,
-   "lng": 4.8015882,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Diana Van den Born",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-06",
-    "closes": "2026-04-30"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/open-noord-hollandse-kampioenschappen-pickleball-2338/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Netherlands"
-  },
-  {
-   "id": "pickleball-global:2390",
-   "kind": "tournament",
-   "name": "OVER 50-60-70 TOURNAMENT- DUPR",
-   "image": "https://pickleball.global/media/social_game_photos/1774768227tornei_pergola_3_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-05-10",
-   "endDate": "2026-05-10",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "senior",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-10",
-    "closes": "2026-05-10"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/over-50-60-70-tournament--dupr-2390/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "rta:4046",
@@ -2612,44 +891,6 @@
    "tourId": "tour:rta-pro-tour"
   },
   {
-   "id": "pickleball-global:2275",
-   "kind": "tournament",
-   "name": "Game Set Match Spring Pickleball Tournament",
-   "image": "https://pickleball.global/media/social_game_photos/17670035881000042335.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-15",
-   "endDate": "2026-05-17",
-   "datePrecision": "day",
-   "venue": "Leeds",
-   "address": "Leeds, UK",
-   "city": null,
-   "country": "GB",
-   "lat": 53.8007554,
-   "lng": -1.5490774,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Michal Cicvak",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-01",
-    "closes": "2026-04-30"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/game-set-match-spring-pickleball-tournament-2275/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
    "id": "rta:3312",
    "kind": "tournament",
    "name": "RTA Amateur – Lyon",
@@ -2689,244 +930,6 @@
    "tourId": "tour:rta-amateur-tour"
   },
   {
-   "id": "pickleball-global:2407",
-   "kind": "tournament",
-   "name": "Transylvania CUP",
-   "image": "https://pickleball.global/media/social_game_photos/1776744857Green_and_Yellow_Cartoon_Pickleball_Tournament_Instagram_Post_1_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-05-16",
-   "endDate": "2026-05-16",
-   "datePrecision": "day",
-   "venue": "Cluj-Napoca",
-   "address": "Cluj-Napoca, Romania",
-   "city": null,
-   "country": "RO",
-   "lat": 46.7712101,
-   "lng": 23.6236353,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Robert Nemeti",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-16",
-    "closes": "2026-05-16"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/transylvania-cup-2407/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Romania"
-  },
-  {
-   "id": "pickleball-global:2423",
-   "kind": "tournament",
-   "name": "TORNEO OVER 50 60 DUPR TOURNAMENT",
-   "image": "https://pickleball.global/media/social_game_photos/1778481284tornei_pergola_5_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-05-17",
-   "endDate": "2026-05-17",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "senior",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-11",
-    "closes": "2026-05-16"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/torneo-over-50-60-dupr-tournament-2423/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2280",
-   "kind": "tournament",
-   "name": "Skechers Pickleball Paris Open 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1766659804Design_sans_titre_1_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-22",
-   "endDate": "2026-05-24",
-   "datePrecision": "day",
-   "venue": "11 Rue Mathis",
-   "address": "11 Rue Mathis, 75019 Paris, France",
-   "city": null,
-   "country": "FR",
-   "lat": 48.8907188,
-   "lng": 2.375016,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Paris",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2025-12-25",
-    "closes": "2026-05-10"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2280",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "France"
-  },
-  {
-   "id": "pickleball-global:2370",
-   "kind": "tournament",
-   "name": "DUPR - CASAVIOLA OPEN",
-   "image": "https://pickleball.global/media/social_game_photos/1773983298219997.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-23",
-   "endDate": "2026-05-23",
-   "datePrecision": "day",
-   "venue": "Via della Camilluccia",
-   "address": "Via della Camilluccia, 120, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.9340377,
-   "lng": 12.4445441,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-04-09",
-    "closes": "2026-04-08"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr---casaviola-open-2370/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2333",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT - ALBA",
-   "image": "https://pickleball.global/media/social_game_photos/1771144886HEADER_ALBA.png",
-   "imageIsLogo": false,
-   "startDate": "2026-05-23",
-   "endDate": "2026-05-23",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-04-02",
-    "closes": "2026-05-13"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/picklelove-tour---dupr-team-tournament----alba-2333/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:picklelove-tour"
-  },
-  {
-   "id": "pickleball-global:2437",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #9 ROUND - ALBA",
-   "image": "https://pickleball.global/media/social_game_photos/1779350286PHOTO_2026_05_14_09_08_28.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-24",
-   "endDate": "2026-05-24",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6615344,
-   "lng": 8.0494414,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Arena Alba",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-15",
-    "closes": "2026-05-23"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--9-round---alba-2437/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/the-scottish-open-2026/",
    "kind": "tournament",
    "name": "The Scottish Open 2026",
@@ -2962,6 +965,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -3041,476 +1045,6 @@
    "alsoListedOn": [],
    "countryName": "France",
    "tourId": "tour:rta-pro-tour"
-  },
-  {
-   "id": "pickleball-global:2401",
-   "kind": "tournament",
-   "name": "CESENATICO - Sport in Tour ACLI - TORNEO NAZIONALE INDIVIDUALE (Doppio + DX) (DUPR) in riva al mare",
-   "image": "https://pickleball.global/media/social_game_photos/1776235036WhatsApp_Image_2026_04_15_at_13.41.30.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-30",
-   "endDate": "2026-05-30",
-   "datePrecision": "day",
-   "venue": "Partinico",
-   "address": "Partinico, PA, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 38.0466198,
-   "lng": 13.1183995,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Deborah Graci",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-13",
-    "closes": "2026-05-23"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/cesenatico---sport-in-tour--acli----torneo--nazionale-individuale--doppio---dx---dupr--in-riva-al-mare-2401/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2402",
-   "kind": "tournament",
-   "name": "CESENATICO - Sport in Tour ACLI - TORNEO NAZIONALE A SQUADRE (DUPR) in riva al mare",
-   "image": "https://pickleball.global/media/social_game_photos/1776396164WhatsApp_Image_2026_04_15_at_13.41.30.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-31",
-   "endDate": "2026-05-31",
-   "datePrecision": "day",
-   "venue": "Partinico",
-   "address": "Partinico, PA, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 38.0466198,
-   "lng": 13.1183995,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Deborah Graci",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/cesenatico---sport-in-tour-acli---torneo-nazionale--a-squadre--dupr--in-riva-al-mare-2402/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2436",
-   "kind": "tournament",
-   "name": "CESENATICO - Sport in Tour ACLI - TORNEO NAZIONALE A SQUADRE (DUPR) in riva al mare",
-   "image": "https://pickleball.global/media/social_game_photos/thumbs/333_249_teamleague.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-31",
-   "endDate": "2026-05-31",
-   "datePrecision": "day",
-   "venue": "Partinico",
-   "address": "Partinico, PA, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 38.0466198,
-   "lng": 13.1183995,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Deborah Graci",
-   "tour": "TEAM COMPETITION",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-13",
-    "closes": "2026-05-23"
-   },
-   "note": null,
-   "url": "https://pickleball.global/compete/cesenatico---sport-in-tour-acli---torneo-nazionale-a-squadre--dupr--in-riva-al-mare-2436/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2427",
-   "kind": "tournament",
-   "name": "Vietnam Pickleball Open II. - Summer Edition",
-   "image": "https://pickleball.global/media/social_game_photos/1778492879Pink_Green_Vintage_Aesthetic_Pickleball_Instagram_Post.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-05-31",
-   "endDate": "2026-05-31",
-   "datePrecision": "day",
-   "venue": "Prague",
-   "address": "Prague, Czechia",
-   "city": null,
-   "country": "CZ",
-   "lat": 50.0755381,
-   "lng": 14.4378005,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Linda Luong",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-13",
-    "closes": "2026-05-23"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/vietnam-pickleball-open-ii-----summer-edition-2427/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Czechia"
-  },
-  {
-   "id": "pickleball-global:2303",
-   "kind": "tournament",
-   "name": "The Hague Open 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1776415231Pickleball_Den_Haag_Open_2026_Toernooi.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-06-06",
-   "endDate": "2026-06-06",
-   "datePrecision": "day",
-   "venue": "Sportcampus Zuiderpark",
-   "address": "Sportcampus Zuiderpark, Meester P. Droogleever Fortuynweg, The Hague, Netherlands",
-   "city": null,
-   "country": "NL",
-   "lat": 52.0564053,
-   "lng": 4.2907097,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball The Hague",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-30",
-    "closes": "2026-05-03"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/the-hague-open-2026-2303/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Netherlands"
-  },
-  {
-   "id": "pickleball-global:2356",
-   "kind": "tournament",
-   "name": "Rome Open 6th edition - Due Ponti Sporting Club powered by Joola",
-   "image": "https://pickleball.global/media/social_game_photos/1773194046Senza_titolo_2026_03_11T144833.515.png",
-   "imageIsLogo": false,
-   "startDate": "2026-06-12",
-   "endDate": "2026-06-14",
-   "datePrecision": "day",
-   "venue": "Due Ponti Sporting Club",
-   "address": "Due Ponti Sporting Club, Via dei Due Ponti, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.9586356,
-   "lng": 12.4802631,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marcello Molinari",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-16",
-    "closes": "2026-06-12"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/rome-open-6th-edition----due-ponti-sporting-club-powered-by-joola-2356/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2381",
-   "kind": "tournament",
-   "name": "4. Gifhorn Pickleball Open",
-   "image": "https://pickleball.global/media/social_game_photos/17740938414PBGFO.png",
-   "imageIsLogo": false,
-   "startDate": "2026-06-13",
-   "endDate": "2026-06-14",
-   "datePrecision": "day",
-   "venue": "MTV Gifhorn",
-   "address": "MTV Gifhorn, Winkeler Straße 2, 38518 Gifhorn, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 52.4801101,
-   "lng": 10.5349569,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "MTV GIFHORN",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-22",
-    "closes": "2026-05-29"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/4--gifhorn-pickleball-open-2381/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2322",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT -HEIDELBERG",
-   "image": "https://pickleball.global/media/social_game_photos/1779951548HEADER_HEIDELBERG.png",
-   "imageIsLogo": false,
-   "startDate": "2026-06-13",
-   "endDate": "2026-06-13",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-02-08",
-    "closes": "2026-06-03"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/picklelove-tour---dupr-team-tournament--heidelberg-2322/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:picklelove-tour"
-  },
-  {
-   "id": "pickleball-global:2416",
-   "kind": "tournament",
-   "name": "ZURICH Open, Switzerland",
-   "image": "https://pickleball.global/media/social_game_photos/177970625020260530_Zurich_Open_pickleball_VITIS.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-06-13",
-   "endDate": "2026-06-14",
-   "datePrecision": "day",
-   "venue": "Ifangstrasse 15",
-   "address": "Ifangstrasse 15, 8952 Schlieren, Switzerland",
-   "city": null,
-   "country": "CH",
-   "lat": 47.4002305,
-   "lng": 8.4572459,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Luis Cuesta",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-01",
-    "closes": "2026-05-26"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2416",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Switzerland"
-  },
-  {
-   "id": "pickleball-global:2465",
-   "kind": "tournament",
-   "name": "ITAÑOL CUP",
-   "image": "https://pickleball.global/media/social_game_photos/thumbs/333_249_tournament.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-06-14",
-   "endDate": "2026-06-14",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8918623,
-   "lng": 12.5725138,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-14",
-    "closes": "2026-06-14"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/ita--ol-cup--2465/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2481",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #6 ROUND - ROME",
-   "image": "https://pickleball.global/media/social_game_photos/1782305241Grand_slam_pickelball_4_3_BIS_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-06-19",
-   "endDate": "2026-07-18",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8918623,
-   "lng": 12.5725138,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-24",
-    "closes": "2026-07-15"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--6-round---rome-2481/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2446",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #11 ROUND - ROME",
-   "image": "https://pickleball.global/media/social_game_photos/1779601660Grand_slam_pickelball_4_3_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-06-20",
-   "endDate": "2026-06-21",
-   "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, Roma, RM, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 41.8918623,
-   "lng": 12.5725138,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-24",
-    "closes": "2026-06-17"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--11-round---rome-2446/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "tennis-dk:2026:DM",
@@ -3668,164 +1202,6 @@
    "tourId": "tour:rta-pro-tour"
   },
   {
-   "id": "pickleball-global:2272",
-   "kind": "tournament",
-   "name": "NRW-Landesmeisterschaften 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1765621133Pickleball_Posts.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-06-27",
-   "endDate": "2026-06-28",
-   "datePrecision": "day",
-   "venue": "Racket Arena Rhein-Erft",
-   "address": "Racket Arena Rhein-Erft, Zum Hubertusbusch, Kerpen, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 50.8718735,
-   "lng": 6.6777996,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Karsten Wischermann",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-03-01",
-    "closes": "2026-06-21"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/nrw-landesmeisterschaften-2026-2272/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2332",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT -PADOVA",
-   "image": "https://pickleball.global/media/social_game_photos/1771144660HEADER_PADOVA.png",
-   "imageIsLogo": false,
-   "startDate": "2026-06-27",
-   "endDate": "2026-06-27",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-27",
-    "closes": "2026-06-27"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/picklelove-tour---dupr-team-tournament--padova-2332/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:picklelove-tour"
-  },
-  {
-   "id": "pickleball-global:2466",
-   "kind": "tournament",
-   "name": "PCL EUROPE - ALBA",
-   "image": "https://pickleball.global/media/social_game_photos/1781512262PCL_EUROPE_LOGO.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-07-01",
-   "endDate": "2026-07-05",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6620713,
-   "lng": 8.0488235,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Sergio Ruiz Caro",
-   "tour": "TEAM COMPETITION",
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-15",
-    "closes": "2026-06-15"
-   },
-   "note": null,
-   "url": "https://pickleball.global/compete/pcl-europe----alba-2466/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2410",
-   "kind": "tournament",
-   "name": "WPC SERIES - ITALIAN OPEN (60+ AGE)",
-   "image": "https://pickleball.global/media/social_game_photos/1777202038WPC_SERIES_LOGO.png",
-   "imageIsLogo": false,
-   "startDate": "2026-07-01",
-   "endDate": "2026-07-05",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, Province of Cuneo, Italy",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6615344,
-   "lng": 8.0494414,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Global",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "senior"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-04-27",
-    "closes": "2026-06-14"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series---italian-open--60--age--2410/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:wpc-series"
-  },
-  {
    "id": "rta:2761",
    "kind": "tournament",
    "name": "RTA1000 – Heidelberg",
@@ -3943,85 +1319,6 @@
    "tourId": "tour:rta-pro-tour"
   },
   {
-   "id": "pickleball-global:2320",
-   "kind": "tournament",
-   "name": "WPC SERIES - PICKLEBALL POLISH CUP 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1779174524ppc_wpc_2026.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-07-17",
-   "endDate": "2026-07-19",
-   "datePrecision": "day",
-   "venue": "Legia Tenis & Golf",
-   "address": "Legia Tenis & Golf, Myśliwiecka, Warszawa, Polska",
-   "city": null,
-   "country": "PL",
-   "lat": 52.2197775,
-   "lng": 21.0378754,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "LEGIA TENIS AND POLSKA FORMACJA PICKLEBALLA",
-   "tour": null,
-   "level": "Tier 4",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-04-01",
-    "closes": "2026-07-18"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series---pickleball-polish-cup-2026-2320/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Poland",
-   "tourId": "tour:wpc-series"
-  },
-  {
-   "id": "pickleball-global:2493",
-   "kind": "tournament",
-   "name": "DUPR CHALLENGE",
-   "image": "https://pickleball.global/media/social_game_photos/1783910072DUPR_DAY_8_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-07-18",
-   "endDate": "2026-07-18",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dupr-challenge-2493/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
    "id": "pickleballfans:32848",
    "kind": "league",
    "name": "MATCH ON THE DUPR IN REAL TIME",
@@ -4113,122 +1410,6 @@
    "tourId": "tour:ppa-tour-europe"
   },
   {
-   "id": "pickleball-global:2438",
-   "kind": "tournament",
-   "name": "Dink&Dine Haarlem",
-   "image": "https://pickleball.global/media/social_game_photos/17791773951000129535.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-07-25",
-   "endDate": "2026-07-25",
-   "datePrecision": "day",
-   "venue": "Clubhouse - Padel & Pickleball",
-   "address": "Clubhouse - Padel & Pickleball, Parallelweg, Beverwijk, Nederland",
-   "city": null,
-   "country": "NL",
-   "lat": 53.7598621,
-   "lng": -2.4485389,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Global",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-05",
-    "closes": "2026-07-10"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2438",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Netherlands"
-  },
-  {
-   "id": "pickleball-global:2459",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES #12 ROUND - ALBA",
-   "image": "https://pickleball.global/media/social_game_photos/1780903575g.png",
-   "imageIsLogo": false,
-   "startDate": "2026-07-26",
-   "endDate": "2026-07-26",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6620713,
-   "lng": 8.0488235,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Arena Alba",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-08",
-    "closes": "2026-06-27"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles--12-round---alba-2459/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2308",
-   "kind": "tournament",
-   "name": "WPC Belgium - Belgian Pickleball Open 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1769155613flyer_bo_5.png",
-   "imageIsLogo": false,
-   "startDate": "2026-07-31",
-   "endDate": "2026-08-02",
-   "datePrecision": "day",
-   "venue": "Centre Sportif Mounier",
-   "address": "Centre Sportif Mounier, asbl, Emmanuel Mounierlaan, Sint-Lambrechts-Woluwe, België",
-   "city": null,
-   "country": "BE",
-   "lat": 50.8505492,
-   "lng": 4.4582786,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Belgium",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-25",
-    "closes": "2026-07-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-belgium----belgian-pickleball-open-2026-2308/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Belgium"
-  },
-  {
    "id": "tennis-dk:2026:Bakken Open",
    "kind": "tournament",
    "name": "Bakken Open",
@@ -4266,82 +1447,6 @@
    "alsoListedOn": [],
    "countryName": "Denmark",
    "tourId": "tour:dtf-pickleball-tour"
-  },
-  {
-   "id": "pickleball-global:2297",
-   "kind": "tournament",
-   "name": "JOOLA Hungarian Open 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1768301828hungarian_open_2026_piros.png",
-   "imageIsLogo": false,
-   "startDate": "2026-08-07",
-   "endDate": "2026-08-09",
-   "datePrecision": "day",
-   "venue": "Győr",
-   "address": "Győr, Győr, Olimpiai Sportpark, Hungary",
-   "city": null,
-   "country": "HU",
-   "lat": 47.685384,
-   "lng": 17.615193,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Zoltán Bőhm",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-09",
-    "closes": "2026-07-19"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/joola-hungarian-open-2026-2297/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Hungary"
-  },
-  {
-   "id": "pickleball-global:2500",
-   "kind": "tournament",
-   "name": "ARGENTARIO LUXURY PICKLEBALL",
-   "image": "https://pickleball.global/media/social_game_photos/1784603420Locandina_pick_global_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-08-08",
-   "endDate": "2026-08-08",
-   "datePrecision": "day",
-   "venue": "Piazza Amerigo Vespucci",
-   "address": "Piazza Amerigo Vespucci, Porto Ercole, GR, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 42.397597,
-   "lng": 11.2004475,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lorenzo Bragagni",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-07-21",
-    "closes": "2026-08-06"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/argentario-luxury-pickleball-2500/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "rta:3315",
@@ -4422,122 +1527,6 @@
    "tourId": "tour:rta-pro-tour"
   },
   {
-   "id": "pickleball-global:2490",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR - TWELFTH EVENT - PISTOIA",
-   "image": "https://pickleball.global/media/social_game_photos/1783156791White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_60_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-08-29",
-   "endDate": "2026-08-29",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tour IPT",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-07-04",
-    "closes": "2026-08-22"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour---twelfth-event---pistoia-2490/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
-  },
-  {
-   "id": "pickleball-global:2469",
-   "kind": "tournament",
-   "name": "Romanian Open II",
-   "image": "https://pickleball.global/media/social_game_photos/1781500456romanian_630_x_315_px_4_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-04",
-   "endDate": "2026-09-06",
-   "datePrecision": "day",
-   "venue": "Cluj-Napoca",
-   "address": "Cluj-Napoca, Romania",
-   "city": null,
-   "country": "RO",
-   "lat": 46.7712101,
-   "lng": 23.6236353,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Robert Nemeti",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-15",
-    "closes": "2026-08-29"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/romanian-open-ii-2469/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Romania"
-  },
-  {
-   "id": "pickleball-global:2494",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR - SPECIAL EDITION - LANGHE WINE CUP",
-   "image": "https://pickleball.global/media/social_game_photos/1783910691White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_63_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-05",
-   "endDate": "2026-09-05",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6620713,
-   "lng": 8.0488235,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-07-13",
-    "closes": "2026-09-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour---special-edition---langhe-wine-cup-2494/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
-  },
-  {
    "id": "pickleballtournaments:0ca7aee1-de6b-4095-bb1b-74324e56babf",
    "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Manlleu ~ Barcelona",
@@ -4613,125 +1602,8 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2513",
-   "kind": "tournament",
-   "name": "GRAND SLAM SINGLES - MASTER FINAL 5K 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1785403073Grand_slam_pickelball_5_15_.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-09-06",
-   "endDate": "2026-09-06",
-   "datePrecision": "day",
-   "venue": "Tennis Club Alba (S.P.A.)",
-   "address": "Tennis Club Alba (S.P.A.), Borgata, Via Gaiole Rinaldi, Diano d'Alba, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6615344,
-   "lng": 8.0494414,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Marco Maurizi",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-07-30",
-    "closes": "2026-09-01"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/grand-slam-singles---master-final-5k-2026-2513/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2497",
-   "kind": "tournament",
-   "name": "2. Hamburger International Pickleball DUPR Open",
-   "image": "https://pickleball.global/media/social_game_photos/1784196294WhatsApp_Image_2026_07_16_at_11.56.59.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-09-12",
-   "endDate": "2026-09-13",
-   "datePrecision": "day",
-   "venue": "TSC Wellingsbüttel von 1937 e. V.",
-   "address": "TSC Wellingsbüttel von 1937 e. V., Am Pfeilshof, Wandsbek, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 53.6385196,
-   "lng": 10.1026265,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Global",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2497",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2287",
-   "kind": "tournament",
-   "name": "3. NRW-Open 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1767260884Pickleball_Posts.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-09-12",
-   "endDate": "2026-09-13",
-   "datePrecision": "day",
-   "venue": "Lilienthalstraße 35",
-   "address": "Lilienthalstraße 35, 46117 Oberhausen, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 51.5050648,
-   "lng": 6.8890928,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Karsten Wischermann",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-07-03",
-    "closes": "2026-09-05"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/3--nrw-open-2026-2287/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
   },
   {
    "id": "rta:4692",
@@ -4808,123 +1680,8 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2418",
-   "kind": "tournament",
-   "name": "FOR OVER ONLY- DUPR TOURNAMENT",
-   "image": "https://pickleball.global/media/social_game_photos/1778062020tornei_pergola_4_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-14",
-   "endDate": "2026-09-20",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-05-29",
-    "closes": "2026-08-20"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/for-over-only--dupr--tournament-2418/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2279",
-   "kind": "tournament",
-   "name": "Leeds Open 2026",
-   "image": "https://pickleball.global/media/social_game_photos/17665384671000041788.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-09-18",
-   "endDate": "2026-09-20",
-   "datePrecision": "day",
-   "venue": "Leeds",
-   "address": "Leeds, UK",
-   "city": null,
-   "country": "GB",
-   "lat": 53.8007554,
-   "lng": -1.5490774,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Michal Cicvak",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-01-01",
-    "closes": "2026-09-08"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/leeds-open-2026-2279/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2328",
-   "kind": "tournament",
-   "name": "RHOEN OPEN 2026 -REBOUND ACE-",
-   "image": "https://pickleball.global/media/social_game_photos/1782021688Unbenannt_14._Juni_2026_um_12.15.56_1.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-19",
-   "endDate": "2026-09-20",
-   "datePrecision": "day",
-   "venue": "Wetterstraße 30",
-   "address": "Wetterstraße 30, Heustreu, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 50.3518971,
-   "lng": 10.2586004,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Julian Izquierdo",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-04-15",
-    "closes": "2026-09-10"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/rhoen-open-2026--rebound-ace--2328/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
   },
   {
    "id": "pickleballtournaments:d136124d-3c33-4c64-8508-7f222023c45b",
@@ -5000,6 +1757,7 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5048,121 +1806,6 @@
    "tourId": "tour:ppa-tour-europe"
   },
   {
-   "id": "pickleball-global:2173",
-   "kind": "tournament",
-   "name": "Limburg Open 2026 (7th edition)",
-   "image": "https://pickleball.global/media/social_game_photos/1781660253Limburg_Open_2026_youth_en_singles.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-25",
-   "endDate": "2026-09-27",
-   "datePrecision": "day",
-   "venue": "Heerbaan 28",
-   "address": "Heerbaan 28, Posterholt, Nederland",
-   "city": null,
-   "country": "NL",
-   "lat": 51.1248565,
-   "lng": 6.0329752,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Global",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": null,
-    "closes": "2026-09-11"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2173",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Netherlands"
-  },
-  {
-   "id": "pickleball-global:2181",
-   "kind": "tournament",
-   "name": "2. Mittelhessen International Open Solms",
-   "image": "https://pickleball.global/media/social_game_photos/17586160202025_4_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-26",
-   "endDate": "2026-09-27",
-   "datePrecision": "day",
-   "venue": "Stadionstraße 10",
-   "address": "Stadionstraße 10, Solms-Burgsolms, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 50.5366207,
-   "lng": 8.4116829,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Pickleball Global",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tournaments#pg-2181",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2515",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR",
-   "image": "https://pickleball.global/media/social_game_photos/1787807859White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_68_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-09-27",
-   "endDate": "2026-09-27",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Tour IPT",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-08-09",
-    "closes": "2026-09-19"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour-2515/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
-  },
-  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/the-scottish-nationals-2026/",
    "kind": "tournament",
    "name": "The Scottish Nationals 2026",
@@ -5198,45 +1841,8 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2355",
-   "kind": "tournament",
-   "name": "Pickleball Bologna OPEN 2026",
-   "image": "https://pickleball.global/media/social_game_photos/17731108833b9799f4_952a_449f_bf43_8e424ef6860d.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-10-02",
-   "endDate": "2026-10-04",
-   "datePrecision": "day",
-   "venue": "Grand Tour Italia",
-   "address": "Grand Tour Italia, Via Paolo Canali, Bologna, BO, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.5173634,
-   "lng": 11.4084779,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Simone De Cicco",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-09-11",
-    "closes": "2026-10-04"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/pickleball-bologna-open-2026-2355/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "rta:2768",
@@ -5316,47 +1922,41 @@
    "countryName": "Spain"
   },
   {
-   "id": "pickleball-global:2468",
+   "id": "pickleballtournaments:0817c4c0-95e9-403a-b995-eb60dbb2c689",
    "kind": "tournament",
    "name": "RICCIONE ITALY RIVIERA OPEN 2026",
-   "image": "https://pickleball.global/media/social_game_photos/1785675561torneo_di_Riccione.jpeg",
+   "image": "https://cdn.pickleballbrackets.com/uploads/Clubs/dc5a057d-9977-4167-9795-59764f007989/0817c4c0-95e9-403a-b995-eb60dbb2c689_1785704465_Logo.jpeg",
    "imageIsLogo": true,
    "startDate": "2026-10-09",
    "endDate": "2026-10-11",
    "datePrecision": "day",
-   "venue": "Riccione playhall",
-   "address": "Riccione playhall, Viale Carpi, 24, Riccione, RN, Italia",
+   "venue": null,
+   "address": null,
    "city": "Riccione",
    "country": "IT",
-   "lat": 44.0040054,
-   "lng": 12.6424431,
+   "lat": 44.00367,
+   "lng": 12.641823,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": "Deborah Graci",
+   "organizer": null,
    "tour": null,
-   "level": "Tier 3",
+   "level": null,
    "courts": null,
    "duprRated": null,
    "formats": [],
    "dupr": null,
    "registration": {
     "status": "closed",
-    "opens": "2026-08-02",
-    "closes": "2026-09-20"
+    "opens": null,
+    "closes": null
    },
    "note": null,
-   "url": "https://pickleball.global/tour/riccione-italy-riviera-open-2026-2468/about",
+   "url": "https://pickleballtournaments.com/tournaments/riccione-italy-riviera-open-2026",
    "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
+    "id": "pickleballtournaments",
+    "name": "PickleballTournaments.com"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballtournaments",
-     "name": "PickleballTournaments.com",
-     "url": "https://pickleballtournaments.com/tournaments/riccione-italy-riviera-open-2026"
-    }
-   ],
+   "alsoListedOn": [],
    "countryName": "Italy"
   },
   {
@@ -5397,47 +1997,6 @@
    "alsoListedOn": [],
    "countryName": "Denmark",
    "tourId": "tour:dtf-pickleball-tour"
-  },
-  {
-   "id": "pickleball-global:2534",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR - DUPR TEAM TOURNAMENT SIXTEENTH EVENT - PARMA",
-   "image": "https://pickleball.global/media/social_game_photos/1790151502SEDICESIMA_TAPPA_COLORNO.png",
-   "imageIsLogo": false,
-   "startDate": "2026-10-10",
-   "endDate": "2026-10-10",
-   "datePrecision": "day",
-   "venue": "A.S.D. SPORTIME LOMBARDIA",
-   "address": "A.S.D. SPORTIME LOMBARDIA, Via Alberico da Rosciate, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.704596,
-   "lng": 9.68095,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-10-07",
-    "closes": "2026-10-10"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour---dupr-team-tournament-sixteenth-event---parma-2534/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "rta:4303",
@@ -5514,6 +2073,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5555,83 +2115,6 @@
    "countryName": "Italy"
   },
   {
-   "id": "pickleball-global:2526",
-   "kind": "tournament",
-   "name": "BRESCIA 3th SHOT!",
-   "image": "https://pickleball.global/media/social_game_photos/1791875596sold_out.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-10-18",
-   "endDate": "2026-10-18",
-   "datePrecision": "day",
-   "venue": "Pickleball Leonessa",
-   "address": "Pickleball Leonessa, Via Carini, Botticino Sera, BS, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.539,
-   "lng": 10.3026203,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Andrea Casali",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-09-07",
-    "closes": "2026-10-13"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/brescia-3th-shot--2526/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
-   "id": "pickleball-global:2544",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR SPECIAL EDITION GET FIT CUP",
-   "image": "https://pickleball.global/media/social_game_photos/1792309978White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_59_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-10-18",
-   "endDate": "2026-10-18",
-   "datePrecision": "day",
-   "venue": "A.S.D. SPORTIME LOMBARDIA",
-   "address": "A.S.D. SPORTIME LOMBARDIA, Via Alberico da Rosciate, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.704596,
-   "lng": 9.68095,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-10-18",
-    "closes": "2026-10-18"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour-special-edition-get-fit-cup-2544/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
-  },
-  {
    "id": "england-league:1xSAwEVA2r8WRjXy",
    "kind": "league",
    "name": "SWPL East 2026/27",
@@ -5667,48 +2150,8 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2495",
-   "kind": "tournament",
-   "name": "PICKLELOVE TOUR - DUPR TEAM TOURNAMENT - STOURBRIDGE",
-   "image": "https://pickleball.global/media/social_game_photos/1784010912WhatsApp_Image_2026_07_07_at_17.59.56.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-10-24",
-   "endDate": "2026-10-24",
-   "datePrecision": "day",
-   "venue": "Match Ball Tennis Club",
-   "address": "Match Ball Tennis Club, Viale Risorgimento, Bra, CN, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.6996651,
-   "lng": 7.8410948,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-07-14",
-    "closes": "2026-10-13"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/picklelove-tour---dupr-team-tournament---stourbridge-2495/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:picklelove-tour"
   },
   {
    "id": "england-league:txh7cA1OmmuQMqXn",
@@ -5746,6 +2189,7 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5788,84 +2232,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-global:2527",
-   "kind": "tournament",
-   "name": "3. Gifhorner Pickleball Indoor Open",
-   "image": "https://pickleball.global/media/social_game_photos/17887742882026_Indoor_Tournament_3_1_w_530_315.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-10-31",
-   "endDate": "2026-11-01",
-   "datePrecision": "day",
-   "venue": "MTV Gifhorn",
-   "address": "MTV Gifhorn, Winkeler Straße 2, 38518 Gifhorn, Deutschland",
-   "city": null,
-   "country": "DE",
-   "lat": 52.4801101,
-   "lng": 10.5349569,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "MTV GIFHORN",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-09-09",
-    "closes": "2026-10-19"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/3--gifhorner-pickleball-indoor-open-2527/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2541",
-   "kind": "tournament",
-   "name": "Bucharest Open",
-   "image": "https://pickleball.global/media/social_game_photos/1792136553BUCHAREST.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-10-31",
-   "endDate": "2026-10-31",
-   "datePrecision": "day",
-   "venue": "Tenis Club Micii Asi",
-   "address": "Tenis Club Micii Asi, Strada Mugur Mugurel, Bucharest, Romania",
-   "city": null,
-   "country": "RO",
-   "lat": 44.4160125,
-   "lng": 26.1212504,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Alexandru Bahrencu",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-10-20",
-    "closes": "2026-10-27"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/bucharest-open-2541/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Romania"
   },
   {
    "id": "pickleballtournaments:039a81bf-a0b5-4ab2-8f4c-2504ac655609",
@@ -5904,45 +2271,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-global:2496",
-   "kind": "tournament",
-   "name": "ITALIAN PICKLEBALL TOUR - LA FINALISSIMA",
-   "image": "https://pickleball.global/media/social_game_photos/1784113195White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_64_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-11-01",
-   "endDate": "2026-11-01",
-   "datePrecision": "day",
-   "venue": "Via Rosolino Pilo",
-   "address": "Via Rosolino Pilo, Bergamo, BG, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.7160125,
-   "lng": 9.6718968,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-07-15",
-    "closes": "2026-10-23"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/italian-pickleball-tour---la-finalissima-2496/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:italian-pickleball-tour"
   },
   {
    "id": "the-app:/tour-schedule/2026-european-open",
@@ -6066,44 +2394,6 @@
    "countryName": "Spain"
   },
   {
-   "id": "pickleball-global:2546",
-   "kind": "tournament",
-   "name": "Pickleball BolognaTorneo Autun",
-   "image": "https://pickleball.global/media/social_game_photos/1793174619WhatsApp_Image_2026_10_28_at_09.13.02.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-11-15",
-   "endDate": "2026-11-15",
-   "datePrecision": "day",
-   "venue": "Grand Tour Italia",
-   "address": "Grand Tour Italia, Via Paolo Canali, Bologna, BO, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.5173634,
-   "lng": 11.4084779,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Simone De Cicco",
-   "tour": null,
-   "level": "Tier 1",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-10-28",
-    "closes": "2026-11-12"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/pickleball-bolognatorneo-autun-2546/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
    "id": "england-league:VoThpofyLKNaz7Rl",
    "kind": "league",
    "name": "SWPL West 2026/27",
@@ -6139,84 +2429,8 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleball-global:2528",
-   "kind": "tournament",
-   "name": "WPC GERMANY - HANNOVER OPEN",
-   "image": "https://pickleball.global/media/social_game_photos/1788745231WPC_SERIES_GREEN.png",
-   "imageIsLogo": false,
-   "startDate": "2026-11-26",
-   "endDate": "2026-11-29",
-   "datePrecision": "day",
-   "venue": "TennisBase Hannover",
-   "address": "TennisBase Hannover, Bonner Straße, Hanover, Germany",
-   "city": null,
-   "country": "DE",
-   "lat": 52.35226,
-   "lng": 9.76313,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Sergio Ruiz Caro",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-09-08",
-    "closes": "2026-11-14"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-germany---hannover-open-2528/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Germany"
-  },
-  {
-   "id": "pickleball-global:2327",
-   "kind": "tournament",
-   "name": "WPC SERIES - MILANO OPEN",
-   "image": "https://pickleball.global/media/social_game_photos/1777964080WhatsApp_Image_2026_05_05_at_08.50.19.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-11-26",
-   "endDate": "2026-11-29",
-   "datePrecision": "day",
-   "venue": "Racquet Club Milano",
-   "address": "Racquet Club Milano, Log. e Sportivo AERONAUTICA MILITARE, Viale Enrico Forlanini, Novegro, MI, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.4628756,
-   "lng": 9.2811242,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lucia Ugge",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-06-01",
-    "closes": "2026-11-06"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/wpc-series---milano-open-2327/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy",
-   "tourId": "tour:wpc-series"
   },
   {
    "id": "pickleballtournaments:35114577-ff29-4fb7-afd2-9aeb7d0c063e",
@@ -6296,44 +2510,6 @@
    "tourId": "tour:dtf-pickleball-tour"
   },
   {
-   "id": "pickleball-global:2552",
-   "kind": "tournament",
-   "name": "Smash & Espresso",
-   "image": "https://pickleball.global/media/social_game_photos/undefined",
-   "imageIsLogo": false,
-   "startDate": "2026-12-05",
-   "endDate": "2026-12-05",
-   "datePrecision": "day",
-   "venue": "Grand Tour Italia",
-   "address": "Grand Tour Italia, Via Paolo Canali, Bologna, BO, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 44.5173634,
-   "lng": 11.4084779,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Simone De Cicco",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-11-30",
-    "closes": "2026-12-04"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/smash---espresso-2552/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
-  },
-  {
    "id": "pickleballtournaments:bb546437-e1a4-46a3-afec-acef68448a0a",
    "kind": "tournament",
    "name": "SPAIN The Dink Minor League Pickleball @ Calonge",
@@ -6408,44 +2584,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-global:2551",
-   "kind": "tournament",
-   "name": "Leonessa - Astes Pickleball Tournament",
-   "image": "https://pickleball.global/media/social_game_photos/1794914064aspes1.png",
-   "imageIsLogo": false,
-   "startDate": "2026-12-13",
-   "endDate": "2026-12-13",
-   "datePrecision": "day",
-   "venue": "Pickleball Leonessa",
-   "address": "Pickleball Leonessa, Via Carini, Botticino Sera, BS, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 45.539,
-   "lng": 10.3026203,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Andrea Casali",
-   "tour": null,
-   "level": "Tier 3",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "closed",
-    "opens": "2026-11-17",
-    "closes": "2026-12-08"
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/leonessa---astes-pickleball-tournament-2551/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "rta:4183",
@@ -6599,44 +2737,6 @@
    },
    "alsoListedOn": [],
    "countryName": "Spain"
-  },
-  {
-   "id": "pickleball-global:2554",
-   "kind": "tournament",
-   "name": "DINK & MERRY CHRISTMAS",
-   "image": "https://pickleball.global/media/social_game_photos/17967193851000477756.jpg",
-   "imageIsLogo": false,
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-21",
-   "datePrecision": "day",
-   "venue": "Via Mazara",
-   "address": "Via Mazara, 105, Marsala, TP, Italia",
-   "city": null,
-   "country": "IT",
-   "lat": 37.7873489,
-   "lng": 12.4513724,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Gianluca Pace",
-   "tour": null,
-   "level": "Tier 2",
-   "courts": null,
-   "duprRated": null,
-   "formats": [],
-   "dupr": null,
-   "registration": {
-    "status": "open",
-    "opens": "2026-11-30",
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleball.global/tour/dink---merry-christmas-2554/about",
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "countryName": "Italy"
   },
   {
    "id": "pickleballfans:34943",
@@ -6851,7 +2951,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7026,7 +3125,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/i-copa-el-primero-del-ano/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -7110,6 +3208,46 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35701",
+   "kind": "tournament",
+   "name": "Tournoi amical Simple Hommes – Lundi 04 janvier- 19h00 à 21h00",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-20.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-04",
+   "endDate": "2027-01-05",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": "174 RUE DU PIED FERME, Nîmes",
+   "city": "Nîmes",
+   "country": "FR",
+   "lat": 43.805732,
+   "lng": 4.326933,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "singles"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/tournoi-amical-simple-hommes-lundi-04-janvier-19h00-a-21h00/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "pickleballfans:35607",
    "kind": "tournament",
    "name": "Americano tous niveaux – 5 janvier – 19h/21h",
@@ -7184,7 +3322,7 @@
     "max": 3.499
    },
    "registration": {
-    "status": "open",
+    "status": "closed",
     "opens": "2026-11-26T10:00:00.000Z",
     "closes": "2026-12-31T22:59:00.000Z"
    },
@@ -7206,7 +3344,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
-   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -7395,6 +3532,7 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -7427,7 +3565,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "open",
+    "status": "closed",
     "opens": "2026-11-02T17:00:00.000Z",
     "closes": "2026-12-31T22:59:00.000Z"
    },
@@ -7444,7 +3582,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -7539,7 +3676,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -7791,6 +3927,7 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7953,6 +4090,47 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35703",
+   "kind": "tournament",
+   "name": "Americano Loisir & découverte 12 janvier 19h30/21h30",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-21.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-12",
+   "endDate": "2027-01-13",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-12-janvier-19h30-21h30/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "France"
+  },
+  {
    "id": "pickleballfans:35594",
    "kind": "tournament",
    "name": "K25 – Simple – 01/27 Dink’it",
@@ -7991,6 +4169,54 @@
    },
    "alsoListedOn": [],
    "countryName": "France"
+  },
+  {
+   "id": "raqt:955",
+   "kind": "tournament",
+   "name": "MONEYBALL 1000 - Compete for CA$H",
+   "image": "https://cdn.raqt.com/tournament/MONEYBALL1000-copertina-1024x1024-e86a63ae4071.w800.webp",
+   "imageIsLogo": false,
+   "startDate": "2027-01-13",
+   "endDate": "2027-01-13",
+   "datePrecision": "day",
+   "venue": "Arena Roma Pickleball",
+   "address": "via Castore durante 88 Roma",
+   "city": "Roma",
+   "country": "IT",
+   "lat": 41.892002,
+   "lng": 12.570612,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "RomaPickleball",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "doubles",
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "open",
+    "opens": "2026-12-27T21:46:00.000Z",
+    "closes": "2027-01-12T22:59:00.000Z"
+   },
+   "note": null,
+   "url": "https://raqt.com/en/tournament/955",
+   "source": {
+    "id": "raqt",
+    "name": "RAQT"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleballfans",
+     "name": "PickleballFans",
+     "url": "https://pickleballfans.eu/nl/tournaments/moneyball-1000-compete-for-cah-2/"
+    }
+   ],
+   "formatsFrom": "page",
+   "countryName": "Italy"
   },
   {
    "id": "pickleballfans:35675",
@@ -8080,7 +4306,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -8134,7 +4359,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -8175,6 +4399,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8229,6 +4454,7 @@
      "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8413,7 +4639,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
-   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -8508,7 +4733,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8555,6 +4779,7 @@
      "url": "https://www.picklebook.org/c/cijevc1270/advevents/1XreqxPsd13sa50D/page/home"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8639,6 +4864,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8844,6 +5070,46 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35707",
+   "kind": "tournament",
+   "name": "Americano Confirmés du vendredi 22 janvier 18h30/20h30 DUPR > 3.0",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-22.png",
+   "imageIsLogo": false,
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-23",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-confirmes-du-vendredi-22-janvier-18h30-20h30-dupr-3-0/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "countryName": "France"
+  },
+  {
    "id": "raqt:957",
    "kind": "clinic",
    "name": "Clinic Con Martin Suarez -Sansenxo II",
@@ -8885,7 +5151,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/clinic-con-martin-suarez-sansenxo-ii/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -8937,7 +5202,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -8990,7 +5254,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -9170,6 +5433,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9208,7 +5472,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -9470,6 +5733,7 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -9600,7 +5864,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Belgium"
   },
@@ -9648,7 +5911,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -9908,7 +6170,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/torneo-aniversario-almanzor-febrero/"
     }
    ],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -9949,7 +6210,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Spain"
   },
@@ -10329,6 +6589,47 @@
    "countryName": "France"
   },
   {
+   "id": "pickleballfans:35709",
+   "kind": "tournament",
+   "name": "Americano Loisir & découverte 9 février 19h30/21h30",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/wukbyz2drv4vr9hqyhq4-23.png",
+   "imageIsLogo": false,
+   "startDate": "2027-02-09",
+   "endDate": "2027-02-10",
+   "datePrecision": "day",
+   "venue": "Pickleball Time",
+   "address": null,
+   "city": null,
+   "country": "FR",
+   "lat": null,
+   "lng": null,
+   "geoPrecision": null,
+   "mapUrl": null,
+   "organizer": "Pickleball Time",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/americano-loisir-decouverte-9-fevrier-19h30-21h30/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [],
+   "formatsFrom": "page",
+   "countryName": "France"
+  },
+  {
    "id": "pickleballfans:35445",
    "kind": "tournament",
    "name": "K100 + 50 ans février – Dink’it Picklkeball",
@@ -10447,6 +6748,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10498,7 +6800,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -10630,13 +6931,14 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
    "id": "tournated:12433",
    "kind": "tournament",
    "name": "Žižkov Tower Cup",
-   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/18f4950c-6f87-4e1e-9986-38f4b1e8a5b6.png",
+   "image": "https://tournated-prod-storage-bucket-public.s3.eu-central-1.amazonaws.com/dbe8f5a4-1d84-4356-97ca-7edbf9c0d96a.png",
    "imageIsLogo": false,
    "startDate": "2027-02-13",
    "endDate": "2027-02-14",
@@ -10894,7 +7196,6 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
-   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:nordic-pickleball-league"
   },
@@ -10942,6 +7243,7 @@
      "url": "https://www.picklebook.org/c/ev2vkc586/advevents/MuKIPJ2EKSmjSrAZ/page/home"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10993,7 +7295,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
-   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -11131,7 +7432,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-2/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -11270,7 +7570,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Sweden"
   },
@@ -11486,6 +7785,7 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -11527,6 +7827,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": null
   },
   {
@@ -11578,7 +7879,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
-   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -11865,6 +8165,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": null
   },
@@ -11914,7 +8215,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
-   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -12166,6 +8466,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -12258,6 +8559,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": null
   },
@@ -12389,7 +8691,7 @@
     "max": 4.5
    },
    "registration": {
-    "status": "upcoming",
+    "status": "open",
     "opens": "2027-01-01",
     "closes": "2027-02-28"
    },
@@ -12466,7 +8768,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-13-3/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -12521,7 +8822,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
-   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -12562,6 +8862,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -12821,6 +9122,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -12872,7 +9174,6 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-3/"
     }
    ],
-   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -12914,95 +9215,8 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Malta"
-  },
-  {
-   "id": "pickleballfans:35584",
-   "kind": "tournament",
-   "name": "K100 de Pâques du Lorient Pickleball Club",
-   "image": "https://pickleballfans.eu/wp-content/uploads/2026/12/zzu7qcvkxfunnraqabue.png",
-   "imageIsLogo": false,
-   "startDate": "2027-03-27",
-   "endDate": "2027-03-29",
-   "datePrecision": "day",
-   "venue": "Complexe de tennis du Lorient Tennis Club",
-   "address": "1 Rue Moïse Le Bihan, Lorient",
-   "city": "Lorient",
-   "country": "FR",
-   "lat": 47.735378,
-   "lng": -3.381472,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "Lorient Pickleball Club",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "singles",
-    "doubles",
-    "mixed",
-    "senior",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k100-de-paques-du-lorient-pickleball-club/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
-   "countryName": "France"
-  },
-  {
-   "id": "pickleballfans:34725",
-   "kind": "tournament",
-   "name": "K100 de printemps de Foulain",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2027-03-27",
-   "endDate": "2027-03-29",
-   "datePrecision": "day",
-   "venue": "Terrains du tournoi",
-   "address": "20 Rue de Moiron, Foulain",
-   "city": "Foulain",
-   "country": "FR",
-   "lat": 48.039805,
-   "lng": 5.215609,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": "TAMIS FOULINOIS",
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "doubles",
-    "mixed",
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/k100-de-printemps-de-foulain/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
-   "countryName": "France"
   },
   {
    "id": "picklebook:k1pZxg0nY3IUMgRc",
@@ -13086,48 +9300,8 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
-  },
-  {
-   "id": "pickleballfans:35619",
-   "kind": "tournament",
-   "name": "Soirée Kitchen Avril -TC Jacou",
-   "image": null,
-   "imageIsLogo": false,
-   "startDate": "2027-04-03",
-   "endDate": "2027-04-04",
-   "datePrecision": "day",
-   "venue": "TC",
-   "address": "Avenue de Vendargues, 34830 Jacou",
-   "city": "Jacou",
-   "country": "FR",
-   "lat": 43.658966,
-   "lng": 3.920779,
-   "geoPrecision": "source",
-   "mapUrl": null,
-   "organizer": null,
-   "tour": null,
-   "level": null,
-   "courts": null,
-   "duprRated": null,
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "note": null,
-   "url": "https://pickleballfans.eu/nl/tournaments/soiree-kitchen-avril-tc-jacou/",
-   "source": {
-    "id": "pickleballfans",
-    "name": "PickleballFans"
-   },
-   "alsoListedOn": [],
-   "formatsFrom": "page",
-   "countryName": "France"
   },
   {
    "id": "pickleball-malta:1122",
@@ -13170,6 +9344,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Malta"
   },
@@ -13213,14 +9388,7 @@
     "id": "raqt",
     "name": "RAQT"
    },
-   "alsoListedOn": [
-    {
-     "id": "pickleballfans",
-     "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/svpf-elit-vetlanda-open/"
-    }
-   ],
-   "stale": true,
+   "alsoListedOn": [],
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -13262,6 +9430,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13302,6 +9471,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13388,6 +9558,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": null
   },
   {
@@ -13468,6 +9639,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13659,6 +9831,7 @@
      "url": "https://pickleball-malta.com/index.php/event/edinburgh-open-2027/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
@@ -13790,6 +9963,7 @@
      "url": "https://www.picklebook.org/c/cijevc1270/advevents/858aVPsrhU3aQB0m/page/home"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13830,6 +10004,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -13863,7 +10038,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "upcoming",
+    "status": "open",
     "opens": null,
     "closes": null
    },
@@ -13915,6 +10090,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -14044,6 +10220,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -14135,6 +10312,7 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -14182,7 +10360,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14318,7 +10495,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -14366,7 +10542,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14414,7 +10589,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14461,7 +10635,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14502,7 +10675,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -14635,8 +10807,7 @@
     "name": "Pickleball Global"
    },
    "alsoListedOn": [],
-   "countryName": "Türkiye",
-   "tourId": "tour:wpc-series"
+   "countryName": "Türkiye"
   },
   {
    "id": "pickleball-malta:1177",
@@ -14678,6 +10849,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -14839,7 +11011,7 @@
     "max": null
    },
    "registration": {
-    "status": "upcoming",
+    "status": "open",
     "opens": "2027-01-01",
     "closes": "2027-06-06"
    },
@@ -15029,7 +11201,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -15157,6 +11328,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": null
   },
@@ -15204,6 +11376,7 @@
      "url": "https://pickleball-malta.com/index.php/event/the-english-open-august-2027/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -15373,7 +11546,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -15459,6 +11631,7 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Malta"
   },
@@ -15493,7 +11666,7 @@
    ],
    "dupr": null,
    "registration": {
-    "status": "upcoming",
+    "status": "open",
     "opens": null,
     "closes": null
    },
@@ -15508,43 +11681,53 @@
    "countryName": "United Kingdom"
   },
   {
-   "id": "pickleball-global:2579",
+   "id": "raqt:960",
    "kind": "tournament",
-   "name": "EPIC 2027 - ROME OPEN CHAMPIONSHIP 2027",
-   "image": "https://pickleball.global/media/social_game_photos/1798623439450452.jpg",
+   "name": "EPIC 2027 - ROME OPEN CHAMPIONSHIP 8",
+   "image": "https://cdn.raqt.com/tournament/450460-e0743877214b.w800.webp",
    "imageIsLogo": false,
    "startDate": "2027-10-15",
    "endDate": "2027-10-17",
    "datePrecision": "day",
-   "venue": "Via Castore Durante",
-   "address": "Via Castore Durante, Roma, RM, Italia",
+   "venue": "ARENA ROMA PICKLEBALL",
+   "address": "VIA CASTORE DURANTE 88 , ROMA",
    "city": null,
    "country": "IT",
    "lat": 41.8918623,
    "lng": 12.5725138,
    "geoPrecision": "source",
    "mapUrl": null,
-   "organizer": "Marco Maurizi",
+   "organizer": "RomaPickleball",
    "tour": null,
    "level": null,
    "courts": null,
    "duprRated": true,
    "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "senior",
     "dupr"
    ],
    "dupr": null,
    "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
+    "status": "open",
+    "opens": "2026-12-30T22:43:00.000Z",
+    "closes": "2027-09-28T21:43:00.000Z"
    },
    "note": null,
-   "url": "https://pickleball.global/tour/epic-2027---rome-open-championship-2027-2579/about",
+   "url": "https://raqt.com/en/tournament/960",
    "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
+    "id": "raqt",
+    "name": "RAQT"
    },
-   "alsoListedOn": [],
+   "alsoListedOn": [
+    {
+     "id": "pickleball-global",
+     "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/epic-2027---rome-open-championship-2027-2579/about"
+    }
+   ],
    "countryName": "Italy"
   },
   {
@@ -15625,6 +11808,7 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
@@ -15715,7 +11899,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -15810,7 +11993,6 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Spain"
   }
  ],
@@ -16265,141 +12447,10 @@
     {
      "id": "pickleballfans",
      "name": "PickleballFans",
-     "url": "https://pickleballfans.eu/nl/tournaments/svpf-elit-vetlanda-open/"
+     "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
    "color": "#539048"
-  },
-  {
-   "id": "tour:italian-pickleball-tour",
-   "kind": "tour",
-   "name": "Italian Pickleball Tour",
-   "organizer": null,
-   "url": null,
-   "image": "https://pickleball.global/media/social_game_photos/1783155280White_and_Black_Minimalist_Pickleball_Tournament_Instagram_Post_57_.png",
-   "imageIsLogo": false,
-   "startDate": "2026-02-07",
-   "endDate": "2026-11-01",
-   "datePrecision": "day",
-   "country": "IT",
-   "countries": [
-    "IT"
-   ],
-   "countryName": "Italy",
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "stops": [
-    "pickleball-global:2284",
-    "pickleball-global:2301",
-    "pickleball-global:2386",
-    "pickleball-global:2490",
-    "pickleball-global:2494",
-    "pickleball-global:2515",
-    "pickleball-global:2534",
-    "pickleball-global:2544",
-    "pickleball-global:2496"
-   ],
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "color": "#b12836"
-  },
-  {
-   "id": "tour:picklelove-tour",
-   "kind": "tour",
-   "name": "PickleLove Tour",
-   "organizer": "Lucia Ugge",
-   "url": null,
-   "image": "https://pickleball.global/media/social_game_photos/1770544775HEADER_MADRID_PRIZE_MONEY.png",
-   "imageIsLogo": false,
-   "startDate": "2026-03-21",
-   "endDate": "2026-10-24",
-   "datePrecision": "day",
-   "country": "IT",
-   "countries": [
-    "IT"
-   ],
-   "countryName": "Italy",
-   "formats": [
-    "dupr"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "stops": [
-    "pickleball-global:2310",
-    "pickleball-global:2312",
-    "pickleball-global:2323",
-    "pickleball-global:2333",
-    "pickleball-global:2322",
-    "pickleball-global:2332",
-    "pickleball-global:2495"
-   ],
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "color": "#fd9537"
-  },
-  {
-   "id": "tour:wpc-series",
-   "kind": "tour",
-   "name": "WPC Series",
-   "organizer": null,
-   "url": null,
-   "image": "https://pickleball.global/media/social_game_photos/1761111448Unknown_1.jpeg",
-   "imageIsLogo": false,
-   "startDate": "2026-01-23",
-   "endDate": "2027-06-13",
-   "datePrecision": "day",
-   "country": null,
-   "countries": [
-    "CZ",
-    "ES",
-    "SE",
-    "IT",
-    "PL",
-    "TR"
-   ],
-   "countryName": null,
-   "formats": [
-    "senior"
-   ],
-   "dupr": null,
-   "registration": {
-    "status": null,
-    "opens": null,
-    "closes": null
-   },
-   "stops": [
-    "pickleball-global:2161",
-    "pickleball-global:2219",
-    "pickleball-global:2357",
-    "pickleball-global:2240",
-    "pickleball-global:2410",
-    "pickleball-global:2320",
-    "pickleball-global:2327",
-    "pickleball-global:2369"
-   ],
-   "source": {
-    "id": "pickleball-global",
-    "name": "Pickleball Global"
-   },
-   "alsoListedOn": [],
-   "color": "#7cbad8"
   },
   {
    "id": "tour:roma-milano-open-tour",
