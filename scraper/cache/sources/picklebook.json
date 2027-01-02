@@ -513,6 +513,86 @@
   "alsoListedOn": []
  },
  {
+  "id": "picklebook:v3fczzciS1pUQeXu",
+  "kind": "tournament",
+  "name": "Connacht Open 2027 - 50+/60+ Weekend",
+  "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/JWLgZgjsXI.png",
+  "imageIsLogo": true,
+  "startDate": "2027-04-24",
+  "endDate": "2027-04-24",
+  "datePrecision": "day",
+  "venue": "Ballinfoile Crossgar Community Centre",
+  "address": "Ballinfoile Crossgar Community Centre, Ballinfoile, Galway, H91 PN50",
+  "city": "Galway",
+  "country": "IE",
+  "countryHint": null,
+  "lat": 53.2938248,
+  "lng": -9.035059,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Pickleball Ireland",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [
+   "senior"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": "upcoming",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.picklebook.org/a/pbi/events/v3fczzciS1pUQeXu",
+  "regUrl": null,
+  "source": {
+   "id": "picklebook",
+   "name": "PickleBook"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "picklebook:4oYoS4PC3tKlISuj",
+  "kind": "tournament",
+  "name": "Connacht Open 2027 - 18+ Weekend",
+  "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/h5d8tYLnDF.png",
+  "imageIsLogo": true,
+  "startDate": "2027-05-08",
+  "endDate": "2027-05-09",
+  "datePrecision": "day",
+  "venue": "Ballinfoile Castlegar Neighbourhood Centre",
+  "address": "Ballinfoile Castlegar Neighbourhood Centre, Ballinfoile, Galway, H91 PN50",
+  "city": "Galway",
+  "country": "IE",
+  "countryHint": null,
+  "lat": 53.2938248,
+  "lng": -9.035059,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Pickleball Ireland",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "upcoming",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://www.picklebook.org/a/pbi/events/4oYoS4PC3tKlISuj",
+  "regUrl": null,
+  "source": {
+   "id": "picklebook",
+   "name": "PickleBook"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "picklebook:858aVPsrhU3aQB0m",
   "kind": "tournament",
   "name": "Wrexham Challenge Cup Series - Heat Two",

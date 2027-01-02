@@ -48,6 +48,47 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleball-global:2587",
+  "kind": "tournament",
+  "name": "Open Transilvania Masters",
+  "image": "https://pickleball.global/media/social_game_photos/1798883560Open_Transilvania_Pickleball_2_.png",
+  "imageIsLogo": false,
+  "startDate": "2027-11-27",
+  "endDate": "2027-11-27",
+  "datePrecision": "day",
+  "venue": "We Play",
+  "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+  "city": null,
+  "country": "RO",
+  "countryHint": null,
+  "lat": 45.6648566,
+  "lng": 25.6183767,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Mihai Harhoi",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball.global/tour/open-transilvania-masters-2587/about",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-global",
+   "name": "Pickleball Global"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleball-global:2579",
   "kind": "tournament",
   "name": "EPIC 2027 - ROME OPEN CHAMPIONSHIP 2027",
@@ -81,6 +122,47 @@
   },
   "note": null,
   "url": "https://pickleball.global/tour/epic-2027---rome-open-championship-2027-2579/about",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-global",
+   "name": "Pickleball Global"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-global:2586",
+  "kind": "tournament",
+  "name": "Open Transilvania Pickleball",
+  "image": "https://pickleball.global/media/social_game_photos/1798883422Open_Transilvania_Pickleball_2_.png",
+  "imageIsLogo": false,
+  "startDate": "2027-10-09",
+  "endDate": "2027-10-09",
+  "datePrecision": "day",
+  "venue": "We Play",
+  "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+  "city": null,
+  "country": "RO",
+  "countryHint": null,
+  "lat": 45.6648566,
+  "lng": 25.6183767,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Mihai Harhoi",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball.global/tour/open-transilvania-pickleball-2586/about",
   "regUrl": null,
   "source": {
    "id": "pickleball-global",
@@ -129,6 +211,47 @@
   },
   "note": null,
   "url": "https://pickleball.global/tour/wpc-england-2027-2578/about",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-global",
+   "name": "Pickleball Global"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-global:2585",
+  "kind": "tournament",
+  "name": "Open Transilvania Summer",
+  "image": "https://pickleball.global/media/social_game_photos/1798883340Open_Transilvania_Pickleball_2_.png",
+  "imageIsLogo": false,
+  "startDate": "2027-06-12",
+  "endDate": "2027-06-12",
+  "datePrecision": "day",
+  "venue": "We Play",
+  "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+  "city": null,
+  "country": "RO",
+  "countryHint": null,
+  "lat": 45.6648566,
+  "lng": 25.6183767,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Mihai Harhoi",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball.global/tour/open-transilvania-summer-2585/about",
   "regUrl": null,
   "source": {
    "id": "pickleball-global",
@@ -368,6 +491,47 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleball-global:2584",
+  "kind": "tournament",
+  "name": "Open Transilvania Spring",
+  "image": "https://pickleball.global/media/social_game_photos/1798883087Open_Transilvania_Pickleball_2_.png",
+  "imageIsLogo": false,
+  "startDate": "2027-04-03",
+  "endDate": "2027-04-03",
+  "datePrecision": "day",
+  "venue": "We Play",
+  "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+  "city": null,
+  "country": "RO",
+  "countryHint": null,
+  "lat": 45.6648566,
+  "lng": 25.6183767,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Mihai Harhoi",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "dupr"
+  ],
+  "dupr": null,
+  "registration": {
+   "status": null,
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleball.global/tour/open-transilvania-spring-2584/about",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-global",
+   "name": "Pickleball Global"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleball-global:2440",
   "kind": "tournament",
   "name": "3rd Düsseldorf Open",
@@ -453,6 +617,53 @@
   },
   "note": null,
   "url": "https://pickleball.global/tour/prague-pickleball-open-iii--2027-2555/about",
+  "regUrl": null,
+  "source": {
+   "id": "pickleball-global",
+   "name": "Pickleball Global"
+  },
+  "alsoListedOn": []
+ },
+ {
+  "id": "pickleball-global:2582",
+  "kind": "tournament",
+  "name": "New Year Same Pickle",
+  "image": "https://pickleball.global/media/social_game_photos/1798773150WhatsApp_Image_2027_01_01_at_17.11.56.jpeg",
+  "imageIsLogo": false,
+  "startDate": "2027-01-23",
+  "endDate": "2027-01-23",
+  "datePrecision": "day",
+  "venue": "We Play",
+  "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+  "city": null,
+  "country": "RO",
+  "countryHint": null,
+  "lat": 45.6648566,
+  "lng": 25.6183767,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Mihai Harhoi",
+  "tour": null,
+  "level": "Tier 1",
+  "courts": null,
+  "duprRated": true,
+  "formats": [
+   "singles",
+   "doubles",
+   "mixed",
+   "dupr"
+  ],
+  "dupr": {
+   "min": 5,
+   "max": null
+  },
+  "registration": {
+   "status": "open",
+   "opens": "2027-01-01",
+   "closes": "2027-01-21"
+  },
+  "note": null,
+  "url": "https://pickleball.global/tour/new-year-same-pickle-2582/about",
   "regUrl": null,
   "source": {
    "id": "pickleball-global",

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T13:52:22.156Z",
- "count": 279,
+ "generatedAt": "2027-01-02T12:28:10.939Z",
+ "count": 286,
  "tournaments": [
   {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/dave-strang-east-of-scotland-open/",
@@ -38,7 +38,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -459,7 +458,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -498,7 +496,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -576,7 +573,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -809,7 +805,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -965,7 +960,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1602,7 +1596,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1680,7 +1673,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1757,7 +1749,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -1841,7 +1832,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2073,7 +2063,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2150,7 +2139,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2189,7 +2177,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2232,6 +2219,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -2429,7 +2417,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -2951,6 +2938,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/the-tl-pickleball-50-open/"
     }
    ],
+   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -3125,6 +3113,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/i-copa-el-primero-del-ano/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -3344,6 +3333,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/nvz-tour-2027-1a-tappa-milano/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:nvz-tour"
   },
@@ -3532,7 +3522,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -3582,6 +3571,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/antwerp-pickleball-open/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -3676,6 +3666,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-500-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -3927,7 +3918,6 @@
     "name": "England Pickleball League"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4215,6 +4205,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/moneyball-1000-compete-for-cah-2/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Italy"
   },
@@ -4306,6 +4297,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-boras-svpf-elit/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -4359,6 +4351,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/4-seasons-winter/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -4399,7 +4392,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4454,7 +4446,6 @@
      "url": "https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4639,6 +4630,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/santarem-ppt-4th-stage-26-27/"
     }
    ],
+   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -4733,6 +4725,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tornooi-pickleball-tour/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -4779,7 +4772,6 @@
      "url": "https://www.picklebook.org/c/cijevc1270/advevents/1XreqxPsd13sa50D/page/home"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -4864,7 +4856,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5151,6 +5142,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/clinic-con-martin-suarez-sansenxo-ii/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5202,6 +5194,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-1000-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -5254,7 +5247,60 @@
      "url": "https://pickleballfans.eu/nl/tournaments/harelbeke-pickleball-rats-tournooi/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
+  },
+  {
+   "id": "pickleballfans:35713",
+   "kind": "tournament",
+   "name": "New Year Same Pickle",
+   "image": "https://pickleballfans.eu/wp-content/uploads/2027/01/1798773150WhatsApp_Image_2027_01_01_at_17.11.56-768x576.jpg",
+   "imageIsLogo": false,
+   "startDate": "2027-01-23",
+   "endDate": "2027-01-24",
+   "datePrecision": "day",
+   "venue": "WePlay",
+   "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+   "city": "Brașov",
+   "country": "RO",
+   "lat": 45.66482,
+   "lng": 25.618269,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Mihai Harhoi",
+   "tour": null,
+   "level": "Tier 1",
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "singles",
+    "doubles",
+    "mixed",
+    "dupr"
+   ],
+   "dupr": {
+    "min": 5,
+    "max": null
+   },
+   "registration": {
+    "status": "open",
+    "opens": "2027-01-01",
+    "closes": "2027-01-21"
+   },
+   "note": null,
+   "url": "https://pickleballfans.eu/nl/tournaments/new-year-same-pickle/",
+   "source": {
+    "id": "pickleballfans",
+    "name": "PickleballFans"
+   },
+   "alsoListedOn": [
+    {
+     "id": "pickleball-global",
+     "name": "Pickleball Global",
+     "url": "https://pickleball.global/tour/new-year-same-pickle-2582/about"
+    }
+   ],
+   "countryName": "Romania"
   },
   {
    "id": "pickleball-dach:nullnullzwei-winter-open-2027",
@@ -5433,7 +5479,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -5472,6 +5517,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -5733,7 +5779,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -5864,6 +5909,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickleball-box-league/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Belgium"
   },
@@ -5911,6 +5957,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pink-boxx/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden"
   },
   {
@@ -6170,6 +6217,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/torneo-aniversario-almanzor-febrero/"
     }
    ],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -6210,6 +6258,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Spain"
   },
@@ -6748,7 +6797,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -6800,6 +6848,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/grand-slam-singles-250-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -6931,7 +6980,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7196,6 +7244,7 @@
      "url": "https://www.nordicpbleague.com/#tour"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:nordic-pickleball-league"
   },
@@ -7243,7 +7292,6 @@
      "url": "https://www.picklebook.org/c/ev2vkc586/advevents/MuKIPJ2EKSmjSrAZ/page/home"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -7295,6 +7343,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/joy-pickleball-weekend/"
     }
    ],
+   "stale": true,
    "countryName": "Netherlands"
   },
   {
@@ -7432,6 +7481,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-2/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -7570,6 +7620,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/npl-clinics-pickleball-paule/"
     }
    ],
+   "stale": true,
    "formatsFrom": "page",
    "countryName": "Sweden"
   },
@@ -7785,7 +7836,6 @@
      "url": "https://www.pickleballengland.org/tournaments/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom",
    "tourId": "tour:pickleb-series"
   },
@@ -7827,7 +7877,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": null
   },
   {
@@ -7879,6 +7928,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/gran-slam-singles-500-roma/"
     }
    ],
+   "stale": true,
    "countryName": "Italy",
    "tourId": "tour:grand-slam-singles"
   },
@@ -8165,7 +8215,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": null
   },
@@ -8215,6 +8264,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickla-stockholm-open-svpf-niva/"
     }
    ],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -8466,7 +8516,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -8559,7 +8608,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": null
   },
@@ -8768,6 +8816,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-13-3/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -8822,6 +8871,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/tpt-2-stage-siena/"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -8862,7 +8912,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9122,7 +9171,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9174,6 +9222,7 @@
      "url": "https://pickleballfans.eu/nl/tournaments/pickle-power-pickleball-tour-20-3/"
     }
    ],
+   "stale": true,
    "countryName": "Belgium"
   },
   {
@@ -9215,7 +9264,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -9300,8 +9348,47 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
+  },
+  {
+   "id": "pickleball-global:2584",
+   "kind": "tournament",
+   "name": "Open Transilvania Spring",
+   "image": "https://pickleball.global/media/social_game_photos/1798883087Open_Transilvania_Pickleball_2_.png",
+   "imageIsLogo": false,
+   "startDate": "2027-04-03",
+   "endDate": "2027-04-03",
+   "datePrecision": "day",
+   "venue": "We Play",
+   "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+   "city": null,
+   "country": "RO",
+   "lat": 45.6648566,
+   "lng": 25.6183767,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Mihai Harhoi",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball.global/tour/open-transilvania-spring-2584/about",
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": [],
+   "countryName": "Romania"
   },
   {
    "id": "pickleball-malta:1122",
@@ -9344,7 +9431,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Malta"
   },
@@ -9389,6 +9475,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Sweden",
    "tourId": "tour:swedish-pickleball-tour"
   },
@@ -9430,7 +9517,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9471,7 +9557,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9558,7 +9643,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": null
   },
   {
@@ -9604,6 +9688,46 @@
    "countryName": "Germany"
   },
   {
+   "id": "picklebook:v3fczzciS1pUQeXu",
+   "kind": "tournament",
+   "name": "Connacht Open 2027 - 50+/60+ Weekend",
+   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/JWLgZgjsXI.png",
+   "imageIsLogo": true,
+   "startDate": "2027-04-24",
+   "endDate": "2027-04-24",
+   "datePrecision": "day",
+   "venue": "Ballinfoile Crossgar Community Centre",
+   "address": "Ballinfoile Crossgar Community Centre, Ballinfoile, Galway, H91 PN50",
+   "city": "Galway",
+   "country": "IE",
+   "lat": 53.2938248,
+   "lng": -9.035059,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Ireland",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [
+    "senior"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": "upcoming",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbi/events/v3fczzciS1pUQeXu",
+   "source": {
+    "id": "picklebook",
+    "name": "PickleBook"
+   },
+   "alsoListedOn": [],
+   "countryName": "Ireland"
+  },
+  {
    "id": "pickleball-scotland:https://pickleballscotland.org/pickleballevent/pickleball-festival-2027/",
    "kind": "tournament",
    "name": "Pickleball Festival 2027",
@@ -9639,7 +9763,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -9831,7 +9954,6 @@
      "url": "https://pickleball-malta.com/index.php/event/edinburgh-open-2027/"
     }
    ],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
@@ -9920,6 +10042,44 @@
    "tourId": "tour:ppa-tour-europe"
   },
   {
+   "id": "picklebook:4oYoS4PC3tKlISuj",
+   "kind": "tournament",
+   "name": "Connacht Open 2027 - 18+ Weekend",
+   "image": "https://www.picklebook.org/user_uploads/eventlogo/256x0/h5d8tYLnDF.png",
+   "imageIsLogo": true,
+   "startDate": "2027-05-08",
+   "endDate": "2027-05-09",
+   "datePrecision": "day",
+   "venue": "Ballinfoile Castlegar Neighbourhood Centre",
+   "address": "Ballinfoile Castlegar Neighbourhood Centre, Ballinfoile, Galway, H91 PN50",
+   "city": "Galway",
+   "country": "IE",
+   "lat": 53.2938248,
+   "lng": -9.035059,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Pickleball Ireland",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": null,
+   "formats": [],
+   "dupr": null,
+   "registration": {
+    "status": "upcoming",
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://www.picklebook.org/a/pbi/events/4oYoS4PC3tKlISuj",
+   "source": {
+    "id": "picklebook",
+    "name": "PickleBook"
+   },
+   "alsoListedOn": [],
+   "countryName": "Ireland"
+  },
+  {
    "id": "picklebook:858aVPsrhU3aQB0m",
    "kind": "tournament",
    "name": "Wrexham Challenge Cup Series - Heat Two",
@@ -9963,7 +10123,6 @@
      "url": "https://www.picklebook.org/c/cijevc1270/advevents/858aVPsrhU3aQB0m/page/home"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10004,7 +10163,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10090,7 +10248,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10220,7 +10377,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10312,7 +10468,6 @@
     "name": "Pickleball England"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -10360,6 +10515,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10495,6 +10651,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Portugal"
   },
   {
@@ -10542,6 +10699,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10589,6 +10747,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10635,6 +10794,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10675,6 +10835,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -10849,7 +11010,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "countryName": "Malta"
   },
   {
@@ -10932,6 +11092,46 @@
    },
    "alsoListedOn": [],
    "countryName": "Germany"
+  },
+  {
+   "id": "pickleball-global:2585",
+   "kind": "tournament",
+   "name": "Open Transilvania Summer",
+   "image": "https://pickleball.global/media/social_game_photos/1798883340Open_Transilvania_Pickleball_2_.png",
+   "imageIsLogo": false,
+   "startDate": "2027-06-12",
+   "endDate": "2027-06-12",
+   "datePrecision": "day",
+   "venue": "We Play",
+   "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+   "city": null,
+   "country": "RO",
+   "lat": 45.6648566,
+   "lng": 25.6183767,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Mihai Harhoi",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball.global/tour/open-transilvania-summer-2585/about",
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": [],
+   "countryName": "Romania"
   },
   {
    "id": "tournated:12427",
@@ -11201,6 +11401,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11328,7 +11529,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": null
   },
@@ -11376,7 +11576,6 @@
      "url": "https://pickleball-malta.com/index.php/event/the-english-open-august-2027/"
     }
    ],
-   "stale": true,
    "countryName": "United Kingdom"
   },
   {
@@ -11546,6 +11745,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   },
   {
@@ -11631,7 +11831,6 @@
     "name": "Pickleball Malta"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "Malta"
   },
@@ -11681,6 +11880,46 @@
    "countryName": "United Kingdom"
   },
   {
+   "id": "pickleball-global:2586",
+   "kind": "tournament",
+   "name": "Open Transilvania Pickleball",
+   "image": "https://pickleball.global/media/social_game_photos/1798883422Open_Transilvania_Pickleball_2_.png",
+   "imageIsLogo": false,
+   "startDate": "2027-10-09",
+   "endDate": "2027-10-09",
+   "datePrecision": "day",
+   "venue": "We Play",
+   "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+   "city": null,
+   "country": "RO",
+   "lat": 45.6648566,
+   "lng": 25.6183767,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Mihai Harhoi",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball.global/tour/open-transilvania-pickleball-2586/about",
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": [],
+   "countryName": "Romania"
+  },
+  {
    "id": "raqt:960",
    "kind": "tournament",
    "name": "EPIC 2027 - ROME OPEN CHAMPIONSHIP 8",
@@ -11728,6 +11967,7 @@
      "url": "https://pickleball.global/tour/epic-2027---rome-open-championship-2027-2579/about"
     }
    ],
+   "stale": true,
    "countryName": "Italy"
   },
   {
@@ -11808,7 +12048,6 @@
     "name": "Pickleball Scotland"
    },
    "alsoListedOn": [],
-   "stale": true,
    "formatsFrom": "page",
    "countryName": "United Kingdom"
   },
@@ -11899,7 +12138,48 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
+  },
+  {
+   "id": "pickleball-global:2587",
+   "kind": "tournament",
+   "name": "Open Transilvania Masters",
+   "image": "https://pickleball.global/media/social_game_photos/1798883560Open_Transilvania_Pickleball_2_.png",
+   "imageIsLogo": false,
+   "startDate": "2027-11-27",
+   "endDate": "2027-11-27",
+   "datePrecision": "day",
+   "venue": "We Play",
+   "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+   "city": null,
+   "country": "RO",
+   "lat": 45.6648566,
+   "lng": 25.6183767,
+   "geoPrecision": "source",
+   "mapUrl": null,
+   "organizer": "Mihai Harhoi",
+   "tour": null,
+   "level": null,
+   "courts": null,
+   "duprRated": true,
+   "formats": [
+    "dupr"
+   ],
+   "dupr": null,
+   "registration": {
+    "status": null,
+    "opens": null,
+    "closes": null
+   },
+   "note": null,
+   "url": "https://pickleball.global/tour/open-transilvania-masters-2587/about",
+   "source": {
+    "id": "pickleball-global",
+    "name": "Pickleball Global"
+   },
+   "alsoListedOn": [],
+   "countryName": "Romania"
   },
   {
    "id": "pickleball-global:2572",
@@ -11993,6 +12273,7 @@
     "name": "RAQT"
    },
    "alsoListedOn": [],
+   "stale": true,
    "countryName": "Spain"
   }
  ],

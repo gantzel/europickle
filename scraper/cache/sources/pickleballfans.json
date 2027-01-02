@@ -1704,6 +1704,45 @@
   "alsoListedOn": []
  },
  {
+  "id": "pickleballfans:35713",
+  "kind": "tournament",
+  "name": "New Year Same Pickle",
+  "image": "https://pickleballfans.eu/wp-content/uploads/2027/01/1798773150WhatsApp_Image_2027_01_01_at_17.11.56-768x576.jpg",
+  "imageIsLogo": false,
+  "startDate": "2027-01-23",
+  "endDate": "2027-01-24",
+  "datePrecision": "day",
+  "venue": "WePlay",
+  "address": "We Play, Strada Tudor Arghezi, Brașov, Romania",
+  "city": "Brașov",
+  "country": "RO",
+  "countryHint": null,
+  "lat": 45.66482,
+  "lng": 25.618269,
+  "geoPrecision": "source",
+  "mapUrl": null,
+  "organizer": "Mihai Harhoi",
+  "tour": null,
+  "level": null,
+  "courts": null,
+  "duprRated": null,
+  "formats": [],
+  "dupr": null,
+  "registration": {
+   "status": "open",
+   "opens": null,
+   "closes": null
+  },
+  "note": null,
+  "url": "https://pickleballfans.eu/nl/tournaments/new-year-same-pickle/",
+  "regUrl": "https://pickleball.global/tour/new-year-same-pickle-2582/about",
+  "source": {
+   "id": "pickleballfans",
+   "name": "PickleballFans"
+  },
+  "alsoListedOn": []
+ },
+ {
   "id": "pickleballfans:35409",
   "kind": "tournament",
   "name": "Taradeau Pickleball Téléthon",
